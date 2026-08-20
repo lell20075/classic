@@ -1,0 +1,5964 @@
+{
+  "work-offset": 200,
+  "work-count": 1176,
+  "works": [
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "00e93fcf-0ddf-4975-9e09-9f46bbb8ecc9",
+      "type-id": null,
+      "disambiguation": "for piano, four hands",
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1880",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "end": "1880",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Four Norwegian Dances, op. 35: No. 2. Allegretto tranquillo e grazioso in A major",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "AT",
+            "name": "Wolfgang Amadeus Mozart",
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "type": "Person",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "disambiguation": "classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "target-credit": "",
+          "attributes": [
+            "piano duo"
+          ],
+          "attribute-ids": {
+            "piano duo": "0a49e297-8430-44cd-be7b-1fd22560b6e1"
+          },
+          "end": null,
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger"
+        }
+      ],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "for two pianos, Grieg",
+      "type": null,
+      "id": "03db160b-8943-490b-b7ad-850e8f522533",
+      "iswcs": [],
+      "title": "Fantasia no. 4 in C minor, KV 475",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "aliases": [],
+      "type": "Song",
+      "id": "0555f6c6-6866-401b-8073-7179adc89a38",
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "7be91ba0-02b6-46ae-85ea-3fccd8d9f539",
+            "sort-name": "Rolfsen, Nordahl",
+            "name": "Nordahl Rolfsen",
+            "country": "NO"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "title": "Fola, fola blakken",
+      "language": "nor"
+    },
+    {
+      "title": "Four Norwegian Dances, op. 35: No. 3",
+      "language": null,
+      "iswcs": [],
+      "type": null,
+      "id": "06d7970c-b2d0-4ccc-9360-71a376d81437",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "languages": []
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1900",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1900",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "ended": true,
+          "attribute-values": {}
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "DK",
+            "name": "Otto Benzon",
+            "sort-name": "Benzon, Otto",
+            "type": "Person",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "aliases": [
+        {
+          "sort-name": "5 Songs, op. 69",
+          "locale": "en",
+          "primary": false,
+          "ended": false,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "end": null,
+          "name": "5 Songs, op. 69"
+        }
+      ],
+      "disambiguation": "for voice and piano",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "id": "0928edbf-37f7-4aac-bd90-44dca23c7dce",
+      "type": "Song-cycle",
+      "title": "Fem digte, op. 69",
+      "language": "nor"
+    },
+    {
+      "title": "Fra Holbergs tid, op. 40: I. Præludium (Allegro vivace)",
+      "language": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "for piano",
+      "type": null,
+      "id": "09dd7fd6-43f2-3780-b7aa-e3e9d73289d6",
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1884",
+          "attribute-ids": {},
+          "begin": "1884",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "0add5ffa-6f44-45d7-a90d-ffbf4f2c7a64",
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": "1900",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1900"
+        },
+        {
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person",
+            "sort-name": "Benzon, Otto",
+            "name": "Otto Benzon",
+            "country": "DK"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "title": "Fem digte, op. 69 no. 3. Ved moders grav",
+      "language": "nor"
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "0f7643b0-d5d5-48e3-b4f3-cf5bb5e10f8b",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "language": null,
+      "title": "Der var engang, op. 71 nr. 1"
+    },
+    {
+      "title": "Fem digte, op. 69 no. 4. Snegl, snegl!",
+      "language": "nor",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "id": "1029c5a0-4e84-4f7b-bb76-768a1b46d433",
+      "type": "Song",
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "end": "1900",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1900",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "ended": true,
+          "attribute-values": {}
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "country": "DK",
+            "name": "Otto Benzon",
+            "sort-name": "Benzon, Otto",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "language": "nor",
+      "title": "Fem digte op. 70 no. 3. Lys nat",
+      "type": "Song",
+      "id": "10d5afab-f73b-4eb1-b621-77f1b263d093",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": "1900",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1900",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "ended": true
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person",
+            "sort-name": "Benzon, Otto",
+            "name": "Otto Benzon",
+            "country": "DK"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "language": "eng",
+      "title": "Fem Digte, op. 26 no. 4. With a Primrose",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "NO",
+            "name": "John Olaf Paulsen",
+            "sort-name": "Paulsen, John Olaf",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "country": "GB",
+            "name": "Frederick Corder",
+            "sort-name": "Corder, Frederick",
+            "type": "Person",
+            "id": "6e6adfb4-83f0-4b7c-802a-c0a56dea501c",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "translator",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "English lyrics",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "121a7473-e6e4-44d4-823d-09b1f0ca5160",
+      "type": "Song"
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1870",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "target-credit": "",
+          "end": "1872",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "70987226-b78d-4c2d-a7f1-4580846af3ba",
+            "sort-name": "Bjørnson, Bjørnstjerne",
+            "name": "Bjørnstjerne Bjørnson",
+            "country": "NO"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "for voice and piano",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "id": "13d475da-6c16-43d7-9511-0edf41ba24e0",
+      "title": "Fire digte fra Fiskerjenten, op. 21: No. 1. Det første møte",
+      "language": "nor"
+    },
+    {
+      "type": "Song",
+      "id": "155646bb-73ac-4f56-aa29-d90db99251e7",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "begin": null,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        },
+        {
+          "artist": {
+            "name": "John Olaf Paulsen",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "sort-name": "Paulsen, John Olaf"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "writer",
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "Fem Digte, op. 26 no. 2. Jeg reiste en deilig sommerkvæld",
+      "language": "nor"
+    },
+    {
+      "title": "Fire digte fra Fiskerjenten, op. 21: No. 3. Jeg giver mit digt til våren",
+      "language": "nor",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "aliases": [],
+      "id": "18ae58dc-a934-4d70-bdca-ad4e21ac21d7",
+      "type": "Song",
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1872",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1870",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "ended": true,
+          "attribute-values": {}
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "70987226-b78d-4c2d-a7f1-4580846af3ba",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Bjørnson, Bjørnstjerne",
+            "name": "Bjørnstjerne Bjørnson",
+            "country": "NO"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1870",
+          "attribute-values": {},
+          "ended": true,
+          "end": "1871",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "type": null,
+      "id": "1959904c-b956-4809-af16-1bca6abfa1bc",
+      "aliases": [
+        {
+          "ended": false,
+          "locale": "en",
+          "sort-name": "Scenes of country life, op. 19",
+          "primary": true,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "end": null,
+          "name": "Scenes of country life, op. 19"
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "Folkelivsbilder, op. 19",
+      "language": null
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": "1880",
+          "end": "1880",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Sitt, Hans",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "92b10b24-0ba8-454c-9aee-7758f6c0c100",
+            "country": "CZ",
+            "name": "Hans Sitt"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": "orchestrated by Sitt",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "1b2e1afa-240a-4510-b4dc-bc8df3ddacc8",
+      "iswcs": [],
+      "language": null,
+      "title": "Four Norwegian Dances, op. 35"
+    },
+    {
+      "title": "Fire pianostykker, op. 1: No. 1. Allegro con leggerezza",
+      "language": "zxx",
+      "id": "20697154-f429-32d1-b531-770d158b5aef",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "value": "D major"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "begin": "1861",
+          "ended": true,
+          "attribute-values": {},
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1861",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "title": "Fra Holbergs tid, op. 40",
+      "language": null,
+      "languages": [],
+      "relations": [
+        {
+          "begin": "1884",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1884",
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "type": "Suite",
+      "id": "20954ded-55f0-4076-bb3b-2ba89bdef37b",
+      "disambiguation": "original for piano",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Aus Holbergs Zeit",
+          "ended": false,
+          "primary": false,
+          "locale": "de",
+          "sort-name": "Aus Holbergs Zeit",
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name"
+        },
+        {
+          "name": "From Holberg's Time",
+          "end": null,
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "sort-name": "From Holberg's Time",
+          "locale": "en",
+          "primary": false
+        },
+        {
+          "end": null,
+          "name": "Holberg Suite, op. 40",
+          "ended": false,
+          "primary": true,
+          "locale": "en",
+          "sort-name": "Holberg Suite, op. 40",
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name"
+        },
+        {
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "locale": "fr",
+          "sort-name": "La Suite Holberg",
+          "primary": false,
+          "name": "La Suite Holberg",
+          "end": null
+        }
+      ],
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "iswcs": []
+    },
+    {
+      "language": null,
+      "title": "Flaggvise",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "EG 172",
+      "type": null,
+      "id": "217e6dca-7a76-422e-a0c0-f57e0e835ef3",
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1893",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1893",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "aliases": [
+        {
+          "sort-name": "National Song, EG 151",
+          "locale": "en",
+          "primary": false,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "National Song, EG 151"
+        }
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "id": "222e64e3-9d0b-4b52-9b24-5d627917b412",
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": "1894",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "end": "1894",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "title": "Fædrelandssang, EG 151",
+      "language": "nor"
+    },
+    {
+      "title": "Fire sanger, op. 2: No. 4. Was soll ich sagen?",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1861",
+          "attributes": [],
+          "end": "1861",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Adelbert von Chamisso",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "3d6468ae-f7a2-44e1-a176-5bfa38eb7ead",
+            "type": "Person",
+            "sort-name": "Chamisso, Adelbert von"
+          }
+        }
+      ],
+      "attributes": [],
+      "id": "25150239-22b2-4bd8-806f-9a4350a9e12d",
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "Fantasia no. 4 in C minor, KV 475: I. Adagio",
+      "id": "297310b6-a647-404f-ba22-b40dc5c80112",
+      "type": null,
+      "disambiguation": "for two pianos, Grieg",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "AT",
+            "name": "Wolfgang Amadeus Mozart",
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "type": "Person",
+            "disambiguation": "classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "title": "Foran sydens kloster, op. 20",
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": null
+        }
+      ],
+      "aliases": [
+        {
+          "end": null,
+          "name": "Before a Southern Convent, Op. 20",
+          "primary": true,
+          "locale": "en",
+          "sort-name": "Before a Southern Convent, Op. 20",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "29bcde9d-b583-4cd5-844d-17ed1a068fa9",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": "1900",
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1900",
+          "target-credit": ""
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DK",
+            "name": "Otto Benzon",
+            "sort-name": "Benzon, Otto",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "id": "2ae2b573-6893-4f13-b097-853e7480d148",
+      "type": "Song",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "Fem digte op. 70 no. 1. Eros",
+      "language": "nor"
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "type": "Song",
+      "id": "2c8a63d3-8633-4fc0-aa26-7d0c9b7ddae1",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "title": "En drøm, op. 48 no. 6",
+      "language": "nor"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1861",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1861",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          }
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Heine, Heinrich",
+            "type": "Person",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German poet",
+            "country": "DE",
+            "name": "Heinrich Heine"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": "Song",
+      "id": "312037c9-236d-42a0-b3af-d6c1ecfec564",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "language": "deu",
+      "title": "Fire sanger, op. 2: No. 3. Ich stand in dunkeln Träumen"
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "0b7ee619-16ed-4e60-b871-6a2111c12b76",
+            "disambiguation": "German big band leader & composer, 1929–2015",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Last, James",
+            "name": "James Last",
+            "country": "DE"
+          }
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Bernd Meinunger",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "62bedc18-9071-479b-8b74-2e170798ef50",
+            "sort-name": "Meinunger, Bernd"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "aliases": [],
+      "id": "36d62da8-9036-49a1-838a-9d8a663f6dc6",
+      "type": "Song",
+      "iswcs": [],
+      "title": "Der Wind wird zum Sturm (Nordische Weisen)",
+      "language": "deu"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "37710b59-8399-4715-b818-c293de1aba50",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "language": null,
+      "title": "Fra Holbergs tid, op. 40: II. Sarabande (Andante)"
+    },
+    {
+      "language": "nor",
+      "title": "Fem digte op. 70 no. 2. Jeg lever et liv i laengsel",
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1900",
+          "artist": {
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1900",
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "DK",
+            "name": "Otto Benzon",
+            "sort-name": "Benzon, Otto",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "disambiguation": "",
+      "type": "Song",
+      "id": "39960a52-53fa-4614-a681-768b12fceb8f",
+      "iswcs": []
+    },
+    {
+      "title": "Fire pianostykker, op. 1: No. 4. Allegretto con moto",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "value": "E minor"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": "1861",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": "1861",
+          "attribute-values": {},
+          "ended": true,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "id": "3b207f5d-250d-3605-a0fa-0ecc09b7da90",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "type": null,
+      "id": "3ba1584f-00a4-3c9c-8df9-76f6082b674f",
+      "aliases": [],
+      "disambiguation": "for piano solo",
+      "type-id": null,
+      "language": null,
+      "title": "Four Norwegian Dances, op. 35: No. 4. Allegro molto"
+    },
+    {
+      "languages": [
+        "nor"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1900",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1900",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Otto Benzon",
+            "country": "DK",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "sort-name": "Benzon, Otto"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "id": "3bf92104-530d-428b-9ed0-5cfcc2549606",
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "title": "Fem digte, op. 69 no. 2. Til min dreng",
+      "language": "nor"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1893",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1894"
+        },
+        {
+          "artist": {
+            "sort-name": "Heine, Heinrich",
+            "type": "Person",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German poet",
+            "country": "DE",
+            "name": "Heinrich Heine"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": "Song",
+      "id": "3c063050-7133-4cb1-9b9f-a45dc07141fa",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "aliases": [],
+      "title": "Der Fichtenbaum, op. 59 no. 2",
+      "language": "deu"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": "1872",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": "1870",
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Bjørnstjerne Bjørnson",
+            "country": "NO",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "70987226-b78d-4c2d-a7f1-4580846af3ba",
+            "type": "Person",
+            "sort-name": "Bjørnson, Bjørnstjerne"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "id": "3c282bd9-0f00-4e3e-b2db-fa6213f71972",
+      "type": "Song-cycle",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "disambiguation": "",
+      "aliases": [],
+      "title": "Fire digte fra Fiskerjenten, op. 21",
+      "language": "nor"
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": null,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "id": "3d03e611-85bc-3ef0-a5b2-674c60014974",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "for piano solo",
+      "iswcs": [],
+      "language": null,
+      "title": "Four Norwegian Dances, op. 35: No. 1. Allegro marcato"
+    },
+    {
+      "title": "Fire sanger, op. 2",
+      "language": "deu",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Vier Lieder für Altstimme und Pianoforte",
+          "primary": false,
+          "locale": "de",
+          "sort-name": "Vier Lieder für Altstimme und Pianoforte",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null
+        }
+      ],
+      "disambiguation": "for alto and piano",
+      "type-id": null,
+      "id": "3eb0c9f8-84dc-4144-b3e2-7b0c928c94ca",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": "1861",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1861",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Wibecke Meyer",
+            "country": null,
+            "id": "93361610-038f-4e7c-918f-d57072389580",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Meyer, Wibecke"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "dedication",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Fire digte fra Fiskerjenten, op. 21: No. 4. Tak for dit råd",
+      "language": "nor",
+      "languages": [
+        "nor"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1870",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1872",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "name": "Bjørnstjerne Bjørnson",
+            "country": "NO",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "70987226-b78d-4c2d-a7f1-4580846af3ba",
+            "type": "Person",
+            "sort-name": "Bjørnson, Bjørnstjerne"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": "Song",
+      "id": "418e76db-9e32-4ca7-8430-97c0db6858ba",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "452720c2-85be-444a-83be-1f280193aebf",
+      "disambiguation": "catch-all for arrangements",
+      "aliases": [],
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "title": "Fra Holbergs tid, op. 40: I. Præludium (Allegro vivace)",
+      "language": null
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Paulsen, John Olaf",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "country": "NO",
+            "name": "John Olaf Paulsen"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "type": "Song",
+      "id": "45a58586-1982-4ae9-bc00-cfd4edcfd9fd",
+      "language": "nor",
+      "title": "Elegiske digte, op. 59, no. 1: Når jeg vil dø"
+    },
+    {
+      "language": "zxx",
+      "title": "Fantasia no. 4 in C minor, KV 475: V. Tempo Primo",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "begin": null,
+          "artist": {
+            "name": "Wolfgang Amadeus Mozart",
+            "country": "AT",
+            "type": "Person",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "classical composer",
+            "sort-name": "Mozart, Wolfgang Amadeus"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for two pianos, Grieg",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "46efb17d-f48d-481f-a936-003551d1bb9b"
+    },
+    {
+      "title": "Fire digte, op. 21: Det første møte",
+      "language": "nor",
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "for orchestra",
+      "type-id": null,
+      "type": null,
+      "id": "49f912dd-e5cd-40ca-86c1-37882adeec70",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "Bjørnstjerne Bjørnson",
+            "sort-name": "Bjørnson, Bjørnstjerne",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "70987226-b78d-4c2d-a7f1-4580846af3ba"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "nor"
+      ]
+    },
+    {
+      "language": null,
+      "title": "Four Norwegian Dances, op. 35: No. 2",
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "4a11e64f-a968-4f4d-b405-9785c4baca6a",
+      "relations": [
+        {
+          "target-credit": "",
+          "end": "1880",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1880",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "language": "nor",
+      "title": "Fem Digte, op. 26 no. 1. Et håb",
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Paulsen, John Olaf",
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "name": "John Olaf Paulsen"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "id": "4c8f4830-6818-49fa-9c3b-110bc135e154",
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "id": "4d51e4ee-efd5-483c-b0ea-ecc2638e6515",
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1872",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "begin": "1870",
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Bjørnstjerne Bjørnson",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "70987226-b78d-4c2d-a7f1-4580846af3ba",
+            "sort-name": "Bjørnson, Bjørnstjerne"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist"
+        }
+      ],
+      "attributes": [],
+      "title": "Fire digte fra Fiskerjenten, op. 21: No. 2. God morgen!",
+      "language": "nor"
+    },
+    {
+      "iswcs": [],
+      "aliases": [
+        {
+          "end": null,
+          "name": "Norske Danser, Op. 35: Allegro moderato alla marcia",
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Norske Danser, Op. 35: Allegro moderato alla marcia",
+          "begin": null,
+          "type-id": null,
+          "type": null
+        }
+      ],
+      "disambiguation": "orchestrated by Sitt",
+      "type-id": null,
+      "type": null,
+      "id": "4ff308f3-819a-3f6b-8b39-c297f29ccbe0",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1880",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1880",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Sitt, Hans",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "92b10b24-0ba8-454c-9aee-7758f6c0c100",
+            "type": "Person",
+            "country": "CZ",
+            "name": "Hans Sitt"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da"
+        }
+      ],
+      "languages": [],
+      "title": "Four Norwegian Dances, op. 35: No. 3 in G major. Allegro moderato alla marcia",
+      "language": null
+    },
+    {
+      "title": "Elegiske digte, op. 59",
+      "language": "nor",
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1893",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1894",
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Paulsen, John Olaf",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "country": "NO",
+            "name": "John Olaf Paulsen"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "68ad06de-ff59-4e0d-9fb3-64c11e9effec",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "id": "68c643f7-c09e-4a75-9776-9786f53d51ed",
+      "relations": [
+        {
+          "attributes": [],
+          "end": "1860",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": "1860",
+          "ended": true,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "title": "Den syngende Menighet, EG 122",
+      "language": "nor"
+    },
+    {
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1900",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1900",
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "begin": null,
+          "artist": {
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Benzon, Otto",
+            "name": "Otto Benzon",
+            "country": "DK"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "69f3f4bb-e0dc-47cb-8044-5d9c0a15e555",
+      "type": "Song",
+      "iswcs": [],
+      "title": "Fem digte op. 70 no. 5. Digtervise",
+      "language": "nor"
+    },
+    {
+      "title": "Fire pianostykker, op. 1",
+      "language": "zxx",
+      "iswcs": [],
+      "aliases": [
+        {
+          "name": "4 piano pieces, op. 1",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": true,
+          "locale": "en",
+          "sort-name": "4 piano pieces, op. 1",
+          "ended": false
+        },
+        {
+          "primary": false,
+          "locale": "de",
+          "sort-name": "Vier Stücke für das Pianoforte",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null,
+          "end": null,
+          "name": "Vier Stücke für das Pianoforte"
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "6a5886ff-acc0-40db-9f4c-01466e8d5f80",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": "1861",
+          "attributes": [],
+          "end": "1863",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        },
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "type": "dedication",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "id": "5d81f54a-f15b-4e88-97f4-78a573e65e6a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Wentzel, Ernst Ferdinand",
+            "name": "Ernst Ferdinand Wentzel",
+            "country": "DE"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "Fire digte fra Fiskerjenten, op. 21: No. 2. Good Morning",
+      "language": "eng",
+      "disambiguation": "English lyrics",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "id": "73a6ef65-5e48-4f4a-90a7-ac60f3b46198",
+      "type": "Song",
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Bjørnson, Bjørnstjerne",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "70987226-b78d-4c2d-a7f1-4580846af3ba",
+            "type": "Person",
+            "country": "NO",
+            "name": "Bjørnstjerne Bjørnson"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Dole, Nathan Haskell",
+            "disambiguation": "",
+            "type-id": null,
+            "type": null,
+            "id": "87365995-31d5-4fbf-959e-ca5214c310dd",
+            "country": null,
+            "name": "Nathan Haskell Dole"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "type": "translator",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "aliases": [
+        {
+          "name": "Aus Holbergs Zeit",
+          "end": null,
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "sort-name": "Aus Holbergs Zeit",
+          "locale": "de",
+          "primary": false
+        },
+        {
+          "ended": false,
+          "locale": "en",
+          "sort-name": "From Holberg's Time",
+          "primary": false,
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "name": "From Holberg's Time"
+        },
+        {
+          "end": null,
+          "name": "Holberg Suite, op. 40",
+          "primary": true,
+          "locale": "en",
+          "sort-name": "Holberg Suite, op. 40",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null
+        },
+        {
+          "primary": false,
+          "sort-name": "La Suite Holberg",
+          "locale": "fr",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null,
+          "end": null,
+          "name": "La Suite Holberg"
+        },
+        {
+          "name": "Suite Holberg, Op. 40",
+          "end": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "sort-name": "Suite Holberg, Op. 40",
+          "locale": "it",
+          "primary": true,
+          "ended": false
+        }
+      ],
+      "disambiguation": "for string orchestra",
+      "id": "7554a660-ebc9-4972-96e5-8334da79c878",
+      "type": "Suite",
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1884",
+          "ended": true,
+          "attribute-values": {},
+          "attributes": [],
+          "end": "1885",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Fra Holbergs tid, op. 40"
+    },
+    {
+      "language": "nor",
+      "title": "Elegiske digte, op. 59, no. 6: Nu hviler du i jorden",
+      "type": "Song",
+      "id": "758d7079-323d-46d2-8d99-42b2015ced89",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "sort-name": "Paulsen, John Olaf",
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "country": "NO",
+            "name": "John Olaf Paulsen"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1861",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1861",
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Adelbert von Chamisso",
+            "sort-name": "Chamisso, Adelbert von",
+            "type": "Person",
+            "id": "3d6468ae-f7a2-44e1-a176-5bfa38eb7ead",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist"
+        }
+      ],
+      "id": "76aa6c11-b156-483d-b29e-06c0b2471b8e",
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "title": "Fire sanger, op. 2: No. 1. Die Müllerin",
+      "language": "deu"
+    },
+    {
+      "title": "Fire sanger for mannsstemmer, EG 160",
+      "language": null,
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": "1863",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1863",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "77338286-cc1d-4d5d-82c2-b0c266c8c0ef",
+      "type": null
+    },
+    {
+      "language": "eng",
+      "title": "Forever",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "Roy Khan",
+            "sort-name": "Khan, Roy",
+            "id": "12002c3f-d095-419f-9de9-d6fafad0a9dd",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Thomas Youngblood",
+            "country": "US",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "6266b906-80fa-4d8a-af1d-e172bed8afba",
+            "type": "Person",
+            "sort-name": "Youngblood, Thomas"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "12002c3f-d095-419f-9de9-d6fafad0a9dd",
+            "sort-name": "Khan, Roy",
+            "name": "Roy Khan",
+            "country": "NO"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Thomas Youngblood",
+            "sort-name": "Youngblood, Thomas",
+            "id": "6266b906-80fa-4d8a-af1d-e172bed8afba",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "7a300e58-5e31-3eca-902c-78cd3515d6e2",
+      "type": "Song",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist"
+        },
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "AT",
+            "name": "Wolfgang Amadeus Mozart",
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "classical composer"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "for two pianos, Grieg",
+      "id": "812831b5-65ab-42fb-b1f5-f32e4e0c9b00",
+      "type": null,
+      "language": "zxx",
+      "title": "Fantasia no. 4 in C minor, KV 475: II. Allegro"
+    },
+    {
+      "type": "Song",
+      "id": "82cbb132-054c-44fa-bc6a-5af540ebf9df",
+      "disambiguation": "orchestrated version",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "DK",
+            "name": "Otto Benzon",
+            "sort-name": "Benzon, Otto",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "begin": null,
+          "artist": {
+            "name": "[unknown]",
+            "country": "XW",
+            "type": "Other",
+            "id": "125ec42a-7229-4250-afc5-e057484327fe",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "Special Purpose Artist – Do not add releases here, if possible.",
+            "sort-name": "[unknown]"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "translator",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "title": "Eros (op 70, no. 1)",
+      "language": "eng"
+    },
+    {
+      "language": null,
+      "title": "Four Norwegian Dances, op. 35: No. 4",
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "id": "859aba92-8cb7-47c0-aa9f-4953452f9e88",
+      "aliases": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "title": "Den sildige Rose, EG 160 no. 4",
+      "language": null,
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Munch, Andreas",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "cb2f6766-65af-4a58-b137-866427e351ba",
+            "type": "Person",
+            "country": "NO",
+            "name": "Andreas Munch"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "disambiguation": "",
+      "type": "Song",
+      "id": "8cc6a72a-8984-40eb-99d2-24465776efaa",
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "Four Norwegian Dances, op. 35: No. 4. Allegro molto in D major",
+      "type": null,
+      "id": "900a1d7c-d76a-4295-9885-2081d0537ca7",
+      "disambiguation": "for piano, four hands",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": "1880",
+          "ended": true,
+          "attribute-values": {},
+          "attributes": [],
+          "end": "1880",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "title": "Fem digte, op. 69 no. 1. Der gynger en båd på bølge",
+      "language": "nor",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "id": "9205cb27-677a-40a3-96d3-6338a16e7e7e",
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": "1900",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": "1900"
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DK",
+            "name": "Otto Benzon",
+            "sort-name": "Benzon, Otto",
+            "type": "Person",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "92b7d83b-1029-460a-bcbd-4cc17a30a732",
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German poet",
+            "type": "Person",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "sort-name": "Heine, Heinrich",
+            "name": "Heinrich Heine",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        },
+        {
+          "artist": {
+            "name": "John Olaf Paulsen",
+            "country": "NO",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "type": "Person",
+            "sort-name": "Paulsen, John Olaf"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "type": "translator",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "nor"
+      ],
+      "title": "Elegiske digte, op. 59, no. 2: På norges nøgne fjelde",
+      "language": "nor"
+    },
+    {
+      "language": "nor",
+      "title": "Fem digte op. 70 no. 4. Se dig for",
+      "iswcs": [],
+      "type": "Song",
+      "id": "985a87ad-56b0-4d33-817f-a988f360c90f",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1900",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1900",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Benzon, Otto",
+            "name": "Otto Benzon",
+            "country": "DK"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ]
+    },
+    {
+      "title": "Four Norwegian Dances, op. 35: No. 1. Allegro moderato in D minor",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "end": "1880",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": "1880"
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "9c274c46-e596-4122-810a-2315d2e2618b",
+      "aliases": [],
+      "disambiguation": "for piano, four hands",
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "title": "Four Norwegian Dances, op. 35: No. 1",
+      "language": "zxx",
+      "disambiguation": "catch-all for arrangements",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "9cce93e5-590b-4653-8592-8b98aae4e49d",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": null
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Paulsen, John Olaf",
+            "name": "John Olaf Paulsen",
+            "country": "NO"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "9e41d223-77b1-4a2f-a5d3-158775ee8130",
+      "type": "Song",
+      "title": "Elegiske digte, op. 59, no. 4: Til én II",
+      "language": "nor"
+    },
+    {
+      "title": "Four Norwegian Dances, op. 35: No. 2. Allegretto tranquillo e grazioso",
+      "language": null,
+      "disambiguation": "for piano solo",
+      "type-id": null,
+      "aliases": [],
+      "id": "9eff279a-1268-3c0c-8333-0ed4d48fa999",
+      "type": null,
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "title": "Fem Digte, op. 26 no. 3. Den ærgjerrige",
+      "language": "nor",
+      "iswcs": [],
+      "type": "Song",
+      "id": "9f1aab80-6e5c-46f9-b7b4-500b90a3db62",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "sort-name": "Paulsen, John Olaf",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "type": "Person",
+            "country": "NO",
+            "name": "John Olaf Paulsen"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "languages": [
+        "nor"
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "disambiguation": "classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "type": "Person",
+            "country": "AT",
+            "name": "Wolfgang Amadeus Mozart"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a2b0aba5-c723-4f9a-aedb-56632a8673bc",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "for two pianos, Grieg",
+      "title": "Fantasia no. 4 in C minor, KV 475: III. Andantino",
+      "language": "zxx"
+    },
+    {
+      "language": null,
+      "title": "Fra Holbergs tid, op. 40: I. Præludium (Allegro vivace)",
+      "aliases": [
+        {
+          "end": null,
+          "name": "1. daļa no svītas senlaicīgā stilā \"No Holberga laikiem\"",
+          "primary": null,
+          "sort-name": "1. daļa no svītas senlaicīgā stilā \"No Holberga laikiem\"",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null
+        },
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Aus Holbergs Zeit: I. Präludium. Allegro vivace",
+          "ended": false,
+          "name": "Aus Holbergs Zeit: I. Präludium. Allegro vivace",
+          "end": null
+        },
+        {
+          "primary": null,
+          "locale": null,
+          "sort-name": "Du temps de Holberg, Suite dans le style ancien op. 40 : Prélude (Allegro vivace)",
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "Du temps de Holberg, Suite dans le style ancien op. 40 : Prélude (Allegro vivace)"
+        },
+        {
+          "name": "From Holberg's Time, Op. 40: I. Praludium (Allegro vivace)",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "sort-name": "From Holberg's Time, Op. 40: I. Praludium (Allegro vivace)",
+          "locale": null
+        },
+        {
+          "end": null,
+          "name": "Holberg Suite, Op.40 : Prelude",
+          "locale": null,
+          "sort-name": "Holberg Suite, Op.40 : Prelude",
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Holberg Suite: Praeludium",
+          "ended": false,
+          "name": "Holberg Suite: Praeludium",
+          "end": null
+        },
+        {
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "ended": false,
+          "primary": true,
+          "locale": "it",
+          "sort-name": "Suite Holberg, Op. 40: I. Præludium (Allegro vivace)",
+          "name": "Suite Holberg, Op. 40: I. Præludium (Allegro vivace)",
+          "end": null
+        },
+        {
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Suite in G major Op 40 \"From Holberg's Time\": I. Prelude",
+          "name": "Suite in G major Op 40 \"From Holberg's Time\": I. Prelude",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "for string orchestra",
+      "type": null,
+      "id": "a4dfa31f-7a43-3f1b-a3fc-883d06d8108b",
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": "1884",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1884",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1880",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1880",
+          "attribute-ids": {}
+        },
+        {
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Sitt, Hans",
+            "id": "92b10b24-0ba8-454c-9aee-7758f6c0c100",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "country": "CZ",
+            "name": "Hans Sitt"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "type": null,
+      "id": "a83771fc-2820-38b0-8a93-057c43a89b93",
+      "type-id": null,
+      "aliases": [
+        {
+          "name": "Norsk dans, op. 35 nr 2",
+          "end": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Norsk dans, op. 35 nr 2",
+          "primary": null
+        },
+        {
+          "end": null,
+          "name": "Norske Danser, Op. 35: Allegretto tranquillo e grazioso",
+          "primary": null,
+          "sort-name": "Norske Danser, Op. 35: Allegretto tranquillo e grazioso",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Norwegian Dance, Op. 35 No. 2",
+          "primary": null,
+          "name": "Norwegian Dance, Op. 35 No. 2",
+          "end": null
+        }
+      ],
+      "disambiguation": "orchestrated by Sitt",
+      "title": "Four Norwegian Dances, op. 35: No. 2 in A major. Allegretto tranquillo e grazioso",
+      "language": null
+    },
+    {
+      "title": "Fem Digte, op. 26",
+      "language": "nor",
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1876",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1876",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "John Olaf Paulsen",
+            "sort-name": "Paulsen, John Olaf",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "a9779a27-803d-4d6e-bc5e-8ac72df1c966",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "language": "nor",
+      "title": "Fire digte fra Fiskerjenten, op. 21: No. 3. Jeg giver mit digt til våren",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Birger Valdar",
+            "country": null,
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "e30e65e0-db85-4c99-b28a-177bc7b3f72f",
+            "sort-name": "Valdar, Birger"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": "1870",
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1872",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Bjørnstjerne Bjørnson",
+            "country": "NO",
+            "id": "70987226-b78d-4c2d-a7f1-4580846af3ba",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Bjørnson, Bjørnstjerne"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "iswcs": [],
+      "disambiguation": "for voice and orchestra, arr. Valdar",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "a9d00520-5448-4ad9-9dd8-7ebfdce868ac",
+      "type": "Song"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "aa744489-7f67-3c78-ba05-7dca037a87b5",
+      "type-id": null,
+      "disambiguation": "for piano solo",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "language": null,
+      "title": "Four Norwegian Dances, op. 35: No. 3. Allegro moderato alla marcia"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "id": "aaca4aa3-9eeb-423e-9e9c-e5816027f926",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null,
+          "primary": true,
+          "locale": "en",
+          "sort-name": "4 album leaves, op. 28",
+          "ended": false,
+          "name": "4 album leaves, op. 28",
+          "end": null
+        }
+      ],
+      "language": null,
+      "title": "Fire albumblad, op. 28"
+    },
+    {
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": "1880",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "ae9d0e8c-f4fe-455a-8264-20a7d1284dc3",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "EG 143",
+      "type-id": null,
+      "title": "Dyre Vaa",
+      "language": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          }
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "disambiguation": "classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "type": "Person",
+            "country": "AT",
+            "name": "Wolfgang Amadeus Mozart"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "aliases": [],
+      "disambiguation": "for two pianos, Grieg",
+      "type-id": null,
+      "type": null,
+      "id": "b01dd4b0-f852-42b9-8ca0-79c10a668166",
+      "iswcs": [],
+      "title": "Fantasia no. 4 in C minor, KV 475: IV. Più Allegro",
+      "language": "zxx"
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "id": "b4a8cafb-76d7-35c9-9967-a01a8168639e",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "title": "Fire albumblad, op. 28: I. Allegro con moto",
+      "language": null
+    },
+    {
+      "language": "deu",
+      "title": "Ein Traum",
+      "type": "Song",
+      "id": "b7421f50-5222-4c89-a848-62492397fe8f",
+      "disambiguation": "arr 2 Trebles and Piano",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "2020-10",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "begin": "2020-10",
+          "artist": {
+            "name": "Michael Haslam",
+            "country": "GB",
+            "type": "Person",
+            "id": "52a63292-550b-49a7-8181-86ded6fa0add",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist",
+            "sort-name": "Haslam, Michael"
+          }
+        },
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "id": "6688a495-1634-49ae-b9bd-31790e02d718",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Bodenstedt, Friedrich von",
+            "name": "Friedrich von Bodenstedt",
+            "country": "DE"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "language": null,
+      "title": "Four Norwegian Dances, op. 35: No. 1 in D minor. Allegro marcato",
+      "iswcs": [],
+      "id": "c2fdf6de-6a71-3d78-b75a-d9457792a70e",
+      "type": null,
+      "aliases": [
+        {
+          "primary": null,
+          "sort-name": "Norske Danser, Op. 35: Allegro marcato",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "Norske Danser, Op. 35: Allegro marcato"
+        }
+      ],
+      "disambiguation": "orchestrated by Sitt",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1880",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1880",
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "CZ",
+            "name": "Hans Sitt",
+            "sort-name": "Sitt, Hans",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "92b10b24-0ba8-454c-9aee-7758f6c0c100",
+            "type": "Person"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": []
+    },
+    {
+      "title": "Fem digte op. 70",
+      "language": "nor",
+      "iswcs": [],
+      "id": "c605c578-827e-46bb-ab28-189ee002e95d",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "ended": false,
+          "primary": false,
+          "locale": "en",
+          "sort-name": "5 Songs op. 70",
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "end": null,
+          "name": "5 Songs op. 70"
+        }
+      ],
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1900",
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1900",
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "sort-name": "Benzon, Otto",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "country": "DK",
+            "name": "Otto Benzon"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "nor"
+      ]
+    },
+    {
+      "iswcs": [],
+      "type": "Song",
+      "id": "c858e1d7-3a3f-4868-912a-baef3c860215",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "John Olaf Paulsen",
+            "sort-name": "Paulsen, John Olaf",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "title": "Fem Digte, op. 26 no. 5. På skogstien",
+      "language": "nor"
+    },
+    {
+      "language": null,
+      "title": "Fire albumblad, op. 28: IV. Andantino serioso",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "ca068781-c388-3bcb-9d2b-29b7b8c9027e",
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "id": "d52bac13-2074-464f-986a-2932a76c61ab",
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1900",
+          "begin": "1900",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DK",
+            "name": "Otto Benzon",
+            "sort-name": "Benzon, Otto",
+            "type": "Person",
+            "id": "5ac317be-13e7-4e75-b7ba-1ec33a5df451",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "Fem digte, op. 69 no. 5. Drømme",
+      "language": "nor"
+    },
+    {
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "orchestrated by Sitt",
+      "aliases": [
+        {
+          "primary": null,
+          "locale": null,
+          "sort-name": "Norske Danser, Op. 35: Allegro molto",
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "Norske Danser, Op. 35: Allegro molto"
+        }
+      ],
+      "id": "db5e4f37-3885-3522-bb87-c6f54fe7f2fa",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1880",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1880",
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "92b10b24-0ba8-454c-9aee-7758f6c0c100",
+            "sort-name": "Sitt, Hans",
+            "name": "Hans Sitt",
+            "country": "CZ"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [],
+      "title": "Four Norwegian Dances, op. 35: No. 4 in D major. Allegro molto",
+      "language": null
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1861",
+          "attribute-values": {},
+          "ended": true,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1861",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "ddf132f3-60a4-3160-96ff-dcb9d636548b",
+      "type": null,
+      "title": "Fire pianostykker, op. 1: No. 2. Non allegro e molto espressivo",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "e122cf32-4020-48f0-9a82-dcad4247b491",
+      "aliases": [],
+      "disambiguation": "for piano, four hands",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1880",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1880",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Four Norwegian Dances, op. 35: No. 3. Allegro moderato alla Marcia",
+      "language": "zxx"
+    },
+    {
+      "title": "Dona nobis pacem, EG 159",
+      "language": null,
+      "iswcs": [],
+      "id": "e67a6181-9b36-48cb-9cf4-dc931a2b9197",
+      "type": "Song",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1862",
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": "1862",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "iswcs": [],
+      "id": "e902a724-db19-3762-a9f7-26b912227046",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "A minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1863",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1863",
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Fire pianostykker, op. 1: No. 3. Mazurka. Con grazia",
+      "language": "zxx"
+    },
+    {
+      "language": null,
+      "title": "Fire Norske danser, op. 35",
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "for piano solo",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Four Norwegian Dances, op. 35",
+          "ended": false,
+          "primary": true,
+          "sort-name": "Four Norwegian Dances, op. 35",
+          "locale": "en",
+          "begin": null,
+          "type-id": null,
+          "type": null
+        }
+      ],
+      "type": null,
+      "id": "ebcd1c66-efaa-41d8-913c-6935555fd4a1",
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "title": "Four Norwegian Dances, op. 35",
+      "language": null,
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1880",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1880"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "type": null,
+      "id": "ec14959e-60e6-49f8-b26b-19f5a6267fa3",
+      "type-id": null,
+      "disambiguation": "for piano, four hands",
+      "aliases": []
+    },
+    {
+      "iswcs": [],
+      "id": "f1bbd2dc-f45b-4030-a972-1f7da80c2536",
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "artist": {
+            "name": "John Olaf Paulsen",
+            "country": "NO",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "sort-name": "Paulsen, John Olaf"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ],
+      "language": "nor",
+      "title": "Fem Digte, op. 26 no. 4. Med en primula veris"
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "country": "NO"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "f1f8993c-5b37-3ec4-aef1-99069121cfd6",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "language": null,
+      "title": "Fire albumblad, op. 28: II. Allegretto espressivo"
+    },
+    {
+      "title": "Folkelivsbilder, op. 19 no. 2: Brudefølget drager forbi",
+      "language": null,
+      "iswcs": [],
+      "id": "f25d0db1-9dcd-3b4d-a113-d8c86eb8479b",
+      "type": null,
+      "disambiguation": "for orchestra, Halvorsen",
+      "aliases": [],
+      "type-id": null,
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "country": "NO",
+            "name": "Johan Halvorsen",
+            "sort-name": "Halvorsen, Johan",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Norwegian composer",
+            "id": "b0cba95f-2fd2-4d0e-82a8-2ba17bb3ac7d",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "language": "nor",
+      "title": "Elegiske digte, op. 59, no. 3: Til én I",
+      "languages": [
+        "nor"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Paulsen, John Olaf",
+            "name": "John Olaf Paulsen",
+            "country": "NO"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "id": "f297d0cc-01d6-40b3-ac01-d9ec23900f06",
+      "type": "Song",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "id": "f56544d7-c4c0-4367-853e-c12eb4369c4f",
+      "type": "Song",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "country": "NO",
+            "name": "Edvard Grieg"
+          }
+        },
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Paulsen, John Olaf",
+            "type": "Person",
+            "id": "3056f24e-5c79-417f-aa35-8741f6f0f791",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "name": "John Olaf Paulsen"
+          },
+          "begin": null
+        }
+      ],
+      "languages": [
+        "nor"
+      ],
+      "title": "Elegiske digte, op. 59, no. 5: Farvel",
+      "language": "nor"
+    },
+    {
+      "language": "nor",
+      "title": "Dig elsker jeg! EG 127",
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [
+        {
+          "locale": "en",
+          "sort-name": "I Love You, Dear, EG 127",
+          "primary": false,
+          "ended": false,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "end": null,
+          "name": "I Love You, Dear, EG 127"
+        }
+      ],
+      "disambiguation": "",
+      "id": "f6b16e3e-ea73-4bfa-9639-2143f488dfe5",
+      "type": "Song",
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1865",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1865",
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "nor"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "fac59269-6895-334a-b3a6-0cc836703800",
+      "type": null,
+      "language": null,
+      "title": "Fire albumblad, op. 28: III. Vivace"
+    },
+    {
+      "title": "Du retter tidt dit øjepar, EG 148",
+      "language": null,
+      "languages": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1889",
+          "artist": {
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "end": "1889",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "fb796497-cf7c-4794-809e-a237131d7c16",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1861",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1861",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Heine, Heinrich",
+            "disambiguation": "German poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "type": "Person",
+            "country": "DE",
+            "name": "Heinrich Heine"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "type": "Song",
+      "id": "fef0b072-59a5-45fc-a096-4c977a3fd2b5",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "iswcs": [],
+      "title": "Fire sanger, op. 2: No. 2. Eingehüllt in grauen Wolken",
+      "language": "deu"
+    }
+  ]
+}

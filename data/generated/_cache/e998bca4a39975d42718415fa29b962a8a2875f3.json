@@ -1,0 +1,366 @@
+{
+  "created": "2026-08-20T08:29:50.411Z",
+  "count": 3,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Antonio Vivaldi",
+      "sort-name": "Vivaldi, Antonio",
+      "gender": "male",
+      "country": "IT",
+      "area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "a6e08cd9-a712-4152-8808-9485c75e1196",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Venezia",
+        "sort-name": "Venezia",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "afff1a94-a98b-4322-8874-3148139ab6da",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Wien",
+        "sort-name": "Wien",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Italian baroque composer and violinist",
+      "ipis": [
+        "00032204634"
+      ],
+      "isnis": [
+        "0000000121299169"
+      ],
+      "life-span": {
+        "begin": "1678-03-04",
+        "end": "1741-07-28",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Vivaldi, A.",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "A. Vivaldi",
+          "locale": "lv",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivaldi, Antonio",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Antonio Vivaldi (1678-1741)",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivaldi, Antonio",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "A.Vivaldi",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivaldi, Antonio",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Vivaldi",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "维瓦尔第",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "维瓦尔第",
+          "locale": "zh_Hans",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "安东尼奥·维瓦尔第",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "安东尼奥·维瓦尔第",
+          "locale": "zh_Hans",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "비발디",
+          "name": "비발디",
+          "locale": "ko",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivaldi, Antonio",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Antonio Vivaldi",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ヴィヴァルディ",
+          "name": "ヴィヴァルディ",
+          "locale": "ja",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Вивальди, А.",
+          "name": "А. Вивальди",
+          "locale": "ru",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivalde",
+          "name": "Vivalde",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Антонио Вивальди",
+          "name": "Антонио Вивальди",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Вивальди",
+          "name": "Вивальди",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivaldi, Antonio",
+          "name": "Vivaldi, Antonio",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivalid",
+          "name": "Vivalid",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivaldi, Antonio Lucio",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Antonio Lucio Vivaldi",
+          "locale": null,
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivaldi, Antionio",
+          "name": "Antionio Vivaldi",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Vivaldi, Anton",
+          "name": "Anton Vivaldi",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 11,
+          "name": "classical"
+        },
+        {
+          "count": 7,
+          "name": "italian"
+        },
+        {
+          "count": -1,
+          "name": "production music"
+        },
+        {
+          "count": 3,
+          "name": "opera"
+        },
+        {
+          "count": 8,
+          "name": "composer"
+        },
+        {
+          "count": 8,
+          "name": "baroque"
+        },
+        {
+          "count": 5,
+          "name": "european"
+        },
+        {
+          "count": 1,
+          "name": "choral"
+        },
+        {
+          "count": 1,
+          "name": "chamber music"
+        },
+        {
+          "count": 3,
+          "name": "concerto"
+        },
+        {
+          "count": 1,
+          "name": "wiener akademie"
+        },
+        {
+          "count": 0,
+          "name": "orlado furioso"
+        },
+        {
+          "count": 1,
+          "name": "western classical music"
+        },
+        {
+          "count": -1,
+          "name": "orlando furioso spinosi"
+        },
+        {
+          "count": 0,
+          "name": "l' olimpiade"
+        },
+        {
+          "count": 1,
+          "name": "sinfonia"
+        },
+        {
+          "count": 2,
+          "name": "italian composer"
+        },
+        {
+          "count": 0,
+          "name": "flute sonata"
+        },
+        {
+          "count": 1,
+          "name": "church music"
+        },
+        {
+          "count": 1,
+          "name": "i grandi concerti"
+        },
+        {
+          "count": 1,
+          "name": "musica classica"
+        }
+      ]
+    },
+    {
+      "id": "f07906e8-db64-4ccd-8828-42e52a0b836a",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 55,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Antonio Vivaldi Jr.",
+      "sort-name": "Vivaldi Jr., Antonio",
+      "gender": "male",
+      "country": "GB",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "UK bassist NOT the classical composer",
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Hughes, Steve",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Steve Hughes",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    },
+    {
+      "id": "66f03d99-8e47-4f57-88c8-ee06051cb8ea",
+      "type": "Orchestra",
+      "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+      "score": 49,
+      "name": "Orchestra da Camera Antonio Vivaldi",
+      "sort-name": "Orchestra da Camera Antonio Vivaldi",
+      "life-span": {
+        "ended": null
+      }
+    }
+  ]
+}

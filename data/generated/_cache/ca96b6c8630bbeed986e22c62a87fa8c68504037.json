@@ -1,0 +1,198 @@
+{
+  "created": "2026-08-20T08:15:37.273Z",
+  "count": 2,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Richard Strauss",
+      "sort-name": "Strauss, Richard",
+      "gender": "male",
+      "country": "DE",
+      "area": {
+        "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Germany",
+        "sort-name": "Germany",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "89bbbab6-72de-43eb-81ba-e620ab207008",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "München",
+        "sort-name": "München",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "10cad04e-d4b9-4988-a0fa-90dca88b72d3",
+        "type": "Municipality",
+        "type-id": "17246454-5ac4-36a1-b81a-4753eb2dab20",
+        "name": "Garmisch-Partenkirchen",
+        "sort-name": "Garmisch-Partenkirchen",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "German composer",
+      "ipis": [
+        "00029753756"
+      ],
+      "isnis": [
+        "0000000120999614"
+      ],
+      "life-span": {
+        "begin": "1864-06-11",
+        "end": "1949-09-08",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "リヒャルト・シュトラウス",
+          "name": "リヒャルト・シュトラウス",
+          "locale": "ja",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "R. Strauss",
+          "name": "R. Strauss",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Richard Straus",
+          "name": "Richard Straus",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Richard Georg Strauss",
+          "name": "Richard Georg Strauss",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "슈트라우스, 리하르트",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "리하르트 슈트라우스",
+          "locale": "ko",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Strauss, Richard",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Richard Strauss",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "R.シュトラウス",
+          "name": "R.シュトラウス",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Strauss, Richard",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Richard Strauss",
+          "locale": "de",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "western classical"
+        },
+        {
+          "count": 1,
+          "name": "lied"
+        },
+        {
+          "count": 2,
+          "name": "composer"
+        },
+        {
+          "count": 1,
+          "name": "opera"
+        },
+        {
+          "count": 0,
+          "name": "josephslegende"
+        },
+        {
+          "count": 1,
+          "name": "german"
+        },
+        {
+          "count": 3,
+          "name": "classical"
+        },
+        {
+          "count": 1,
+          "name": "german composer"
+        }
+      ]
+    },
+    {
+      "id": "64634ead-723f-4c8d-93ae-fc59b1bf1836",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 46,
+      "name": "The Sustained Low 'C' of Richard Strauss' \"Also Sprach Zarathustra\"",
+      "sort-name": "The Sustained Low 'C' of Richard Strauss' \"Also Sprach Zarathustra\"",
+      "area": {
+        "id": "74b24e62-d2fe-42d2-9d96-31f2da756c77",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Toronto",
+        "sort-name": "Toronto",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      },
+      "tags": [
+        {
+          "count": 1,
+          "name": "very silly"
+        }
+      ]
+    }
+  ]
+}

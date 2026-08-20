@@ -1,0 +1,476 @@
+{
+  "created": "2026-08-20T08:14:25.369Z",
+  "count": 8,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Franz Liszt",
+      "sort-name": "Liszt, Franz",
+      "gender": "male",
+      "country": "HU",
+      "area": {
+        "id": "312bc5bb-7e43-3e63-81c6-b4d712b37b2c",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Hungary",
+        "sort-name": "Hungary",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "be925586-74bd-4e8b-b52c-bf7e7462bc6d",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Raiding",
+        "sort-name": "Raiding",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "f1271fec-4307-4a9c-b89d-aa2a7bede5ce",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Bayreuth",
+        "sort-name": "Bayreuth",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Hungarian composer, pianist and conductor",
+      "ipis": [
+        "00018232018"
+      ],
+      "isnis": [
+        "000000012280979X"
+      ],
+      "life-span": {
+        "begin": "1811-10-22",
+        "end": "1886-07-31",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "リスト",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "リスト",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt, Ferenc",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Ференц Ліст",
+          "locale": "uk",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt, Franz",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Франц Ліст",
+          "locale": "uk",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt, Ferenc",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Liszt Ferenc",
+          "locale": "hu",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt, Ferencz",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Liszt Ferencz",
+          "locale": "hu",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt, Ferencz",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Ferencz Liszt",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt, Ferenc",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Ferenc Liszt",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Liszt",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Ferenc Liszt",
+          "name": "Ferenc Liszt",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt, Franz",
+          "name": "Liszt, Franz",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Liszt Franz",
+          "name": "Liszt Franz",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "F. Liszt",
+          "name": "F. Liszt",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "F. List",
+          "name": "F. List",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Frans Liszt",
+          "name": "Frans Liszt",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Listz",
+          "name": "Listz",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Franz List",
+          "name": "Franz List",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Franz von Liszt",
+          "name": "Franz von Liszt",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Франц Лист",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Франц Лист",
+          "locale": "ru",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Frank Liszt",
+          "name": "Frank Liszt",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Franz Liszt",
+          "name": "Lizt",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Лист, Ференц",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Ференц Лист",
+          "locale": "ru",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 4,
+          "name": "classical"
+        },
+        {
+          "count": 2,
+          "name": "orchestral"
+        },
+        {
+          "count": 3,
+          "name": "hungarian"
+        },
+        {
+          "count": 1,
+          "name": "piano"
+        },
+        {
+          "count": 2,
+          "name": "composer"
+        },
+        {
+          "count": 1,
+          "name": "classic"
+        },
+        {
+          "count": 2,
+          "name": "romantic"
+        },
+        {
+          "count": 2,
+          "name": "european"
+        },
+        {
+          "count": 2,
+          "name": "hungary"
+        },
+        {
+          "count": 2,
+          "name": "hungarian composer"
+        },
+        {
+          "count": 2,
+          "name": "romantic classical"
+        },
+        {
+          "count": 2,
+          "name": "magyar"
+        }
+      ]
+    },
+    {
+      "id": "6968cf49-6441-47ff-9c01-332d23f8c1ed",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 56,
+      "name": "Franz Liszt Piano Duo",
+      "sort-name": "Franz Liszt Piano Duo",
+      "country": "IT",
+      "area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Italian duo",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "24357959-0971-4ee2-8a38-120c3339a933",
+      "type": "Choir",
+      "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+      "score": 53,
+      "name": "Franz Liszt Academy Chamber Choir",
+      "sort-name": "Franz Liszt Academy Chamber Choir",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "6c89ed74-0b77-4b0a-bfea-5edfde83cc70",
+      "type": "Choir",
+      "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+      "score": 53,
+      "name": "Franz Liszt Schule Women’s Choir",
+      "sort-name": "Franz Liszt Schule Women’s Choir",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "ade65bc1-000d-43c8-b0ea-47cbb4583675",
+      "type": "Other",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "score": 53,
+      "name": "Société Franz Liszt de Genève",
+      "sort-name": "Société Franz Liszt de Genève",
+      "country": "CH",
+      "area": {
+        "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Switzerland",
+        "sort-name": "Switzerland",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "2017-06",
+        "ended": null
+      }
+    },
+    {
+      "id": "951a32c7-3633-4753-9c9e-a35009477574",
+      "type": "Choir",
+      "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+      "score": 50,
+      "name": "Kammerchor Hochschule für Musik Franz Liszt Weimar",
+      "sort-name": "Kammerchor Hochschule für Musik Franz Liszt Weimar",
+      "area": {
+        "id": "c7644e45-dec4-43fd-aad6-35036b8e911d",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Weimar",
+        "sort-name": "Weimar",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "c7644e45-dec4-43fd-aad6-35036b8e911d",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Weimar",
+        "sort-name": "Weimar",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "1926",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Liszt School of Music Chamber Choir",
+          "name": "Liszt School of Music Chamber Choir",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    },
+    {
+      "id": "782bb138-bde1-473f-a79b-6c239ab9023c",
+      "type": "Choir",
+      "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+      "score": 49,
+      "name": "Chor Hochschule für Musik Franz Liszt Weimar",
+      "sort-name": "Chor Hochschule für Musik Franz Liszt Weimar",
+      "area": {
+        "id": "c7644e45-dec4-43fd-aad6-35036b8e911d",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Weimar",
+        "sort-name": "Weimar",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "5fa177b1-a022-4c55-b9c3-2895371d3dde",
+      "type": "Orchestra",
+      "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+      "score": 47,
+      "name": "Symphonieorchester der Hochschule für Musik Franz Liszt Weimar",
+      "sort-name": "Symphonieorchester der Hochschule für Musik Franz Liszt Weimar",
+      "area": {
+        "id": "c7644e45-dec4-43fd-aad6-35036b8e911d",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Weimar",
+        "sort-name": "Weimar",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Symphony Orchestra of the Liszt School of Music",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Symphony Orchestra of the Liszt School of Music",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    }
+  ]
+}

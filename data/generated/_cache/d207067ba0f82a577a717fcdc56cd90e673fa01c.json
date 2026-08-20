@@ -1,0 +1,638 @@
+{
+  "created": "2026-08-20T08:15:53.936Z",
+  "count": 1,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "44b16e44-da77-4580-b851-0d765904573e",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Сергей Васильевич Рахманинов",
+      "sort-name": "Rachmaninoff, Sergei Vasilievich",
+      "gender": "male",
+      "country": "RU",
+      "area": {
+        "id": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Russia",
+        "sort-name": "Russia",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "961495d4-0a6d-4f9a-ab9e-f0d87d7b8d4a",
+        "type": "Subdivision",
+        "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+        "name": "Novgorodskaya oblast'",
+        "sort-name": "Novgorodskaya oblast'",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "73d8cbdd-3149-4cb6-a36d-1ef2036a8b88",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Beverly Hills",
+        "sort-name": "Beverly Hills",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Russian composer",
+      "ipis": [
+        "00025196099"
+      ],
+      "isnis": [
+        "0000000121354017"
+      ],
+      "life-span": {
+        "begin": "1873-04-01",
+        "end": "1943-03-28",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Rachmaninoff, Serge",
+          "name": "Rachmaninoff, Serge",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Siergiej Rachmaninow",
+          "name": "Siergiej Rachmaninow",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Racmaninov",
+          "name": "Racmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninoff, S.",
+          "name": "S. Rachmaninoff",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergej Rachmaninoff",
+          "name": "Sergej Rachmaninoff",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rakhmaninov, Sergey",
+          "name": "Rakhmaninov, Sergey",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergueï",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergueï Rachmaninov",
+          "locale": "fr",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergei Vasilievich Rachmaninov",
+          "name": "Sergei Vasilievich Rachmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Serge",
+          "name": "Serge Rachmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergey (1873–1943)",
+          "name": "Rachmaninov, Sergey (1873–1943)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergey",
+          "name": "Rachmaninov, Sergey",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergey Rachmaninov",
+          "name": "Sergey Rachmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninow, Sergei Wassiljewitsch",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergei Wassiljewitsch Rachmaninow",
+          "locale": "de",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninoff",
+          "name": "Rachmaninoff",
+          "locale": "en",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergio Rachmaninoff",
+          "name": "Sergio Rachmaninoff",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergei Rachmaniov",
+          "name": "Sergei Rachmaniov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninoff, Sergej",
+          "name": "Rachmaninoff, Sergej",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rahmaninov, Sergej Vasil'evič",
+          "name": "Sergej Vasil'evič Rahmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergeri Rachmaninoff",
+          "name": "Sergeri Rachmaninoff",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergei Rachmaninow",
+          "name": "Sergei Rachmaninow",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rakhmaninov",
+          "name": "Rakhmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Rachmaninov",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergey Rakhmaninov",
+          "name": "Sergey Rakhmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rakhmaninov, Sergey Vasil’yevich",
+          "name": "Sergey Vasil’yevich Rakhmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, S.",
+          "name": "S. Rachmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergei",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergei Rachmaninov",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergey Vasilyevich",
+          "name": "Sergey Vasilyevich Rachmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergej Rachmaninov",
+          "name": "Sergej Rachmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergey Rachmarinov",
+          "name": "Sergey Rachmarinov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Serge Rachmaninow",
+          "name": "Serge Rachmaninow",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninoff, Sergei Vasilievich",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergei Vasilievich Rachmaninoff",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergiusz Rachmaninow",
+          "name": "Sergiusz Rachmaninow",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergej Rachmaninow",
+          "name": "Sergej Rachmaninow",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergei (1873–1943)",
+          "name": "Rachmaninov, Sergei (1873–1943)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "라흐마니노프",
+          "name": "라흐마니노프",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergei",
+          "name": "Rachmaninov, Sergei",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rhachmaninov",
+          "name": "Rhachmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Рахманинов, Сергей Васильевич",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Сергей Васильевич Рахманинов",
+          "locale": "ru",
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergei (1873–1943)",
+          "name": "Sergei Rachmaninov (1873–1943)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergej Vasiljevitj",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergej Vasiljevitj Rachmaninov",
+          "locale": "sv",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rahmaninov, Sergei Vasiljevitš",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergei Vasiljevitš Rahmaninov",
+          "locale": "fi",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergej",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergej Rachmaninov",
+          "locale": "sv",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninow",
+          "name": "Rachmaninow",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninov, Sergej",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergej Rachmaninov",
+          "locale": "nl",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninow, Sergei",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergei Rachmaninow",
+          "locale": "de",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninoff",
+          "name": "Sergei Vasilyevich Rachmaninoff",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sergueï Rachmaninov",
+          "name": "Sergueï Rachmaninov",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninoff, Serge",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Serge Rachmaninoff",
+          "locale": "fr",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rahmaninov, Sergei",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergei Rahmaninov",
+          "locale": "fi",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rahmaninov, Sergei",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergei Rahmaninov",
+          "locale": "et",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Rachmaninoff, Sergei",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sergei Rachmaninoff",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Рахманинов, Сергей",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Сергей Рахманинов",
+          "locale": "ru",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "セルゲイ・ラフマニノフ",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "セルゲイ・ラフマニノフ",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 10,
+          "name": "classical"
+        },
+        {
+          "count": 0,
+          "name": "american"
+        },
+        {
+          "count": 1,
+          "name": "orchestral"
+        },
+        {
+          "count": 6,
+          "name": "russian"
+        },
+        {
+          "count": 1,
+          "name": "opera"
+        },
+        {
+          "count": 3,
+          "name": "piano"
+        },
+        {
+          "count": 1,
+          "name": "conductor"
+        },
+        {
+          "count": 6,
+          "name": "pianist"
+        },
+        {
+          "count": 6,
+          "name": "composer"
+        },
+        {
+          "count": 4,
+          "name": "romantic"
+        },
+        {
+          "count": 2,
+          "name": "european"
+        },
+        {
+          "count": 1,
+          "name": "symphony"
+        },
+        {
+          "count": 1,
+          "name": "concerto"
+        },
+        {
+          "count": 4,
+          "name": "romanticism"
+        },
+        {
+          "count": 1,
+          "name": "russian composer"
+        },
+        {
+          "count": 1,
+          "name": "russian pianist"
+        },
+        {
+          "count": 1,
+          "name": "russian conductor"
+        },
+        {
+          "count": 4,
+          "name": "romantic classical"
+        },
+        {
+          "count": 1,
+          "name": "symphonic poem"
+        },
+        {
+          "count": 0,
+          "name": "choral symphony"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "created": "2026-08-20T08:16:05.244Z",
+  "count": 3,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Jean Sibelius",
+      "sort-name": "Sibelius, Jean",
+      "gender": "male",
+      "country": "FI",
+      "area": {
+        "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Finland",
+        "sort-name": "Finland",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "4479c385-74d8-4a2b-bdab-f48d1e6969ba",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Hämeenlinna",
+        "sort-name": "Hämeenlinna",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "5112c2c6-e2ec-4aa0-861d-12e1239c62cb",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Järvenpää",
+        "sort-name": "Järvenpää",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Finnish composer",
+      "ipis": [
+        "00028603689"
+      ],
+      "isnis": [
+        "0000000121351334"
+      ],
+      "life-span": {
+        "begin": "1865-12-08",
+        "end": "1957-09-20",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "シベリウス",
+          "name": "シベリウス",
+          "locale": "ja_JP",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ジャン・シベリウス",
+          "name": "ジャン・シベリウス",
+          "locale": "ja_JP",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sibelious, Jean",
+          "name": "Jean Sibelious",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Siebelius",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Siebelius",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sibilus",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Sibilus",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "J. Sibelius",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "J. Sibelius",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sibelius, Johan Julius Christian",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Johan Julius Christian Sibelius",
+          "locale": null,
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Jean Sibelus",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Jean Sibelus",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sibelius, Jean",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Jan Sibelius",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Sibelius",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Sibelius",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Jean Sibelius (1865-1957)",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Jean Sibelius (1865-1957)",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Jean Siebelius",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Jean Siebelius",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 3,
+          "name": "classical"
+        },
+        {
+          "count": 4,
+          "name": "finnish"
+        },
+        {
+          "count": 3,
+          "name": "composer"
+        },
+        {
+          "count": 2,
+          "name": "european"
+        },
+        {
+          "count": 0,
+          "name": "finnish composer"
+        },
+        {
+          "count": 2,
+          "name": "romantic classical"
+        }
+      ]
+    },
+    {
+      "id": "a7dc1e78-5b40-49bf-8fb8-817eed6d28aa",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 62,
+      "name": "Jean Sibelius Quartet",
+      "sort-name": "Jean Sibelius Quartet",
+      "country": "FI",
+      "area": {
+        "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Finland",
+        "sort-name": "Finland",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "isnis": [
+        "0000000121926409"
+      ],
+      "life-span": {
+        "begin": "1980",
+        "ended": null
+      },
+      "tags": [
+        {
+          "count": 1,
+          "name": "string quartet"
+        },
+        {
+          "count": 1,
+          "name": "finnish string quartet"
+        },
+        {
+          "count": 1,
+          "name": "classical"
+        }
+      ]
+    },
+    {
+      "id": "1ef342bc-1ec7-4890-bf43-cffd267a3ed5",
+      "type": "Orchestra",
+      "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+      "score": 60,
+      "name": "Jean Sibelius Orchestra",
+      "sort-name": "Jean Sibelius Orchestra",
+      "country": "FI",
+      "area": {
+        "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Finland",
+        "sort-name": "Finland",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "2007",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Nordea Jean Sibelius Orchestra",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Nordea Jean Sibelius Orchestra",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "finnish orchestra"
+        },
+        {
+          "count": 1,
+          "name": "classical"
+        },
+        {
+          "count": 1,
+          "name": "orchestra"
+        }
+      ]
+    }
+  ]
+}

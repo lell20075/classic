@@ -1,0 +1,6160 @@
+{
+  "work-offset": 100,
+  "work-count": 1088,
+  "works": [
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Cypresses, B. 151 No. 4: Poco adagio",
+          "sort-name": "Cypresses, B. 151 No. 4: Poco adagio",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "title": "Cypresses, B. 152: IV. Poco adagio",
+      "type": null,
+      "disambiguation": "for string quartet",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1887-04-21",
+          "direction": "backward",
+          "ended": true,
+          "end": "1887-05-21",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "id": "07e16420-e7b8-3df9-a29c-8d00ce51cbf1",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "08e03733-1bef-31fe-b6d0-bd23a692bd6c",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "Čtvero písní na slova Gust, op. 2 no. 4: Na horách ticho",
+      "type": null
+    },
+    {
+      "title": "Dimitrij, op. 64: Overture, 127a",
+      "type": "Overture",
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1882-09-23",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1881-05-08",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "id": "0a32397e-3975-4742-9549-579b386969f9",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01",
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "aliases": [],
+      "attributes": [],
+      "title": "Čtyři písně, op. 82: 2. Při vyšívání (The Embroideress)",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887"
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": null,
+            "sort-name": "Malybrok-Stieler, Ottilie",
+            "id": "a291051b-29b5-4568-97f6-e7de2f837047",
+            "name": "Ottilie Malybrok-Stieler"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "id": "0a98a001-3ca5-402f-bef6-351f753f937a",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Die Beschidene",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "iswcs": [],
+      "id": "0ab7d9a9-0a12-4dc1-80a5-8a20e53df2e7",
+      "languages": []
+    },
+    {
+      "languages": [
+        "ces"
+      ],
+      "iswcs": [],
+      "id": "0cc86e33-3918-4195-a61e-23f7389542be",
+      "disambiguation": "1882 original",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1881-05-08",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882-09-23",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          }
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Červinková-Riegrová, Marie",
+            "country": "CZ",
+            "id": "5818f634-a322-4f23-8222-47711e9b37a4",
+            "name": "Marie Červinková-Riegrová",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist"
+        }
+      ],
+      "title": "Dimitrij, op. 64, B. 127",
+      "type": "Opera",
+      "attributes": [],
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "language": "ces",
+      "aliases": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Dumka und Furiant, op. 12, B. 136/137",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1884",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1884",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "id": "0fc39c3b-4fdb-3be5-a762-a56abaefe723",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "Dear Connor, B. 601 no. 1",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1878",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1878",
+          "ended": true
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "sort-name": "[traditional]",
+            "country": "XW",
+            "name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "disambiguation": "special purpose artist",
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "iswcs": [],
+      "id": "169137b7-0b74-4a60-bf43-7bf1ddd1171a",
+      "languages": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": null,
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Dear Connor, B. 601 no. 1",
+          "ended": false,
+          "name": "Dear Connor, B. 601 no. 1",
+          "end": null,
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name"
+        },
+        {
+          "ended": false,
+          "name": "Two Irish Songs, B. 601 I. Dear Connor",
+          "begin": null,
+          "sort-name": "Two Irish Songs, B. 601 I. Dear Connor",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name",
+          "end": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Dumka in D minor, op. 35, B. 64",
+          "name": "Dumka in D minor, op. 35, B. 64",
+          "ended": false,
+          "end": null,
+          "locale": "en",
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25"
+        }
+      ],
+      "id": "1a43b61b-8af4-4e41-800f-447ac759ea71",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Dumka, op. 35, B. 64",
+      "type": null,
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1876-12",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1876-12",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "dedication",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "name": "Olga Hoppe",
+            "id": "3826f409-28a4-49cc-b09a-5d8c138b990b",
+            "country": null,
+            "sort-name": "Hoppe, Olga",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "1c927724-0818-4b62-9db5-8c7088939e92",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 3. V tak mnohém srdci mrtvo jest",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 10. Mne často týrá pochyba",
+      "relations": [
+        {
+          "end": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1865",
+          "ended": true
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ",
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "disambiguation": "",
+      "id": "1f9e4c89-24c4-433a-b629-e58a83b56d09",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "ces",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Cypresses",
+          "ended": false,
+          "name": "Cypresses",
+          "end": null,
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name"
+        }
+      ],
+      "id": "29d8c2ed-5c12-416d-86a9-cde93da81a5d",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "title": "Cypřiše, B. 11",
+      "type": "Song-cycle",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1865",
+          "direction": "backward",
+          "ended": true,
+          "end": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Bendl, Karel",
+            "name": "Karel Bendl",
+            "id": "340c0c9d-9ade-4af5-975b-5034b2c10fc0"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "dedication",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "deu",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "end": "1888-11-18",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1887-11-10",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "ended": true,
+          "begin": "1897-02-17",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "revised by",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "attribute-values": {},
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "end": "1897-12-07"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "translator",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "Pavel Ludikar",
+            "id": "e5cd33cb-27e8-45e6-9c70-14ec8e89b4e9",
+            "sort-name": "Ludikar, Pavel",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "translator",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Rinesch-Hellmich, Ilse",
+            "country": null,
+            "id": "c135b5ab-a42b-4995-a4cf-2ef2ff99db3b",
+            "name": "Ilse Rinesch-Hellmich"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5"
+        }
+      ],
+      "disambiguation": "German translation by Ludikar & Rinsech-Hellmich",
+      "type": "Opera",
+      "title": "Der Jakobiner",
+      "languages": [
+        "deu"
+      ],
+      "id": "2a78127f-6a4e-4dbf-be63-ac58e334018a",
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "language": "ces",
+      "aliases": [],
+      "attributes": [],
+      "title": "Čtyři sbory pro smíšené hlasy, op. 29: I. Misto klekání",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1876-02-07",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1876-02-07",
+          "direction": "backward"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74",
+            "name": "Adolf Heyduk",
+            "sort-name": "Heyduk, Adolf",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "id": "2e87525a-02cf-44a4-9114-95bcfdbfbe39",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "title": "De pattefoon",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist"
+        },
+        {
+          "type": "writer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NL",
+            "sort-name": "Kan, Wim",
+            "id": "33c1b3ae-78fd-4f63-9aaa-f8567d2a1bab",
+            "name": "Wim Kan"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "writer",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "9c10588b-3e47-46ec-b452-3553098e281c",
+            "name": "Ru van Veen",
+            "country": "NL",
+            "sort-name": "Veen, Ru van"
+          },
+          "attribute-values": {},
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null
+        }
+      ],
+      "iswcs": [],
+      "id": "346c8741-9cb1-40e6-ba69-476eabce8c38",
+      "languages": [
+        "nld"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "nld",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "ces",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "Adolf Heyduk",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74",
+            "country": "CZ",
+            "sort-name": "Heyduk, Adolf",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Čtyři sbory pro smíšené hlasy, op. 29: II. Ukolébavka",
+      "languages": [
+        "ces"
+      ],
+      "id": "385d7218-8184-49ec-8965-fbd4650b2741",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "id": "3c0c7bde-ada1-3b88-8ff7-082d16935111",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "Eklogen",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "id": "3d5b9cd1-ebc3-4007-a302-08ef6d79f0c2",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Die Zuversicht",
+      "type": null
+    },
+    {
+      "type": "Opera",
+      "title": "Dimitrij, op. 64",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1882-09-23",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1881-05-08",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Červinková-Riegrová, Marie",
+            "name": "Marie Červinková-Riegrová",
+            "id": "5818f634-a322-4f23-8222-47711e9b37a4"
+          },
+          "attribute-values": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "revised by",
+          "begin": "1883",
+          "direction": "backward",
+          "ended": true,
+          "end": "1883",
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-type": "artist"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "attributes": [],
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "end": "1885",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1885",
+          "type": "revised by",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1894-07-31",
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "direction": "backward",
+          "begin": "1894-04-09",
+          "ended": true,
+          "type": "revised by",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "1894 revision",
+      "iswcs": [],
+      "id": "3e557e1d-ee8f-43b4-bb82-7c3a54059af7",
+      "languages": [
+        "ces"
+      ],
+      "aliases": [],
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "language": "ces",
+      "attributes": []
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Čtvero písní na slova Gust, op. 2 no. 3: Mé srdce často",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "iswcs": [],
+      "id": "4140cd3b-e796-335d-a915-50c09328759d",
+      "languages": []
+    },
+    {
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Cypresses, B. 151 No. 7: Andante con moto",
+          "begin": null,
+          "sort-name": "Cypresses, B. 151 No. 7: Andante con moto"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "type": null,
+      "title": "Cypresses, B. 152: VII. Andante con moto",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887-05-21",
+          "ended": true,
+          "begin": "1887-04-21",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "for string quartet",
+      "id": "42c76171-09d5-330f-acc3-fcceca9249a7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "ces",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "aliases": [],
+      "attributes": [],
+      "title": "Choral Songs, B. 66",
+      "type": "Song-cycle",
+      "disambiguation": "for male voices",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1877-01-16",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1877-01-12",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "iswcs": [],
+      "id": "43a8626b-3865-4b8f-aeb2-8fb24c4253d1",
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "languages": [],
+      "id": "444003f6-9783-3055-a3d3-0ed5fa64fb4f",
+      "iswcs": [],
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1887-04-21",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887-05-21"
+        }
+      ],
+      "disambiguation": "for string quartet",
+      "type": null,
+      "title": "Cypresses, B. 152: X. Andante maestoso",
+      "attributes": [],
+      "aliases": [
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Cypresses, B. 151 No. 10: Andante maestoso",
+          "ended": false,
+          "sort-name": "Cypresses, B. 151 No. 10: Andante maestoso",
+          "begin": null
+        }
+      ],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "language": "ces",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "1882 original",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882-09-23",
+          "ended": true,
+          "begin": "1881-05-08",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Červinková-Riegrová, Marie",
+            "country": "CZ",
+            "id": "5818f634-a322-4f23-8222-47711e9b37a4",
+            "name": "Marie Červinková-Riegrová",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "Dimitrij, op. 64, B. 127: 2. jednání",
+      "type": null,
+      "languages": [
+        "ces"
+      ],
+      "id": "449407cf-dd7e-4a7f-bb63-5b0f698647ad",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "44ea8b8d-f70d-46cc-a331-325f3a003873",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1880",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1880",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "title": "Four Eclogues, B. 103",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "type": "Search hint",
+          "locale": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "sort-name": "Ecoloques",
+          "begin": null,
+          "name": "Ecoloques",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Cypresses, B. 151 No. 2: Allegro ma non troppo",
+          "name": "Cypresses, B. 151 No. 2: Allegro ma non troppo",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "id": "4c97a579-85cc-3de9-baa2-cf079800578c",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "Cypresses, B. 152: II. Allegro ma non troppo",
+      "relations": [
+        {
+          "begin": "1887-04-21",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1887-05-21",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for string quartet"
+    },
+    {
+      "iswcs": [],
+      "id": "51a07fc5-cab1-4c69-b354-8cebabc88608",
+      "languages": [
+        "zxx"
+      ],
+      "type": "Overture",
+      "title": "Čert a Káča, op. 112: Předehra, B. 201a",
+      "relations": [
+        {
+          "begin": "1898",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "target-type": "artist",
+          "end": "1899",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [
+        {
+          "name": "The Devil and Kate: Overture",
+          "ended": false,
+          "sort-name": "Devil and Kate, The: Overture",
+          "begin": null,
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01"
+    },
+    {
+      "type-id": null,
+      "language": "ces",
+      "aliases": [
+        {
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name",
+          "end": null,
+          "ended": false,
+          "name": "Four Choruses, op. 29, B. 59",
+          "begin": null,
+          "sort-name": "Four Choruses, op. 29, B. 59"
+        }
+      ],
+      "attributes": [],
+      "title": "Čtyři sbory pro smíšené hlasy, op. 29, B. 59",
+      "type": null,
+      "disambiguation": "for mixed choir",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1876",
+          "ended": true,
+          "end": "1878",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "59323216-9a57-4ce3-b0a0-0eeb683b135e",
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "languages": [],
+      "id": "5bdc9cc5-d007-32da-badb-9b6bde786765",
+      "iswcs": [],
+      "disambiguation": "for string quartet",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887-05-21",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887-04-21"
+        }
+      ],
+      "title": "Cypresses, B. 152: VIII. Lento",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Cypresses, B. 151 No. 8: Lento",
+          "begin": null,
+          "sort-name": "Cypresses, B. 151 No. 8: Lento",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Ohlas pisni, B. 152 : In Deepest Forest Glade",
+          "ended": false,
+          "name": "Ohlas pisni, B. 152 : In Deepest Forest Glade",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Čtvero písní na slova Gust, op. 2 no. 1: Vy vroucí písně",
+      "languages": [],
+      "id": "5e885aad-9b61-35df-9f0a-bb6c07d02f18",
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "id": "6194dac5-945e-47f9-88f2-288fbcdb01a8",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "Die verlassene",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": []
+    },
+    {
+      "iswcs": [],
+      "id": "62097856-7bcb-4463-9b6d-e794c1a57acd",
+      "languages": [
+        "ces"
+      ],
+      "type": null,
+      "title": "Dimitrij, op. 64, B. 127: 4. jednání",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1881-05-08",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1882-09-23",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Červinková-Riegrová, Marie",
+            "id": "5818f634-a322-4f23-8222-47711e9b37a4",
+            "name": "Marie Červinková-Riegrová"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist"
+        }
+      ],
+      "disambiguation": "1882 original",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "ces"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Gipsy Songs, op. 55: IV. Songs My Mother Taught Me",
+      "type": "Song",
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1880-01",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1880-02",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "iswcs": [],
+      "id": "635472e6-3501-4392-a5b8-694748a52585",
+      "languages": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "ces"
+      ],
+      "id": "663920b4-e858-478f-96ce-7be6318b5b91",
+      "iswcs": [],
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865"
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 4. Ó duše drahá jedinká"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "languages": [],
+      "id": "663d95d8-15c2-4e90-afd1-ed1f939a01d8",
+      "iswcs": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "07e42e0b-c683-4c57-9c36-2182fc89e219",
+            "name": "Opher Yisraeli",
+            "country": null,
+            "sort-name": "Yisraeli, Opher",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "production music"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Funny Bone"
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Cypresses, B. 151 No. 11: Allegro scherzando",
+          "name": "Cypresses, B. 151 No. 11: Allegro scherzando",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "68052b3b-d941-3848-90d1-f0e449ea8f69",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1887-04-21",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1887-05-21",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for string quartet",
+      "type": null,
+      "title": "Cypresses, B. 152: XI. Allegro scherzando"
+    },
+    {
+      "attributes": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "id": "6be2a6f6-469d-47ba-8c01-9837b0cb925f",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "title": "Cypřiše, B. 11: No. 12. Zde hledím na ten drahý list",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": []
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "languages": [
+        "ces"
+      ],
+      "iswcs": [],
+      "id": "6ce97355-018d-4865-8fdf-0a0f59cf0de1",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "ended": true,
+          "begin": "1887",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": null,
+            "sort-name": "Malybrok-Stieler, Ottilie",
+            "name": "Ottilie Malybrok-Stieler",
+            "id": "a291051b-29b5-4568-97f6-e7de2f837047",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "title": "Čtyři písně, op. 82: 1. Kéž duch můj sám (Leave Me Alone)",
+      "type": "Song",
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "aliases": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key"
+        }
+      ],
+      "title": "Four Eclogues, B. 103: No. 1. Allegro non tanto in F major",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1880",
+          "direction": "backward",
+          "ended": true,
+          "end": "1880",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "6e9f4f4d-2814-4a24-848a-6ead63e50e54",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1887",
+          "direction": "backward"
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": null,
+            "sort-name": "Malybrok-Stieler, Ottilie",
+            "id": "a291051b-29b5-4568-97f6-e7de2f837047",
+            "name": "Ottilie Malybrok-Stieler"
+          },
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Čtyři písně, op. 82: 4. U potoka (At the Brook)",
+      "languages": [
+        "ces"
+      ],
+      "id": "7108b962-d539-4507-8c22-96a9adba493b",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "ces"
+      ],
+      "iswcs": [],
+      "id": "7181fd65-4830-3d41-8271-e63b3ebd8e53",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1880-01",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1880-02",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74",
+            "name": "Adolf Heyduk",
+            "country": "CZ",
+            "sort-name": "Heyduk, Adolf",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Cigánské melodie, op. 55: V. Struna naladěna",
+      "attributes": [],
+      "aliases": [
+        {
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "locale": "en",
+          "sort-name": "Gypsy Songs: The strings are tuned, my lad",
+          "begin": null,
+          "ended": false,
+          "name": "Gypsy Songs: The strings are tuned, my lad"
+        }
+      ],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "72130931-b31b-40ad-843d-e5cdcbdb6b90",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "Der entführte Hirt",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "locale": "en",
+          "sort-name": "Gypsy Songs: Flowing sleeves and trousers",
+          "begin": null,
+          "ended": false,
+          "name": "Gypsy Songs: Flowing sleeves and trousers"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "languages": [
+        "ces"
+      ],
+      "iswcs": [],
+      "id": "745f533d-17b2-3e4e-8e9e-791c3e99bc40",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1880-02",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1880-01",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Heyduk, Adolf",
+            "country": "CZ",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74",
+            "name": "Adolf Heyduk"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Cigánské melodie, op. 55: VI. Široké rukávy"
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Cypresses, B. 151 No. 9: Moderato",
+          "ended": false,
+          "sort-name": "Cypresses, B. 151 No. 9: Moderato",
+          "begin": null
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "id": "79624738-4d97-3f87-ab6d-1aedb2a859c1",
+      "disambiguation": "for string quartet",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1887-04-21",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887-05-21"
+        }
+      ],
+      "title": "Cypresses, B. 152: IX. Moderato",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "ces"
+      ],
+      "id": "7a28d9b1-3b15-4a87-9eac-6b2d69a4d3c8",
+      "iswcs": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Michael Prostějovský",
+            "id": "89e5b7dd-b850-4b92-897c-b641a907277a",
+            "sort-name": "Prostějovský, Michael",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "librettist and poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Kvapil, Jaroslav",
+            "country": "CZ",
+            "name": "Jaroslav Kvapil",
+            "id": "5b5277af-1632-4ab5-b76e-81370350117c"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "revised by",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "1fb83597-82a6-4d76-9066-d92c4537b070",
+            "name": "Zdeněk John",
+            "country": "CZ",
+            "sort-name": "John, Zdeněk",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Czech composer and conductor"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8"
+        }
+      ],
+      "disambiguation": "Rusalka Musical",
+      "type": "Song",
+      "title": "Co se děje na zámku?"
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "sort-name": "Songs, Op. 82 No. 3: Spring-tide",
+          "begin": null,
+          "ended": false,
+          "name": "Songs, Op. 82 No. 3: Spring-tide",
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "type": "Work name",
+          "locale": null
+        }
+      ],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "7b2d7b6e-e535-4a27-97fa-564cdf4044fd",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "type": "Song",
+      "title": "Čtyři písně, op. 82: 3. Jaro (Springtime)",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888"
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Ottilie Malybrok-Stieler",
+            "id": "a291051b-29b5-4568-97f6-e7de2f837047",
+            "sort-name": "Malybrok-Stieler, Ottilie",
+            "country": null,
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1880-01",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1880-02"
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Heyduk, Adolf",
+            "country": "CZ",
+            "name": "Adolf Heyduk",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "title": "Cigánské melodie, op. 55: VII. Dejte klec jestřábu",
+      "type": "Song",
+      "languages": [
+        "ces"
+      ],
+      "iswcs": [],
+      "id": "7f5903c4-94ff-331f-9568-95b18c874bc5",
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Gypsy Songs: Give the hawk a cage",
+          "begin": null,
+          "sort-name": "Gypsy Songs: Give the hawk a cage",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name",
+          "end": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type": "Key"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "id": "80524206-c9fa-43cc-9265-52cbba3cbab7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Four Eclogues, B. 103: No. 4. Allegretto in E major",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1880",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1880",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Cypresses, B. 151 No. 1: Moderato",
+          "sort-name": "Cypresses, B. 151 No. 1: Moderato",
+          "begin": null
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1887-04-21",
+          "direction": "backward",
+          "ended": true,
+          "end": "1887-05-21",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for string quartet",
+      "type": null,
+      "title": "Cypresses, B. 152: I. Moderato",
+      "languages": [],
+      "id": "80e604a2-abe9-39ae-910d-3aca3dd3198c",
+      "iswcs": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "C major",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "834c8dcd-dd0d-4524-b331-789efbf5d2f2",
+      "relations": [
+        {
+          "begin": "1891-04-30",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "target-type": "artist",
+          "end": "1891-04-30",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Fanfares, B. 167"
+    },
+    {
+      "type-id": null,
+      "language": "ces",
+      "aliases": [
+        {
+          "ended": false,
+          "name": "4 Lieder, op. 82",
+          "sort-name": "4 Lieder, op. 82",
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "locale": "de",
+          "end": null
+        },
+        {
+          "ended": false,
+          "name": "Four Songs, op. 82",
+          "sort-name": "Four Songs, op. 82",
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "locale": "en",
+          "end": null
+        },
+        {
+          "locale": "cs",
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "name": "Čtyři písně, op. 82",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Čtyři písně, op. 82"
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1887",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888-01-05"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Malybrok-Stieler, Ottilie",
+            "country": null,
+            "name": "Ottilie Malybrok-Stieler",
+            "id": "a291051b-29b5-4568-97f6-e7de2f837047",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "title": "Four Songs, op. 82",
+      "type": null,
+      "languages": [
+        "ces"
+      ],
+      "id": "835c7983-6e26-4c3a-aa9f-e890a088be3b",
+      "iswcs": []
+    },
+    {
+      "id": "86c96385-28b4-4c5a-99f6-a9b2ad0c6eb6",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 2. V té sladké moci očí tvých",
+      "relations": [
+        {
+          "end": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1865",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces"
+    },
+    {
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Dumka III (first version): Allegro moderato e grazioso",
+      "languages": [],
+      "id": "8a4f45e9-7138-45f9-ad81-c7fe44e9c2ba",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "ces",
+      "attributes": [],
+      "type": null,
+      "title": "Čtyři sbory pro smíšené hlasy, op. 29: IV. Opuštěný",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist",
+            "name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "sort-name": "[traditional]",
+            "country": "XW"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "id": "8badaa5e-1808-4107-af68-e4ec631b4641",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "id": "8c56f77b-bff9-3ba1-8e44-307e041b3a45",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "title": "Eine kleine Frühlingsweise",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Weninger, Leopold",
+            "id": "d87b387d-cffc-443e-b0b9-9488464d85e1",
+            "name": "Leopold Weninger"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Lengsfelder, Hans J.",
+            "country": "US",
+            "name": "Hans J. Lengsfelder",
+            "id": "ed466249-0ca8-44bb-a3c5-f095f5e7ad6d",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "end": null,
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name",
+          "begin": null,
+          "sort-name": "Gypsy Songs: Hey! How wondrously my triangle",
+          "ended": false,
+          "name": "Gypsy Songs: Hey! How wondrously my triangle"
+        }
+      ],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "id": "90345c93-f597-361c-9197-66968b478951",
+      "languages": [
+        "ces"
+      ],
+      "type": "Song",
+      "title": "Cigánské melodie, op. 55: II. Aj! Kterak trojhranec můj",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1880-01",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1880-02"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Heyduk, Adolf",
+            "name": "Adolf Heyduk",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null,
+          "name": "Gypsy Songs: And the woods silent all around",
+          "ended": false,
+          "sort-name": "Gypsy Songs: And the woods silent all around",
+          "begin": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "iswcs": [],
+      "id": "92a58a21-e590-3170-8dad-2f55a3b8dac0",
+      "languages": [
+        "ces"
+      ],
+      "type": "Song",
+      "title": "Cigánské melodie, op. 55: III. A les je tichý kolem kol",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1880-01",
+          "direction": "backward",
+          "ended": true,
+          "end": "1880-02",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Heyduk, Adolf",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74",
+            "name": "Adolf Heyduk",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type": "Song",
+      "title": "Cigánské melodie, op. 55: I. Má píseň zas mi láskou zní",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1880-01",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1880-02",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74",
+            "name": "Adolf Heyduk",
+            "country": "CZ",
+            "sort-name": "Heyduk, Adolf"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist"
+        }
+      ],
+      "disambiguation": "",
+      "id": "93934012-24cc-3a8f-abe1-ac2a525496bc",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "aliases": [
+        {
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null,
+          "name": "Gypsy Songs: My song resounds with love again",
+          "ended": false,
+          "sort-name": "Gypsy Songs: My song resounds with love again",
+          "begin": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "language": "ces",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "aliases": [
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "locale": "en",
+          "end": null,
+          "ended": false,
+          "name": "Gypsy Songs",
+          "sort-name": "Gypsy Songs",
+          "begin": null
+        }
+      ],
+      "id": "94939028-eae9-4785-9006-7b39b6ebb565",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "title": "Cigánské melodie, op. 55",
+      "type": "Song-cycle",
+      "disambiguation": "for voice and piano",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1880",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1880"
+        },
+        {
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Heyduk, Adolf",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74",
+            "name": "Adolf Heyduk"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1865",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "artist": {
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský",
+            "country": "CZ",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 8. Ó naší lásce nekvete",
+      "languages": [
+        "ces"
+      ],
+      "iswcs": [],
+      "id": "963c034a-d2b6-45be-a8ca-04188038deac"
+    },
+    {
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": [],
+      "title": "Cypřiše, B. 11: No. 15. Mou celou duší zádumně",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "id": "98952ce4-bb92-4dfa-b63c-00fe1be42230",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "language": "ces",
+      "aliases": [
+        {
+          "locale": "cs",
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "name": "Dedicové Bilé hory",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Dedicové Bilé hory"
+        },
+        {
+          "begin": null,
+          "sort-name": "Heirs of the White Mountain, The",
+          "name": "The Heirs of the White Mountain",
+          "ended": false,
+          "end": null,
+          "locale": "en",
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25"
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E-flat major"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1872-06-03",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1872-05",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "end": "1880",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "revised by",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1880"
+        },
+        {
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1884",
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "direction": "backward",
+          "begin": "1884",
+          "ended": true,
+          "type": "revised by",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Dedicové Bilé hory (The Heirs of the White Mountain)",
+      "type": "Cantata",
+      "languages": [
+        "ces"
+      ],
+      "id": "9994728f-36f1-4520-8221-956e6fbabfa9",
+      "iswcs": []
+    },
+    {
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1865",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "Cypřiše, B. 11: No. 14. Zde v lese u potoka",
+      "type": "Song",
+      "languages": [
+        "ces"
+      ],
+      "id": "9ac2f396-e712-4370-adb7-89b6d9f5c26c",
+      "iswcs": []
+    },
+    {
+      "disambiguation": "Rusalka Musical",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Prostějovský, Michael",
+            "id": "89e5b7dd-b850-4b92-897c-b641a907277a",
+            "name": "Michael Prostějovský",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "librettist and poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Kvapil, Jaroslav",
+            "name": "Jaroslav Kvapil",
+            "id": "5b5277af-1632-4ab5-b76e-81370350117c"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Czech composer and conductor",
+            "id": "1fb83597-82a6-4d76-9066-d92c4537b070",
+            "name": "Zdeněk John",
+            "sort-name": "John, Zdeněk",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "revised by",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Čury mury fuk",
+      "type": "Song",
+      "languages": [
+        "ces"
+      ],
+      "id": "9ce9b20b-12a9-485b-8ac9-6b263e546cde",
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "languages": [
+        "ces"
+      ],
+      "id": "9d909c73-816a-4272-b878-afc523153c8b",
+      "iswcs": [],
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "country": "CZ",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 6. Já vím, že v sladké naději",
+      "attributes": [],
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1884-09",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1884-09",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Furiant in G minor, op. 12/2, B. 137",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a0be4bd3-f018-4357-bbac-d8c9fc8b9168",
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type": "Key",
+          "value": "G minor"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1890-08-19",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1890-08-19"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Gavotte, B. 164: Allegro scherzando",
+      "languages": [
+        "zxx"
+      ],
+      "id": "a14103ad-ffc6-4948-9908-6f0fca580639",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value": "G minor",
+          "type": "Key",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "disambiguation": "for string quartet",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887-04-21",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887-05-21"
+        }
+      ],
+      "title": "Cypresses, B. 152: VI. Andante moderato",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a14f4727-7d8a-3518-836b-8bd42db395d8",
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "name": "Cypresses, B. 151 No. 6: Andante moderato",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Cypresses, B. 151 No. 6: Andante moderato",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "a2560d3a-8c3e-47f6-a0dc-f31fe9a3d3bd",
+      "languages": [],
+      "type": null,
+      "title": "Die Gefangene",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "language": "ces",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "aliases": [],
+      "iswcs": [],
+      "id": "a5f9a18d-8a64-45a2-986b-c4d9442f0454",
+      "languages": [
+        "ces"
+      ],
+      "title": "Dimitrij, op. 64, B. 186",
+      "type": "Opera",
+      "disambiguation": "1883 revision",
+      "relations": [
+        {
+          "begin": "1881-05-08",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1882-09-23",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Červinková-Riegrová, Marie",
+            "country": "CZ",
+            "id": "5818f634-a322-4f23-8222-47711e9b37a4",
+            "name": "Marie Červinková-Riegrová"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist"
+        },
+        {
+          "type": "revised by",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1883",
+          "ended": true,
+          "end": "1883",
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "attribute-values": {},
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "end": "1885",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1885",
+          "type": "revised by",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "disambiguation": "for string quartet",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887-04-21",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887-05-21",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Cypresses, B. 152: V. Andante",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a73ff18e-2298-3976-9fee-da516b83ac62",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Cypresses, B. 151 No. 5: Andante",
+          "name": "Cypresses, B. 151 No. 5: Andante",
+          "ended": false
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "C minor",
+          "type": "Key",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type": null,
+      "title": "Dumka in C minor, op. 12/1, B. 136",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1884-09",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1884-09",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "a7fcd097-a757-44ff-9624-722ce31fa20a",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "a8b14928-1d49-36a6-ac65-e48b46cf77a6",
+      "iswcs": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882-01-23",
+          "ended": true,
+          "begin": "1882-01-21",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Overture",
+      "title": "Domov můj Overture, op. 62 \"My Home\"",
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "aliases": [
+        {
+          "end": null,
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "sort-name": "My Home, op. 62, B. 125a",
+          "begin": null,
+          "name": "My Home, op. 62, B. 125a",
+          "ended": false
+        }
+      ],
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01",
+      "language": "zxx"
+    },
+    {
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 13. Na horách ticho",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1865",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          }
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "id": "aa2703e1-9ed2-4fb3-adf8-dba87c6aa4e7",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Dumka (first version)",
+      "languages": [],
+      "id": "aa5a4761-78a5-4dc8-9ec3-725746999a17",
+      "iswcs": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "abe14cd6-a499-40d7-85e0-adfc2d9f8183",
+      "languages": [
+        "ces"
+      ],
+      "title": "Čtyři sbory pro smíšené hlasy, op. 29: III. Nepovím",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "attributes": [],
+          "artist": {
+            "country": "XW",
+            "sort-name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "name": "[traditional]",
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "type": "Other"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": "ces",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "id": "accb572e-4282-463a-8168-e14aa0aabec0",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "Eine kleine Frühlingsweise (Humoreske)",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Intrator, Nathan",
+            "id": "ae40142f-d2a5-43e5-bfbf-9d1937be27cc",
+            "name": "Nathan Intrator",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Hans J. Lengsfelder",
+            "id": "ed466249-0ca8-44bb-a3c5-f095f5e7ad6d",
+            "country": "US",
+            "sort-name": "Lengsfelder, Hans J.",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 1. Vy vroucí písně spějte",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "b20d2083-b18b-4515-aa77-8f2ca02aa6fc",
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "GEMA ID",
+          "type-id": "01eeee67-f514-3801-bdce-279e04872f91",
+          "value": "3052387-002"
+        }
+      ],
+      "title": "Ein Tscheche in N.Y.",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "artist": {
+            "id": "da04c9c6-6753-46a8-8e01-2069ccbd3d98",
+            "name": "Peter Seiler",
+            "country": "DE",
+            "sort-name": "Seiler, Peter",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "Peter K Seiler",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "id": "b3604f24-1a4b-431a-8caa-18274c94405f",
+      "iswcs": [
+        "T-800.262.783-1"
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1899-02-27",
+          "ended": true,
+          "begin": "1898-05-05",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Wenig, Adolf",
+            "id": "cd69b603-76d3-4e25-b62c-3a24ecf7591b",
+            "name": "Adolf Wenig"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Čert a Káča, op. 112, B. 201: 3. jednání",
+      "languages": [
+        "ces"
+      ],
+      "iswcs": [],
+      "id": "b3e8a828-f950-445f-9959-45d82f3a13e6",
+      "aliases": [],
+      "language": "ces",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "type": "Quartet",
+      "title": "Cypresses, B. 152",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887-05-21",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887-04-21",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "for string quartet",
+      "iswcs": [],
+      "id": "b4bab564-b0d3-4095-8367-6ba29d3708bb",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "sort-name": "Cypresses, B. 152",
+          "begin": null,
+          "ended": false,
+          "name": "Cypresses, B. 152",
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "locale": "en"
+        },
+        {
+          "sort-name": "Cypřiše, B. 152",
+          "begin": null,
+          "name": "Cypřiše, B. 152",
+          "ended": false,
+          "end": null,
+          "type": "Work name",
+          "locale": "cs",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false
+        },
+        {
+          "name": "Echo der Lieder, B. 152",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Echo der Lieder, B. 152",
+          "locale": "de",
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null
+        },
+        {
+          "name": "Echo of Songs, B.152",
+          "ended": false,
+          "sort-name": "Echo of Songs, B.152",
+          "begin": null,
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null
+        },
+        {
+          "type": "Work name",
+          "locale": "cs",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null,
+          "name": "Ohlas písní, B. 152",
+          "ended": false,
+          "sort-name": "Ohlas písní, B. 152",
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": "30d4080a-d195-3f03-88e3-585aae505398",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "iswcs": [],
+      "id": "bbb81ab2-e19d-462e-8ccc-af9b55f575d7",
+      "languages": [
+        "ces"
+      ],
+      "title": "Cypřiše, B. 11: No. 5. Ó byl to krásný zlatý sen",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1865",
+          "direction": "backward"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "Cypřiše, B. 11: No. 16. Tam stojí stará skála",
+      "type": "Song",
+      "languages": [
+        "ces"
+      ],
+      "id": "bf845f5d-2182-42af-b2c0-c8a49bbbb0e5",
+      "iswcs": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "c5984eab-56d0-40cd-8b25-feeb1aa2dc19",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Four Eclogues, B. 103: No. 2. Quasi allegretto in D major",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1880",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1880",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key",
+          "value": "D major"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "aliases": [],
+      "attributes": [],
+      "title": "Cypřiše, B. 11: No. 11. Mé srdce často v bolesti",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865",
+          "target-type": "artist",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "id": "c5d75ea4-0487-43fc-a62f-03d7a88a3d29",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "cbf156cd-b54b-4f67-ac28-23c6163b97f5",
+      "languages": [
+        "ces"
+      ],
+      "title": "Cypřiše, B. 11: No. 7. Ó zlatá růže spanilá",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1865",
+          "ended": true
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ",
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "name": "Cypresses, B. 151 No. 3: Andante con moto",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Cypresses, B. 151 No. 3: Andante con moto",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "ce986d02-91df-351d-8224-90981b079175",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887-05-21",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1887-04-21",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "for string quartet",
+      "type": null,
+      "title": "Cypresses, B. 152: III. Andante con moto"
+    },
+    {
+      "disambiguation": "for male choir",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "1878",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1878",
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "type": "Other",
+            "country": "XW",
+            "sort-name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "name": "[traditional]"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Dvě irské písně, B. 601",
+      "type": null,
+      "languages": [
+        "eng"
+      ],
+      "id": "cfa0ce2e-d2eb-4ed0-badc-368535c18bd2",
+      "iswcs": [],
+      "type-id": null,
+      "language": "eng",
+      "aliases": [
+        {
+          "name": "Dve irské písne, B. 601",
+          "ended": false,
+          "sort-name": "Dve irské písne, B. 601",
+          "begin": null,
+          "type": "Work name",
+          "locale": "cs",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Two Irish Songs, B. 601",
+          "name": "Two Irish Songs, B. 601",
+          "ended": false,
+          "end": null,
+          "locale": "en",
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "d05c3905-19ec-3c06-9e3a-1c16596fb42f",
+      "languages": [],
+      "title": "Čtvero písní na slova Gust, op. 2 no. 2: Ó byl to krásný zlatý sen",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "Čtvero písní na slova Gust, B. 124",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "d0e952f5-5733-449b-8b19-c59d4b0fa82f",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "d2b6946e-5ce2-4e4b-a56e-1bea250cdbd1",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "James Last",
+            "id": "0b7ee619-16ed-4e60-b871-6a2111c12b76",
+            "country": "DE",
+            "sort-name": "Last, James",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German big band leader & composer, 1929–2015"
+          },
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Ron Last",
+            "id": "61684f28-3b9e-4bb6-b42a-3261e90859c3",
+            "sort-name": "Last, Ron",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "Deine Hände (Going Home)",
+      "type": "Song"
+    },
+    {
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "id": "d59f7582-cec3-49de-94ce-42f6f648d186",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1880",
+          "ended": true,
+          "begin": "1880",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "Four Eclogues, B. 103: No. 3. Moderato in G major",
+      "type": null
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1880-01",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1880-02",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {}
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "sort-name": "Heyduk, Adolf",
+            "name": "Adolf Heyduk",
+            "id": "72601fd4-cd0a-4c75-93a8-7efb28a88d74"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist"
+        }
+      ],
+      "disambiguation": "for voice and piano",
+      "type": "Song",
+      "title": "Cigánské melodie, op. 55: IV. Když mne stará matka",
+      "languages": [
+        "ces"
+      ],
+      "iswcs": [],
+      "id": "d6e1ac44-2777-3f09-b01d-ee183444c00b",
+      "aliases": [
+        {
+          "end": null,
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name",
+          "begin": null,
+          "sort-name": "Gypsy Songs: Songs My Mother Taught Me",
+          "ended": false,
+          "name": "Gypsy Songs: Songs My Mother Taught Me"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "id": "d893d74c-8ebd-365d-8a87-fc4298e3bd55",
+      "iswcs": [],
+      "disambiguation": "for string quartet",
+      "relations": [
+        {
+          "begin": "1887-04-21",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1887-05-21",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Cypresses, B. 152: XII. Allegro animato",
+      "type": null,
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Cypresses, B. 151 No. 12: Allegro animato",
+          "ended": false,
+          "name": "Cypresses, B. 151 No. 12: Allegro animato",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        }
+      ]
+    },
+    {
+      "id": "de12ad0d-dc5a-4553-92e4-2b6303596c1b",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "title": "Cypřiše, B. 11: No. 17. Nad krajem vévodí lehký spánek",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1865",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "end": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ"
+          },
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist"
+        }
+      ],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "aliases": []
+    },
+    {
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 9. Kol domu se teď potácím",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1865",
+          "direction": "backward",
+          "ended": true,
+          "end": "1865",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ",
+            "name": "Gustav Pfleger Moravský",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "ded4fd57-26da-4bc0-bec7-d1bdda7cb156",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "attributes": []
+    },
+    {
+      "language": "ces",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Dimitrij, op. 64, B. 127: 1. jednání",
+      "type": null,
+      "disambiguation": "1882 original",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882-09-23",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1881-05-08",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Červinková-Riegrová, Marie",
+            "country": "CZ",
+            "id": "5818f634-a322-4f23-8222-47711e9b37a4",
+            "name": "Marie Červinková-Riegrová"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "iswcs": [],
+      "id": "e0314b75-6440-4c34-8fde-e4d28290f0c2",
+      "languages": [
+        "ces"
+      ]
+    },
+    {
+      "type": "Song",
+      "title": "Cypřiše, B. 11: No. 18. Ty se ptáš, proč moje zpěvy bouří",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1865",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Dvořák, Antonín",
+            "country": "CZ",
+            "name": "Antonín Dvořák",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1865"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Moravský, Gustav Pfleger",
+            "country": "CZ",
+            "id": "5bf95851-75cf-44c4-9d7e-ea4751e9a5b0",
+            "name": "Gustav Pfleger Moravský"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "id": "e483339d-9649-46b8-be73-5c0536bd1d9e",
+      "iswcs": [],
+      "languages": [
+        "ces"
+      ],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "ces",
+      "attributes": []
+    },
+    {
+      "type": "Song",
+      "title": "Children's Song, B. 113",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": true,
+          "end": "1880-11-14",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Czech writer",
+            "id": "d3ef3663-cd06-44bb-813f-f5f9c3d97cb9",
+            "name": "Štěpán Bačkora",
+            "sort-name": "Bačkora, Štěpán",
+            "country": "CZ"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "ee81f63d-3a45-4e39-8b4e-374e38c5e0a8",
+      "languages": [
+        "ces"
+      ],
+      "aliases": [],
+      "language": "ces",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "language": "ces",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "1882 original",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1881-05-08",
+          "direction": "backward",
+          "ended": true,
+          "end": "1882-09-23",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+            "name": "Antonín Dvořák",
+            "country": "CZ",
+            "sort-name": "Dvořák, Antonín"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Červinková-Riegrová, Marie",
+            "country": "CZ",
+            "name": "Marie Červinková-Riegrová",
+            "id": "5818f634-a322-4f23-8222-47711e9b37a4"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null
+        }
+      ],
+      "title": "Dimitrij, op. 64, B. 127: 3. jednání",
+      "type": null,
+      "languages": [
+        "ces"
+      ],
+      "id": "f129f58b-927c-4479-a0f8-0a00d1202021",
+      "iswcs": []
+    }
+  ]
+}

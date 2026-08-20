@@ -1,0 +1,6231 @@
+{
+  "work-count": 2119,
+  "works": [
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "00464bd7-d725-3211-9ed9-631ca5e1bd45",
+      "title": "4 ernste Gesänge, op. 121: Nr. 2. Ich wandte mich und sahe an alle",
+      "attributes": [
+        {
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "country": "XW",
+            "type": "Other",
+            "name": "[anonymous]",
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[anonymous]"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Luther, Martin",
+            "disambiguation": "German theologian of the Reformation",
+            "name": "Martin Luther",
+            "type": "Person",
+            "id": "5a90e31d-52f3-4966-8ce0-7c3818fccca3",
+            "country": "DE"
+          },
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "translator"
+        }
+      ],
+      "type": "Song",
+      "aliases": [
+        {
+          "name": "Vier ernste Gesange, Op. 121: Ich wandte mich und sahe an alle",
+          "type": null,
+          "ended": false,
+          "sort-name": "Vier ernste Gesange, Op. 121: Ich wandte mich und sahe an alle",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "id": "007f1f96-c274-471a-b544-308d5ee62eb1",
+      "title": "3 geistliche Chöre, op. 37",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "country": "XW",
+            "type": "Other",
+            "name": "[anonymous]",
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[anonymous]"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "lat",
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "artist": {
+            "sort-name": "[traditional]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist",
+            "name": "[traditional]",
+            "type": "Other",
+            "country": "XW",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [
+            "additional"
+          ],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          },
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist"
+        },
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "a6c6e2c7-9ccd-4778-9bcc-53e3473f3c4f",
+            "country": "DE",
+            "name": "Johann Gottfried von Herder",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Herder, Johann Gottfried von"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "deu",
+      "id": "067c5e3e-e216-45f8-b4ab-e85be8fad790",
+      "title": "4 Balladen und Romanzen, op. 75: Nr. 1. Edward",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "12268c7a-7273-30a3-a88b-836230e660f7",
+      "title": "3 Gesänge, op. 42: Nr. 3. Darthulas Grabgesang",
+      "attributes": [],
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "aba03ae8-ce89-4d26-91fd-66bde02c3ad3",
+            "country": "GB",
+            "type": "Person",
+            "name": "Ossian",
+            "disambiguation": "Scottish poet James Macpherson",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ossian"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "artist": {
+            "sort-name": "Speratus, Paul",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Paul Speratus",
+            "type": "Person",
+            "country": "DE",
+            "id": "ae25fd52-c099-4913-9e2e-cb4bb06e89b5"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": "Motet",
+      "aliases": [],
+      "attributes": [],
+      "title": "2 Motetten, op. 29: Nr. 1. Es ist das Heil uns kommen her",
+      "id": "12eeedae-3b7d-36f0-a715-0636e1bc110a"
+    },
+    {
+      "title": "4 Duette, op. 61: Nr. 4. Die Boten der Liebe",
+      "id": "136420f1-93a4-4a17-af0e-287021fcd9c4",
+      "attributes": [],
+      "type": "Song",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "Josef Wenzig",
+            "type": "Person",
+            "country": "CZ",
+            "id": "fa275da1-019e-444a-b3a6-11fd7245fd1f",
+            "sort-name": "Wenzig, Josef",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "for piano, Reger",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type": "Person",
+            "name": "Max Reger",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Reger, Max",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "4 ernste Gesänge, op. 121: Nr. 4. Wenn ich mit Menschen- und mit Engelszungen redete",
+      "id": "1721e009-51d2-45b6-8a1b-2b9c5b19307a"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "end": "1876-05",
+          "attribute-ids": {},
+          "begin": "1876-05",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "f66b7fa3-1731-40ec-a2d9-710aa9e07c5d",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Wolfgang von Goethe",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Goethe, Johann Wolfgang von"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "deu",
+      "id": "174c48a7-2872-4b63-a6ee-76d635335cc2",
+      "title": "4 Gesänge, op. 70: Nr. 3. Serenade",
+      "attributes": [
+        {
+          "value": "B major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b"
+        }
+      ]
+    },
+    {
+      "id": "1c016215-c69a-46a0-8f97-dd5007179bc8",
+      "title": "4 ernste Gesänge, op. 121: Nr. 2. Ich wandte mich und sahe an alle",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G minor",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "1cf7c9d8-bbe1-48ff-ac6a-c691f0c0da83",
+      "title": "2 Motetten, op. 29",
+      "language": "deu",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [
+        {
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "1d459bbc-9e16-3b91-81e3-60f8868c2c91",
+      "title": "4 Lieder, op. 46: Nr. 3. Die Schale der Vergessenheit",
+      "language": "deu",
+      "type": "Song",
+      "relations": [
+        {
+          "begin": "1868",
+          "attribute-ids": {},
+          "end": "1868",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "dc869cc4-2db2-49ac-876e-dfaca9a600c5",
+            "country": "DE",
+            "type": "Person",
+            "name": "Ludwig Heinrich Christoph Hölty",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Hölty, Ludwig Heinrich Christoph"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": "Song",
+      "aliases": [
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Vier ernste Gesange, Op. 121: Wenn ich mit Menschen - und mit Engelzungen redete",
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Vier ernste Gesange, Op. 121: Wenn ich mit Menschen - und mit Engelzungen redete",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "artist": {
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[anonymous]",
+            "disambiguation": "special purpose artist",
+            "name": "[anonymous]",
+            "type": "Other",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "country": "XW"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "type": "translator",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "artist": {
+            "disambiguation": "German theologian of the Reformation",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Luther, Martin",
+            "id": "5a90e31d-52f3-4966-8ce0-7c3818fccca3",
+            "country": "DE",
+            "name": "Martin Luther",
+            "type": "Person"
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "value": "E-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd"
+        }
+      ],
+      "id": "207daea5-990e-3d3e-b2ae-ff18667b9ce0",
+      "title": "4 ernste Gesänge, op. 121: Nr. 4. Wenn ich mit Menschen- und mit Engelszungen redete"
+    },
+    {
+      "type": "Song-cycle",
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          }
+        }
+      ],
+      "aliases": [],
+      "language": "deu",
+      "id": "2235257d-df6b-4620-998e-7cac763467f0",
+      "title": "4 Gesänge, op. 43",
+      "attributes": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Daumer, Georg Friedrich",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Georg Friedrich Daumer",
+            "id": "ab5e42be-ae46-40e5-8222-820bcac40e76",
+            "country": "DE"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "language": "deu",
+      "id": "227e41da-1c09-415e-a68b-c8e31386a29e",
+      "title": "3 Quartette, op. 64: Nr. 3. Fragen",
+      "attributes": []
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1892",
+          "attribute-ids": {},
+          "end": "1892"
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "3 Intermezzi, op. 117: No. 2 in B-flat minor. Andante non troppo e con molta espressione",
+          "begin": null,
+          "end": null,
+          "primary": true,
+          "locale": "en",
+          "sort-name": "3 Intermezzi, op. 117: No. 2 in B-flat minor. Andante non troppo e con molta espressione",
+          "type-id": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Drei Intermezzi, Op. 117: II. Andante non troppo e con molta espressione",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Drei Intermezzi, Op. 117: II. Andante non troppo e con molta espressione",
+          "type": null
+        },
+        {
+          "type": null,
+          "name": "Intermezzo No. 2 in B-flat minor, Op. 117: Andante non troppo e con molta espressione",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Intermezzo No. 2 in B-flat minor, Op. 117: Andante non troppo e con molta espressione",
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "name": "Intermezzo Op. 117, No. 2 in B-flat major",
+          "type": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Intermezzo Op. 117, No. 2 in B-flat major",
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Intermezzo in B-flat major, Op. 117 No. 2",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Intermezzo in B-flat major, Op. 117 No. 2",
+          "type-id": null
+        },
+        {
+          "locale": "en",
+          "sort-name": "Intermezzo in B-flat minor, Op. 117 No. 2: Andante non troppo e con molta espressione",
+          "type-id": null,
+          "end": null,
+          "primary": false,
+          "begin": null,
+          "name": "Intermezzo in B-flat minor, Op. 117 No. 2: Andante non troppo e con molta espressione",
+          "type": null,
+          "ended": false
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Intermezzo in B-flat minor, Op. 117 No. 2: II. Andante ma non troppo",
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "Intermezzo in B-flat minor, Op. 117 No. 2: II. Andante ma non troppo"
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Intermezzo in B-flat minor, Op. 117, No. 2: Andante non troppo",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Intermezzo in B-flat minor, Op. 117, No. 2: Andante non troppo"
+        }
+      ],
+      "language": "zxx",
+      "id": "22a3877a-4db2-360a-9ce5-2430b49a61c1",
+      "title": "3 intermezzi, op. 117: Nr. 2 in b‐Moll. Andante non troppo e con molta espressione",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat minor",
+          "type": "Key",
+          "value-id": "59ae90dc-b0aa-3996-a0aa-2ed634e86c16"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "id": "2db04cfd-9f78-35a7-8bf8-679315b0bce5",
+      "title": "3 geistliche Chöre, op. 37: Nr. 3. Regina coeli",
+      "language": "lat",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          }
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "artist": {
+            "name": "[anonymous]",
+            "type": "Other",
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "type-id": null
+    },
+    {
+      "type": "Motet",
+      "aliases": [
+        {
+          "sort-name": "Warum ist das Licht gegeben dem Mühseligen, op. 74 no. 1: II. “Lasset uns unser Herz…”",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Warum ist das Licht gegeben dem Mühseligen, op. 74 no. 1: II. “Lasset uns unser Herz…”",
+          "type": null,
+          "ended": false
+        },
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Warum ist das Licht gegeben dem Mühseligen, op. 74 no. 1: III. “Siehe, wir preisen selig…”",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "name": "Warum ist das Licht gegeben dem Mühseligen, op. 74 no. 1: III. “Siehe, wir preisen selig…”"
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Warum ist das Licht gegeben dem Mühseligen, op. 74 no. 1: IV. Chorale: “Mit Fried und Freud”",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Warum ist das Licht gegeben dem Mühseligen, op. 74 no. 1: IV. Chorale: “Mit Fried und Freud”",
+          "locale": null,
+          "type-id": null
+        }
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "DE",
+            "id": "5a90e31d-52f3-4966-8ce0-7c3818fccca3",
+            "type": "Person",
+            "name": "Martin Luther",
+            "disambiguation": "German theologian of the Reformation",
+            "sort-name": "Luther, Martin",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "lyricist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": "deu",
+      "id": "31a8acf2-9d87-3bae-9478-60cf9bb2dab4",
+      "title": "2 Motetten, op. 74: Nr. 1. Warum is das Licht gegeben dem Mühseligen",
+      "attributes": [],
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "language": "deu",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "lyricist",
+          "artist": {
+            "name": "Willibald Alexis",
+            "type": "Person",
+            "country": "DE",
+            "id": "aead38e3-966a-48c6-8673-a79709fa1323",
+            "sort-name": "Alexis, Willibald",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "4 Balladen und Romanzen, op. 75: Nr. 4. Walpurgisnacht",
+      "id": "3289a47e-63eb-4c5d-a1e3-af04f357c4a4",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "2 String Quartets, op. 51",
+      "id": "34f23db8-5107-4d2f-af58-74e5e552d4f6",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1873",
+          "attribute-ids": {},
+          "end": "1873"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "lat"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "[anonymous]",
+            "type": "Other",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "country": "XW",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[anonymous]",
+            "disambiguation": "special purpose artist"
+          }
+        }
+      ],
+      "aliases": [],
+      "language": "lat",
+      "id": "365eed69-8e8e-3ceb-a2c7-343b7772bc05",
+      "title": "3 geistliche Chöre, op. 37: Nr. 1. O bone Jesu",
+      "attributes": []
+    },
+    {
+      "language": "deu",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1874",
+          "end": "1874"
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "German poet and playwright",
+            "sort-name": "Schiller, Friedrich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "6eea5386-1d69-424c-851c-1236a72db3c2",
+            "type": "Person",
+            "name": "Friedrich Schiller"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "id": "3673f6db-175c-3870-9ff7-40b4cbee2aaf",
+      "title": "3 Quartette, op. 64: Nr. 2. Der Abend",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "3 Intermezzi, op. 117: No. 1 in E-flat major. Andante moderato",
+          "begin": null,
+          "primary": true,
+          "end": null,
+          "type-id": null,
+          "sort-name": "3 Intermezzi, op. 117: No. 1 in E-flat major. Andante moderato",
+          "locale": "en"
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Drei Intermezzi, Op. 117: I. Andante modrato",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Drei Intermezzi, Op. 117: I. Andante modrato",
+          "type-id": null
+        },
+        {
+          "ended": false,
+          "name": "Intermezzo No. 1 in E-flat major, Op. 117: Andante moderato",
+          "type": null,
+          "begin": null,
+          "sort-name": "Intermezzo No. 1 in E-flat major, Op. 117: Andante moderato",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null
+        },
+        {
+          "type": null,
+          "name": "Intermezzo Op. 117, No. 1 in E-flat major",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Intermezzo Op. 117, No. 1 in E-flat major",
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Intermezzo in E-flat major, Op. 117 No. 1",
+          "locale": null,
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "Intermezzo in E-flat major, Op. 117 No. 1",
+          "type": null
+        },
+        {
+          "name": "Intermezzo in E-flat major, Op. 117 No. 1: Andante",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "sort-name": "Intermezzo in E-flat major, Op. 117 No. 1: Andante",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Intermezzo in E-flat major, Op. 117 No. 1: I. Andante moderato",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Intermezzo in E-flat major, Op. 117 No. 1: I. Andante moderato",
+          "locale": null
+        },
+        {
+          "type-id": null,
+          "locale": "en",
+          "sort-name": "Intermezzo in E-flat major, Op. 117 Nr. 1: Andante moderato",
+          "end": null,
+          "primary": false,
+          "begin": null,
+          "name": "Intermezzo in E-flat major, Op. 117 Nr. 1: Andante moderato",
+          "type": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Intermezzo in E-flat major, Op. 117, No. 1: Andante moderato",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Intermezzo in E-flat major, Op. 117, No. 1: Andante moderato",
+          "locale": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1892",
+          "end": "1892",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "3 intermezzi, op. 117: Nr. 1 in Es‐Dur. Andante moderato",
+      "id": "391c0980-a704-30d0-81a3-24f4d9b6c655",
+      "attributes": [
+        {
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "value": "E-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1863",
+          "end": "1863",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "sort-name": "Wenzig, Josef",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Josef Wenzig",
+            "country": "CZ",
+            "id": "fa275da1-019e-444a-b3a6-11fd7245fd1f"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist"
+        }
+      ],
+      "language": "deu",
+      "id": "39fd21ae-925c-42f2-ba1e-b367f32dcb0b",
+      "title": "3 Quartette, op. 31: Nr. 3. Der Gang zum Liebchen",
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1889",
+          "attribute-ids": {},
+          "begin": "1889",
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          }
+        },
+        {
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "country": "XW",
+            "type": "Other",
+            "name": "[traditional]"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "lyricist"
+        }
+      ],
+      "type": "Motet",
+      "aliases": [],
+      "language": "deu",
+      "title": "3 Motetten, op. 110: Nr. 2. Ach, arme Welt, du trügest mich",
+      "id": "3d493afd-7583-4cf6-92e4-3e22279a2d24",
+      "attributes": [],
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": "1859",
+          "begin": "1859",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "DE",
+            "id": "f66b7fa3-1731-40ec-a2d9-710aa9e07c5d",
+            "type": "Person",
+            "name": "Johann Wolfgang von Goethe",
+            "disambiguation": "",
+            "sort-name": "Goethe, Johann Wolfgang von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "deu",
+      "id": "3df7e26f-5dbc-4042-8c8a-020b10c66674",
+      "title": "3 Quartette, op. 31: Nr. 1. Wechsellied zum Tanze",
+      "attributes": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Abendständchen \"Hört, es klagt die Flöte wieder\", Op. 42 No. 1",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "name": "Abendständchen \"Hört, es klagt die Flöte wieder\", Op. 42 No. 1"
+        }
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1861",
+          "attribute-ids": {},
+          "begin": "1859",
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          }
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "d337563b-b686-4636-8d1c-dda16cf7dbcd",
+            "country": "DE",
+            "name": "Clemens Brentano",
+            "type": "Person",
+            "disambiguation": "German poet, † 1842",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brentano, Clemens"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "deu",
+      "id": "3f148846-73db-3933-a02c-8682d701b556",
+      "title": "3 Gesänge, op. 42: Nr. 1. Abendständchen",
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "id": "3fc8381d-d0e7-38ed-b5ab-b0cb0fb1c8b2",
+      "title": "4 Gesänge, op. 43: Nr. 4. Das Lied vom Herrn von Falkenstein",
+      "language": "deu",
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "artist": {
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[traditional]",
+            "disambiguation": "special purpose artist",
+            "name": "[traditional]",
+            "type": "Other",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "country": "XW"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Hölty, Ludwig Heinrich Christoph",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "dc869cc4-2db2-49ac-876e-dfaca9a600c5",
+            "name": "Ludwig Heinrich Christoph Hölty",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": "Song",
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "sort-name": "Die Mainacht, op. 43 no. 2",
+          "locale": null,
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Die Mainacht, op. 43 no. 2",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "id": "40ded9eb-b9fd-3f43-935b-c8ab8416ce24",
+      "title": "4 Gesänge, op. 43: Nr. 2. Die Mainacht"
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "attributes": [],
+      "title": "4 ernste Gesänge, op. 121",
+      "id": "42246f5a-87b8-4da2-8d2d-7143e24fa0bb",
+      "language": "deu",
+      "type": "Song-cycle",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          }
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "attributes": [],
+      "id": "43a306cf-3ade-3f0a-aaa8-0639a987e103",
+      "title": "3 Motetten, op. 110: Nr. 3. Wenn wir in höchsten Nöten sein",
+      "language": "deu",
+      "type": "Motet",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": "1889",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "Paul Eber",
+            "type": "Person",
+            "id": "c1cf3bee-d0eb-4c34-afd6-825cc12c18a6",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Eber, Paul",
+            "disambiguation": ""
+          },
+          "type": "lyricist",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1863",
+          "attribute-ids": {},
+          "end": "1863",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "fa275da1-019e-444a-b3a6-11fd7245fd1f",
+            "country": "CZ",
+            "type": "Person",
+            "name": "Josef Wenzig",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Wenzig, Josef"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "language": "deu",
+      "id": "5288e918-49bc-42fb-8e33-62f1a47768fe",
+      "title": "3 Quartette, op. 31: Nr. 2. Neckereien",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "language": "deu",
+      "aliases": [],
+      "type": "Song-cycle",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          }
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "name": "[anonymous]",
+            "type": "Other"
+          },
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Luther, Martin",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German theologian of the Reformation",
+            "type": "Person",
+            "name": "Martin Luther",
+            "country": "DE",
+            "id": "5a90e31d-52f3-4966-8ce0-7c3818fccca3"
+          },
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "translator",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "574efe94-4636-4e65-973e-e5495298ed8a",
+      "title": "4 ernste Gesänge, op. 121",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "title": "4 Gesänge, op. 70: Nr. 4. Abendregen",
+      "id": "58209da7-463f-4103-8d4a-3fc42604d57f",
+      "attributes": [],
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Swiss writer, † 1890",
+            "sort-name": "Keller, Gottfried",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CH",
+            "id": "b5970b3e-a411-4378-b536-c616de308242",
+            "name": "Gottfried Keller",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "5ce939e5-acca-479d-828e-69944b2aa87f",
+      "title": "4 Balladen und Romanzen, op. 75: Nr. 3. So lass uns wandern!",
+      "language": "deu",
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type": "Person",
+            "name": "Josef Wenzig",
+            "id": "fa275da1-019e-444a-b3a6-11fd7245fd1f",
+            "country": "CZ",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Wenzig, Josef",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "id": "61a5d3d0-5709-44c9-bb94-b4b013e861a6",
+      "title": "4 Gesänge, op. 17",
+      "language": "deu",
+      "type": "Song-cycle",
+      "relations": [
+        {
+          "end": "1860",
+          "attribute-ids": {},
+          "begin": "1860",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3"
+    },
+    {
+      "language": "deu",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "id": "6289910e-b12d-4d8a-ae5f-0cba8c6bbe7e",
+      "title": "2 Motetten, op. 74",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": []
+    },
+    {
+      "language": "deu",
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "3 Quartette, op. 31",
+      "id": "641b9b2f-e30d-4109-abb7-32c39f9072c8",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": []
+    },
+    {
+      "language": "deu",
+      "type": "Song",
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1877-02",
+          "end": "1877-02"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Lemcke, Carl von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Carl von Lemcke",
+            "type": "Person",
+            "country": "DE",
+            "id": "be00fdcc-51a9-4730-93dc-b436bc923d59"
+          },
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "65e75ce0-06e3-4f6a-8ee7-3b3c03e9ba41",
+      "title": "4 Gesänge, op. 70: Nr. 1. Im Garten am Seegestade",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": "Song",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "670712bf-948d-46d4-ae92-8baaa1e5a9e2",
+      "title": "4 ernste Gesänge, op. 121: Nr. 3. O Tod, wie bitter bist du",
+      "attributes": [
+        {
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "value": "E minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "disambiguation": "for cello and piano, Shafran",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "4 ernste Gesänge, op. 121: Nr. 4. Wenn ich mit Menschen- und mit Engelszungen redete",
+      "id": "6717262a-d166-4f83-a119-eebdf1d194c7",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Даниил Борисович Шафран",
+            "type": "Person",
+            "country": "RU",
+            "id": "8a8128e3-959c-4cc9-8cb4-8a6089a7453b",
+            "sort-name": "Shafran, Daniil",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "cellist"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "title": "4 Gesänge, op. 17: Nr. 3. Der Gärtner",
+      "id": "6797cec3-e545-4f61-b404-70bb0ecaff18",
+      "language": "deu",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1860",
+          "begin": "1860",
+          "attribute-ids": {}
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Eichendorff, Joseph von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Joseph von Eichendorff",
+            "country": "DE",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "69e39c48-91cd-41a8-bd1a-e972a360c7dc",
+      "title": "4 Gesänge, op. 43: Nr. 2. Die Mainacht",
+      "attributes": [],
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": null
+    },
+    {
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": "Motet",
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Schaffe in mir, Gott",
+          "type": null,
+          "begin": null,
+          "sort-name": "Schaffe in mir, Gott",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "country": "XW",
+            "type": "Other",
+            "name": "[anonymous]",
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[anonymous]"
+          },
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": "deu",
+      "id": "6d9452b6-a2cd-348e-8254-fb0c3acc7778",
+      "title": "2 Motetten, op. 29: Nr. 2. Schaffe in mir, Gott, ein rein Herz",
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "E-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd"
+        }
+      ],
+      "id": "721cfd06-a854-43e8-9f73-2ad6a89e696a",
+      "title": "4 ernste Gesänge, op. 121: Nr. 4. Wenn ich mit Menschen- und mit Engelszungen redete",
+      "language": "zxx",
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "attributes": [],
+      "title": "3 Quartette, op. 64: Nr. 1. An die Heimat",
+      "id": "72d55188-4227-4b81-af6b-ae6226d457e3",
+      "language": "deu",
+      "aliases": [
+        {
+          "type": null,
+          "name": "An die Heimat",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "An die Heimat",
+          "locale": null,
+          "begin": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "C.O. Sternau",
+            "type": "Person",
+            "id": "682f9651-badf-4ed5-aafd-77292267192c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Sternau, C.O.",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": null
+    },
+    {
+      "id": "74c967e1-1c6e-4eb8-9ec9-d640dcc40f24",
+      "title": "4 ernste Gesänge, op. 121: Nr. 3. O Tod, wie bitter bist du",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "title": "4 ernste Gesänge, op. 121: Nr. 1. Denn es gehet dem Menschen wie dem Vieh",
+      "id": "76ddcea6-a624-4120-b7f6-31287563d72e",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null
+    },
+    {
+      "attributes": [],
+      "id": "7c6a7f57-d857-488d-aa45-eda2527a27fd",
+      "title": "3 Gesänge, op. 42: Nr. 2. Vineta",
+      "language": "deu",
+      "type": "Song",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Müller, Wilhelm",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German poet",
+            "type": "Person",
+            "name": "Wilhelm Müller",
+            "country": "DE",
+            "id": "93023238-9560-4b39-8253-c3c2d178badf"
+          },
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "type": "Song-cycle",
+      "aliases": [],
+      "language": "deu",
+      "id": "842054cf-7d6d-4a4b-b836-0d8bc49eb277",
+      "title": "4 Duette, op. 61",
+      "attributes": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "8ac9a62e-1632-3b91-ab27-eca0b993f3ca",
+      "title": "4 ernste Gesänge, op. 121: Nr. 1. Denn es gehet dem Menschen wie dem Vieh",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "D minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0"
+        }
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[anonymous]",
+            "disambiguation": "special purpose artist",
+            "type": "Other",
+            "name": "[anonymous]",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "country": "XW"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "translator",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German theologian of the Reformation",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Luther, Martin",
+            "id": "5a90e31d-52f3-4966-8ce0-7c3818fccca3",
+            "country": "DE",
+            "type": "Person",
+            "name": "Martin Luther"
+          },
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5"
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Vier ernste Gesange, Op. 121: Denn es gehet dem Menschen wie dem Vieg",
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "Vier ernste Gesange, Op. 121: Denn es gehet dem Menschen wie dem Vieg"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "id": "8e0df8d2-daef-4582-8fc5-520c1e8d2daf",
+      "title": "3 Duette, op. 20: Nr. 2. Weg der Liebe",
+      "language": "deu",
+      "type": "Song",
+      "relations": [
+        {
+          "begin": "1858",
+          "attribute-ids": {},
+          "end": "1858",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Herder, Johann Gottfried von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Johann Gottfried von Herder",
+            "type": "Person",
+            "country": "DE",
+            "id": "a6c6e2c7-9ccd-4778-9bcc-53e3473f3c4f"
+          },
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E-flat major",
+          "type": "Key",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd"
+        }
+      ],
+      "id": "8ed9c625-e14d-43f1-b2ba-080814b64b29",
+      "title": "3 intermezzi, op. 117: Nr. 1 in Es‐Dur. Andante moderato",
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "4 ernste Gesänge, op. 121: Nr. 4. Wenn ich mit Menschen- und mit Engelszungen redete",
+      "id": "8faec8d0-723d-4cf3-85bd-84006a031d9e",
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1892",
+          "end": "1892",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "915d1a6f-4817-48ae-91fa-c56bbff0c0e7",
+      "title": "3 intermezzi, op. 117",
+      "attributes": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "artist": {
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[traditional]",
+            "disambiguation": "special purpose artist",
+            "name": "[traditional]",
+            "type": "Other",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "country": "XW"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "language": "deu",
+      "title": "4 Gesänge, op. 43: Nr. 3. Ich schell' mein Horn",
+      "id": "92487552-5e30-35d5-a7dd-c06571051889",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for piano, Reger",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Max Reger",
+            "type": "Person",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Reger, Max",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "9d6a76cc-2034-4d37-9700-172210f61b92",
+      "title": "4 ernste Gesänge, op. 121",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "id": "a310ca71-0ae6-335e-be1d-88d3b4610ed3",
+      "title": "2 Motetten, op. 74: Nr. 2. O Heiland, reiß die Himmel auf",
+      "attributes": [],
+      "type": "Motet",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "artist": {
+            "sort-name": "Spee, Friedrich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Friedrich Spee",
+            "country": "DE",
+            "id": "96fb8bcc-cb4c-4730-af07-3409e147190b"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "language": "deu"
+    },
+    {
+      "attributes": [],
+      "id": "a5d462ec-678f-452c-8dd3-e16f56f02c90",
+      "title": "2 Gesänge, op. 91",
+      "language": "deu",
+      "type": "Song-cycle",
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3"
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "artist": {
+            "type": "Person",
+            "name": "Даниил Борисович Шафран",
+            "country": "RU",
+            "id": "8a8128e3-959c-4cc9-8cb4-8a6089a7453b",
+            "sort-name": "Shafran, Daniil",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "cellist"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "a5f1b651-cd06-44e9-9e00-751056f5bcc5",
+      "title": "4 ernste Gesänge, op. 121",
+      "type-id": null,
+      "disambiguation": "for cello and piano, Shafran",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type": "Song-cycle",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "deu",
+      "id": "a8b0c74b-f048-4a86-801f-ac7156163a22",
+      "title": "3 Gesänge, op. 42",
+      "attributes": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D minor",
+          "type": "Key",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0"
+        }
+      ],
+      "id": "a9d6acac-63a7-490b-b0a7-95f31d1e5f0a",
+      "title": "4 ernste Gesänge, op. 121: Nr. 1. Denn es gehet dem Menschen wie dem Vieh",
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "type": "Song",
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1858",
+          "attribute-ids": {},
+          "begin": "1858",
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          }
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "a6c6e2c7-9ccd-4778-9bcc-53e3473f3c4f",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Gottfried von Herder",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Herder, Johann Gottfried von"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "aa1c64be-a0a0-48ba-87a5-960e51fcfa0f",
+      "title": "3 Duette, op. 20: Nr. 1. Weg der Liebe"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [
+        {
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type": "Key",
+          "value": "E minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "aa61e1cb-eff3-3c1f-93e0-538efa3df947",
+      "title": "4 ernste Gesänge, op. 121: Nr. 3. O Tod, wie bitter bist du",
+      "language": "zxx",
+      "type": "Song",
+      "aliases": [
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Vier ernste Gesange, Op. 121: O Tod, o Tod, wie bitter bist du",
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Vier ernste Gesange, Op. 121: O Tod, o Tod, wie bitter bist du",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          }
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "type": "Other",
+            "name": "[anonymous]"
+          },
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "type": "translator",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "artist": {
+            "disambiguation": "German theologian of the Reformation",
+            "sort-name": "Luther, Martin",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "5a90e31d-52f3-4966-8ce0-7c3818fccca3",
+            "name": "Martin Luther",
+            "type": "Person"
+          }
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "attributes": [],
+      "id": "ab132b9f-c09b-47ff-bb25-47a45bfeb2ef",
+      "title": "4 Duette, op. 28",
+      "language": "deu",
+      "aliases": [],
+      "type": "Song-cycle",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ]
+    },
+    {
+      "title": "4 Gesänge, op. 17: Nr. 4. Gesang aus Fingal",
+      "id": "ac8c5293-3b41-410a-9726-2128999bf6b0",
+      "attributes": [],
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1860",
+          "end": "1860",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Ossian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Scottish poet James Macpherson",
+            "type": "Person",
+            "name": "Ossian",
+            "country": "GB",
+            "id": "aba03ae8-ce89-4d26-91fd-66bde02c3ad3"
+          }
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "translator",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Herder, Johann Gottfried von",
+            "disambiguation": "",
+            "name": "Johann Gottfried von Herder",
+            "type": "Person",
+            "id": "a6c6e2c7-9ccd-4778-9bcc-53e3473f3c4f",
+            "country": "DE"
+          },
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": "Song-cycle",
+      "aliases": [],
+      "language": "deu",
+      "id": "ae3a7f7f-550c-44fc-985a-434cf17b6041",
+      "title": "3 Duette, op. 20",
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Reger, Max",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Max Reger",
+            "type": "Person",
+            "country": "DE",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          }
+        }
+      ],
+      "attributes": [],
+      "title": "4 ernste Gesänge, op. 121: Nr. 3. O Tod, wie bitter bist du",
+      "id": "b09b6664-53fe-4ea5-857b-a2eae6ec5968",
+      "type-id": null,
+      "disambiguation": "for piano, Reger",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": "Song-cycle",
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "language": "deu",
+      "title": "4 Gesänge, op. 70",
+      "id": "b18de6e5-6abe-453a-9a09-ba2a00cde4f2",
+      "attributes": []
+    },
+    {
+      "disambiguation": "for cello and piano, Shafran",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "b460f31a-6ebc-4ff1-a23a-31450d207683",
+      "title": "4 ernste Gesänge, op. 121: Nr. 3. O Tod, wie bitter bist du",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Даниил Борисович Шафран",
+            "type": "Person",
+            "id": "8a8128e3-959c-4cc9-8cb4-8a6089a7453b",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Shafran, Daniil",
+            "disambiguation": "cellist"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "id": "b49bea76-d6b5-49bd-abff-6ec92dcfa6d8",
+      "title": "4 ernste Gesänge, op. 121: Nr. 2. Ich wandte mich und sahe an alle",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "artist": {
+            "disambiguation": "cellist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Shafran, Daniil",
+            "id": "8a8128e3-959c-4cc9-8cb4-8a6089a7453b",
+            "country": "RU",
+            "name": "Даниил Борисович Шафран",
+            "type": "Person"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for cello and piano, Shafran",
+      "type-id": null
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "b7c0ca67-e48d-4471-b80d-8627f142778c",
+      "title": "4 Gesänge, op. 70: Nr. 2. Lerchengesang",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1877-03",
+          "end": "1877-03",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "id": "b8d89c8b-cd2d-315f-a1c9-d4f964634def",
+      "title": "4 Gesänge, op. 17: Nr. 1. Es tönt ein voller Harfenklang",
+      "attributes": [],
+      "type": "Song",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1860",
+          "end": "1860",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "6217d012-a62b-4d09-b223-b34181ebb8a0",
+            "country": null,
+            "name": "Friedrich Ruperti",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ruperti, Friedrich"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        }
+      ],
+      "aliases": [],
+      "language": "deu",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B major",
+          "type": "Key"
+        }
+      ],
+      "id": "bae862e1-e372-441d-ba8d-06bf5e592dff",
+      "title": "4 Gesänge, op. 70: Nr. 2. Lerchengesang",
+      "language": "deu",
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "end": "1877-03",
+          "attribute-ids": {},
+          "begin": "1877-03",
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "909cd0d3-a32e-4d76-a2a9-cbdcaf271249",
+            "country": "DE",
+            "type": "Person",
+            "name": "Karl August Candidus",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Candidus, Karl August"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": null,
+      "id": "bb7182b5-e66f-4aac-9b0d-6a469faf5ce4",
+      "title": "4 Gesänge, op. 43: Nr. 1. Von ewiger Liebe",
+      "attributes": []
+    },
+    {
+      "language": "deu",
+      "type": "Song",
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Friedrich Rückert",
+            "id": "90d94017-f0fa-4434-bb2e-427d739e7b0b",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rückert, Friedrich",
+            "disambiguation": "German poet"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "lyricist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Gestillte Sehnsucht",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Gestillte Sehnsucht",
+          "end": null,
+          "primary": null,
+          "begin": null
+        },
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Gestillte Sehnsucht, Op. 91, No. 1",
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Gestillte Sehnsucht, Op. 91, No. 1",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "id": "bc6ea203-6173-3c94-85df-eaaa5349706f",
+      "title": "2 Gesänge, op. 91: Nr. 1. Gestillte Sehnsucht",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Reger, Max",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Max Reger",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef",
+            "country": "DE"
+          },
+          "type": "arranger",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "c5498969-2efc-4260-81ab-d17bc05ee915",
+      "title": "4 ernste Gesänge, op. 121: Nr. 1. Denn es gehet dem Menschen wie dem Vieh",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano, Reger"
+    },
+    {
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1862",
+          "begin": "1862",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          }
+        },
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Goethe, Johann Wolfgang von",
+            "id": "f66b7fa3-1731-40ec-a2d9-710aa9e07c5d",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Wolfgang von Goethe"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "language": "deu",
+      "id": "ce0c8866-3234-4904-8d48-caa76f0b3ddb",
+      "title": "4 Duette, op. 28: Nr. 3. Es rauschet das Wasser",
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "language": "deu",
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1860",
+          "attribute-ids": {},
+          "end": "1860",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "Joseph von Eichendorff",
+            "type": "Person",
+            "country": "DE",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "sort-name": "Eichendorff, Joseph von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "id": "cf11f264-b3ad-49d3-9446-16db119f107f",
+      "title": "4 Duette, op. 28: Nr. 1. Die Nonne und der Ritter",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "d4f451d1-0745-46a2-82fb-01039f14f74a",
+      "title": "4 Duette, op. 61: Nr. 3. Phänomen",
+      "attributes": [],
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "artist": {
+            "country": "DE",
+            "id": "f66b7fa3-1731-40ec-a2d9-710aa9e07c5d",
+            "type": "Person",
+            "name": "Johann Wolfgang von Goethe",
+            "disambiguation": "",
+            "sort-name": "Goethe, Johann Wolfgang von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist"
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "d5a7cf92-dc3e-41da-b895-edc99d97b7ac",
+      "title": "4 Balladen und Romanzen, op. 75: Nr. 2. Guter Rat",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "country": "XW",
+            "type": "Other",
+            "name": "[traditional]"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "2 Gesänge, op. 91: Nr. 2. Geistliches Wiegenlied",
+      "id": "d636416a-a195-3e72-940f-c74e0cc254f7",
+      "attributes": [],
+      "aliases": [
+        {
+          "sort-name": "Geistliches Wiegenlied, Op. 91, No. 2",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Geistliches Wiegenlied, Op. 91, No. 2",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Geibel, Franz Emanuel August",
+            "id": "1abbd26b-dd39-4314-b2da-028fbb7271e1",
+            "country": "DE",
+            "type": "Person",
+            "name": "Franz Emanuel August Geibel"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "language": "deu",
+      "title": "3 Quartette, op. 64",
+      "id": "d8afb5a4-a9d2-403f-b1d4-a379a5e46e2e",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "title": "4 Gesänge, op. 17: Nr. 2. Lied von Shakespeare",
+      "id": "d9491410-5551-415f-abb5-ac7606af13b2",
+      "language": "deu",
+      "type": "Song",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1860",
+          "begin": "1860",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "lyricist",
+          "artist": {
+            "name": "William Shakespeare",
+            "type": "Person",
+            "country": "GB",
+            "id": "a4ba11db-ae2b-4ec3-9084-2136db11acfa",
+            "sort-name": "Shakespeare, William",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and playwright"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schlegel, August Wilhelm",
+            "disambiguation": "",
+            "name": "August Wilhelm Schlegel",
+            "type": "Person",
+            "id": "81ab9374-7d4e-4e57-841d-dbd0c1f27d18",
+            "country": "DE"
+          },
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "translator"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1860",
+          "begin": "1860",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "type": "Other",
+            "name": "[anonymous]"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "artist": {
+            "disambiguation": "German poet",
+            "sort-name": "Müller, Wilhelm",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "93023238-9560-4b39-8253-c3c2d178badf",
+            "type": "Person",
+            "name": "Wilhelm Müller"
+          },
+          "type": "translator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "language": "deu",
+      "id": "db395e4a-2480-40d6-8ca2-be81bb3dd641",
+      "title": "3 Duette, op. 20: Nr. 3. Die Meere",
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "id": "dba564cc-42ad-4905-9041-e02dc8009c41",
+      "title": "3 Motetten, op. 110: Nr. 1. Ich aber bin elend",
+      "language": "deu",
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1889",
+          "begin": "1889",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          }
+        },
+        {
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist",
+            "type": "Other",
+            "name": "[anonymous]",
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088"
+          }
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "translator",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German theologian of the Reformation",
+            "sort-name": "Luther, Martin",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "5a90e31d-52f3-4966-8ce0-7c3818fccca3",
+            "type": "Person",
+            "name": "Martin Luther"
+          },
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5"
+        }
+      ],
+      "type": "Motet",
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "end": "1860",
+          "attribute-ids": {},
+          "begin": "1860",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "artist": {
+            "id": "011ec36a-3e10-4070-8bc6-8c4582a6806d",
+            "country": "DE",
+            "name": "August Heinrich Hoffmann von Fallersleben",
+            "type": "Person",
+            "disambiguation": "poet and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fallersleben, August Heinrich Hoffmann von"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist"
+        }
+      ],
+      "attributes": [],
+      "id": "decabc03-5c7a-4fcd-b460-e74a6906be74",
+      "title": "4 Duette, op. 28: Nr. 4. Der Jäger und sein Liebchen"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          }
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Wenzig, Josef",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "CZ",
+            "id": "fa275da1-019e-444a-b3a6-11fd7245fd1f",
+            "name": "Josef Wenzig",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [
+        {
+          "type": null,
+          "name": "Von ewiger Liebe, Op. 43 No. 1",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Von ewiger Liebe, Op. 43 No. 1",
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "id": "df0bda80-83a7-3f54-acee-d8a8c0c3a5e7",
+      "title": "4 Gesänge, op. 43: Nr. 1. Von ewiger Liebe",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "title": "4 Duette, op. 61: Nr. 1. Die Schwestern",
+      "id": "e6333c52-10f5-43d9-980a-6c866be53de4",
+      "language": "deu",
+      "type": "Song",
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Die Schwestern",
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Die Schwestern",
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Eduard Mörike",
+            "type": "Person",
+            "id": "e6dc6bd4-2b8a-4f49-aa91-b3650f9737a3",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Mörike, Eduard",
+            "disambiguation": "German Romantic poet, † 1875"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "e8e983a1-4a71-45b3-9d61-28fcf6f9adee",
+      "title": "4 Duette, op. 28: Nr. 2. Vor der Tür",
+      "attributes": [],
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "end": "1862",
+          "attribute-ids": {},
+          "begin": "1862",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "[traditional]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist",
+            "name": "[traditional]",
+            "type": "Other",
+            "country": "XW",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41"
+          }
+        }
+      ],
+      "language": "deu",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for cello and piano, Shafran",
+      "type-id": null,
+      "id": "e9f07bf1-2bb1-4dd9-aaaf-44664d36eb67",
+      "title": "4 ernste Gesänge, op. 121: Nr. 1. Denn es gehet dem Menschen wie dem Vieh",
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "cellist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Shafran, Daniil",
+            "id": "8a8128e3-959c-4cc9-8cb4-8a6089a7453b",
+            "country": "RU",
+            "type": "Person",
+            "name": "Даниил Борисович Шафран"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "id": "eabbd254-7fcd-488c-ba62-4f690a1c9096",
+      "title": "4 ernste Gesänge, op. 121: Nr. 2. Ich wandte mich und sahe an alle",
+      "language": "zxx",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef",
+            "type": "Person",
+            "name": "Max Reger",
+            "disambiguation": "German composer",
+            "sort-name": "Reger, Max",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "disambiguation": "for piano, Reger",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "aliases": [],
+      "type": "Song-cycle",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "4 Lieder, op. 46",
+      "id": "ee5631c1-46d3-491c-899d-8e9334e66885"
+    },
+    {
+      "attributes": [],
+      "id": "ef034e7a-ecf6-3b77-bd7e-9aad9e6fdd83",
+      "title": "3 geistliche Chöre, op. 37: Nr. 2. Adoramus te, Christe",
+      "language": "lat",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "name": "[anonymous]",
+            "type": "Other",
+            "disambiguation": "special purpose artist",
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "type-id": null
+    },
+    {
+      "language": "deu",
+      "type": "Song",
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          }
+        },
+        {
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "423db63e-9641-4ff9-a57c-04f38602d1d6",
+            "country": "DE",
+            "name": "Justinus Kerner",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Kerner, Justinus"
+          }
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "f019a8c7-f84c-44a2-8e97-021f28a0b0ee",
+      "title": "4 Duette, op. 61: Nr. 2. Klosterfräulein",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "f0cd51d9-95d0-3f44-a403-f5698188ade6",
+      "title": "4 Lieder, op. 46: Nr. 1. Die Kränze",
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          }
+        },
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Daumer, Georg Friedrich",
+            "id": "ab5e42be-ae46-40e5-8222-820bcac40e76",
+            "country": "DE",
+            "name": "Georg Friedrich Daumer",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "language": "deu"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "id": "f12e4985-0be6-444a-a504-b13b12ce7826",
+      "title": "4 ernste Gesänge, op. 121: Nr. 2. Ich wandte mich und sahe an alle",
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "end": "1868",
+          "begin": "1868",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "lyricist",
+          "artist": {
+            "name": "Georg Friedrich Daumer",
+            "type": "Person",
+            "id": "ab5e42be-ae46-40e5-8222-820bcac40e76",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Daumer, Georg Friedrich",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "deu",
+      "id": "f13f18d0-d621-39a6-a2ff-90517cf3c8c6",
+      "title": "4 Lieder, op. 46: Nr. 2. Magyarisch",
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A major",
+          "type": "Key"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "f2081310-7c42-42c2-a605-e046de00e143",
+      "title": "3 Motetten, op. 110",
+      "language": "deu",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": "1889",
+          "attribute-ids": {},
+          "begin": "1889",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        }
+      ]
+    },
+    {
+      "id": "f414310a-d874-473c-8980-541399c7c279",
+      "title": "4 Balladen und Romanzen, op. 75",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "fd07e878-2d9c-3d2d-9111-ca65c7c0de74",
+      "title": "3 intermezzi, op. 117: Nr. 3 in cis‐Moll. Andante con moto",
+      "attributes": [
+        {
+          "value": "C-sharp minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1892",
+          "attribute-ids": {},
+          "begin": "1892"
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "3 Intermezzi, op. 117: No. 3 in C-sharp minor. Andante con moto",
+          "type": null,
+          "begin": null,
+          "sort-name": "3 Intermezzi, op. 117: No. 3 in C-sharp minor. Andante con moto",
+          "locale": "en",
+          "type-id": null,
+          "primary": true,
+          "end": null
+        },
+        {
+          "type": null,
+          "name": "Drei Intermezzi, Op. 117: III. Andante con moto",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Drei Intermezzi, Op. 117: III. Andante con moto",
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Intermezzo No. 3 in C-sharp minor, Op. 117: Andante con moto",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Intermezzo No. 3 in C-sharp minor, Op. 117: Andante con moto",
+          "type": null
+        },
+        {
+          "begin": null,
+          "primary": false,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Intermezzo in C-sharp minor, Op. 117 No. 3: Andante con moto",
+          "locale": "en",
+          "ended": false,
+          "type": null,
+          "name": "Intermezzo in C-sharp minor, Op. 117 No. 3: Andante con moto"
+        },
+        {
+          "type": null,
+          "name": "Intermezzo in C-sharp minor, Op. 117 No. 3: III. Andante con molto",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Intermezzo in C-sharp minor, Op. 117 No. 3: III. Andante con molto",
+          "locale": null,
+          "begin": null
+        },
+        {
+          "ended": false,
+          "name": "Intermezzo in C-sharp minor, Op. 117, No. 3: Andante con moto",
+          "type": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Intermezzo in C-sharp minor, Op. 117, No. 3: Andante con moto",
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "language": "zxx"
+    }
+  ],
+  "work-offset": 0
+}

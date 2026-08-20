@@ -1,0 +1,288 @@
+{
+  "created": "2026-08-20T08:15:13.744Z",
+  "count": 2,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Claude Debussy",
+      "sort-name": "Debussy, Claude",
+      "gender": "male",
+      "country": "FR",
+      "area": {
+        "id": "08310658-51eb-3801-80de-5a0739207115",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "France",
+        "sort-name": "France",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "3a84b7b0-2e32-4cf3-9b54-08741a9c59ca",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Saint-Germain-en-Laye",
+        "sort-name": "Saint-Germain-en-Laye",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "dc10c22b-e510-4006-8b7f-fecb4f36436e",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Paris",
+        "sort-name": "Paris",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "French composer",
+      "ipis": [
+        "00039652659"
+      ],
+      "isnis": [
+        "0000000121190614"
+      ],
+      "life-span": {
+        "begin": "1862-08-22",
+        "end": "1918-03-25",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Debussy, Claude",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Claude Debussy",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Debussy, Claude‐Achille",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Claude‐Achille Debussy",
+          "locale": "fr",
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Debussy, C.",
+          "name": "C. Debussy",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Debussy, Claude",
+          "name": "Claude Debussy",
+          "locale": "fr",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Debussey",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Debussey",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Debyssy",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Debyssy",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Claude Debusy",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Claude Debusy",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "クロード・ドビュッシー",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "クロード・ドビュッシー",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "드뷔시",
+          "name": "드뷔시",
+          "locale": "ko",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Debussy, Claude (1862-1918)",
+          "name": "Debussy, Claude (1862-1918)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Calude Debussy",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Calude Debussy",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 4,
+          "name": "classical"
+        },
+        {
+          "count": 5,
+          "name": "french"
+        },
+        {
+          "count": 1,
+          "name": "orchestral"
+        },
+        {
+          "count": -1,
+          "name": "production music"
+        },
+        {
+          "count": 0,
+          "name": "opera"
+        },
+        {
+          "count": 1,
+          "name": "piano"
+        },
+        {
+          "count": 1,
+          "name": "pianist"
+        },
+        {
+          "count": 4,
+          "name": "composer"
+        },
+        {
+          "count": 1,
+          "name": "european"
+        },
+        {
+          "count": 1,
+          "name": "20th century"
+        },
+        {
+          "count": 1,
+          "name": "art song"
+        },
+        {
+          "count": 1,
+          "name": "komponist"
+        },
+        {
+          "count": 1,
+          "name": "19th century"
+        },
+        {
+          "count": 1,
+          "name": "impressionism"
+        },
+        {
+          "count": 1,
+          "name": "ballet"
+        },
+        {
+          "count": 1,
+          "name": "impressionist"
+        },
+        {
+          "count": 0,
+          "name": "tilson"
+        },
+        {
+          "count": 1,
+          "name": "french composer"
+        },
+        {
+          "count": 1,
+          "name": "fransk"
+        },
+        {
+          "count": 1,
+          "name": "symbolist"
+        },
+        {
+          "count": 1,
+          "name": "music critic"
+        },
+        {
+          "count": 1,
+          "name": "00289 479 0056"
+        },
+        {
+          "count": 1,
+          "name": "early 20th century"
+        }
+      ]
+    },
+    {
+      "id": "0f5337ca-67b6-4181-a40a-d7f1642cb7d0",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 52,
+      "name": "Quintette à vent Claude Debussy",
+      "sort-name": "Quintette à vent Claude Debussy",
+      "country": "FR",
+      "area": {
+        "id": "08310658-51eb-3801-80de-5a0739207115",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "France",
+        "sort-name": "France",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "isnis": [
+        "0000000085380671"
+      ],
+      "life-span": {
+        "begin": "1987",
+        "ended": null
+      }
+    }
+  ]
+}

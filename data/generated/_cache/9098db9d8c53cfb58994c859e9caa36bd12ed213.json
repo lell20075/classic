@@ -1,0 +1,4927 @@
+{
+  "work-count": 1616,
+  "work-offset": 0,
+  "works": [
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key",
+          "value": "G major"
+        }
+      ],
+      "type": null,
+      "title": "[Piece] in G major, JS 86",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1886",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for violin and piano",
+      "iswcs": [],
+      "id": "0514f239-d4e0-4738-ae6d-f2ace934cbde",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "A major"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "type": "Search hint",
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Tempo di valse in A major (1888)",
+          "sort-name": "Tempo di valse in A major (1888)",
+          "begin": null
+        }
+      ],
+      "id": "0671317e-fbcd-42a2-b912-22b924687cb9",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "[Piece] in A major, JSdeest, UBHels1172/2",
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1888",
+          "ended": true,
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "id": "086bd7b7-bf01-498c-a588-44381deac2d7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "[Trio] in E minor, JSDeest, HUL 1279/3",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1885",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1885",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "source-credit": "",
+          "type": "instrument arranger",
+          "attribute-credits": {},
+          "ended": true,
+          "begin": "1886",
+          "direction": "backward",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "end": "1886",
+          "target-type": "artist",
+          "attributes": [
+            "piano"
+          ],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [
+        {
+          "value": "E minor",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "0f9d5b2e-9c1b-472a-a8ec-987bb8fab0ed",
+      "iswcs": [],
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1889",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1888",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "[Piece] in E-flat major, JS 75",
+      "type": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E-flat major"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "value": "D minor"
+        }
+      ],
+      "type": null,
+      "title": "[Mazurka, Sketch] in D minor, JSdeest, HUL 0798",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1891",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "attributes": []
+        }
+      ],
+      "disambiguation": "for piano",
+      "id": "160ce17f-69ff-4c75-8022-9661e082038f",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value": "F major",
+          "type": "Key",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type": null,
+      "title": "[Minuet] in F major, JSDeest, UBHels0419/14",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1891",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1891",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "for violin and cello",
+      "iswcs": [],
+      "id": "1a287e54-5f6a-4d86-9437-c690eb358f19",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "disambiguation": "for violin and kantele",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1899",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1899"
+        }
+      ],
+      "title": "[Waltz] (Kehtolaulu), JS 222",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "1d4ae522-98bc-4b3e-bc7c-1a26936e3057",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "sort-name": "[Scherzino] in F major (1887)",
+          "begin": null,
+          "ended": false,
+          "name": "[Scherzino] in F major (1887)",
+          "end": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "type": "Search hint",
+          "locale": null
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1887",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "[Piece] in F major, JS 78",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "1dacd047-fb2b-4dcc-8d54-a7188ff4da02"
+    },
+    {
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1887",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "[Piece] in A-flat major, JS 46",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "202b1326-9d3d-4e8d-a6ab-2bd7bc095592",
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "[Aubade] in A-flat major, JS 46",
+          "ended": false,
+          "sort-name": "[Aubade] in A-flat major, JS 46",
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "value": "A-flat major"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "id": "20c672ac-e287-46fe-9839-dfe547ef19ae",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "2 Pieces, op. 45",
+      "type": null,
+      "disambiguation": "for orchestra",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1904",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1910",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "aliases": [
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "[Tempo di valse] in A major, JS 2",
+          "ended": false,
+          "sort-name": "[Tempo di valse] in A major, JS 2",
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "A major"
+        }
+      ],
+      "type": null,
+      "title": "[Piece] in A major, JS 2",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1885",
+          "direction": "backward",
+          "ended": true,
+          "end": "1885",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for piano",
+      "iswcs": [],
+      "id": "289feac3-a651-4fc7-a645-c539d6af94f9",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D minor"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "id": "2dbb8369-33a4-45cf-b156-17d5b4becff4",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Theme and Variations] in D minor, JS 196",
+      "relations": [
+        {
+          "end": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1887",
+          "ended": true
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type": null,
+      "title": "[Waltz, Fragment] in F minor, JSdeest, HUL 1371/3",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1888",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "for piano",
+      "iswcs": [],
+      "id": "2f892a85-1406-4cb5-9326-1def5c5603dc",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F minor"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "value": "D minor"
+        },
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type": "Key",
+          "value": "A minor"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "id": "30e1c47c-418e-4a1c-abfe-e38247faf100",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Piece] in A minor - D minor, JSdeest, UBHels0538",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1882",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1885"
+        }
+      ],
+      "disambiguation": "for violin, cello and piano"
+    },
+    {
+      "type": null,
+      "title": "[Music Book, 118 Harmony Exercises]: [Andantino] in B-flat major (no. 111)",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1886",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1886"
+        }
+      ],
+      "disambiguation": "for piano",
+      "id": "365510cf-97ad-4cbc-9f4b-d51bde769e68",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "38f0782c-e8ef-4cfc-9588-682be794797a",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Piece] in D major, JSdeest, UBHels0541a/4",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1887",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": "for violin and piano",
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value": "A minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type": "Key"
+        },
+        {
+          "value": "E-flat major",
+          "type": "Key",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type": null,
+      "title": "[Piece] in A minor - E-flat major, JSdeest, UBHels0539",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1885",
+          "ended": true,
+          "begin": "1883",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "for violin, cello and piano",
+      "id": "3e08e351-c1a2-460d-909a-40c50b37337a",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1888",
+          "direction": "backward",
+          "ended": true,
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "title": "[Five Short Pieces], HUL 0797: Andantino in C major",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "3e2b3d9a-a481-49c4-a547-527672b6339b",
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value": "B minor",
+          "type": "Key",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "id": "3e69454e-7da2-4282-9548-357ba14dea62",
+      "iswcs": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1888",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for cello and piano",
+      "type": null,
+      "title": "[Andantino] in B minor, JS 92"
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "A minor",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "title": "[Piece] in A minor, JS 7",
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "id": "3fb034b2-e359-471e-b8b6-95511a6d9cad",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "3fb6038c-3cc1-4694-a6e9-ab024feb4dfc",
+      "disambiguation": "for mixed choir and orchestra",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1889",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "[Two Chorales]: Herr erzeige uns deine Gnade",
+      "type": null
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Romance in G major (1915)",
+          "ended": false,
+          "name": "Romance in G major (1915)",
+          "end": null,
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "locale": null,
+          "type": "Search hint"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "G major",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "for violin",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1915",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1915",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "[Piece] in G major, JSdeest",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "44f6be1a-851f-4663-adfd-4caf58a37bcb",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "id": "4854ef46-a817-4b4d-913d-e2bb6f7a2bd6",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "3 Pieces, op. 96",
+      "type": null,
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1921",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1914",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "disambiguation": "for violin, cello and piano",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1885",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1883"
+        }
+      ],
+      "title": "[Piece] in A minor, JSdeest, UBHels0540",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "4940ab71-34db-43d7-9c44-9c9c3d372068",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A minor"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "2 Serenades, op. 69",
+      "type": null,
+      "disambiguation": "for violin and orchestra",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "end": "1913",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1912",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "iswcs": [],
+      "id": "49b90052-9476-465d-bf17-e96e09897a5f",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "iswcs": [],
+      "id": "4a3a97bf-3305-4fcd-8e80-c3f5f0471c8a",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "2 Pieces, op. 111",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1925",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1931"
+        }
+      ],
+      "disambiguation": "for organ"
+    },
+    {
+      "disambiguation": "for violin, cello and piano",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1885",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1883",
+          "direction": "backward"
+        }
+      ],
+      "title": "[Piece] in C major, JSdeest, UBHels0541a/5",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "4bbf6ac5-f781-457b-85e5-c42cf53ea772",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "C major",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "4c541b3c-a7cf-4039-b1ce-5d4c69c46595",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1890",
+          "ended": true,
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "title": "[Polka, Fragment] in E minor, JSDeest, HUL 0814",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E minor"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "attributes": [
+        {
+          "value": "A major",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "iswcs": [],
+      "id": "51d7436c-0be1-419e-9fa2-9160affe295d",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Trio] in A major, JSDeest, HUL 0773",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1886",
+          "ended": true,
+          "end": "1886",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null,
+          "name": "[Andante molto] in A minor (1886-87)",
+          "ended": false,
+          "begin": null,
+          "sort-name": "[Andante molto] in A minor (1886-87)"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A major"
+        }
+      ],
+      "title": "[Piece] in A major, JS 49",
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1886",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "iswcs": [],
+      "id": "5477b6de-a0ad-40ed-a761-4b84ea2a8c82",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "id": "5830b1a2-5fe5-4ca7-ab6c-50baba73cc27",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "[Piece] in C minor, JSdeest, UBHels0661/3",
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1887",
+          "ended": true
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Maestoso in C minor (1887-88)",
+          "begin": null,
+          "sort-name": "Maestoso in C minor (1887-88)",
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "locale": null,
+          "type": "Search hint",
+          "end": null
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1890",
+          "direction": "backward",
+          "ended": true,
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for violin and piano",
+      "type": null,
+      "title": "[Piece] in D minor, JSdeest, UBHels0677",
+      "languages": [
+        "zxx"
+      ],
+      "id": "5a127277-2902-4d98-885a-306abd2e7e73",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "value": "D minor"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "end": "1918",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1917",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "2 Marches, op. 91",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "5abc21eb-773b-4251-9b82-7b98c62442a1",
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1899",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1897",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "[Largamente] in D minor",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "604891dd-f62d-4f88-ab4a-c06cbdce08d3",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key",
+          "value": "D minor"
+        }
+      ]
+    },
+    {
+      "title": "[Piece] in A major, JS 4",
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1887",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887"
+        }
+      ],
+      "iswcs": [],
+      "id": "64672e81-027d-494d-8f3e-689f08c965c3",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "end": null,
+          "type": "Search hint",
+          "locale": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "sort-name": "Five Pieces: [Aubade] in A major (1886-87)",
+          "begin": null,
+          "name": "Five Pieces: [Aubade] in A major (1886-87)",
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key",
+          "value": "A major"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "6531c631-ce91-4cab-86b1-47c61ff9f843",
+      "iswcs": [],
+      "disambiguation": "for violin or cello and orchestra",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1914",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1915",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "2 Pieces, op. 77",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Cantique and Devotion opus 77",
+          "sort-name": "Cantique and Devotion opus 77",
+          "begin": null
+        },
+        {
+          "type": "Search hint",
+          "locale": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "end": null,
+          "name": "Earnest melodies, op. 77",
+          "ended": false,
+          "sort-name": "Earnest melodies, op. 77",
+          "begin": null
+        },
+        {
+          "name": "Solemn melodies, op. 77",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Solemn melodies, op. 77",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null
+        },
+        {
+          "ended": false,
+          "name": "Two Pieces for Violin or Cello and Orchestra, Op. 77",
+          "sort-name": "Two Pieces for Violin or Cello and Orchestra, Op. 77",
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "locale": "en",
+          "end": null
+        },
+        {
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "locale": null,
+          "type": "Search hint",
+          "end": null,
+          "ended": false,
+          "name": "Two serious melodies, op. 77",
+          "begin": null,
+          "sort-name": "Two serious melodies, op. 77"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1888",
+          "ended": true
+        }
+      ],
+      "title": "[Five Short Pieces], HUL 0797: [Moderato] in F minor",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "68fb4924-84f9-4612-8cfd-ea39bdced52e",
+      "iswcs": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "6fdd5c71-c2b0-4785-9ac1-9632ebf9c10e",
+      "iswcs": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1891",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for violin, cello and piano",
+      "type": null,
+      "title": "[Piece] in E-flat major, JSdeest, UBHels0419/21",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "value": "E-flat major"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D-flat major"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "iswcs": [],
+      "id": "701ee015-0d99-488f-9c21-79a4f95b89e4",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Three Sketches]: D-flat major",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1895",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1898"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Kaksi laulua mieskuorolle, op. 108",
+          "name": "Kaksi laulua mieskuorolle, op. 108",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "type-id": null,
+      "language": "fin",
+      "iswcs": [],
+      "id": "79e6599f-f2be-48bc-9b97-5d0182a82350",
+      "languages": [
+        "fin"
+      ],
+      "type": null,
+      "title": "2 songs, op. 108",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1925",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1925"
+        },
+        {
+          "artist": {
+            "disambiguation": "poet, playwrighter, translator",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FI",
+            "sort-name": "Larin-Kyösti",
+            "name": "Larin-Kyösti",
+            "id": "1da1d156-8b5e-4a88-a3f8-bcf302a6c544"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "for male choir"
+    },
+    {
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1891",
+          "direction": "backward"
+        }
+      ],
+      "title": "[Piece] in D minor, JSdeest, UBHels0678",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "7a577814-3eaa-41c5-92bc-9a48a6deb46c",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key",
+          "value": "D minor"
+        }
+      ]
+    },
+    {
+      "title": "[Piece] in A major, JS 3",
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1886",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1886"
+        }
+      ],
+      "id": "7d2eaba0-848c-48ab-bf41-a1907aa46bd6",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A major"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1903",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1899",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "[Allegro] in G minor",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "7e06d89a-bb74-4b90-b913-a3460fa60b87",
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "G minor"
+        }
+      ],
+      "disambiguation": "for solo cello",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1889",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1887",
+          "direction": "backward"
+        }
+      ],
+      "title": "[Mazurka] in G minor, JSDeest",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "7fbdbf00-c8a7-48f3-90c3-1739d67d41b9",
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "id": "8224c547-e30b-4490-b8b4-5a0d2b413b94",
+      "languages": [
+        "zxx"
+      ],
+      "title": "2 Pieces from Kuolema, op. 44",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1903",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-type": "artist",
+          "end": "1904",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "id": "85f8c0b6-13a8-4eaf-b6a7-3f9841fdb88c",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "[Waltz] in D-flat major",
+      "type": null,
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "2003-06",
+          "ended": true,
+          "end": "2003-06",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "D-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Zwei Rondinos, op. 68",
+          "ended": false,
+          "name": "Zwei Rondinos, op. 68",
+          "end": null,
+          "primary": false,
+          "type-id": null,
+          "locale": "de",
+          "type": null
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1912",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer"
+          },
+          "target-type": "artist",
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "title": "2 Rondinos, op. 68",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "860a03ba-d6fd-4006-8367-52d3d1a32c67"
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key",
+          "value": "D minor"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "id": "8678a697-b70a-4750-82d9-b4fe350f6091",
+      "iswcs": [],
+      "relations": [
+        {
+          "end": "1886",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1886",
+          "ended": true
+        }
+      ],
+      "disambiguation": "for violin and piano",
+      "type": null,
+      "title": "[Piece] in D minor, JSdeest, UBHels0670"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1889",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "Sonata Fragments for Becker 1889 J.S.",
+      "type": null,
+      "title": "[Two Sonata Sketches], HUL 0811",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "8bc7a674-53cc-4312-b540-8c554ab67978"
+    },
+    {
+      "attributes": [
+        {
+          "value": "E major",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [
+        {
+          "name": "[Three Waltzes]: [Waltz] in E major",
+          "ended": false,
+          "begin": null,
+          "sort-name": "[Three Waltzes]: [Waltz] in E major",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "id": "9017836e-e8c8-468b-910e-849de08d01b3",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Waltz] in E major, JSdeest, HUL 0804/1",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1888",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "for piano"
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type": "Key",
+          "value": "C major"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "94bb9fa8-7f0c-4f2b-8346-b9be92fa9521",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1895",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1898",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "[Three Sketches]: C major"
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E minor"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "id": "988d4074-e103-4702-b7c7-45af2c385930",
+      "iswcs": [],
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1891",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "[Piece] in E minor, JSdeest, UBHels0676",
+      "type": null
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "title": "2 Pieces from Kuolema, op. 62",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1911",
+          "ended": true,
+          "begin": "1911",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "iswcs": [],
+      "id": "9a38ab28-e2fd-435d-8c96-52835a7b8e92",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E-flat major"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "id": "9a827769-14ed-45c6-b259-c0e3b0022e1b",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Five Short Pieces], HUL 0797: Vivace in E-flat major",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "aliases": [
+        {
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null,
+          "name": "Ètude in D major, JS 55 (1886)",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Ètude in D major, JS 55 (1886)"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "type": null,
+      "title": "[Piece] in D major, JS 55",
+      "relations": [
+        {
+          "end": "1886",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1886",
+          "ended": true
+        }
+      ],
+      "disambiguation": "for violin",
+      "iswcs": [],
+      "id": "9d1dc1e0-e28d-4870-a1c1-972bd8d461f6",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type": null,
+      "title": "[Three Fugue Exposition] in D minor, JSdeest, HUL 1356/3",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1888",
+          "direction": "backward",
+          "ended": true,
+          "end": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for piano",
+      "id": "9f8e7965-2b31-47a2-9d61-4fdf497e783c",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "[Three Fugue Expositions] in D minor, 1888–89",
+          "begin": null,
+          "name": "[Three Fugue Expositions] in D minor, 1888–89",
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D minor"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "deu",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1889",
+          "ended": true,
+          "end": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for mixed choir and orchestra",
+      "type": null,
+      "title": "[Two Chorales]: Herr du bist ein Fels",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "a1000fe7-35f9-43c5-938a-d7a24e3abd54"
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "swe",
+      "aliases": [],
+      "iswcs": [],
+      "id": "a17f09d7-843b-4c8f-b63f-44a106bd0d85",
+      "languages": [
+        "swe"
+      ],
+      "title": "2 Songs, op. 35 no. 1: Jubal",
+      "type": "Song",
+      "disambiguation": "for voice and piano",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1907",
+          "direction": "backward",
+          "ended": true,
+          "end": "1908",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-type": "artist"
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Josephson, Ernst",
+            "country": null,
+            "name": "Ernst Josephson",
+            "id": "ccd29794-7bfb-4b93-a031-82cbcf6ec137"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist"
+        }
+      ]
+    },
+    {
+      "id": "a4ab180b-0aef-4641-9748-2d2f8159b034",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "2 Humoresques, op. 87",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1917",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1917",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "end": "1940",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1940",
+          "type": "revised by",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "B minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Sonata Allegro exposition",
+          "ended": false,
+          "name": "Sonata Allegro exposition",
+          "end": null,
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "locale": null,
+          "type": "Search hint"
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "begin": null,
+          "sort-name": "[Sonata Allegro Exposition] in B minor (1887-88)",
+          "name": "[Sonata Allegro Exposition] in B minor (1887-88)",
+          "ended": false
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a74dd93d-7110-4a8b-a099-314cfbd5e61b",
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "[Piece] in B minor, JS 90",
+      "type": null
+    },
+    {
+      "type": null,
+      "title": "2 Songs, op. 65",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1911",
+          "ended": true,
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "id": "a9799799-4d7a-489c-8ae4-98f5620b74c1",
+      "iswcs": [],
+      "languages": [
+        "mul"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "mul",
+      "attributes": []
+    },
+    {
+      "id": "a9a065e8-3b38-45ed-965b-1ba17a21c6b7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "3 Pieces, op. 116",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1929",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1929",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "for violin and piano",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "abc53480-142d-4356-b522-ee590069fe15",
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887",
+          "ended": true,
+          "begin": "1887",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "[Piece] in F-sharp minor, JSdeest, UBHels0672",
+      "type": null,
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type": "Key",
+          "value": "F-sharp minor"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "id": "aed692bb-1a6a-4da0-9b19-1a373ac14ae9",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "2 Suites, op. 98",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1921",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1922",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          }
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "[Allegro, Fragment] in E major, JSdeest, HUL 1053/2",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1888",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for piano",
+      "id": "b0067f3d-7280-477d-9483-51e0956a27a3",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "E major",
+          "type": "Key",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "[A Catalogue of Themes, 50 Short Pieces], HUL 0796",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "b393c0ad-890c-4b54-b26f-e71e8d50860b"
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "value": "E minor"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "b4f7dba5-5520-44da-9669-a9f406bf615a",
+      "disambiguation": "for violin and cello",
+      "relations": [
+        {
+          "end": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1887",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "title": "[Duo] in E minor, JS 68",
+      "type": null
+    },
+    {
+      "attributes": [
+        {
+          "value": "A major",
+          "type": "Key",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "id": "b564753e-577b-412d-84c0-d417586353e7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Piece] in A major, JSdeest, UBHels0670/3",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1886",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1886",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for violin and piano"
+    },
+    {
+      "title": "[Polka] ‘Aino’ in C minor",
+      "type": null,
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1902",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1905",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "iswcs": [],
+      "id": "b813cb2a-1f1d-429e-8220-af30d75f17ef",
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "C minor",
+          "type": "Key",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1886",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1886"
+        }
+      ],
+      "title": "[Music Book, 118 Harmony Exercises], JSDeest, HUL 1267a",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "b98e630e-6916-482f-9a62-ae347994b8ce",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type": "Key",
+          "value": "F-sharp minor"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "id": "bbc241ea-8e1e-4afd-b888-9417c411cd2f",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "target-type": "artist",
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1888"
+        }
+      ],
+      "title": "[Five Short Pieces], HUL 0797: Tempo di menuetto in F-sharp minor",
+      "type": null
+    },
+    {
+      "title": "[Piece] in E minor, JS 67",
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1886"
+        }
+      ],
+      "id": "bbc773dd-3c3e-4685-929f-163498567edc",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type": "Key",
+          "value": "E minor"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "[Eleven Sonata Sketches], HUL 0813",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1889",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1889"
+        }
+      ],
+      "disambiguation": "Sonata Fragments for Becker 1889 J.S.",
+      "iswcs": [],
+      "id": "c01cb886-b9cf-414f-b515-ae7f83bc84c8",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "type": null,
+      "title": "[Piece] in A major, JSdeest, UBHels1088",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1891",
+          "direction": "backward",
+          "ended": true,
+          "end": "1894",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for violin",
+      "iswcs": [],
+      "id": "c1f42d7a-fc1c-4402-96a3-604f8c1c9eff",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "sort-name": "Allegretto in A major (1891-94)",
+          "begin": null,
+          "name": "Allegretto in A major (1891-94)",
+          "ended": false,
+          "end": null,
+          "type": "Search hint",
+          "locale": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1890",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1891",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": ""
+        },
+        {
+          "type": "revised by",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1911",
+          "ended": true,
+          "end": "1911",
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "2 Pieces for Violin and Piano, op. 2",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "c27fecd1-d075-468e-b05a-bbf98457677a",
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E major"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1885",
+          "direction": "backward",
+          "ended": true,
+          "end": "1885",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "attributes": [
+            "piano"
+          ],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1886",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "begin": "1886",
+          "direction": "backward",
+          "attribute-credits": {},
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "type": "instrument arranger"
+        }
+      ],
+      "disambiguation": "piano arr. based of JS 134",
+      "type": null,
+      "title": "[Scherzo] in E major, JSdeest, HUL 1279/2",
+      "languages": [
+        "zxx"
+      ],
+      "id": "c429f816-b716-4a0e-9680-1863a83ccd73",
+      "iswcs": []
+    },
+    {
+      "aliases": [
+        {
+          "name": "[Menuetto] in A minor, JS 5",
+          "ended": false,
+          "sort-name": "[Menuetto] in A minor, JS 5",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "value": "A minor"
+        }
+      ],
+      "type": null,
+      "title": "[Piece] in A minor, JS 5",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1885",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1885"
+        }
+      ],
+      "disambiguation": "for piano",
+      "iswcs": [],
+      "id": "c7aaf301-4712-4e40-a125-016802c904de",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "c7df3305-2f2c-438d-a0c0-a1df3b407f16",
+      "relations": [
+        {
+          "begin": "1888",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "[Five Short Pieces], HUL 0797: Allegro in E major"
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "[Five Short Pieces], HUL 0797",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer"
+          },
+          "target-type": "artist",
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1888",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "for piano",
+      "iswcs": [],
+      "id": "c93dad6d-7b7c-4343-9a72-5929f8f19e41",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1886",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1886"
+        }
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "title": "[11 Variations on a Harmonic Formula] in D major, HUL 0505 & 0789–92",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "ca90cefb-25c6-4ef8-8389-b7bbe813d4f3",
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "[Piece] in D minor, JSdeest, UBHels0548",
+      "relations": [
+        {
+          "end": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1889",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": "for violin, cello and piano",
+      "id": "cd26116a-0aab-4c2d-bc29-908dc6869a69",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "D minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "[Two Chorales], HUL 1260 & 1263",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1889",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "id": "d2d0191a-8859-4f9c-a5db-ddee9e1526e4",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "d45a3634-1f76-4bb6-8028-3ec21f993eb6",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[March], JSdeest, UBHels0504",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1897",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1899",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75"
+          }
+        }
+      ],
+      "disambiguation": "for brass ensemble and percussion",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "id": "d66f39d9-379c-4cbe-967e-e789ca0f8817",
+      "languages": [
+        "zxx"
+      ],
+      "title": "[Piece] in A-flat major, JSdeest, UBHels0547",
+      "type": null,
+      "disambiguation": "for violin, cello and piano",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "disambiguation": "for solo cello",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1887",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1889",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "[Mazurka] in G minor (with alternative version of bar 23)",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "d9e86315-f53c-4c1a-bb50-6045dcc52b4b",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1909",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1909",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "GB",
+            "sort-name": "Shakespeare, William",
+            "name": "William Shakespeare",
+            "id": "a4ba11db-ae2b-4ec3-9084-2136db11acfa",
+            "disambiguation": "English poet and playwright",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "end": null,
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Carl August Hagberg",
+            "id": "84bec9ac-a184-4fad-bf4a-9ee392b8cfee",
+            "sort-name": "Hagberg, Carl August",
+            "country": "FI",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "translator",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "2 Songs from \"Twelfth Night\", op. 60",
+      "type": null,
+      "languages": [
+        "swe"
+      ],
+      "iswcs": [],
+      "id": "db63dba4-d368-4ade-831e-13016b2486ac",
+      "language": "swe",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "dd4a87ed-0d2d-430d-a1ff-8666c0b40d8b",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Music Book, 118 Harmony Exercises]: [Waltz] in D minor (no. 105)",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1886",
+          "ended": true,
+          "end": "1886",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for piano",
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1907",
+          "direction": "backward",
+          "ended": true,
+          "end": "1908",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "2 Songs, op. 35",
+      "type": null,
+      "languages": [
+        "swe"
+      ],
+      "id": "e4bf9ab2-bf6a-4412-a6e0-5f76f9cd7ddc",
+      "iswcs": [],
+      "language": "swe",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "C major"
+        }
+      ],
+      "title": "[Adagio] in C major",
+      "type": null,
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1905",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1901"
+        }
+      ],
+      "iswcs": [],
+      "id": "e4e62eb2-7989-4b72-8ab4-2d3dd8f5451e",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "[Andante] in B minor, JS 91",
+      "type": null,
+      "disambiguation": "for cello and piano",
+      "relations": [
+        {
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1888",
+          "ended": true
+        }
+      ],
+      "iswcs": [],
+      "id": "e8d5c79c-8608-47a2-b479-9245901c314d",
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "B minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1887"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "[Theme and Variations] in D minor, JS 196: Variation IV with alternative version of bar 81",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "eed31e1b-f61d-441c-896d-35632e377d44"
+    },
+    {
+      "disambiguation": "for voice and piano",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1907",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1908",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Gripenberg, Bertel",
+            "country": "FI",
+            "name": "Bertel Gripenberg",
+            "id": "6aa15c4c-13d3-43c2-8abb-0e717c62ab38",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "2 Songs, op. 35 no. 2: Teodora",
+      "type": "Song",
+      "languages": [
+        "swe"
+      ],
+      "iswcs": [],
+      "id": "f4222c2f-c24d-481d-8f27-f00605946c7d",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "swe",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "f5699f2b-5fd4-4ed7-a736-8804f33b2d59",
+      "iswcs": [],
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1886",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "[Piece] in B minor, JS 89",
+      "type": null,
+      "attributes": [
+        {
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "B minor"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "value": "B minor"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "iswcs": [],
+      "id": "f71b74f8-07ae-42c9-9eb0-45970411aaa3",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Caprice] in B minor",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1898",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "disambiguation": "Finnish composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1898",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "for piano"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "f7c1220b-316e-4d14-967d-b055d1649e9c",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1886",
+          "ended": true,
+          "end": "1887",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for violin and piano",
+      "type": null,
+      "title": "[Piece] in A minor, JS 8",
+      "attributes": [
+        {
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "A minor"
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "name": "[Andantino] in A minor (1886-87)",
+          "begin": null,
+          "sort-name": "[Andantino] in A minor (1886-87)",
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "locale": null,
+          "type": "Search hint",
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "type": "Search hint",
+          "locale": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "end": null,
+          "name": "Adagio in D minor (1890)",
+          "ended": false,
+          "sort-name": "Adagio in D minor (1890)",
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "value": "D minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key"
+        }
+      ],
+      "title": "[Piece] in D minor, JSdeest, UBHels1752",
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1890",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1890",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FI",
+            "sort-name": "Sibelius, Jean",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "disambiguation": "Finnish composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          }
+        }
+      ],
+      "id": "f9214766-74b5-478c-8561-9d321a0b9e9a",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1888",
+          "direction": "backward",
+          "ended": true,
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "title": "[Piece] in A minor, JS 6",
+      "languages": [
+        "zxx"
+      ],
+      "id": "fc35ba30-2c8c-4a47-9486-6ee073c8b031",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A minor"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "[Andante] in E-flat major, JS 74",
+          "sort-name": "[Andante] in E-flat major, JS 74",
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type": "Key",
+          "value": "E-flat major"
+        }
+      ],
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1885",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Finnish composer",
+            "name": "Jean Sibelius",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1885"
+        }
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "title": "[Piece] in E-flat major, JS 74",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "fcc063cf-8428-4883-ba74-029dc821280d"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value-id": "59ae90dc-b0aa-3996-a0aa-2ed634e86c16",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "B-flat minor"
+        }
+      ],
+      "type": null,
+      "title": "[Three Sketches]: B-flat minor",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer",
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1898",
+          "ended": true,
+          "begin": "1895",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "fe79a92b-b795-4001-b414-16115f4389ce",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C-sharp minor"
+        }
+      ],
+      "title": "[Andante (ma non troppo lento)] in C-sharp minor, 1898-99",
+      "type": null,
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1898",
+          "ended": true,
+          "end": "1899",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "691b0e9d-9e57-41cf-932d-a3d21b068e75",
+            "name": "Jean Sibelius",
+            "sort-name": "Sibelius, Jean",
+            "country": "FI",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Finnish composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "ff1847bb-b26d-4611-a3a8-1ed6c7d64303",
+      "languages": [
+        "zxx"
+      ]
+    }
+  ]
+}

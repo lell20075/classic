@@ -1,0 +1,445 @@
+{
+  "created": "2026-08-20T08:31:38.796Z",
+  "count": 5,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Franz Schubert",
+      "sort-name": "Schubert, Franz",
+      "gender": "male",
+      "country": "AT",
+      "area": {
+        "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Austria",
+        "sort-name": "Austria",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "b49e74af-e7b6-44d2-ae4a-dea6fbb55008",
+        "type": "District",
+        "type-id": "84039871-5e47-38ca-a66a-45e512c8290f",
+        "name": "Alsergrund",
+        "sort-name": "Alsergrund",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "afff1a94-a98b-4322-8874-3148139ab6da",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Wien",
+        "sort-name": "Wien",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "composer",
+      "ipis": [
+        "00028072890"
+      ],
+      "isnis": [
+        "0000000120958492"
+      ],
+      "life-span": {
+        "begin": "1797-01-31",
+        "end": "1828-11-19",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Schhubert",
+          "name": "Schhubert",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "F. Shubert",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "F. Shubert",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Šūberts, F.",
+          "name": "F. Šūberts",
+          "locale": "lv",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Šūberts, F.",
+          "name": "F.Šūberts",
+          "locale": "lv",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "フランツ・ペーター・シューベルト",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "フランツ・ペーター・シューベルト",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Franz Schubert (Zacharias)",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Franz Schubert (Zacharias)",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "シューベルト",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "シューベルト",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schubert, Franz (1797-1828)",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Schubert, Franz (1797-1828)",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Franz Shubert",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Franz Shubert",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Shubert",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Shubert",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "슈베르트",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "슈베르트",
+          "locale": "ko",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "f Scubert",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "f Scubert",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "f Schubert",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "f Schubert",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Šūberts, Francis",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Francis Šūberts",
+          "locale": "lv",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schubert, Franze",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Franze Schubert",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schubert, Franz",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Franz Schubert",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Шуберт, Франц",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Франц Шуберт",
+          "locale": "ru",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "フランツ・シューベルト",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "フランツ・シューベルト",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "프란츠 슈베르트",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "프란츠 슈베르트",
+          "locale": "ko",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schubert, Franz Peter",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Franz Peter Schubert",
+          "locale": "en",
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schubert, Franz",
+          "name": "Schubert",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schubert, F",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Schubert, F",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "scubert",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "scubert",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Franz Schubert (1797-1828)",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Franz Schubert (1797-1828)",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 7,
+          "name": "classical"
+        },
+        {
+          "count": 0,
+          "name": "german"
+        },
+        {
+          "count": 0,
+          "name": "piano"
+        },
+        {
+          "count": 3,
+          "name": "austrian"
+        },
+        {
+          "count": 3,
+          "name": "composer"
+        },
+        {
+          "count": 0,
+          "name": "death"
+        },
+        {
+          "count": 1,
+          "name": "romantic"
+        },
+        {
+          "count": 1,
+          "name": "european"
+        },
+        {
+          "count": 1,
+          "name": "classical period"
+        },
+        {
+          "count": 2,
+          "name": "austrian composer"
+        },
+        {
+          "count": 0,
+          "name": "amadeus quartet & emil gilels"
+        },
+        {
+          "count": 3,
+          "name": "romantic classical"
+        }
+      ]
+    },
+    {
+      "id": "a59e87aa-5417-4f32-8ff3-df3d41ed755f",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 61,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Franz Schubert",
+      "sort-name": "Schubert, Franz",
+      "gender": "male",
+      "country": "DE",
+      "area": {
+        "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Germany",
+        "sort-name": "Germany",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "violin",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "51c11c98-d1a2-4fd2-945a-6d78209d748b",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 61,
+      "name": "Franz Schubert Quartett",
+      "sort-name": "Franz Schubert Quartett",
+      "country": "AT",
+      "area": {
+        "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Austria",
+        "sort-name": "Austria",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "isnis": [
+        "0000000122989698"
+      ],
+      "life-span": {
+        "begin": "1974",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Franz Schubert Quartet",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Franz Schubert Quartet",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    },
+    {
+      "id": "2702a800-1903-450a-90f6-6184a445c533",
+      "type": "Choir",
+      "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+      "score": 57,
+      "name": "Franz Schubert Chor",
+      "sort-name": "Franz Schubert Chor",
+      "disambiguation": "Hamburg",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "0358f216-a5eb-476f-9b50-f46043447eba",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 56,
+      "name": "Franz Schubert Cotta",
+      "sort-name": "Cotta, Franz Schubert",
+      "area": {
+        "id": "50332d7b-4cf9-4947-a791-b8ff95b07767",
+        "type": "Subdivision",
+        "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+        "name": "Goa",
+        "sort-name": "Goa",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Konkani singer from Goa, India",
+      "life-span": {
+        "ended": null
+      }
+    }
+  ]
+}

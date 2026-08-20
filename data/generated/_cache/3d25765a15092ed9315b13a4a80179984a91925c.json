@@ -1,0 +1,195 @@
+{
+  "created": "2026-08-20T08:37:41.378Z",
+  "count": 1,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "a693df4a-8762-4a45-b7fd-6695b558385e",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Giacomo Puccini",
+      "sort-name": "Puccini, Giacomo",
+      "gender": "male",
+      "country": "IT",
+      "area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "3e28831d-509a-423e-87a5-9f9ad818f7fd",
+        "type": "Municipality",
+        "type-id": "17246454-5ac4-36a1-b81a-4753eb2dab20",
+        "name": "Lucca",
+        "sort-name": "Lucca",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "7bda5d46-4809-41dc-a0b8-e889ff818f2e",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Brussels",
+        "sort-name": "Brussels",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Italian composer",
+      "ipis": [
+        "00025018029"
+      ],
+      "isnis": [
+        "0000000121031832"
+      ],
+      "life-span": {
+        "begin": "1858-12-22",
+        "end": "1924-11-29",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "G. Puccini",
+          "name": "G. Puccini",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Giacomo Antonio Domenico Michele Secondo Maria Puccini",
+          "name": "Giacomo Antonio Domenico Michele Secondo Maria Puccini",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "プッチーニ",
+          "name": "プッチーニ",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Puccini",
+          "name": "Puccini",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Gacomo Puccini",
+          "name": "Gacomo Puccini",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Giacomo Puccini (1858-1924)",
+          "name": "Giacomo Puccini (1858-1924)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "푸치니",
+          "name": "푸치니",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Giacomo Pucchini",
+          "name": "Giacomo Pucchini",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Pučīni, Dž.",
+          "name": "Dž.Pučīni",
+          "locale": "lv",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Pučīni, Džakomo",
+          "name": "Džakomo Pučīni",
+          "locale": "lv",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Puchchini, Dzh.",
+          "name": "Дж. Пуччини",
+          "locale": "ru",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "romantic classical"
+        },
+        {
+          "count": 1,
+          "name": "art song"
+        },
+        {
+          "count": 1,
+          "name": "european"
+        },
+        {
+          "count": 3,
+          "name": "composer"
+        },
+        {
+          "count": 3,
+          "name": "italian"
+        },
+        {
+          "count": 1,
+          "name": "italian composer"
+        },
+        {
+          "count": 3,
+          "name": "classical"
+        },
+        {
+          "count": 3,
+          "name": "opera"
+        }
+      ]
+    }
+  ]
+}

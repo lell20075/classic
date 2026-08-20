@@ -1,0 +1,4601 @@
+{
+  "works": [
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "00862854-9460-4a23-8526-2bef9048860c",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1895",
+          "attributes": [],
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1895",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type": "Key",
+          "value": "F-sharp major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "2 Impromptus, op. 12: No. 1 in F‐sharp major"
+    },
+    {
+      "language": null,
+      "title": "5 Preludes, op. 16: No. 1 in B major",
+      "languages": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "disambiguation": "Swedish clarinetist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "cc5b4a96-954d-45ad-9675-04958e1c9258",
+            "type": "Person",
+            "sort-name": "Fröst, Martin",
+            "name": "Martin Fröst",
+            "country": "SE"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist"
+        },
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Pöntinen, Roland",
+            "type": "Person",
+            "id": "4b9977c9-0f6d-4c0c-9a8a-3bcb00063dc6",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "SE",
+            "name": "Roland Pöntinen"
+          },
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "071c2cfd-833a-4257-a272-dd64d83312cc",
+      "aliases": [],
+      "disambiguation": "arr. Pöntinen / M. Fröst",
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type": "Key",
+          "value": "C major"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "0896fce2-921b-4298-9c8d-d355b336965d",
+      "type": null,
+      "iswcs": [],
+      "language": "zxx",
+      "title": "2 Poèmes, op. 44: No. 2 in C major"
+    },
+    {
+      "title": "2 Poèmes, op. 63",
+      "language": "zxx",
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "0992d0b5-9d82-4d6c-b1ff-944ecdc29daf",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "2 Preludes, op. 67",
+      "language": "zxx",
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "0cfa8fec-f693-48d3-9a52-97a9309dd786",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "7 Preludes, op. 17: No. 6 in B‐flat major. Andante doloroso",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "0e289f07-72da-3f35-b950-19ba725ce287",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "title": "3 morceaux, op. 52: No. 3. Poème languide in B major",
+      "language": "zxx",
+      "iswcs": [],
+      "type": null,
+      "id": "1043865b-f0a1-400c-b231-0e6ab8056d4c",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B major"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C-sharp minor"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "11e71c89-e8d8-3122-bdb0-848ebcde7934",
+      "language": "zxx",
+      "title": "5 Preludes, op. 15: No. 4 in C‐sharp minor. Andantino"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "1209a391-4061-3e21-b10c-ef5c75c9547a",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "value": "G-flat major",
+          "value-id": "7c56022b-9b1e-3c43-8853-5dffafa19eff",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "5 Preludes, op. 16: No. 3 in G‐flat major. Andante cantabile",
+      "language": "zxx"
+    },
+    {
+      "language": null,
+      "title": "2 Poèmes, op. 63: II. Étrangeté",
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [
+        {
+          "name": "Deux poèmes op. 63: No. 2. Étrangeté: Gracieux, délicat",
+          "end": null,
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "locale": "fr",
+          "sort-name": "Deux poèmes op. 63: No. 2. Étrangeté: Gracieux, délicat",
+          "primary": false
+        }
+      ],
+      "id": "14acf097-fcf1-4a72-9573-6cb178ed924c",
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "14b901d5-5854-40d7-800c-78b3532f8317",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "B major",
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "2 Impromptus, op. 14: No. 1 in B major",
+      "language": "zxx"
+    },
+    {
+      "title": "5 Preludes, op. 16: No. 1 in B major. Andante",
+      "language": "zxx",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Prelude, Op. 16 No. 1",
+          "primary": null,
+          "ended": false,
+          "name": "Prelude, Op. 16 No. 1",
+          "end": null
+        }
+      ],
+      "id": "1748b36d-189f-3148-a824-b32df7852e13",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "B major",
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "18534352-bdd2-3034-b4a2-a9c2622cf463",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type": "Key"
+        }
+      ],
+      "language": "zxx",
+      "title": "7 Preludes, op. 17: No. 5 in F minor. Presto"
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "20c28fe8-e3d7-3fd3-83e5-c39fc6cfc70d",
+      "type": null,
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "attributes": [],
+      "title": "2 Preludes, op. 67: No. 2. Presto",
+      "language": null
+    },
+    {
+      "iswcs": [],
+      "id": "213a5145-15f9-4139-8f14-a39a6d7eefdc",
+      "type": "Étude",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type": "Key",
+          "value": "E-flat major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "8 Études, op. 42: No. 8 in E‐flat major",
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "23905303-1d98-44a6-ace7-0bc6ac9da5d7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F-sharp major",
+          "type": "Key",
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "title": "2 Mazurkas, op. 40: No. 2 in F‐sharp major",
+      "language": "zxx"
+    },
+    {
+      "id": "24da67c4-3530-448d-881d-a5329b0b30a9",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "Two Mazurkas: Op. 40-No. 1 in D-flat major: Allegro",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Two Mazurkas: Op. 40-No. 1 in D-flat major: Allegro",
+          "locale": null,
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "D-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73"
+        }
+      ],
+      "title": "2 Mazurkas, op. 40: No. 1 in D‐flat major",
+      "language": "zxx"
+    },
+    {
+      "title": "3 morceaux, op. 49",
+      "language": "zxx",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": "1905",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1905",
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "2ab790af-10ad-4246-9147-2cd1bd555600",
+      "type": null
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "A minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "2ad52697-486e-3d8a-b8a6-cdea07b0c3fc",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "title": "6 Preludes, op. 13: No. 2 in A minor. Allegro",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "3 morceaux, op. 52",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "2baa00f9-a067-4652-a1d7-fe040edc52b1",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "F minor"
+        }
+      ],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "disambiguation": "",
+      "aliases": [],
+      "type": "Étude",
+      "id": "2c54450e-6923-4b61-84e0-add78439ab3d",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "8 Études, op. 42: No. 7 in F minor. Agitato"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": "1912",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1912",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "2f1cd78a-8984-4d78-905e-246c0cd28840",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "title": "3 Études, op. 65",
+      "language": "zxx"
+    },
+    {
+      "title": "2 Impromptus, op. 10: No. 2 in A major",
+      "language": "zxx",
+      "iswcs": [],
+      "type": null,
+      "id": "32f2d157-dec0-4d24-b0d7-5f52643f2fd8",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key",
+          "value": "A major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "2 Poèmes, op. 44: No. 1 in C major",
+      "iswcs": [],
+      "type": null,
+      "id": "357a7e9e-cddb-42c4-807c-832209b19923",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "C major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "37a2f7b7-289e-3100-8808-649e75281309",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "value": "A major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "5 Preludes, op. 15: No. 1 in A major. Andante"
+    },
+    {
+      "title": "5 Preludes, op. 16: No. 2 in G‐sharp minor. Allegro",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "G-sharp minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "3af619c1-635c-366d-91a0-718f0ef2e221"
+        }
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "id": "394db329-e987-3f5f-a5a1-81e812558e8d",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "language": null,
+      "title": "2 Pieces, op. 59: No. 2. Prélude. Sauvage, belliqueux",
+      "iswcs": [],
+      "id": "396f972b-d069-332e-a363-6409261d3338",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "sort-name": "Prelude, Op. 59 No. 2",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "Prelude, Op. 59 No. 2"
+        }
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "language": "zxx",
+      "title": "6 Preludes, op. 13: No. 3 in G major. Andante",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "G major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "3c3cf999-ce35-3905-88ed-d32b18d2af77"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "3d1df247-9f8d-4dfa-aa0b-038ae103fc51",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "2 Poèmes, op. 69",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "7 Preludes, op. 17: No. 1 in D minor. Allegretto",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key",
+          "value": "D minor"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "3e845d21-f89f-3493-9246-3d511ab76dde"
+    },
+    {
+      "language": "zxx",
+      "title": "2 Preludes, op. 27",
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "3f27ad1f-8dff-4431-8bcf-7f0dc0e53237",
+      "type": null
+    },
+    {
+      "title": "3 morceaux, op. 52: No. 1. Poème in C major",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": null
+        }
+      ],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "3f5abe45-9c40-4e66-92c1-8c3eeb1b2f00",
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "5 Preludes, op. 15: No. 2 in F‐sharp minor. Vivo",
+      "iswcs": [],
+      "type": null,
+      "id": "418894f4-683b-3218-8580-185df5d5969e",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Prelude, Op. 15 No. 2",
+          "primary": null,
+          "ended": false,
+          "name": "Prelude, Op. 15 No. 2",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "F-sharp minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F minor",
+          "type": "Key",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "42efc4ff-661c-4de8-8da7-4f17fc0f8eb3",
+      "title": "9 Mazurkas, op. 25: No. 1 in F minor. Allegro",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "4670f46f-4c06-3d88-9684-e2157381d977",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "value": "E-flat major",
+          "type": "Key",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "7 Preludes, op. 17: No. 2 in E‐flat major. Presto",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "6 Preludes, op. 13: No. 5 in D major. Allegro",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key",
+          "value": "D major"
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "48ec1fd0-edcb-3a7f-b227-1d37f4ef7392",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1895",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": "1894"
+        }
+      ],
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "4b229715-02c7-444c-a8b3-dede58172edb",
+      "iswcs": [],
+      "title": "5 Preludes, op. 16",
+      "language": "zxx"
+    },
+    {
+      "title": "3 morceaux, op. 49: No. 2. Prelude in F major. Bruscamente irato",
+      "language": "zxx",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key",
+          "value": "F major"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1905",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "end": "1905",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Prelude in F Major, Op. 49 No. 2",
+          "ended": false,
+          "sort-name": "Prelude in F Major, Op. 49 No. 2",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        }
+      ],
+      "id": "4de3d47f-cfa8-32ed-82d2-23f1c284cb22",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "id": "51c90cbd-6d9a-3b29-be30-9d624f742f4a",
+      "type": null,
+      "aliases": [
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Prelude, Op. 67 No. 1",
+          "ended": false,
+          "name": "Prelude, Op. 67 No. 1",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "language": null,
+      "title": "2 Preludes, op. 67: No. 1. Andante"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "id": "541ee966-ce8e-46b3-b6ee-96224cd117b0",
+      "type": "Étude",
+      "attributes": [
+        {
+          "value": "F-sharp major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08"
+        }
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "8 Études, op. 42: No. 4 in F‐sharp major",
+      "language": "zxx"
+    },
+    {
+      "attributes": [
+        {
+          "value": "B minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [
+        {
+          "name": "Prelude, Op. 13 No. 6",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Prelude, Op. 13 No. 6"
+        }
+      ],
+      "type": null,
+      "id": "5771cd9f-a6d7-3ae6-a53f-c12516096d19",
+      "title": "6 Preludes, op. 13: No. 6 in B minor. Presto",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "58007705-3c29-329d-ab3c-5b0df2747752",
+      "type": null,
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "3 Preludes, op. 35: No. 2 in B‐flat major. Elevato",
+      "language": "zxx"
+    },
+    {
+      "id": "58eeaf42-4fda-4a3a-909d-de6ca3840c3c",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "G-sharp minor",
+          "value-id": "3af619c1-635c-366d-91a0-718f0ef2e221",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": "1892",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1892",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "title": "2 Impromptus à la Mazur, op. 7: No. 1 in G‐sharp minor",
+      "language": "zxx"
+    },
+    {
+      "title": "3 morceaux, op. 49: No. 1. Étude in E‐flat major",
+      "language": "zxx",
+      "id": "59030934-2fd8-4be9-8a0f-abf6a604cc51",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": "1905",
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1905",
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type": "Key",
+          "value": "E-flat major"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": "1895",
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1895",
+          "target-credit": ""
+        }
+      ],
+      "id": "5dbc87b8-04ff-4654-9f78-db4c79e0ae4e",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "2 Impromptus, op. 14"
+    },
+    {
+      "title": "3 morceaux, op. 45",
+      "language": "zxx",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "5e2c1ab7-1eae-49b6-b747-fa9624db5fc6",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "2 Poèmes, op. 44",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "5eebaf26-f4dc-422f-933b-0600c5260cbb",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "title": "2 Nocturnes, op. 5",
+      "language": "zxx",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "61c0d6cb-05a6-4667-ae02-fc5a9d3aea38",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1890",
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person"
+          },
+          "begin": "1890",
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "8 Études, op. 42: No. 5 in C‐sharp minor. Affanato",
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C-sharp minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Etude en do dièse mineur op. 42 n° 5",
+          "primary": null,
+          "sort-name": "Etude en do dièse mineur op. 42 n° 5",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null
+        },
+        {
+          "end": null,
+          "name": "Étude, Op. 42 No. 5",
+          "locale": null,
+          "sort-name": "Étude, Op. 42 No. 5",
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null
+        }
+      ],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "type": "Étude",
+      "id": "61d2c071-b845-37ab-97ff-f8487069869c"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "6241b66d-69e3-4639-84a6-bad415c10f13",
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1903",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": "1903"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "8 Études, op. 42",
+      "language": "zxx"
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D-flat major"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "64fa2150-7c37-3f76-81ec-b1cc1e29f6b2",
+      "type": null,
+      "title": "7 Preludes, op. 17: No. 3 in D‐flat major. Andante",
+      "language": "zxx"
+    },
+    {
+      "title": "3 morceaux, op. 49: No. 3. Rêverie",
+      "language": null,
+      "languages": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1905",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1905",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "id": "6a5c0622-7349-4f06-abac-8f71d780e5e6",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "E-flat major",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "type": null,
+      "id": "747b0e56-f420-3df3-8af1-4adee3814aae",
+      "aliases": [
+        {
+          "name": "3 morceaux, op. 45: No. 3. Prélude",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "3 morceaux, op. 45: No. 3. Prélude"
+        },
+        {
+          "name": "Prelude in E-flat Major, Op. 45 No. 3",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Prelude in E-flat Major, Op. 45 No. 3",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "title": "3 morceaux, op. 45: No. 3. Prélude in E‐flat major",
+      "language": "zxx"
+    },
+    {
+      "language": null,
+      "title": "2 Poèmes, op. 69: No. 1. Allegretto",
+      "languages": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "75e40194-d511-4c61-8d78-36dfec6db17f",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "3 Pieces, op. 2: No. 2. Prelude in B major",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B major"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "76ad1408-7c75-39b5-9576-4bb22147072c",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "3 Preludes, op. 35",
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "773a1a70-b6b8-46e1-9dca-6bc3768c2b88",
+      "type": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "3 Preludes, op. 35: No. 3 in C major. Scherzoso",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "id": "7984a37b-271f-3f9a-afdb-97e97ad21e6c",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "8 Études, op. 42: No. 6 in D‐flat major",
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "D-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "id": "799218fd-2ac8-4eeb-922f-73502cda1d56",
+      "type": "Étude"
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "7bb80d2b-baeb-3d7d-a779-ae7df65fd29d",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "title": "7 Preludes, op. 17: No. 4 in B‐flat major. Lento",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person"
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "value": "D-flat major",
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "id": "7cb6b363-9e4b-4956-9842-bceb9b77d052",
+      "type": "Étude",
+      "title": "8 Études, op. 42: No. 1 in D‐flat major. Presto",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "G minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Prelude, Op. 27 No. 1",
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "Prelude, Op. 27 No. 1"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "id": "846d02ef-e7c1-329a-b9e1-8c8516220e6b",
+      "title": "2 Preludes, op. 27: No. 1 in G minor. Patetico",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "aliases": [
+        {
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "sort-name": "Deux poèmes, op. 63: No. 1. Masque: Allegretto",
+          "locale": "fr",
+          "primary": false,
+          "name": "Deux poèmes, op. 63: No. 1. Masque: Allegretto",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "952fa208-2af9-4cec-834a-4d4bf501ba56",
+      "type": null,
+      "title": "2 Poèmes, op. 63: I. Masque",
+      "language": null
+    },
+    {
+      "language": null,
+      "title": "2 Pieces, op. 59: No. 1. Poème",
+      "languages": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "sort-name": "Deux morceaux, op. 59: No. 1. Poème: Allegretto, avec grâce et douceur",
+          "locale": "fr",
+          "primary": false,
+          "ended": false,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "end": null,
+          "name": "Deux morceaux, op. 59: No. 1. Poème: Allegretto, avec grâce et douceur"
+        }
+      ],
+      "type": null,
+      "id": "97b4f833-151f-475f-aae0-26aff22e36f3",
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "6 Preludes, op. 13: No. 4 in E minor. Allegro",
+      "id": "991accf4-084c-36f0-b2cf-ebf8ced64d2c",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E minor"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "title": "3 morceaux, op. 45: No. 2. Poème fantasque in C major",
+      "language": "zxx",
+      "iswcs": [],
+      "type": null,
+      "id": "9991c9b1-0071-483c-b644-38894987a012",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type": null,
+      "id": "9c641a60-fbab-40f4-9b49-44a21a727885",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "B-flat minor",
+          "value-id": "59ae90dc-b0aa-3996-a0aa-2ed634e86c16",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "begin": "1895",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1895",
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "title": "2 Impromptus, op. 12: No. 2 in B‐flat minor",
+      "language": "zxx"
+    },
+    {
+      "title": "3 Pieces, op. 2: No. 1. Étude in C‐sharp minor",
+      "language": "zxx",
+      "iswcs": [],
+      "id": "9ecf30fb-8653-4fc9-9769-85e25e0bd72b",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1887",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1887",
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C-sharp minor",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "2 Mazurkas, op. 40",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          }
+        }
+      ],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "a16e17f3-b6ab-49de-9d81-d46bd196277e",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "title": "6 Preludes, op. 13: No. 1 in C major. Maestoso",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major"
+        }
+      ],
+      "id": "a518eb22-9ed3-3c59-b809-964f39f442cd",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "a61992cc-6ac2-4e0c-b413-64a42925b709",
+      "iswcs": [],
+      "title": "2 Poèmes, op. 69: No. 2. Allegretto",
+      "language": null
+    },
+    {
+      "language": "zxx",
+      "title": "5 Preludes, op. 15: No. 3 in E major. Allegro assai",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "ad2e5e03-e148-39f2-bc02-2ec4691c3a05",
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "id": "b0c444d1-4481-3c2e-b42e-9fa0a2a9f322",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "D-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73"
+        }
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "title": "3 Preludes, op. 35: No. 1 in D‐flat major. Allegro",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "3 Études, op. 65: No. 1 in B‐flat major. Allegro fantastico",
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Etudes, Op. 65 No. 1 in B-flat major",
+          "locale": null,
+          "ended": false,
+          "name": "Etudes, Op. 65 No. 1 in B-flat major",
+          "end": null
+        }
+      ],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "type": "Étude",
+      "id": "b0d4fce5-e61d-4034-adb1-73d81e099b0d",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key",
+          "value": "B-flat major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "B major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b"
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "b369e4ac-a430-354d-977e-8e1eaccbbab3",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "2 Preludes, op. 27: No. 2 in B major. Andante"
+    },
+    {
+      "title": "5 Preludes, op. 16: No. 5 in F‐sharp major. Allegretto",
+      "language": "zxx",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "b3fa31c2-836c-3302-a4b7-36151c7b3f88",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F-sharp major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type": "Key",
+          "value": "F-sharp major"
+        }
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1892",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1892",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "b5b4d2f1-3aee-4b14-83d3-99baae85b90f",
+      "type": null,
+      "language": "zxx",
+      "title": "2 Impromptus à la Mazur, op. 7: No. 2 in F‐sharp major"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1895",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "target-credit": "",
+          "end": "1895",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "b7c9c0d8-79bc-4186-8a76-7ebc514b55df",
+      "type": null,
+      "language": "zxx",
+      "title": "2 Impromptus, op. 12"
+    },
+    {
+      "language": null,
+      "title": "3 morceaux, op. 52: No. 2. Énigme",
+      "languages": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "id": "b88f726b-86f2-4f71-8bd5-16d0b06c27dc",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Etudes, op. 65 no. 3 in G major",
+          "primary": null,
+          "name": "Etudes, op. 65 no. 3 in G major",
+          "end": null
+        }
+      ],
+      "id": "b8957cb0-ba5f-423e-a30f-024b0568a44a",
+      "type": "Étude",
+      "title": "3 Études, op. 65: No. 3 in G major. Molto vivace",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C-sharp minor",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "c7dd3dc9-50aa-35f4-a70b-1d9f35345630",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "5 Preludes, op. 15: No. 5 in C‐sharp minor. Andante"
+    },
+    {
+      "language": "zxx",
+      "title": "2 Impromptus, op. 10",
+      "id": "c81c14bb-91d9-41a9-b943-1009bf9d61f4",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "3 Pieces, op. 2: No. 3. Impromptu à la Mazur in C major",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1887",
+          "artist": {
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1887",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "value": "C major"
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "cafeef85-cde5-41c5-b7b9-643743cb2320",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": null,
+      "title": "3 morceaux, op. 45: No. 1. Feuillet d’album in E‐flat major",
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          }
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "id": "ce003fca-377e-40d1-9daf-766ba92fae04",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "d1a14a81-dece-4ba5-8526-460ac895f676",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1890",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1890",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F-sharp minor",
+          "type": "Key",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "2 Nocturnes, op. 5: No. 1 in F‐sharp minor"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": "1895",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1895",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "type": null,
+      "id": "d3dc81e9-cec6-4082-8717-d39608562758",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "title": "6 Preludes, op. 13",
+      "language": "zxx"
+    },
+    {
+      "title": "2 Nocturnes, op. 5: No. 2 in A major",
+      "language": "zxx",
+      "iswcs": [],
+      "id": "d79d2cf3-0c8e-4e84-b4fd-f0ede9ca6634",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "end": "1890",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1890",
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "A major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1892",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1892",
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "dab74889-41f2-4b86-9fbc-017b5b050bbd",
+      "type": null,
+      "iswcs": [],
+      "title": "2 Impromptus à la Mazur, op. 7",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type": "Key",
+          "value": "F-sharp minor"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "dbd68c0b-e1fc-496c-952b-a62e7023f280",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "title": "2 Impromptus, op. 14: No. 2 in F‐sharp minor",
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "id": "de86bbd7-249f-410c-a3d5-2e30a2eb8e62",
+      "type": "Étude",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "value": "F-sharp minor"
+        }
+      ],
+      "language": "zxx",
+      "title": "8 Études, op. 42: No. 2 in F‐sharp minor"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "e24644d0-3eb0-4474-b33a-0830bcd1f497",
+      "iswcs": [],
+      "title": "9 Mazurkas, op. 25",
+      "language": "zxx"
+    },
+    {
+      "title": "7 Preludes, op. 17: No. 7 in G minor. Allegro assai",
+      "language": "zxx",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "e249d159-4cf2-32e9-af93-b179ac0592ff",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "value": "G minor",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E-flat minor"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "e4d0a825-6e66-3626-8af4-2f1f286c0e7f",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Prelude for piano in E flat minor, Op. 16/4",
+          "ended": false,
+          "sort-name": "Prelude for piano in E flat minor, Op. 16/4",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        },
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Prelude, Op. 16 No. 4",
+          "locale": null,
+          "ended": false,
+          "name": "Prelude, Op. 16 No. 4",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "language": "zxx",
+      "title": "5 Preludes, op. 16: No. 4 in E‐flat minor. Lento"
+    },
+    {
+      "language": "zxx",
+      "title": "3 Études, op. 65: No. 2 in C‐sharp major. Allegretto",
+      "iswcs": [],
+      "id": "e989ef4a-86e4-4297-bca5-6d0d23aedac8",
+      "type": "Étude",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "c8c45924-1ffd-37f8-a931-072af17a8ea4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C-sharp major"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "5 Preludes, op. 15",
+      "language": "zxx",
+      "id": "eab9397e-6f7d-43d5-ab52-eee24cb96fbb",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "edc84983-0911-4a38-9c15-92b93bad6d85",
+      "type": null,
+      "title": "2 Pieces, op. 59",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "7 Preludes, op. 17",
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "f030d651-6f6c-414e-9705-4839d2f5dd76",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "8 Études, op. 42: No. 3 in F‐sharp major",
+      "id": "f27630ea-40e5-4241-b822-2376c8ec1ed4",
+      "type": "Étude",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "F-sharp major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "f313fe11-f841-4fe5-9bc3-fee17c9f793a",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "9 Mazurkas, op. 25: No. 2 in D major. Allegretto",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "3 Pieces, op. 2",
+      "id": "fa4d4ecd-c86d-4575-8fdd-ece2bdf54fb5",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1889",
+          "attributes": [],
+          "begin": "1886",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "fc37ac93-06c1-4ed2-93b1-5501bd752318",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F-sharp minor",
+          "type": "Key",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "2 Impromptus, op. 10: No. 1 in F‐sharp minor",
+      "language": "zxx"
+    }
+  ],
+  "work-count": 408,
+  "work-offset": 0
+}

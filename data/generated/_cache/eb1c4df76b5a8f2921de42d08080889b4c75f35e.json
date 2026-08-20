@@ -1,0 +1,5232 @@
+{
+  "work-offset": 0,
+  "work-count": 5458,
+  "works": [
+    {
+      "languages": [
+        "eng"
+      ],
+      "id": "00076bbe-32aa-3078-9f60-c2fb445a5e3c",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718"
+        },
+        {
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and dramatist",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "sort-name": "Gay, John",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act I, no. 7a. Recitative \"Oh! Didst thou know the pains of absent love\" (Galatea)",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "eng",
+      "aliases": []
+    },
+    {
+      "title": "Acis and Galatea, HWV 49: Act II, no. 20a. Solo with Choir \"Must I my Acis still bemoan\" (Galatea, choir)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "iswcs": [],
+      "id": "00121c69-9004-3171-9188-1447dc0d42fd",
+      "languages": [
+        "eng"
+      ],
+      "type-id": null,
+      "language": "eng",
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "F major",
+          "type": "Key",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718"
+        },
+        {
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II, no. 16. Aria \"Consider, fond shepherd, how fleeting's the pleasure\" (Damon)",
+      "type": "Aria",
+      "languages": [
+        "eng"
+      ],
+      "id": "00341cdb-df5c-3877-821d-95db18a42c7c",
+      "iswcs": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "eng",
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "A minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 26: Minuet in A minor",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "009f616b-94ec-41d4-98a6-7199eeadd2b0"
+    },
+    {
+      "type-id": null,
+      "language": "eng",
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Acis and Galatea, HWV 49: Act I. Duet \"Happy we!\"",
+          "sort-name": "Acis and Galatea, HWV 49: Act I. Duet \"Happy we!\"",
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type": "Key",
+          "value": "C major"
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act I, no. 9a. Duet \"Happy we\" (Galatea, Acis)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and dramatist"
+          },
+          "attribute-values": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718"
+        }
+      ],
+      "iswcs": [],
+      "id": "0265ef43-07f7-4d37-9c22-08745ffea120",
+      "languages": [
+        "eng"
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "eng",
+      "aliases": [],
+      "iswcs": [],
+      "id": "0305ace9-d7cd-444f-ab3b-b153a6a65a49",
+      "languages": [
+        "eng"
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "disambiguation": "English poet and dramatist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act II, no. 21. Aria \"Heart, the seat of soft delight\" (Galatea)",
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "071f308e-1c8d-3394-b543-487f09fcdfdf",
+      "aliases": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "eng",
+      "attributes": [
+        {
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E-flat major"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "07627388-603f-4c77-a67a-9fef941277f7",
+      "languages": [
+        "ita"
+      ],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto I",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1726-11-10",
+          "ended": true,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "language": "ita",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "D major",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "iswcs": [],
+      "id": "08a5d4b4-8242-4041-b0e2-a0c782113b30",
+      "languages": [],
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 30: Minuet in D major",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "09aa8140-da51-37ac-9e9f-8f7a19605e1c",
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II, no. 20c. Recitativo \"'Tis done\" (Galatea)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and dramatist",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "country": "GB",
+            "sort-name": "Gay, John"
+          },
+          "target-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist"
+        }
+      ],
+      "attributes": [],
+      "language": "eng",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type": "Key",
+          "value": "B minor"
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "0b316bfd-7cbe-40ff-adf1-2559216d49ce",
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 17: Minuet in B minor",
+      "type": null
+    },
+    {
+      "title": "37 Minuets, HWV A15 No. 34: Minuet in D major",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "id": "0be82ca5-6113-488a-a96d-b93f8efa389a",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "eng",
+      "attributes": [
+        {
+          "value": "C minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type": "Key"
+        }
+      ],
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act I, no. 5. Aria \"Where shall I seek the charming fair?\" (Acis)",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and dramatist",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "sort-name": "Gay, John",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "id": "11b815ae-63b5-3b73-8936-17bbe0611172",
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ]
+    },
+    {
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 10: Minuet in G major",
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "id": "12af7a02-b396-4a17-b84e-f7c774600104",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [
+        {
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "G major"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "166ecb62-70e3-45b2-896e-90ba82705409",
+      "languages": [],
+      "title": "37 Minuets, HWV A15 No. 37: Minuet in D major",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "title": "37 Minuets, HWV A15 No. 19: Minuet in G major",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "iswcs": [],
+      "id": "26682007-a6ce-4a84-9622-4cbf30b4e7a4",
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key",
+          "value": "G major"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "Acis and Galatea, HWV 49: Act II, no. 14a. Recitativo \"His hideous love provokes my rage\" (Acis)",
+      "relations": [
+        {
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "2a9f56fa-dd50-3ce4-b1b4-a0ee879d3783",
+      "languages": [
+        "eng"
+      ],
+      "aliases": [],
+      "language": "eng",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "3038f672-996a-475e-b841-cd7ee3dd401d",
+      "languages": [],
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 7: Minuet in A major",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "value": "A major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "attributes": [
+        {
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key"
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "32d67b2d-c0c0-460a-a81a-6f4b873c5f16",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 12: Minuet in G major",
+      "type": null
+    },
+    {
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 16: Minuet in G major",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "331ff4b3-bd92-42a0-9720-48f229ddde00",
+      "languages": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [
+        {
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "3429da9b-0892-4e12-8762-0be25ef13e05",
+      "disambiguation": "for harpsichord, Babell",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Babell, William",
+            "country": "GB",
+            "name": "William Babell",
+            "id": "cc1ab072-8b0b-4e62-a261-8bfa6ed25a19",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "\"Lascia ch'io pianga\" from Rinaldo",
+      "type": null
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "id": "3b434cbb-e28d-42d7-a673-74c10cd6c529",
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 32: Minuet in G major",
+      "type": null,
+      "attributes": [
+        {
+          "value": "G major",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "id": "3ecba8d1-d4af-4359-a010-545f36bdfc70",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "[Capriccio] in G minor, HWV 483",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1721",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1720",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 3: Minuet in G major",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "3efef9b5-a7c1-4626-bc63-00f3358032de",
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key",
+          "value": "G major"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 13: Minuet in G major",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "3fbb66e5-af46-42bc-bd04-97efd7eb659d"
+    },
+    {
+      "attributes": [],
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "language": "ita",
+      "aliases": [],
+      "iswcs": [],
+      "id": "4187e2b5-cb2b-4058-95d7-25d8e71ec9ba",
+      "languages": [
+        "ita"
+      ],
+      "title": "Admeto, re di Tessaglia, HWV 22",
+      "type": "Opera",
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1726-11-10",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "eng",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key",
+          "value": "B-flat major"
+        }
+      ],
+      "relations": [
+        {
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and dramatist"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Acis and Galatea, HWV 49: Act I, no. 2. Choir \"Oh the pleasure of the plains!\"",
+      "languages": [
+        "eng"
+      ],
+      "id": "425fe52d-6ab3-3d07-b005-0ba2d5850d3b",
+      "iswcs": []
+    },
+    {
+      "title": "Aci, Galatea e Polifemo, HWV 72",
+      "type": "Cantata",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1708-06-16"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "da873785-68cb-4a36-8128-bfa91d72ac69",
+            "name": "Nicola Giuvo",
+            "country": "IT",
+            "sort-name": "Giuvo, Nicola"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "iswcs": [],
+      "id": "47ae9efa-064c-4cf9-996a-a0e1853eb38f",
+      "languages": [
+        "ita"
+      ],
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "language": "ita",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [
+        {
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 31: Minuet in G major",
+      "languages": [],
+      "id": "48f75208-e82c-4f48-9c53-bb5e3b93f1d2",
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "language": "eng",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key",
+          "value": "D minor"
+        }
+      ],
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act II, no. 13. Aria \"Cease to beauty to be suing\" (Polyphemus)",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718"
+        },
+        {
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "4af1ee81-acf5-3b6b-bb39-bc751b751b0f",
+      "languages": [
+        "eng"
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "eng",
+      "aliases": [],
+      "iswcs": [],
+      "id": "4dff83e7-2ea5-3de6-a17b-2f8deb5fd90a",
+      "languages": [
+        "eng"
+      ],
+      "title": "Acis and Galatea, HWV 49: Act I, no. 6a. Recitative: \"Lo! Here my love!\" (Acis)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "disambiguation": "English poet and dramatist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true
+        }
+      ]
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "value": "G major"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 2: Minuet in G major",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "iswcs": [],
+      "id": "515edb9b-996c-434d-aad4-703d13edbfee",
+      "languages": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "E minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124"
+        }
+      ],
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 36: Minuet in E minor",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "id": "521b996c-702f-432a-a673-6ae49d658754",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "title": "Acis and Galatea, HWV 49: Act I, no. 9b. Choir \"Happy we\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and dramatist",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "country": "GB",
+            "sort-name": "Gay, John"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "iswcs": [],
+      "id": "52ce05e2-ba14-4606-82b6-d8ec71f64027",
+      "languages": [
+        "eng"
+      ],
+      "language": "eng",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ]
+    },
+    {
+      "id": "5300151a-5bd2-43f6-9890-b00a27081428",
+      "iswcs": [],
+      "languages": [],
+      "title": "« Weine Nur »",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "id": "53c0856c-d836-3251-9d6a-7bb23f348fd7",
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II, no. 11. Recitativo accompagnato \"I rage, I melt, I burn!\" (Polyphemus)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718"
+        },
+        {
+          "target-credit": "",
+          "artist": {
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "English poet and dramatist"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "language": "eng",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [],
+      "id": "58cf5fed-5d49-45be-9e0e-a263466d6d92",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 18: Minuet in G major",
+      "type": null,
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "languages": [
+        "deu"
+      ],
+      "id": "5c924112-9d4b-4e71-a919-4948b6d37e54",
+      "iswcs": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "name": "Wolfgang Amadeus Mozart",
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "classical composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "arr. Mozart",
+      "type": "Opera",
+      "title": "Acis und Galatea, K. 566"
+    },
+    {
+      "type-id": null,
+      "language": "eng",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "English poet and dramatist"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act I",
+      "type": null,
+      "languages": [
+        "eng"
+      ],
+      "id": "5ce844c9-7807-434b-9eff-2c09503d5473",
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 23: Minuet in G major",
+      "languages": [],
+      "iswcs": [],
+      "id": "5f10480a-3c2e-4e9f-af63-3f8c99a5388b"
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "622d231e-9ae3-4924-8d22-87ff39a49d44",
+      "relations": [
+        {
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "classical composer",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "name": "Wolfgang Amadeus Mozart",
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "country": "AT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "arr. Mozart",
+      "type": null,
+      "title": "Acis und Galatea, K. 566: Aufzug II",
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": null
+    },
+    {
+      "aliases": [
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "Aci, Galatea e Polifemo, HWV 72: Aria: Qui l'augel da pianta in pianta (Aci)",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Aci, Galatea e Polifemo, HWV 72: Aria: Qui l'augel da pianta in pianta (Aci)"
+        }
+      ],
+      "language": "ita",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "attributes": [],
+      "type": "Aria",
+      "title": "Aci, Galatea e Polifemo, HWV 72: Aria: Qui l'augel da pianta in pianta (Aci)",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "6baec92e-e51a-3596-9126-af38dd579198",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "6cc19080-3f88-39e7-ab4e-e35886bb5cfc",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and dramatist",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "country": "GB",
+            "sort-name": "Gay, John"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act II, no. 12. Aria \"O ruddier than the cherry\" (Polyphemus)",
+      "attributes": [
+        {
+          "value": "G minor",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "eng"
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 24: Minuet in G minor",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "id": "7161c991-2807-4d93-85f3-971f8c41f74f",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "73b2c383-8b13-4ea3-80ce-cb0adabd4951",
+      "iswcs": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1740",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1730",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "7 Pieces for Musical Clock, HWV 598-604",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "attributes": [
+        {
+          "value": "E minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124"
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "id": "7540fb3e-ac14-4073-9ab4-3a0f95037f9f",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 6: Minuet in E minor"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "type": null,
+      "title": "A Voluntary or a flight of Angels, in C major, HWV 600",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1740",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1730",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "id": "799db53e-8b7a-4842-82b9-733819ecdcff",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 9a: Minuet in E flat major",
+      "type": null,
+      "languages": [],
+      "id": "7b33469a-39cf-4d3e-a860-a922b6359611",
+      "iswcs": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E-flat major"
+        }
+      ]
+    },
+    {
+      "title": "6 Organ Concertos, op. 7, HWV 306-311",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1740",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1749",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attributes": []
+        }
+      ],
+      "id": "7bbe9901-8283-4db9-9b01-e36db54db596",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "value": "B-flat major"
+        }
+      ],
+      "language": "eng",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Acis and Galatea, HWV 49: Act I. Air \"Love in her eyes sits playing\"",
+          "begin": null,
+          "ended": false,
+          "name": "Acis and Galatea, HWV 49: Act I. Air \"Love in her eyes sits playing\""
+        }
+      ],
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "7e6f4442-9f9b-3b8c-8af7-f84e4615a12b",
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "English poet and dramatist",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "sort-name": "Gay, John",
+            "country": "GB"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act I, no. 7. Aria \"Love in her eyes sits playing\" (Acis)",
+      "type": "Aria"
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Fugues, HWV 605-610",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1711",
+          "direction": "backward",
+          "ended": true,
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "83464b53-6d1f-4f0a-809e-2a1566fc55fd",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718",
+          "target-type": "artist",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "English poet and dramatist"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act II, no. 15. Aria \"Love sounds th'alarm\" (Acis)",
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "860cbd42-cf8a-3b92-9014-af0466be2728",
+      "aliases": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "eng",
+      "attributes": [
+        {
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "8887abc2-47bc-4d06-9ec2-7c62e7cbaa51",
+      "languages": [
+        "deu"
+      ],
+      "title": "Acis und Galatea, K. 566: Aufzug I",
+      "type": null,
+      "disambiguation": "arr. Mozart",
+      "relations": [
+        {
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "classical composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "name": "Wolfgang Amadeus Mozart",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          }
+        }
+      ],
+      "attributes": [],
+      "language": "deu",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 27: Minuet in A major",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "id": "893eb7db-a563-472a-a068-a0a2372929de",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [
+        {
+          "value": "G major",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 15: Minuet in G major",
+      "languages": [],
+      "id": "8cc18ed4-a0ed-4f98-b5ad-5e7cc8733e4b",
+      "iswcs": []
+    },
+    {
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto I, Scena III. Aria \"Luci care, addio, posate\" (Alceste)\"",
+      "type": "Aria",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "id": "8de10778-9737-3e4a-a8b4-07dd556ce5e6",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "language": "ita",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "9792daab-00a7-3aad-a288-50b947b16069",
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II, no. 19. Choir \"Mourn, all ye muses!\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist"
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "F minor"
+        }
+      ],
+      "language": "eng",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "id": "9a8eab53-941a-457a-8ff6-41732377dac7",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "37 Minuets, HWV A15",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type": "Key",
+          "value": "B minor"
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "languages": [],
+      "id": "a13a510c-2499-428c-ab8d-5ae4cdcdff95",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 11: Minuet in B minor",
+      "type": null
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "attributes": [
+        {
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D minor"
+        }
+      ],
+      "type": "Concerto",
+      "title": "Adagio in D minor, HWV 303",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1738",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1738"
+        }
+      ],
+      "disambiguation": "concerto for two organs",
+      "id": "a1cdd766-173d-497c-b69d-b0c483f30565",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "ita",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "a3435d10-cca3-4156-80c0-8291378a0e4b",
+      "languages": [
+        "ita"
+      ],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto I. Recitativo \"Non lagrimate, o mie seguace\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 8: Minuet in A minor",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "a6b385d1-ceeb-48dd-b62b-6588dfa6abf5",
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type": "Key",
+          "value": "A minor"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 35: Minuet in D major",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "aad28e45-f76e-40ed-ad68-2758dd6287d2",
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C minor"
+        }
+      ],
+      "language": "eng",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "abfe1552-b154-35dd-a212-77121745d1e2",
+      "languages": [
+        "eng"
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II, no. 17. Trio \"The flocks shall leave the mountains\" (Galatea, Acis, Polyphemus)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "ita",
+      "aliases": [],
+      "iswcs": [],
+      "id": "ad12c063-b98f-3855-813b-3c07a4dc1a25",
+      "languages": [
+        "ita"
+      ],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto II, Scena I. Recitativo \"In van ti scuoti, in vano\" (Ercole)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "language": "eng",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "value": "B-flat major"
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II, no. 10. Choir \"Wretched lovers!\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": ""
+        },
+        {
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "English poet and dramatist"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "id": "ada097c4-71af-34c1-a4c9-0aa425e899b5",
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "iswcs": [],
+      "id": "afc09627-f705-4026-a94b-9d23ce53e1a1",
+      "languages": [],
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 5: Minuet in G major",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [
+        "eng"
+      ],
+      "id": "b25a27f8-6b74-35c1-b3b2-c815517133f9",
+      "iswcs": [],
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718"
+        },
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act II, no. 14. Aria \"Would you gain the tender creature\" (Damon)",
+      "attributes": [
+        {
+          "value": "F major",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Acis and Galatea, HWV 49: Act II, no. 18. Air: \"Would You Gain the Tender Creature\"",
+          "begin": null,
+          "sort-name": "Acis and Galatea, HWV 49: Act II, no. 18. Air: \"Would You Gain the Tender Creature\"",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        }
+      ],
+      "language": "eng",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9"
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 33: Minuet in D major",
+      "type": null,
+      "languages": [],
+      "id": "b76c26e9-6242-4dcb-807f-72ed32cc5423",
+      "iswcs": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "D major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "eng",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "value": "F major"
+        }
+      ],
+      "relations": [
+        {
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act I, no. 4. Aria \"Hush, ye pretty warbling quire!\" (Galatea)",
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "b9696ed2-5d33-3952-bb60-933ee35b0b9b"
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1866",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Alkan, Charles‐Valentin",
+            "country": "FR",
+            "name": "Charles‐Valentin Alkan",
+            "id": "62000bf9-9919-4dfb-9929-15f013fca57b",
+            "disambiguation": "French pianist and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1866",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "11 Grands préludes et une transcription d’après le Messie de Handel, op. 66: Nos. 26, 27 du Messie de Handel: Thy Rebuke Hath Broken His Heart / Behold, and See",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "ba92774a-a173-432c-a3e5-e836df8dc6ba",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "ita",
+      "aliases": [],
+      "languages": [
+        "ita"
+      ],
+      "iswcs": [],
+      "id": "bc5b4c99-8019-4bb7-8ba8-7a97f95d7703",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto I. Aria \"Farò così più bella\" (Alceste)",
+      "type": "Aria"
+    },
+    {
+      "type-id": null,
+      "language": "ita",
+      "aliases": [],
+      "attributes": [],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto II",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1726-11-10",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "id": "bccc1cec-6448-4a3a-86f0-b69b84eada2b",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "ita",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "ita"
+      ],
+      "id": "be79ef4f-1fdf-42a6-8a53-0fbd07c7ab77",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1711",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1711",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "A mirarvi io son intento, HWV 178",
+      "type": null
+    },
+    {
+      "iswcs": [],
+      "id": "c161aabb-1c0a-477c-ab7e-ba52565d3462",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Adagio in B minor / Allegro in D major, HWV 338",
+      "relations": [
+        {
+          "end": "1722",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1722",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type": "Key",
+          "value": "B minor"
+        },
+        {
+          "value": "D major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "type": null,
+      "title": "Acis and Galatea, HWV 49: Act II, no. 22. Choir \"Galatea, dry thy tears\"",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718"
+        },
+        {
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "c2d64228-2911-37d0-b5f6-1d88c742aad7",
+      "languages": [
+        "eng"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "eng",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat major"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 22: Minuet in A major",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "id": "c4af69a0-ed9a-498e-8702-d3e04c056fdc",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A major"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act I, no. 1. Sinfonia",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English poet and dramatist",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "country": "GB",
+            "sort-name": "Gay, John"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward"
+        }
+      ],
+      "id": "c618fe68-46a4-31fd-a299-72b82615ed2d",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "c7f71b05-182e-3cd2-b896-216907fd1c82",
+      "languages": [
+        "zxx"
+      ],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto II, Scena I. Sinfonia",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key"
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "cc197dc1-a7cb-410a-8357-4e3af5617664",
+      "languages": [],
+      "title": "37 Minuets, HWV A15 No. 20: Minuet in A major",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "12 concerti grossi, op. 6",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1739-10",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1739-09",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "id": "cea25928-6ad8-48e3-9e77-656cacf996c7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "id": "cfccdc67-cc99-49fa-8974-68837924b650",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 4: Minuet in D major",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key",
+          "value": "D major"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "value": "E minor"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 29: Minuet in E minor",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "iswcs": [],
+      "id": "d30e94e3-a299-4aba-a066-30e7042c9a7b",
+      "languages": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "d3b2ab69-2451-45b7-975c-6f47f5d4b003",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "sort-name": "Alkan, Charles‐Valentin",
+            "id": "62000bf9-9919-4dfb-9929-15f013fca57b",
+            "name": "Charles‐Valentin Alkan"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "11 Pieces dans le style religieux et un transcription du Messie de Handel, op. 72: Messiah, HWV 56, Part I: Pastoral Symphony",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "title": "37 Minuets, HWV A15 No. 9b: Minuet in G major",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "iswcs": [],
+      "id": "d3f7ceb8-64b6-4444-90ef-a2402fb8c570",
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key",
+          "value": "G major"
+        }
+      ]
+    },
+    {
+      "id": "d52688fc-6fc7-4af0-8f74-cf5a5cf08f5d",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "\"Sulla ruota di fortuna\" from Rinaldo",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Babell, William",
+            "name": "William Babell",
+            "id": "cc1ab072-8b0b-4e62-a261-8bfa6ed25a19",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "for harpsichord, Babell",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "attributes": [
+        {
+          "value": "E minor",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "languages": [],
+      "id": "d8460e6a-2807-419e-944e-e52799fd6034",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 1: Minuet in E minor"
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type": "Key",
+          "value": "G minor"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 28: Minuet in G minor",
+      "type": null,
+      "languages": [],
+      "id": "da7c201a-4ac0-46cf-9c7e-b3e83db98da5",
+      "iswcs": []
+    },
+    {
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act I, no. 8. Aria \"As when the dove laments her love\" (Galatea)",
+      "relations": [
+        {
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true
+        },
+        {
+          "attributes": [],
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist"
+        }
+      ],
+      "disambiguation": "",
+      "id": "dcb16f9e-d64a-39fd-adba-f4534c8644c5",
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ],
+      "aliases": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "eng",
+      "attributes": [
+        {
+          "value": "F major",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "37 Minuets, HWV A15 No. 25: Minuet in G major",
+      "type": null,
+      "languages": [],
+      "id": "e01cd714-20ce-4d2e-ba5a-2015db686513",
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 21: Minuet in D major",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "e1eb40ef-7c57-4568-91a8-117677eae0ee",
+      "languages": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "e3910f38-689b-386b-9875-f65a5adda919",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "ended": true,
+          "begin": "1718",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist"
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act I, no. 3. Recitative \"Ye verdant plains and woody mountains\" (Galatea)",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "eng",
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1718"
+        },
+        {
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "English poet and dramatist"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II, no. 12a. Recitativo \"Whither, fairest, art thou running\" (Polyphemus)",
+      "type": null,
+      "languages": [
+        "eng"
+      ],
+      "id": "e82a48af-52e6-33a6-b119-c7e8a47eca24",
+      "iswcs": [],
+      "type-id": null,
+      "language": "eng",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "eng",
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "Acis and Galatea, HWV 49: Act II, no. 16a. Recitativo \"Cease, oh cease, thou gentle youth\" (Galatea)",
+      "relations": [
+        {
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "ea93626a-68c4-38f9-aa86-a47586a60ab9",
+      "languages": [
+        "eng"
+      ]
+    },
+    {
+      "languages": [
+        "eng"
+      ],
+      "id": "ecfd048e-1604-4abc-8494-0ab9732c155c",
+      "iswcs": [],
+      "relations": [
+        {
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "disambiguation": "English poet and dramatist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Acis and Galatea, HWV 49",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "eng"
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "[unknown work by George Fredric Handel]",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "country": "GB",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "iswcs": [],
+      "id": "f05e3271-d568-43e3-9425-160bbef3b48b",
+      "languages": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true,
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gay, John",
+            "country": "GB",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Aria",
+      "title": "Acis and Galatea, HWV 49: Act I, no. 6. Aria \"Shepherd, what art thou pursuing?\" (Damon)",
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "f16e88c2-7d2b-3285-a576-f37b68dac474",
+      "aliases": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "eng",
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "value": "A minor"
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "id": "f7823813-a1f4-4124-919f-6e6dac0f79a9",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "37 Minuets, HWV A15 No. 14: Minuet in A minor",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "id": "f8a6aef5-c749-36da-bf80-4e17dc763825",
+      "languages": [
+        "eng"
+      ],
+      "title": "Acis and Galatea, HWV 49: Act I, no. 5a. Recitative \"Stay, shepherd, stay!\" (Damon)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "begin": "1718",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f",
+            "name": "John Gay",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "English poet and dramatist"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1718",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": "eng",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "eng",
+      "aliases": [],
+      "iswcs": [],
+      "id": "fd387998-e48c-31d3-ac00-f12c37c9943c",
+      "languages": [
+        "eng"
+      ],
+      "title": "Acis and Galatea, HWV 49: Act II, no. 18. Recitativo \"Help, Galatea!\" (Acis)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1718",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1718",
+          "ended": true
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": "1718",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "English poet and dramatist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Gay, John",
+            "name": "John Gay",
+            "id": "b99916a0-eb72-4145-80ad-1b4516db1d5f"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1718"
+        }
+      ]
+    }
+  ]
+}

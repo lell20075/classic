@@ -1,0 +1,504 @@
+{
+  "created": "2026-08-20T08:13:59.651Z",
+  "count": 1,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Ludwig van Beethoven",
+      "sort-name": "Beethoven, Ludwig van",
+      "gender": "male",
+      "country": "DE",
+      "area": {
+        "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Germany",
+        "sort-name": "Germany",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "b86b7e97-c4e2-4ec2-942b-5a6cd8eea1da",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Bonn",
+        "sort-name": "Bonn",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "afff1a94-a98b-4322-8874-3148139ab6da",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Wien",
+        "sort-name": "Wien",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "German composer",
+      "ipis": [
+        "00002507239"
+      ],
+      "isnis": [
+        "0000000121268987"
+      ],
+      "life-span": {
+        "begin": "1770-12-17",
+        "end": "1827-03-26",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "路德維希・范・貝多芬",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "路德維希・范・貝多芬",
+          "locale": "zh_Hant_TW",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "貝多芬",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "貝多芬",
+          "locale": "zh_Hant_TW",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Bethovenas, Liudvigas van",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Liudvigas van Bethovenas",
+          "locale": "lt",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Beethoven",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Бетховен, Людвиг ван",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Людвиг ван Бетховен",
+          "locale": "ru",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven",
+          "name": "Бетховен",
+          "locale": "ru",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Бетховен, Л.",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Л. Бетховен",
+          "locale": "ru",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Bēthovens, Ludvigs van",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Ludvigs van Bēthovens",
+          "locale": "lv",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, L.Van",
+          "name": "L.Van Beethoven",
+          "locale": "en",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "bèi duō fēn",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "貝多芬",
+          "locale": "zh_Hant",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Bēthovens, L. Van",
+          "name": "L. Van Bēthovens",
+          "locale": "lv",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludvig Von",
+          "name": "Ludvig Von Beethoven",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwid van",
+          "name": "Ludwid van Beethoven",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig",
+          "name": "Ludwig Beethoven",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ベートーヴェン",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "ベートーヴェン",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Bethoveen",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Bethoveen",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, L. van",
+          "name": "L. van Beethoven",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig Von",
+          "name": "Ludwig Von Beethoven",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig Van (1770-1827)",
+          "name": "Ludwig Van Beethoven (1770-1827)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig van (1770-1827)",
+          "name": "Beethoven, Ludwig van (1770-1827)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig Van (1770 - 1827)",
+          "name": "Beethoven, Ludwig Van (1770 - 1827)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig Van",
+          "name": "Beethoven, Ludwig Van",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "L v Beethoven",
+          "name": "L v Beethoven",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "bheetoven",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "bheetoven",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig",
+          "name": "Beethoven, Ludwig",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven",
+          "name": "베토벤",
+          "locale": "ko",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, L. Von",
+          "name": "L. Von Beethoven",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "LvB",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "LvB",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig Von",
+          "name": "Beethoven, Ludwig Von",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludvig van",
+          "name": "Ludvig van Beethoven",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven _ Ludwig Van",
+          "name": "Beethoven _ Ludwig Van",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig van, 1770-1827",
+          "name": "Beethoven, Ludwig van, 1770-1827",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Beethoven, Ludwig van",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Ludwig van Beethoven",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ベートーヴェン ルートヴィヒヴァン",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "ルートヴィヒ・ヴァン・ベートーヴェン",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 25,
+          "name": "classical"
+        },
+        {
+          "count": 14,
+          "name": "german"
+        },
+        {
+          "count": 4,
+          "name": "german composer"
+        },
+        {
+          "count": 2,
+          "name": "orchestral"
+        },
+        {
+          "count": -3,
+          "name": "production music"
+        },
+        {
+          "count": 3,
+          "name": "opera"
+        },
+        {
+          "count": 5,
+          "name": "piano"
+        },
+        {
+          "count": 6,
+          "name": "pianist"
+        },
+        {
+          "count": 15,
+          "name": "composer"
+        },
+        {
+          "count": 4,
+          "name": "romantic"
+        },
+        {
+          "count": 4,
+          "name": "european"
+        },
+        {
+          "count": 1,
+          "name": "organ"
+        },
+        {
+          "count": 1,
+          "name": "symphony"
+        },
+        {
+          "count": 0,
+          "name": "art song"
+        },
+        {
+          "count": 1,
+          "name": "mass"
+        },
+        {
+          "count": 2,
+          "name": "concerto"
+        },
+        {
+          "count": 0,
+          "name": "lo spirito"
+        },
+        {
+          "count": 1,
+          "name": "complete"
+        },
+        {
+          "count": 0,
+          "name": "reader s"
+        },
+        {
+          "count": 3,
+          "name": "classical period"
+        },
+        {
+          "count": 3,
+          "name": "sonata"
+        },
+        {
+          "count": 1,
+          "name": "32 sonatas"
+        },
+        {
+          "count": 0,
+          "name": "opus 57"
+        },
+        {
+          "count": 1,
+          "name": "masterworks"
+        },
+        {
+          "count": 1,
+          "name": "klavierwerke"
+        },
+        {
+          "count": 0,
+          "name": "piano concerto no. 5"
+        },
+        {
+          "count": 0,
+          "name": "alicia de larrocha"
+        },
+        {
+          "count": 7,
+          "name": "romantic classical"
+        },
+        {
+          "count": 1,
+          "name": "beethoven gardiner"
+        },
+        {
+          "count": 2,
+          "name": "stephen kovacevich* - beethovestephen kovacevich plays beethoven"
+        }
+      ]
+    }
+  ]
+}

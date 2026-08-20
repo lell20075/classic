@@ -1,0 +1,4217 @@
+{
+  "works": [
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "000933ff-257f-4b02-85b6-df86c3538603",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Variation 7"
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\": Variation 2",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "id": "00fbe22b-02fe-469f-a6c0-2db1e88d4b97",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "iswcs": [],
+      "id": "0229f5c5-d29b-3eeb-a2c8-3e22396bbc43",
+      "languages": [],
+      "type": null,
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 6: Variation VI. Adagio",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [
+        {
+          "name": "Seven Variations in E-flat major, WoO 46: Variation VI",
+          "ended": false,
+          "sort-name": "Seven Variations in E-flat major, WoO 46: Variation VI",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "id": "02d90c03-85c3-455c-96f2-b47a470a9f31",
+      "languages": [],
+      "type": null,
+      "title": "7 Ländler in D major WoO 11 Coda",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "arr. piano",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "6 Variations for Piano in F major on an Original Theme, op. 34: Var. VI. Allegretto - Adagio molto",
+          "name": "6 Variations for Piano in F major on an Original Theme, op. 34: Var. VI. Allegretto - Adagio molto",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1802",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1802"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Variations for Piano in F major on an Original Theme, op. 34: Var. VI. Allegretto - Coda - Adagio molto",
+      "languages": [],
+      "iswcs": [],
+      "id": "04c93e65-0ce3-3d45-8fbf-984d8afb2b37"
+    },
+    {
+      "languages": [],
+      "id": "0536562d-5e89-304e-bdf2-655338249eb4",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1802",
+          "ended": true
+        }
+      ],
+      "title": "6 Variations for Piano in F major on an Original Theme, op. 34: Var III. Allegretto",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": []
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "id": "064dfaa8-b947-4daf-b9b6-2d6b084237c4",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "7 Variations on \"God Save the King\", WoO 78: Variation IV",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "title": "7 Ländler in D major WoO 11 No. 4",
+      "type": null,
+      "disambiguation": "arr. piano",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "iswcs": [],
+      "id": "0862e948-5119-4b6e-b5ca-132ef32e5e55",
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "8 Variations for Piano in F major on the Trio \"Tändeln und Scherzen\" from Franz X. Süssmayr's opera \"Soliman II\": Tema: Allegro risoluto",
+      "languages": [],
+      "id": "091112e1-6a40-47c5-9972-214fff49c0b3",
+      "iswcs": []
+    },
+    {
+      "title": "7 Variations on \"God Save the King\", WoO 78: Variation V. Con espressione",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "id": "0adfd8f2-ff0a-49ac-bdf6-b71951705d9e",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "id": "0d14c3b8-f5df-3e28-8bc5-dbff7dbed7a6",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Variation 1",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Variation 8",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "id": "0e49b1da-4e86-30aa-ad3b-873fb11fe875",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "begin": "1801",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "7 Bagatelles, op. 33: No. 5 in C major. Allegro ma non troppo",
+      "languages": [
+        "zxx"
+      ],
+      "id": "0e8cee2e-5af8-3ddd-94f4-802e2881fba4",
+      "iswcs": [],
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Bagatelle for Piano, op. 33 no. 5 in C major: Allegro ma non troppo",
+          "sort-name": "Bagatelle for Piano, op. 33 no. 5 in C major: Allegro ma non troppo",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "value": "C major"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Variation 5",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "id": "11c4d41f-b043-4d07-a77a-81bd8c9f02fb",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\": Thema: Allegretto",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "id": "129a9f0f-fdb7-42cb-85ac-1c853afa6a5e",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "A major",
+          "type": "Key",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Bagatelle for Piano, op. 33 no. 4 in A major: Andante",
+          "begin": null,
+          "sort-name": "Bagatelle for Piano, op. 33 no. 4 in A major: Andante"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "iswcs": [],
+      "id": "15e9e7c4-08b0-342a-9b3a-b652ca513a47",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "7 Bagatelles, op. 33: No. 4 in A major. Andante",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1802",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1801"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type": null,
+      "title": "8 Variations for Piano in F major on the Trio \"Tändeln und Scherzen\" from Franz X. Süssmayr's opera \"Soliman II\": Variation 4",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "16737f7e-6a84-4ab2-a3a7-962e637a0a6f",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "id": "168cc16b-1f95-3588-b443-4233e8ca3ab3",
+      "iswcs": [],
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Variation 2"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "id": "1724ed11-bade-4976-be0c-893cc68e5134",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "8 Variations for Piano in F major on the Trio \"Tändeln und Scherzen\" from Franz X. Süssmayr's opera \"Soliman II\": Variation 3",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Thema",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "181b564f-3f8b-3a82-89d0-124d5d9ec6d8",
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [
+        {
+          "sort-name": "Seven Variations in E-flat major, WoO 46: Variation VII",
+          "begin": null,
+          "name": "Seven Variations in E-flat major, WoO 46: Variation VII",
+          "ended": false,
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "iswcs": [],
+      "id": "1cdd9986-6a4a-3252-b408-c318f860dc6f",
+      "languages": [],
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 7: Variation VII. Allegro ma non troppo",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Variation 3",
+      "type": null,
+      "languages": [],
+      "id": "20b715a9-463d-353b-b5ae-13e4b1e9d0fb",
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Variation 1",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "20f27365-e789-4493-abed-b53960dee464",
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "id": "26221397-ce95-3500-8620-9c532bee2061",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Variation 5",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "26b85f57-cf20-47d6-b23a-896b75dbf97a",
+      "relations": [
+        {
+          "begin": "1809",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-type": "artist",
+          "end": "1809",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Variations for Piano in D major on an Original Theme, op. 76: Variation 6",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key",
+          "value": "D major"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Bagatelle for Piano, Op. 33 No. 6 in D major: Allegretto quasi Andante",
+          "ended": false,
+          "name": "Bagatelle for Piano, Op. 33 No. 6 in D major: Allegretto quasi Andante"
+        },
+        {
+          "name": "Bagatelle for Piano, op. 33 no. 6 in D major: Allegretto quasi andante",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Bagatelle for Piano, op. 33 no. 6 in D major: Allegretto quasi andante",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "id": "2886a63e-c8e7-314f-93c5-0ce12ae52dfb",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1801",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1802"
+        }
+      ],
+      "title": "7 Bagatelles, op. 33: No. 6 in D major. Allegretto, quasi andante (Con una certa espressione parlante)",
+      "type": null
+    },
+    {
+      "iswcs": [],
+      "id": "2cfa8244-c055-4aeb-879b-424d19827868",
+      "languages": [],
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Variation 8: Allegro - Presto",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "E-flat major",
+          "type": "Key",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Bagatelle",
+          "name": "Bagatelle",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Bagatelle for Piano, Op. 33 No. 1 in E-flat major: Andante grazioso quasi allegretto",
+          "ended": false,
+          "sort-name": "Bagatelle for Piano, Op. 33 No. 1 in E-flat major: Andante grazioso quasi allegretto",
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "id": "30f0d049-827f-3651-bf50-c1e3181351d7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "7 Bagatelles, op. 33: No. 1 in E-flat major. Andante grazioso, quasi allegretto",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1801",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "id": "31318e75-dbec-47ef-82ab-1a0d834849d1",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "7 Variations on \"God Save the King\", WoO 78: Variation VII",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [
+        {
+          "value": "D major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "321b7c16-48ff-35b6-9a17-f057e448d9d0",
+      "disambiguation": "arr. piano",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1799",
+          "ended": true,
+          "begin": "1799",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "7 Ländler for Piano in D major, WoO 11",
+      "type": null
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "7 Variations on \"God Save the King\", WoO 78: Variation III",
+      "languages": [],
+      "iswcs": [],
+      "id": "360ed8bd-2467-40d4-8baa-63e028a2fd98",
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "disambiguation": "arr. piano",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "title": "7 Ländler in D major WoO 11 No. 3",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "365263f9-8008-4ec9-814c-e57c24061808",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1799",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1799",
+          "direction": "backward"
+        }
+      ],
+      "title": "8 Variations for Piano in F major on the Trio \"Tändeln und Scherzen\" from Franz X. Süssmayr's opera \"Soliman II\", WoO 76",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "46f043d4-30ee-337b-bd57-166fc9977408"
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "id": "47f10670-8dca-448b-ad7a-b7dc2c16d0c8",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "7 Bagatelles, op. 33: No. 3 in F major. Allegretto",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1801",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "languages": [],
+      "id": "48d92285-fb90-4fa5-b209-9600d9152271",
+      "iswcs": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "7 Variations on \"God Save the King\", WoO 78: Theme",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "491d769f-a1b1-4c0e-84c9-25baf4e1df21",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "6 Variations on \"Nel cor più non mi sento\" in G major, WoO 70: Variation I",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "id": "4a457a21-00b9-453d-b42a-4bdb6dbe94ae",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          }
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 1: Variation I",
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "4c2ef755-6d4a-357a-9acb-7167b06fd9c8",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1801",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1802"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "7 Bagatelles, op. 33: No. 7 in A-flat major. Presto",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type": "Key",
+          "value": "A-flat major"
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Bagatelle for Piano, op. 33 no. 7 in A-flat major: Presto",
+          "ended": false,
+          "name": "Bagatelle for Piano, op. 33 no. 7 in A-flat major: Presto",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        }
+      ],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\": Variation 6",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "iswcs": [],
+      "id": "5121ee6a-6b3e-4fdc-89b0-11c976a9ea68",
+      "languages": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 6: Variation VI. Adagio",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "id": "5417e06d-dab6-4d0b-bdfe-d4ac908b7954",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\": Variation 5",
+      "type": null,
+      "languages": [],
+      "id": "56856ae5-9760-4f9e-b899-b50a6d045256",
+      "iswcs": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "7 Variations on \"God Save the King\", WoO 78: Variation VI. Allegro alla marcia",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "57348917-d63f-49b5-85b7-46a41dcbda48",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "iswcs": [],
+      "id": "57740c06-e24e-3263-aeae-a0d80992bdaf",
+      "languages": [],
+      "type": null,
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46: Thema. Andante",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Seven Variations in E-flat major, WoO 46: Thema",
+          "sort-name": "Seven Variations in E-flat major, WoO 46: Thema",
+          "begin": null
+        }
+      ],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Variation 7",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "id": "58cdbad3-6187-361d-b7d0-8a138d8e95aa",
+      "iswcs": [],
+      "languages": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          }
+        }
+      ],
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 5: Variation V. Si prenda il tempo un poco più vivace",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "5c285585-6cbe-3dcb-b0df-d13a77a5031e",
+      "type-id": null,
+      "language": null,
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Seven Variations in E-flat major, WoO 46: Variation V",
+          "ended": false,
+          "name": "Seven Variations in E-flat major, WoO 46: Variation V",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "6344fb7d-c342-4a45-bb6f-11ae0a217f19",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "6 Variations on \"Nel cor più non mi sento\" in G major, WoO 70: Variation IV",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "id": "63bed7c7-61ac-3b64-8c6a-4605850812e2",
+      "languages": [],
+      "type": null,
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 4: Variation IV",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Seven Variations in E-flat major, WoO 46: Variation IV",
+          "name": "Seven Variations in E-flat major, WoO 46: Variation IV",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Variation 4",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "65862b28-eeff-4ff6-80c8-f61a82b9bb22"
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "6626c736-57b3-44e2-9e87-8fe4da90c9a1",
+      "languages": [],
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46: Thema. Andante",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "673a62f8-ef50-494b-87db-5350bd66d3fa",
+      "languages": [],
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\": Variation 4",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "F major",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\", WoO 75",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1799",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1799",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "iswcs": [],
+      "id": "6decec84-2c76-3f1b-ac8a-c8f623072f04",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "6ea9cb46-6484-4320-b6a6-ac74ef53d291",
+      "languages": [],
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Thema: Allegretto -",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1802",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1802"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Variations for Piano in F major on an Original Theme, op. 34: Tema. Adagio",
+      "languages": [],
+      "iswcs": [],
+      "id": "6fc10991-234a-3499-8af4-b9c1a8e95d1c",
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "6 Variations for Piano in F major on an Original Theme, Op. 34: Thema. Adagio. Cantabile",
+          "sort-name": "6 Variations for Piano in F major on an Original Theme, Op. 34: Thema. Adagio. Cantabile",
+          "begin": null
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "id": "70fe3f91-52b0-443f-b65d-a1df957fc817",
+      "iswcs": [],
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 2: Variation II",
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "id": "71f6f68e-1804-3289-becb-b7832cab8713",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Variation 6",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "75ddcbcc-4b34-3292-82a4-fb4f36d33fa8",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 2: Variation II",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Seven Variations in E-flat major, WoO 46: Variation II",
+          "name": "Seven Variations in E-flat major, WoO 46: Variation II",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 3: Variation III",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "id": "78571a76-6de7-439f-af2a-5e9016caa836",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "title": "8 Variations for Piano in F major on the Trio \"Tändeln und Scherzen\" from Franz X. Süssmayr's opera \"Soliman II\": Variation 1",
+      "type": null,
+      "languages": [],
+      "id": "78f5e831-c765-4d9a-9dfc-fc5fc6270ec9",
+      "iswcs": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "id": "7e7f9d98-ddf2-3570-a890-361cb2e7c918",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1802",
+          "ended": true
+        }
+      ],
+      "title": "6 Variations for Piano in F major on an Original Theme, op. 34: Var. V. Marcia. Allegretto",
+      "type": null,
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "80514b09-1baa-4d25-a6db-db67a89568d4",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "title": "6 Variations on \"Nel cor più non mi sento\" in G major, WoO 70: Variation II",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "834065a5-0f58-4ac4-9c51-4a7404e6c642",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "title": "6 Variations on \"Nel cor più non mi sento\" in G major, WoO 70: Thema [Andantino]",
+      "type": null
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Bagatelle for Piano, op. 33 no. 3 in F major: Allegretto",
+          "begin": null,
+          "name": "Bagatelle for Piano, op. 33 no. 3 in F major: Allegretto",
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1802",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1801"
+        }
+      ],
+      "title": "7 Bagatelles, op. 33: No. 3 in F major. Allegretto",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "83570405-bb0c-34fa-8eed-d3f4e46c9505"
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "arr. piano",
+      "type": null,
+      "title": "7 Ländler in D major WoO 11 No. 5",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "84533e51-18bf-467b-bacf-e863b862be1b"
+    },
+    {
+      "iswcs": [],
+      "id": "8520d239-fa22-4edf-998e-acdc902bf2e0",
+      "languages": [],
+      "type": null,
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\": Variation 1",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "type": null,
+      "title": "6 Variations for Piano in F major on an Original Theme, op. 34",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "id": "8567cf95-2e70-3023-a6d9-39934076009e",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "6 Piano Variations in F on an Original Theme, Op. 34",
+          "ended": false,
+          "name": "6 Piano Variations in F on an Original Theme, Op. 34"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "F major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 5: Variation V. Si prenda il tempo un poco più vivace",
+      "languages": [],
+      "id": "894fd2d4-971e-472f-97b5-4fffb3c7c93c",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "id": "900f0a97-3ede-3700-8788-32fc32332d00",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1792",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1792",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "named after work",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "535fdfed-3bca-40ad-966b-e67be7882d09",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Count Ferdinand Ernst Gabriel von Waldstein",
+            "id": "ccbf11b3-0f73-4207-a793-d67e8944eb51",
+            "country": null,
+            "sort-name": "Waldstein, Count Ferdinand Ernst Gabriel von",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "id": "94a19e47-2c1d-425b-b4f0-63d62d5bf788",
+      "iswcs": [],
+      "languages": [],
+      "title": "7 Bagatelles, op. 33",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1801",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": []
+    },
+    {
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "6 Variations for Piano in F major on an Original Theme, Op. 34: Var II. Allegro ma non troppo",
+          "begin": null,
+          "name": "6 Variations for Piano in F major on an Original Theme, Op. 34: Var II. Allegro ma non troppo",
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1802",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Variations for Piano in F major on an Original Theme, op. 34: Var II. Allegro, ma non troppo",
+      "languages": [],
+      "id": "9642447d-2d03-3672-8fb1-46e23b0338ec",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "name": "6 Variationen über das Duett \"Nel cor più\", WoO 70",
+          "ended": false,
+          "sort-name": "6 Variationen über das Duett \"Nel cor più\", WoO 70",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "id": "991b3aa9-325e-3566-a542-e6c0594cb85b",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "6 Variations for Piano in G major on the Duet \"Nel cor più non mi sento\" from Giovanni Paisiello's opera \"La molinara\", WoO 70",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1795",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1795"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Seven Variations in E-flat major, WoO 46: Variation III",
+          "ended": false,
+          "sort-name": "Seven Variations in E-flat major, WoO 46: Variation III",
+          "begin": null
+        }
+      ],
+      "id": "9c1e444a-6354-3863-9189-c1f80e8b20e6",
+      "iswcs": [],
+      "languages": [],
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 3: Variation III",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "6 Variations for Piano in F major on an Original Theme, Op. 34: Var. IV. Tempo di Menuetto",
+          "begin": null,
+          "name": "6 Variations for Piano in F major on an Original Theme, Op. 34: Var. IV. Tempo di Menuetto",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "name": "6 Variations for Piano in F major on an Original Theme, Op. 34: Var. IV. Tempo di menuetto",
+          "sort-name": "6 Variations for Piano in F major on an Original Theme, Op. 34: Var. IV. Tempo di menuetto",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "id": "9cbf4c8b-5b9f-3cb8-b21a-f9e334b98a59",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1802",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1802",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "6 Variations for Piano in F major on an Original Theme, op. 34: Var. IV. Tempo di Minuetto",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "id": "9eee96bd-f51c-433b-ac66-d70671fae7db",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "6 Variations on \"Nel cor più non mi sento\" in G major, WoO 70: Variation III",
+      "type": null
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\": Variation 7: Allegro - Allegro molto",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "a169f7df-55c9-451d-ae18-e77a53ec9a8b",
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Variation 6",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "a28823ae-e4ac-4123-9c74-7c533f599b2b"
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 7: Variation VII. Allegro ma non troppo",
+      "languages": [],
+      "id": "a410b607-e29c-4797-aea6-d19a433cf810",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "a5576326-f935-3fdd-a489-1d8d01afa6f3",
+      "languages": [],
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Variation 4",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "id": "a732a219-f54d-46c4-9bf4-fe7ef78d6df9",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "6 Variations on \"Nel cor più non mi sento\" in G major, WoO 70: Variation VI",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Variation 3",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "iswcs": [],
+      "id": "a758b773-1f13-4493-ba3d-80e289782188",
+      "languages": []
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "7 Variations on \"God Save the King\", WoO 78: Variation II",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "id": "a7c6e67c-04c1-44bd-a234-3310f6f9097f",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1802",
+          "direction": "backward",
+          "ended": true,
+          "end": "1803",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "7 Variations for Piano in C major on “God Save the King”, WoO 78",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a80cd2c2-aff7-339f-a830-e25c30a7225a",
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Seven Variations on \"God Save the King\"",
+          "begin": null,
+          "sort-name": "Seven Variations on \"God Save the King\"",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "C major"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "title": "8 Variations for Piano in F major on the Trio \"Tändeln und Scherzen\" from Franz X. Süssmayr's opera \"Soliman II\": Variation 2",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "aa7cda00-a57e-488f-a0df-af530d3eb5b7"
+    },
+    {
+      "iswcs": [],
+      "id": "b373bd0b-6648-4271-b2ec-3140e359a792",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "8 Variations for Piano in F major on the Trio \"Tändeln und Scherzen\" from Franz X. Süssmayr's opera \"Soliman II\", WoO 76: Variation 7",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "language": null,
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song-cycle",
+      "title": "8 Lieder, op. 52",
+      "languages": [],
+      "iswcs": [],
+      "id": "b4069c57-523c-4b58-8bc0-63128b07a31b"
+    },
+    {
+      "id": "b5752e15-26ca-4c3f-9c0f-12f1f9951ea0",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "7 Ländler in D major WoO 11 No. 1",
+      "type": null,
+      "disambiguation": "arr. piano",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "bf880a9b-486d-4c72-a237-2e0edfa1975b",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "title": "8 Variations for Piano in F major on the Trio \"Tändeln und Scherzen\" from Franz X. Süssmayr's opera \"Soliman II\", WoO 76: Variation 8. Allegro vivace",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "id": "c28da26d-655f-4916-8ef0-3dd2e57e9660",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "7 Variations on \"God Save the King\", WoO 78: Variation I",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [],
+      "id": "c2f77b2c-ea16-4836-a701-cbbc21a21220",
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 4: Variation IV",
+      "type": null,
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "c8ba003a-1b31-40f8-bf75-4a9ca396c0b5",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "arr. piano",
+      "type": null,
+      "title": "7 Ländler in D major WoO 11 No. 2"
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\": Variation 2",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "id": "ca265002-cf76-4374-83d8-0c53b17e25be",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "name": "Seven Variations in E-flat major, WoO 46: Variation I",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Seven Variations in E-flat major, WoO 46: Variation I",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        }
+      ],
+      "id": "cb3e4aff-51ff-38fd-b387-a326df4f035a",
+      "iswcs": [],
+      "languages": [],
+      "title": "7 Variations in E-flat major on Mozart's The Magic Flute: Duet \"Bei Männern, welche Liebe fühlen\", WoO 46 no. 1: Variation I",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "8 Variations for 2 Pianos in C major on a theme by Count Waldstein, WoO 67: Coda",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "id": "cbbdbd7e-b538-4ba5-8c59-74c4e778a2f9",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "id": "ce2d7e05-4249-4160-9611-4df320ca2f35",
+      "iswcs": [],
+      "disambiguation": "arr. piano",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "7 Ländler in D major WoO 11 No. 6",
+      "type": null
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Variations for Piano in F major on an Original Theme, op. 34: Var. I",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1802",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "id": "d0d12ae4-520e-3559-a608-7539c3f4468d",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "aliases": [
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "6 Variations for Piano in F major on a Swiss Song, WoO 64",
+          "ended": false,
+          "begin": null,
+          "sort-name": "6 Variations for Piano in F major on a Swiss Song, WoO 64"
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key"
+        }
+      ],
+      "type": null,
+      "title": "6 Variations for Piano on a Swiss Song in F major, WoO 64",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1792",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1790",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "id": "d141bae8-9caf-38b6-91fb-678237ae8fc9",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "aliases": [
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "8 Variations for Piano in C major on “Une fièvre brulante” from Grétry’s “Richard Cœur-de-Lion”, WoO 72",
+          "name": "8 Variations for Piano in C major on “Une fièvre brulante” from Grétry’s “Richard Cœur-de-Lion”, WoO 72",
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value": "C major",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1795",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1795",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "8 Variations for Piano in C major on the Romance \"Une fièvre brulante\" from Grétry's opera \"Richard Cœur de Lion\", WoO 72",
+      "languages": [
+        "zxx"
+      ],
+      "id": "dbd16c6c-1a98-3705-b0ab-a64dd2346f71",
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "7 Variations for Piano in F major on the Quartet \"Kind, willst du ruhig schlafen?\" from Peter Winter's opera \"Das unterbrochene Opferfest\": Variation 3",
+      "languages": [],
+      "iswcs": [],
+      "id": "dcd871f1-427e-45f4-95a9-a366d44fd10e"
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "dd0028e6-e796-476e-89e4-6364d3df9518",
+      "disambiguation": "arr. piano",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "7 Ländler in D major WoO 11 No. 7",
+      "type": null
+    },
+    {
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Bagatelle for Piano, op. 33 no. 2 in C major: Scherzo. Allegro",
+          "ended": false,
+          "name": "Bagatelle for Piano, op. 33 no. 2 in C major: Scherzo. Allegro"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major"
+        }
+      ],
+      "type": null,
+      "title": "7 Bagatelles, op. 33: No. 2 in C major. Scherzo. Allegro",
+      "relations": [
+        {
+          "begin": "1801",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1802",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "id": "f480a377-2d3d-3f53-9e6f-0ff68e41bc77",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Variations on \"Nel cor più non mi sento\" in G major, WoO 70: Variation V",
+      "languages": [
+        "zxx"
+      ],
+      "id": "feabbe39-a799-46d3-a6e9-7fc51c675e37",
+      "iswcs": []
+    }
+  ],
+  "work-offset": 200,
+  "work-count": 3032
+}

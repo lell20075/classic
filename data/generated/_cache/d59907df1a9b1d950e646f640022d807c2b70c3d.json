@@ -1,0 +1,390 @@
+{
+  "created": "2026-08-20T08:14:47.219Z",
+  "count": 3,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Edvard Grieg",
+      "sort-name": "Grieg, Edvard",
+      "gender": "male",
+      "country": "NO",
+      "area": {
+        "id": "6743d351-6f37-3049-9724-5041161fff4d",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Norway",
+        "sort-name": "Norway",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "34268a86-54ec-487d-afa3-1afe3266a382",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Bergen",
+        "sort-name": "Bergen",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "34268a86-54ec-487d-afa3-1afe3266a382",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Bergen",
+        "sort-name": "Bergen",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "composer",
+      "ipis": [
+        "00012696687"
+      ],
+      "isnis": [
+        "0000000122795367"
+      ],
+      "life-span": {
+        "begin": "1843-06-15",
+        "end": "1907-09-04",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "エドヴァルド・グリーグ",
+          "name": "エドヴァルド・グリーグ",
+          "locale": "ja_JP",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Grieg",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Grieg",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Grieg, Edvard Hagerup",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Edvard Hagerup Grieg",
+          "locale": null,
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Grieg, E.",
+          "name": "E.Grieg",
+          "locale": "en",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Edvard Greg",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Edvard Greg",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Edvart Grieg",
+          "name": "Edvart Grieg",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Grieg, Edvard (1843-1907)",
+          "name": "Grieg, Edvard (1843-1907)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Grieg, Edvard",
+          "name": "Grieg, Edvard",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "F. Grieg",
+          "name": "F. Grieg",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Edvard Grieg (1843-1907)",
+          "name": "Edvard Grieg (1843-1907)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Edvart Greig",
+          "name": "Edvart Greig",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "그리그",
+          "name": "그리그",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Grieg, Eduard",
+          "name": "Grieg, Eduard",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Griege",
+          "name": "Griege",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Greig",
+          "name": "Greig",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Edvard Greig",
+          "name": "Edvard Greig",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "E. Grieg",
+          "name": "E. Grieg",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Edvard Krieg",
+          "name": "Edvard Krieg",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Edvart Greg",
+          "name": "Edvart Greg",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Edward Grieg",
+          "name": "Edward Grieg",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Grieg Edvard",
+          "name": "Grieg Edvard",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 4,
+          "name": "classical"
+        },
+        {
+          "count": 5,
+          "name": "norwegian"
+        },
+        {
+          "count": 2,
+          "name": "orchestral"
+        },
+        {
+          "count": 0,
+          "name": "production music"
+        },
+        {
+          "count": 2,
+          "name": "opera"
+        },
+        {
+          "count": 7,
+          "name": "composer"
+        },
+        {
+          "count": 4,
+          "name": "romantic"
+        },
+        {
+          "count": 2,
+          "name": "european"
+        },
+        {
+          "count": 2,
+          "name": "norsk"
+        },
+        {
+          "count": 2,
+          "name": "symphony"
+        },
+        {
+          "count": 1,
+          "name": "quartet"
+        },
+        {
+          "count": 1,
+          "name": "string"
+        },
+        {
+          "count": 2,
+          "name": "concerto"
+        },
+        {
+          "count": 1,
+          "name": "string quartet"
+        },
+        {
+          "count": 2,
+          "name": "folkeromantikk"
+        },
+        {
+          "count": 2,
+          "name": "norwegian composer"
+        },
+        {
+          "count": 3,
+          "name": "romantic classical"
+        }
+      ]
+    },
+    {
+      "id": "bf4c270e-8c93-4cb9-a5d9-ca08f40cf52a",
+      "type": "Choir",
+      "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+      "score": 63,
+      "name": "Edvard Grieg Kor",
+      "sort-name": "Edvard Grieg Kor",
+      "country": "NO",
+      "area": {
+        "id": "6743d351-6f37-3049-9724-5041161fff4d",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Norway",
+        "sort-name": "Norway",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "6743d351-6f37-3049-9724-5041161fff4d",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Norway",
+        "sort-name": "Norway",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "2003",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Bergen Vocal Ensemble",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Bergen Vocal Ensemble",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "KorVest",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "KorVest",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    },
+    {
+      "id": "e298fc0f-6e79-4fa0-89c8-a0cca3bf1ff3",
+      "type": "Other",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "score": 62,
+      "name": "Edvard Grieg Committee",
+      "sort-name": "Edvard Grieg Committee",
+      "life-span": {
+        "ended": null
+      }
+    }
+  ]
+}

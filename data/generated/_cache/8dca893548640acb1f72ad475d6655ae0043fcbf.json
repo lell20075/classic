@@ -1,0 +1,6055 @@
+{
+  "works": [
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "artist": {
+            "country": "DE",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef",
+            "name": "Max Reger",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "sort-name": "Reger, Max",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "id": "003d711c-65a6-4fb0-bf82-13a106b69715",
+      "title": "An Wasserflüsenn Babylon, BWV 653b",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano, Reger"
+    },
+    {
+      "disambiguation": "for piano, Feinberg",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "0f082d51-f56e-44e2-a724-ac49f4f18c07",
+      "title": "An Wasserflüssen Babylon, BWV 653",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {},
+          "artist": {
+            "id": "d45c172a-05ae-4994-8f3b-211206b8bc35",
+            "country": "RU",
+            "type": "Person",
+            "name": "Самуил Евгеньевич Фейнберг",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Feinberg, Samuil Evgenyevich"
+          },
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          }
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "0f48b164-b165-4339-a561-74274acf485d",
+      "title": "autumn G",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "pop'n music"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "108c22dc-79fd-3fc3-a619-d1753e9d3600",
+      "title": "Aria variata, BWV 989: II. Var. 1 (Largo)"
+    },
+    {
+      "attributes": [],
+      "id": "13465dba-9ce3-406b-aedc-2da391373259",
+      "title": "Aria “ Schaffs mit mir, Gott, nach deinem Willen”, BWV 515a",
+      "language": "deu",
+      "type": "Aria",
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "Aria “Schaffs mit mir, Gott, nach deinem Willen”, BWV 515",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Aria “Schaffs mit mir, Gott, nach deinem Willen”, BWV 515",
+          "locale": null
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9"
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "title": "Aria variata, BWV 989: I. Thema",
+      "id": "18f7dc5e-75f4-376f-b45f-a6f16fa9f6f0",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          }
+        },
+        {
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "sort-name": "Stokowski, Leopold",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "conductor",
+            "name": "Leopold Stokowski",
+            "type": "Person",
+            "country": "GB",
+            "id": "cf446851-7c71-4822-a3b9-333b87ff2b60"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "orchestrator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "1c295267-910a-48c3-8f12-ddef2f76628e",
+      "title": "Arioso form Keyboard Concerto no. 5 in F minor, BWV 1056",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "Stokowski orchestration"
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1713",
+          "begin": "1713",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          }
+        }
+      ],
+      "language": "deu",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": V. \"Alles mit Gott und nichts ohn' ihn wird einher edlen Segen ziehn\"",
+      "id": "1de131a9-dcdb-4bc8-a6d9-7f89360e0125",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "G minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "id": "1dea19b0-a5b6-4a36-9840-c4175948b429",
+      "title": "Andante in G minor, BWV 969",
+      "type-id": null,
+      "disambiguation": "attribution doubtful",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "id": "1df7aa1a-0621-4c93-99df-f58cb79f7a66",
+      "title": "Aus tiefer Not schrei ich zu dir, Emans 34",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "attribution doubtful",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "languages": [
+        "fin"
+      ],
+      "iswcs": [],
+      "language": "fin",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gounod, Charles",
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "country": "FR",
+            "type": "Person",
+            "name": "Charles Gounod"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "artist": {
+            "country": "FI",
+            "id": "8837ccde-44f5-4314-b4eb-2f62f96a7c89",
+            "type": "Person",
+            "name": "Markku Salo",
+            "disambiguation": "lyricist",
+            "sort-name": "Salo, Markku",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "translator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "attributes": [],
+      "id": "1e15465f-f99c-4787-943a-068cbc093da3",
+      "title": "Ave Maria"
+    },
+    {
+      "disambiguation": "Japanese translation of Bach/Gounod's \"Ave Maria\"",
+      "languages": [
+        "jpn"
+      ],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [
+        {
+          "type": "JASRAC ID",
+          "value": "028-5787-1",
+          "type-id": "31048fcc-3dbb-3979-8f85-805afb933e0c"
+        }
+      ],
+      "id": "1fee3df7-47ce-4835-b3ca-dde62a0a24d2",
+      "title": "Ave Maria",
+      "language": "jpn",
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Charles Gounod",
+            "type": "Person",
+            "country": "FR",
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "sort-name": "Gounod, Charles",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          }
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "name": "[anonymous]",
+            "type": "Other",
+            "disambiguation": "special purpose artist",
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "artist": {
+            "sort-name": "Horiuchi, Keizō",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "堀内敬三",
+            "type": "Person",
+            "country": "JP",
+            "id": "b63b2dcb-8f08-4420-8f9e-7de2ff271f61"
+          },
+          "type": "translator",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "2127742d-3df5-4992-a0e1-0c22b1bce9d1",
+      "title": "Allein Gott in derHöh’ sei Ehr’, Emans 25",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "title": "Aria variata, BWV 989: VIII. Var. 7 (Un poco allegro)",
+      "id": "2441cd2c-9ae0-3c9e-a9ba-8526c2e71a15",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Allein Gott in der Höh' sei Ehr' (BWV 715)",
+          "type": null,
+          "begin": null,
+          "sort-name": "Allein Gott in der Höh' sei Ehr' (BWV 715)",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null
+        },
+        {
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Von Lob und Dank: Choralvorspiel, BWV 715 \"Allein Gott in der Höh sei Ehr\"",
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Von Lob und Dank: Choralvorspiel, BWV 715 \"Allein Gott in der Höh sei Ehr\"",
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "id": "2487d07a-0c84-3010-a49a-e8e631f58277",
+      "title": "Allein Gott in der Höh sei Ehr, BWV 715",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "nob"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "26bc6b5f-9425-4948-8d4e-a980640a03c8",
+      "title": "Av dypest nød jeg rope må",
+      "language": "nob",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          }
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "id": "2735d5f5-19b6-3873-b94a-ee0cbf4171bd",
+      "title": "Allein Gott in der Höhe sei Ehr",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "unspecified version",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "name": "Johann Gottfried Walther",
+            "type": "Person",
+            "id": "afbf0e97-e8c5-4d4a-a1fd-0655f5667e73",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Walther, Johann Gottfried",
+            "disambiguation": ""
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "previous attribution",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "title": "Allein Gott in der Höh sei Ehr, Emans 24",
+      "id": "2bb42b24-45e9-49f6-9cbe-ef9d4df6ef30",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "previously BWV 835",
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "id": "3addeeb4-e758-45cc-a655-8d7f1b3977af",
+            "type": "Person",
+            "name": "Johann Philipp Kirnberger",
+            "disambiguation": "",
+            "sort-name": "Kirnberger, Johann Philipp",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type": "previous attribution",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "2cc93591-0cb0-44d0-9914-f31f9fb2ac9a",
+      "title": "Allemande in A minor, EngK 74",
+      "attributes": [
+        {
+          "value": "A minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "for organ, Gouin",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        },
+        {
+          "artist": {
+            "id": "d2f831fe-fd99-45bb-860b-ec5980949ce1",
+            "country": null,
+            "type": "Person",
+            "name": "Pierre Gouin",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gouin, Pierre"
+          },
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {},
+          "attributes": [
+            "organ"
+          ],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {
+            "organ": "55a37f4f-39a4-45a7-851d-586569985519"
+          },
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "instrument arranger"
+        }
+      ],
+      "attributes": [],
+      "id": "32c4d0fd-480e-4d66-81d7-703a61a990e2",
+      "title": "Aus Cantata “Was mir behagt, ist nur die muntre Jagd”, BWV 208.: IX. Aria “Schafe können sicher weiden”"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "BWV Anh. 48, Emans 23",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Gottfried Walther",
+            "country": "DE",
+            "id": "afbf0e97-e8c5-4d4a-a1fd-0655f5667e73",
+            "sort-name": "Walther, Johann Gottfried",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "previous attribution"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "368cddc0-9f31-4dba-8920-04cff0d83608",
+      "title": "Allein Gott in der Höh sei Ehr, BWV App C, S. 713",
+      "attributes": [
+        {
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key",
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "id": "cf446851-7c71-4822-a3b9-333b87ff2b60",
+            "name": "Leopold Stokowski",
+            "type": "Person",
+            "disambiguation": "conductor",
+            "sort-name": "Stokowski, Leopold",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da"
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Air on the G String",
+          "type": "Search hint",
+          "ended": false,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "locale": null,
+          "sort-name": "Air on the G String",
+          "primary": null,
+          "end": null,
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "id": "37c945d8-30eb-41f6-bd9a-0ed10b8d10d5",
+      "title": "Aria from Overture no. 3, BWV 1068",
+      "type-id": null,
+      "disambiguation": "\"Air on the G-string\", Stokowski orchestration",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "384702e8-5454-3710-af91-653c3c96e406",
+      "title": "Aria variata, BWV 989: V. Var. 4 (Allegro)"
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "attribution doubtful",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "id": "3ab914ba-4afd-326f-b64a-6a697b68eb33",
+      "title": "Aria di Giovannini, BWV 518: Willst du dein Herz mir schenken",
+      "attributes": [],
+      "aliases": [],
+      "type": "Aria",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "id": "3b7c46fc-5672-332d-ba14-3546d4d0af12",
+      "title": "Aria variata, BWV 989: VI. Var 5 (Un poco allegro)"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Allein Gott in der Höh' sei Ehr' (BWV 717)",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Allein Gott in der Höh' sei Ehr' (BWV 717)",
+          "locale": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "id": "3bb42ad9-99ba-39a3-9200-b0404dc8b120",
+      "title": "Allein Gott in der Höh sei Ehr, BWV 717",
+      "attributes": [
+        {
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key",
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "id": "3c427960-f18c-3155-afe2-e7c610506343",
+      "title": "Aria variata, BWV 989: XI. Var. 10",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          },
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1709",
+          "begin": "1709",
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "\"Aria variata alla maniera italiana\" in A minor, BWV 989",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "\"Aria variata alla maniera italiana\" in A minor, BWV 989",
+          "type-id": null
+        }
+      ],
+      "language": "zxx",
+      "id": "45234525-e7d6-342c-80d4-6b8b72e5c36c",
+      "title": "Aria variata, BWV 989",
+      "attributes": [
+        {
+          "value": "A minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "49e24264-f807-4218-828b-03d49d27b1fa",
+      "title": "AveMaria_2010",
+      "attributes": [
+        {
+          "type-id": "9e0765a1-1505-3ca9-9147-8dcbb0aa9cec",
+          "value": "C-1264118085",
+          "type": "CASH ID"
+        },
+        {
+          "type-id": "31048fcc-3dbb-3979-8f85-805afb933e0c",
+          "value": "168-2530-6",
+          "type": "JASRAC ID"
+        }
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "country": "FR",
+            "type": "Person",
+            "name": "Charles Gounod",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gounod, Charles"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "name": "高橋洋子",
+            "country": "JP",
+            "id": "7004bc31-23ee-4216-8d74-0d230e88079f",
+            "sort-name": "Takahashi, Yoko",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist"
+        }
+      ],
+      "aliases": [],
+      "language": "jpn",
+      "iswcs": [
+        "T-909.773.055-7"
+      ],
+      "languages": [
+        "jpn"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for piano, Saint-Säens",
+      "type-id": null,
+      "title": "Andantino from Cantata, BWV 8",
+      "id": "4a1b672e-90a3-4128-ac8b-4e85cafa466f",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Saint‐Saëns, Camille",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "name": "Camille Saint‐Saëns",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type": "previous attribution",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "id": "4bb54220-cdc4-461c-a1ef-283820a82ced",
+      "title": "Allemande in C minor, BWV 834",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "C minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "4d984f91-7878-4534-aff7-dafb3b09d248",
+      "title": "Ave Maria",
+      "attributes": [],
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        },
+        {
+          "type": "lyricist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Malt, Dagfinn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Dagfinn Malt",
+            "country": "NO",
+            "id": "51f855d2-ffd3-4c20-aaca-b12ceeb52532"
+          }
+        }
+      ],
+      "language": "nor",
+      "iswcs": [],
+      "languages": [
+        "nor"
+      ],
+      "disambiguation": "Norwegian song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F major"
+        }
+      ],
+      "title": "Aria F-Dur, BWV 587",
+      "id": "528d83bd-44a3-3c58-890c-ff8df95896a5",
+      "language": "zxx",
+      "aliases": [
+        {
+          "type": null,
+          "name": "Aria in F major (BWV 587)",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Aria in F major (BWV 587)",
+          "begin": null
+        }
+      ],
+      "type": "Aria",
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Couperin, François",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer of the Baroque era",
+            "type": "Person",
+            "name": "François Couperin",
+            "country": "FR",
+            "id": "86523090-6085-42c1-80b7-772f1bc80472"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {
+            "pipe organ": "39d85868-3476-45cc-94d0-3d43e3135921"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [
+            "pipe organ"
+          ],
+          "source-credit": "",
+          "attribute-credits": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          }
+        }
+      ],
+      "disambiguation": "Arrangement from Les Nation by Francois Couperin, probably an early version",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9"
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1853",
+          "attribute-ids": {},
+          "begin": "1853",
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gounod, Charles",
+            "disambiguation": "French composer",
+            "name": "Charles Gounod",
+            "type": "Person",
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "country": "FR"
+          }
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "name": "Nigel Kennedy",
+            "type": "Person",
+            "country": "GB",
+            "id": "2171e02c-e6c5-4109-85b7-ce4f13576a36",
+            "sort-name": "Kennedy, Nigel",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "violinist"
+          },
+          "type": "orchestrator",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "John Lenehan",
+            "type": "Person",
+            "id": "8442e74e-65c4-4304-b3c1-187c8207b8cb",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Lenehan, John",
+            "disambiguation": "classical pianist"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "orchestrator",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "56d307ed-3a88-3bd5-8094-f875ec0a74f1",
+      "title": "Ave Maria",
+      "type-id": null,
+      "disambiguation": "for violin and orchestra, orch. Kennedy & Lenehan",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1713",
+          "end": "1713",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "5b353659-9fb0-46fc-8d82-843096d152bd",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": XI. \"Alles mit Gott und nichts ohn' ihn wird einher Seelensegen ziehn\""
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1713",
+          "end": "1713",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "deu",
+      "id": "5d419cff-551c-4a13-9b9a-963e4d132eb8",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": IX. \"Alles mit Gott und nichts ohn' ihn wird einher reichen Segen ziehn\"",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "name": "Franz Liszt"
+          }
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "60886c58-93b2-4b9f-be28-371ff076d113",
+      "title": "Andante from \"Aus tiefer Noth schrei ich zu Dir\", S. 660/2"
+    },
+    {
+      "language": "deu",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": "1713",
+          "begin": "1713",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "attributes": [],
+      "id": "621ddf70-b1e4-49a1-abd4-e55b2a34a094",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": X. \"Alles mit Gott und nichts ohn' ihn wird einher neuen Segen ziehn\"",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": []
+    },
+    {
+      "iswcs": [
+        "T-800.625.507-9"
+      ],
+      "languages": [
+        "lat"
+      ],
+      "disambiguation": "Freddy Quinn arrangement",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "63e807f5-f306-4fac-a58c-cf11deba9740",
+      "title": "Ave Maria",
+      "attributes": [
+        {
+          "type-id": "01eeee67-f514-3801-bdce-279e04872f91",
+          "value": "499152-002",
+          "type": "GEMA ID"
+        }
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "id": "9f23b139-e3b7-49c4-b17c-460c5d50ae52",
+            "country": "DE",
+            "type": "Person",
+            "name": "Freddy Quinn",
+            "disambiguation": "Austrian singer and actor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Quinn, Freddy"
+          },
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "name": "Charles Gounod",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "sort-name": "Gounod, Charles",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1853",
+          "begin": "1853",
+          "attribute-ids": {}
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          }
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[anonymous]",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "country": "XW",
+            "type": "Other",
+            "name": "[anonymous]"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "lat"
+    },
+    {
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist",
+            "name": "[anonymous]",
+            "type": "Other",
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088"
+          }
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, Salomon",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Salomon Franck",
+            "id": "efdb23e5-03f1-41ab-b578-d601da9c9fd4",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "previous attribution"
+        },
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "previous attribution",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "3c0e34cd-0008-4747-9451-617a22d2d070",
+            "country": "DE",
+            "type": "Person",
+            "name": "Georg Melchior Hoffmann",
+            "disambiguation": "composer and organist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Hoffmann, Georg Melchior"
+          },
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd"
+        }
+      ],
+      "type": "Aria",
+      "aliases": [],
+      "language": "deu",
+      "id": "6734be78-4f80-4444-8fe5-ee93888a2da5",
+      "title": "Aria, BWV 53 \"Schlage doch, gewünschte Stunde\"",
+      "attributes": [
+        {
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano, Saint-Säens",
+      "type-id": null,
+      "id": "6f89994a-4ce6-471a-a885-453ab68727ba",
+      "title": "Andante from Sonata no. 2 for Solo Violin, BWV 1003",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "arranger",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Saint‐Saëns, Camille",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Camille Saint‐Saëns",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "country": "FR"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": "1713",
+          "begin": "1713",
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "id": "74aef24b-3fab-453e-968d-2921491ba391",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": II. \"Alles mit Gott und nichts ohn' ihn wird einher Jesus Segen ziehn\"",
+      "attributes": []
+    },
+    {
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "sort-name": "Ave Maria (Bach/Gounod)",
+          "locale": null,
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Ave Maria (Bach/Gounod)",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "name": "Ave Maria (J.S. Bach / Gounod)",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Ave Maria (J.S. Bach / Gounod)",
+          "locale": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Ave Maria in C major",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Ave Maria in C major"
+        },
+        {
+          "begin": null,
+          "locale": null,
+          "sort-name": "Ave Maria in E-flat major",
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Ave Maria in E-flat major",
+          "type": null
+        },
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Ave Maria: arr. from Bach's Prelude no. 1 BWV 846",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "name": "Ave Maria: arr. from Bach's Prelude no. 1 BWV 846"
+        },
+        {
+          "end": null,
+          "primary": true,
+          "sort-name": "Méditation sur le 1er prélude de piano de S. Bach",
+          "locale": "fr",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": "1853",
+          "type": "Work name",
+          "name": "Méditation sur le 1er prélude de piano de S. Bach",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "name": "Prelude C major - Ave Maria (Bach-Gounod)",
+          "type": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Prelude C major - Ave Maria (Bach-Gounod)",
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gounod, Charles",
+            "disambiguation": "French composer",
+            "name": "Charles Gounod",
+            "type": "Person",
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "country": "FR"
+          },
+          "attribute-values": {},
+          "target-credit": "Charles Gounod",
+          "attributes": [],
+          "source-credit": "",
+          "end": "1853",
+          "attribute-ids": {},
+          "begin": "1853",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "attribute-values": {},
+          "target-credit": "Johann Sebastian Bach",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist",
+          "artist": {
+            "sort-name": "[anonymous]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist",
+            "type": "Other",
+            "name": "[anonymous]",
+            "country": "XW",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "[anonymous]"
+        }
+      ],
+      "language": "lat",
+      "id": "77704195-246a-30bc-867a-e6a1c17801cb",
+      "title": "Ave Maria",
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "lat"
+      ],
+      "iswcs": [],
+      "disambiguation": "Bach/Gounod"
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "An Wasserflüssen Babylon (BWV 653b)",
+          "locale": null,
+          "begin": null,
+          "type": null,
+          "name": "An Wasserflüssen Babylon (BWV 653b)",
+          "ended": false
+        },
+        {
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "An Wasserflüssen Babylon alio modo, BWV 653b",
+          "locale": null,
+          "begin": null,
+          "type": null,
+          "name": "An Wasserflüssen Babylon alio modo, BWV 653b",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "id": "7feccbfb-f917-392b-8fca-86018bea1ff6",
+      "title": "An Wasserflüssen Babylon, BWV 653b",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "id": "7ff7cdee-47fe-4f09-a419-69fc580f21fa",
+      "title": "Ave Maria, CG 89",
+      "language": null,
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "name": "Martin Fröst",
+            "type": "Person",
+            "id": "cc5b4a96-954d-45ad-9675-04958e1c9258",
+            "country": "SE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fröst, Martin",
+            "disambiguation": "Swedish clarinetist"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        },
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "primary": true,
+          "end": null,
+          "sort-name": "Meditation on J.S. Bach’s “Prelude in C Major, BWV 846”",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "type": "Work name",
+          "name": "Meditation on J.S. Bach’s “Prelude in C Major, BWV 846”",
+          "ended": false
+        }
+      ],
+      "disambiguation": "Arr. by Martin Fröst, for clarinet and cello",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "id": "818ded5c-baa7-4ca2-ad0c-e468f7de930c",
+      "title": "Aria “Warum betrübst du dich”, BWV 516",
+      "attributes": [
+        {
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Wilhelm Friedemann",
+            "id": "4af324c6-0a7c-4c84-b7ce-c60ffe4a8f33",
+            "country": "DE",
+            "type": "Person",
+            "name": "Wilhelm Friedemann Bach"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "id": "81b70037-1670-4f2f-b8cc-2d68f7994358",
+      "title": "Allemande in G minor, BWV 836",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G minor",
+          "type": "Key",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "Stokowski orchestration",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "Aus der Tiefe rufe ich",
+      "id": "82d1c953-55e4-46e8-8d27-037f35b214f6",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "id": "f6486fc7-90ef-48ad-8ca3-905af1354afe",
+            "name": "Carl Philipp Emanuel Bach",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "sort-name": "Bach, Carl Philipp Emanuel",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "orchestrator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "id": "cf446851-7c71-4822-a3b9-333b87ff2b60",
+            "country": "GB",
+            "name": "Leopold Stokowski",
+            "type": "Person",
+            "disambiguation": "conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Stokowski, Leopold"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "previous attribution",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "id": "89fb55bf-8822-3f4c-8cd3-4f8a7ce020a1",
+      "title": "Aria, BWV 508 “Bist du bei mir”",
+      "language": "deu",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Stölzel, Gottfried Heinrich",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Gottfried Heinrich Stölzel",
+            "id": "38ed646d-8a2f-44b3-b69a-3904db4ba37b",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "XW",
+            "id": "125ec42a-7229-4250-afc5-e057484327fe",
+            "type": "Other",
+            "name": "[unknown]",
+            "disambiguation": "Special Purpose Artist – Do not add releases here, if possible.",
+            "sort-name": "[unknown]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86"
+          },
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "previous attribution",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        }
+      ],
+      "type": "Aria",
+      "aliases": [
+        {
+          "type": null,
+          "name": "\"Bist du bei mir\" aria BWV 508",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "\"Bist du bei mir\" aria BWV 508",
+          "locale": null,
+          "begin": null
+        },
+        {
+          "sort-name": "Aria \"Bist du bei mir\", BWV 508",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Aria \"Bist du bei mir\", BWV 508",
+          "type": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Aria, BWV 508 \"Bist du bei mir\"",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "sort-name": "Aria, BWV 508 \"Bist du bei mir\"",
+          "locale": null,
+          "type-id": null
+        },
+        {
+          "name": "Bist du bei mir (If you are beside me) , BWV508 from the Notebook of Anna Magdalena Bach",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Bist du bei mir (If you are beside me) , BWV508 from the Notebook of Anna Magdalena Bach",
+          "end": null,
+          "primary": null,
+          "begin": null
+        }
+      ],
+      "disambiguation": "previously attributed to Bach",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "catch all for arrangements",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "id": "8dbce42f-42a6-402f-afac-8fad2527531f",
+      "title": "Aus tiefer Not schrei ich zu dir, BWV 686",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "90b4a7da-f5a7-409d-993d-302149c728cf",
+      "title": "An Wasserflüssen Babylon, BWV 653b",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          }
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "Stokowski orchestration",
+      "type-id": null,
+      "id": "90bfa4ed-faed-4162-8696-69fa23bae4c0",
+      "title": "Aus tiefer Not schrei ich zu dir, BWV 686",
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "id": "cf446851-7c71-4822-a3b9-333b87ff2b60",
+            "country": "GB",
+            "type": "Person",
+            "name": "Leopold Stokowski",
+            "disambiguation": "conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Stokowski, Leopold"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Orito, Shinji",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "JP",
+            "id": "8adb8b52-8147-4fb2-ac64-034f4abd0f83",
+            "type": "Person",
+            "name": "折戸伸治"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "K. Juno",
+            "type": "Person",
+            "id": "0841c178-508a-4bed-8524-3e5035bcef58",
+            "country": null,
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Juno, K.",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "language": null,
+      "id": "92634cd1-80fc-3bf8-84d5-0c76c1ad8d0f",
+      "title": "ARIA - beyond the air -",
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for voice, violin and organ, Liszt",
+      "relations": [
+        {
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "name": "Franz Liszt",
+            "type": "Person"
+          }
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "9285ccf0-3971-42bd-952c-577bb972ab96",
+      "title": "Aria \"Erbarme dich\"",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "933f2cd8-fd45-3f39-a6af-5366c5f5c347",
+      "title": "Aria variata, BWV 989: IV. Var. 3",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "id": "98d97259-c92c-4571-9a52-25e674b74e7b",
+      "title": "Allein zu dir, Herr Jesu Christ, BWV 1100",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "catch all for arrangements",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "9a625067-27ca-4c5e-b835-dc240ee8000d",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": VI. \"Alles mit Gott und nichts ohn' ihn wird einher Lebens-Segen ziehn\"",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": "1713",
+          "attribute-ids": {},
+          "begin": "1713",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Choralbearbeitung, BWV 686 \"Aus tiefer Not schrei ich zu dir\"",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Choralbearbeitung, BWV 686 \"Aus tiefer Not schrei ich zu dir\"",
+          "primary": null,
+          "end": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "id": "a11b562a-a72b-3322-986e-f23103daacdd",
+      "title": "Aus tiefer Not schrei ich zu dir, BWV 686",
+      "attributes": [
+        {
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "a4b6b169-f665-35d9-923d-645c5d77100e",
+      "title": "Aus tiefer Not schrei ich zu dir, BWV 687",
+      "attributes": [
+        {
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type": "Key",
+          "value": "F-sharp major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1739",
+          "attribute-ids": {},
+          "begin": "1739",
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "type-id": null,
+          "sort-name": "Aus tiefer Not schrei ich zu dir alio modo, BWV 687",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Aus tiefer Not schrei ich zu dir alio modo, BWV 687",
+          "type": null,
+          "ended": false
+        },
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Aus tiefer Not schrei ich zu dir, BWV 687",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Aus tiefer Not schrei ich zu dir, BWV 687",
+          "type": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "catch-all for arrangements of the Bach / Gounod work",
+      "type-id": null,
+      "title": "Ave Maria",
+      "id": "a5abe72c-d01b-4b0f-b2ac-a6609b5e169b",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "country": "FR",
+            "name": "Charles Gounod",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gounod, Charles"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Diva : Ave Maria",
+          "locale": null,
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "Diva : Ave Maria",
+          "type": null
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "アヴェ・マリア (グノー)",
+          "ended": false,
+          "type": null,
+          "name": "アヴェ・マリア (グノー)"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "title": "Allemande and Courante in A major, BWV 838",
+      "id": "a6cbb893-dc5d-4990-b1dc-24dad4978576",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Graupner, Christoph",
+            "disambiguation": "composer",
+            "name": "Christoph Graupner",
+            "type": "Person",
+            "id": "d48846f6-f2c3-41fa-98f4-93dd6c4207fa",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "previous attribution",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "title": "Aria variata, BWV 989",
+      "id": "a87b17ea-034e-4acc-bda3-ce9f99b9740a",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "catch all for arrangements",
+      "type-id": null
+    },
+    {
+      "iswcs": [
+        "T-801.623.389-0"
+      ],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "Keyman / Schultze arrangement",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "Ave Maria",
+      "id": "ae33891c-50f5-4015-89ae-071874f9a5e5",
+      "attributes": [
+        {
+          "value": "2943723-002",
+          "type-id": "01eeee67-f514-3801-bdce-279e04872f91",
+          "type": "GEMA ID"
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Keyman, Jay",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "8efa35c5-57f7-4602-8cf5-50c6de54c6b1",
+            "type": "Person",
+            "name": "Jay Keyman"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "arranger"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "sort-name": "Schultze, Heinz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "arranger; Franco Fiorentini",
+            "name": "Heinz Schultze",
+            "type": "Person",
+            "country": "DE",
+            "id": "6c114b27-1c89-463d-8d94-ca2889a2e490"
+          },
+          "type": "arranger",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "begin": "1853",
+          "end": "1853",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "country": "FR",
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "type": "Person",
+            "name": "Charles Gounod",
+            "disambiguation": "French composer",
+            "sort-name": "Gounod, Charles",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "[anonymous]",
+            "type": "Other",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "country": "XW",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "sort-name": "[anonymous]",
+            "disambiguation": "special purpose artist"
+          }
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "Sinfonia from Cantata BWV 156, Stokowski orchestration",
+      "type-id": null,
+      "id": "ae650037-2256-4510-8d40-9ca9ba7a9397",
+      "title": "Arioso",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1729",
+          "attribute-ids": {},
+          "end": "1729",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "id": "cf446851-7c71-4822-a3b9-333b87ff2b60",
+            "country": "GB",
+            "name": "Leopold Stokowski",
+            "type": "Person",
+            "disambiguation": "conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Stokowski, Leopold"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "id": "ae85574a-2a84-3894-8929-216016b47f1d",
+      "title": "Als Jesus Christus in der Nacht, BWV 1108",
+      "attributes": [],
+      "type": null,
+      "aliases": [
+        {
+          "type-id": null,
+          "sort-name": "Als Jesus Christus in der Nacht (BWV 1108)",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Als Jesus Christus in der Nacht (BWV 1108)",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "id": "b5512fed-58ef-4cae-9ca7-15a1bda902b5",
+      "title": "Allein Gott in der Höh sei Ehr, BWV 715",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null
+    },
+    {
+      "attributes": [],
+      "id": "b559ba62-1bb5-444f-865d-742f660b5291",
+      "title": "Art of the Fugue (source)",
+      "language": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "writer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano duo, Kurtág",
+      "type-id": null,
+      "title": "Aus tiefer Not schrei ich zu dir, BWV 687",
+      "id": "b72706b0-4694-4fb2-8086-bc08d7ec0609",
+      "attributes": [],
+      "type": null,
+      "aliases": [
+        {
+          "sort-name": "Transkriptionen von Machaut bis J. S. Bach: 17. Bach, Johann Sebastian: Aus tiefer Not schrei ich zu dir, BWV 687",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Transkriptionen von Machaut bis J. S. Bach: 17. Bach, Johann Sebastian: Aus tiefer Not schrei ich zu dir, BWV 687",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "György Kurtág",
+            "country": "HU",
+            "id": "52c73400-0546-45ac-b1ec-81b630fa72fd",
+            "sort-name": "Kurtág, György",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "id": "bcca8243-0d72-30fe-a266-81181d80b6f3",
+      "title": "Aus der Tiefe rufe ich, BWV 745",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E minor",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "name": "Carl Philipp Emanuel Bach",
+            "type": "Person",
+            "id": "f6486fc7-90ef-48ad-8ca3-905af1354afe",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Carl Philipp Emanuel",
+            "disambiguation": "German classical composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "previous attribution",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "language": "deu",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1713",
+          "attribute-ids": {},
+          "end": "1713",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "id": "bf0477a5-7299-424e-8e90-f0854d6489a0",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": IV. \"Alles mit Gott und nichts ohn' ihn wird einher Himmelssegen ziehn\"",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type": "Aria",
+      "aliases": [],
+      "relations": [
+        {
+          "end": "1713",
+          "attribute-ids": {},
+          "begin": "1713",
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "librettist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Anton Mylius",
+            "country": "DE",
+            "id": "6aaa0378-6fe6-4755-b33e-22009e8939ac",
+            "sort-name": "Mylius, Johann Anton",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "language": "deu",
+      "id": "bf1ed84e-19db-4832-a85e-520246990212",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\"",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "arranged for trumpet",
+      "type-id": null,
+      "id": "c0af0f80-3661-35d4-9477-6264ac0ebefc",
+      "title": "Arie, BWV 508 „Bist Du bei mir“",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Stölzel, Gottfried Heinrich",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Gottfried Heinrich Stölzel",
+            "id": "38ed646d-8a2f-44b3-b69a-3904db4ba37b",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "previous attribution",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A minor",
+          "type": "Key"
+        }
+      ],
+      "id": "c319aa6c-1888-3336-aaa4-a088c1999fa1",
+      "title": "Auf meinen lieben Gott, BWV 744",
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German composer and organist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Krebs, Johann Ludwig",
+            "id": "4701e8aa-4222-44ab-b59b-d85c6b92c34d",
+            "country": "DE",
+            "name": "Johann Ludwig Krebs",
+            "type": "Person"
+          }
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "previous attribution",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Auf meinen lieben Gott / Alio modo, BWV 744",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Auf meinen lieben Gott / Alio modo, BWV 744",
+          "end": null,
+          "primary": null
+        },
+        {
+          "name": "Auf meinen lieben Gott, BWV deest",
+          "type": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Auf meinen lieben Gott, BWV deest",
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null
+        },
+        {
+          "sort-name": "Von Gottvertrauen, Kreuz und Trost: Choralvorspiel, BWV 744 \"Auf meinen lieben Gott\"",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Von Gottvertrauen, Kreuz und Trost: Choralvorspiel, BWV 744 \"Auf meinen lieben Gott\"",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "Krebs-WV 517",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Malcolm Edwards",
+            "id": "f18841fe-377e-4276-9f3b-033b84d9fa81",
+            "country": "CA",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Edwards, Malcolm",
+            "disambiguation": ""
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "id": "c84ad6ef-4f2d-4147-a286-715303819597",
+      "title": "Aria",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": "1713",
+          "attribute-ids": {},
+          "end": "1713",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "deu",
+      "id": "c87f18b2-9dfe-413d-8a69-97e2b3600089",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": I. \"Alles mit Gott und nichts ohn' ihn wird einher Wundersegen ziehn\"",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {},
+          "artist": {
+            "disambiguation": "classical pianist, composer",
+            "sort-name": "Armstrong, Kit",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US",
+            "id": "436d148a-6298-46e7-9960-cf459f8b6145",
+            "type": "Person",
+            "name": "Kit Armstrong"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "begin": null,
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "id": "c8a5bec5-b5b4-4ea8-82e7-689851a7da8d",
+      "title": "Allein Gott in der Höh sei Ehr, BWV 715",
+      "type-id": null,
+      "disambiguation": "for piano solo, Kit Armstrong",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "pianist",
+            "sort-name": "Papastefanou, Alexandra",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GR",
+            "id": "d0d7447e-ef6f-4637-979a-97cc5bcaa94c",
+            "type": "Person",
+            "name": "Alexandra Papastefanou"
+          },
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "2023",
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "language": null,
+      "title": "Allein Gott in der Höh sei Ehr', BWV260",
+      "id": "cc291cba-2534-436f-b6f3-a4dd99734638",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "2022 Papastefanou arrangement"
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "id": "ce2e6fe5-e5d5-4c7b-a691-44e0008a2231",
+      "title": "Andante in G minor, BWV 969",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements"
+    },
+    {
+      "id": "d0d460cf-a1f7-3bb3-92f8-b3e57daec2e8",
+      "title": "Application C-Dur, BWV 994",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major",
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "d2e83d28-53c5-49ca-8906-063ebc3ff7de",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": VII. \"Alles mit Gott und nichts ohn' ihn wird einher manchen Segen ziehn\"",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1713",
+          "end": "1713",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1713",
+          "end": "1713",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "deu",
+      "id": "d40abfe9-5402-4ac5-8c7a-5c269c13e09d",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": VIII. \"Alles mit Gott und nichts ohn' ihn wird einher ew'gen Segen ziehn\"",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "Emans 30",
+      "type-id": null,
+      "id": "d412f612-c25c-450c-8728-3fe3a4b7b3d9",
+      "title": "Auf meinen lieben Gott, BWV 1171",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "locale": null,
+          "sort-name": "Auf meinen lieben Gott, Emans 30",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "Auf meinen lieben Gott, Emans 30",
+          "type": "Search hint"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "language": "eng",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Frost, Thomas",
+            "disambiguation": "classical music producer",
+            "type": "Person",
+            "name": "Thomas Frost",
+            "id": "8e8ee815-2a68-4d05-a40c-f664219db752",
+            "country": "US"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "d87b0c99-8d8e-39df-989d-40ddde282a45",
+      "title": "Art Thou With Me",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "eng"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "Aus der Tiefen rufe ich, Herr, zu Dir, BWV 246/40a",
+      "id": "da355c49-5beb-3293-aed6-a5efe80153ba",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "db497e75-4c46-31ef-b855-2f36c9530320",
+      "title": "Aria variata, BWV 989: X. Var. 9"
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "dde2e17d-8aa0-3efa-abf6-2da0f3ff4f19",
+      "title": "Aus tiefster Not schrei ich zu dir, BWV 1099",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          }
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "id": "de7b5c40-f1e9-447b-b9f8-1c5ec191a604",
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": III. \"Alles mit Gott und nichts ohn' ihn wird einher Landessegen ziehn\"",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1713",
+          "begin": "1713",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": XII. \"Alles mit Gott und nichts ohn' ihn wird einher tausend Segen ziehn\"",
+      "id": "df9fa0b2-a747-4f6a-801e-de0aacde5611",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1713",
+          "end": "1713",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "e2b69e8f-f9dd-31bd-9b52-b3dfc84b88df",
+      "title": "Aria variata, BWV 989: III. Var. 2"
+    },
+    {
+      "id": "e55e4446-f1ba-4b36-8e5f-ee9dd933f6d6",
+      "title": "Arioso from Keyboard Concerto no. 5 in F minor, BWV 1056",
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          }
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "instrument arranger",
+          "begin": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null,
+          "attributes": [
+            "piano"
+          ],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "c063351f-8877-415f-b4bd-c65f60cedb66",
+            "country": "FR",
+            "type": "Person",
+            "name": "Alfred Cortot",
+            "disambiguation": "French pianist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Cortot, Alfred"
+          },
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {}
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Harpsichord Concerto No. 5 in F minor, BWV 1056: II. Largo",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Harpsichord Concerto No. 5 in F minor, BWV 1056: II. Largo",
+          "type": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for solo piano, Cortot",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [
+        "T-002.626.254-3",
+        "T-002.626.255-4"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "id": "e68a54ea-e02e-427b-86b4-66103dfa2878",
+      "title": "Ave Maria",
+      "language": "eng",
+      "type": "Song",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "גיל דור",
+            "id": "227352b3-80a9-4c35-83be-09d36ed684ef",
+            "country": "IL",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Dor, Gil",
+            "disambiguation": ""
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "Israeli singer",
+            "sort-name": "Noa",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IL",
+            "id": "8c4ade2f-1b8e-4b87-a719-6a84c4eb1cd8",
+            "name": "Noa",
+            "type": "Person"
+          },
+          "type": "arranger",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Gounod, Charles",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+            "type": "Person",
+            "name": "Charles Gounod"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "8c4ade2f-1b8e-4b87-a719-6a84c4eb1cd8",
+            "country": "IL",
+            "name": "Noa",
+            "type": "Person",
+            "disambiguation": "Israeli singer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Noa"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "artist": {
+            "id": "8c4ade2f-1b8e-4b87-a719-6a84c4eb1cd8",
+            "country": "IL",
+            "name": "Noa",
+            "type": "Person",
+            "disambiguation": "Israeli singer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Noa"
+          },
+          "type": "translator",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "e7247ba1-8587-38a6-a27b-f89f71257836",
+      "title": "Allein zu dir, Herr Jesu Christ, BWV 1100",
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Von Rechtfertigung und Buße: Choralsatz, BWV 261 \"Allein zu dir, Herr Jesu Christ\" / Choralvorspiel, BWV 1100 \"Allein zu dir, Herr Jesu Christ\"",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Von Rechtfertigung und Buße: Choralsatz, BWV 261 \"Allein zu dir, Herr Jesu Christ\" / Choralvorspiel, BWV 1100 \"Allein zu dir, Herr Jesu Christ\"",
+          "type": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "e92e0db8-fd25-3cb8-bb23-09a62858a462",
+      "title": "Aria variata, BWV 989: IX. Var. 8 (Allegro)",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G minor",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "id": "ef74f4e5-cc66-4a77-bfa3-319c3dd93702",
+      "title": "Allemande in G minor, BWV 837",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "f13fa67c-cc7b-479e-bd13-a9a3bc44f88a",
+      "title": "Atbildi",
+      "language": "lav",
+      "type": "Song",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [
+            "additional"
+          ],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          }
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "artist": {
+            "name": "Uldis Cīrulis",
+            "type": "Person",
+            "country": "LV",
+            "id": "23d589af-6dd6-4e4b-9e64-e8496be91e2d",
+            "sort-name": "Cīrulis, Uldis",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "type": "writer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "type": "writer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "artist": {
+            "type": "Person",
+            "name": "Ģirts Rozentāls",
+            "id": "e37de5d9-a70a-468f-b303-f99adaec915c",
+            "country": "LV",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rozentāls, Ģirts",
+            "disambiguation": ""
+          }
+        },
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Viržbickis, E.",
+            "id": "76a9bb1f-2195-4fe1-b4a4-e121fd918762",
+            "country": "LV",
+            "name": "E. Viržbickis",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "writer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "lav"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "f44d724f-de98-4dfa-95f9-02ccde087b7f",
+      "title": "Auf meinen lieben Gott, BWV deest",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "f642a282-ce74-3cbc-9915-fd10c0c54800",
+      "title": "Aria variata, BWV 989: VII. Var. 6 (Andante)",
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "Allein zu Dir, Herr Jesu Christ, Emans 27",
+      "id": "fa1bb240-e6af-42d6-9cf7-d53575b991d5"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano, Feinberg",
+      "relations": [
+        {
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "type": "Person",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "type": "instrument arranger",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "attribute-credits": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "artist": {
+            "sort-name": "Feinberg, Samuil Evgenyevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Самуил Евгеньевич Фейнберг",
+            "type": "Person",
+            "country": "RU",
+            "id": "d45c172a-05ae-4994-8f3b-211206b8bc35"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "fa1fe9f8-ffa9-4719-a506-fcefaa5c0c50",
+      "title": "Allein Gott in der Höh' sei Ehr, BWV 663",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Max Reger",
+            "type": "Person",
+            "country": "DE",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef",
+            "sort-name": "Reger, Max",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "id": "fac8ba67-91af-45bc-a27e-b6bb661781a2",
+      "title": "Aria",
+      "attributes": []
+    }
+  ],
+  "work-offset": 100,
+  "work-count": 8422
+}

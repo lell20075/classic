@@ -1,0 +1,5783 @@
+{
+  "work-offset": 200,
+  "work-count": 1053,
+  "works": [
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Tema. Allegretto",
+      "languages": [
+        "zxx"
+      ],
+      "id": "00116ecf-1605-366c-89fd-c2c64dadf6f0",
+      "iswcs": []
+    },
+    {
+      "type": "Song",
+      "title": "14 Romances, op. 34 no. 4: The Migrant Wind",
+      "relations": [
+        {
+          "begin": "1912",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-type": "artist",
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "sort-name": "Balmont, Konstantin",
+            "id": "f54e30a2-897d-47e2-b0f1-b4baa7c8240f",
+            "name": "Константин Бальмонт",
+            "disambiguation": "Russian symbolist poet and translator, major figure of the Silver Age of Russian Poetry",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "06b12c18-47d0-44e5-b20e-8202b13ee12b",
+      "languages": [
+        "rus"
+      ],
+      "aliases": [
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "locale": "en",
+          "end": null,
+          "ended": false,
+          "name": "A Passing Breeze, op. 34 no. 4",
+          "sort-name": "A Passing Breeze, op. 34 no. 4",
+          "begin": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "F-sharp minor",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "title": "24 Preludes, op. 11: No. 8 in F-sharp minor. Allegro agitato",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1896",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "pianist and composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1896",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "iswcs": [],
+      "id": "06e0303b-5226-3f60-ab9a-aaf44f44e35f",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type": "Song",
+      "title": "Bad Trip",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "type": "writer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Caracandas, Alecos",
+            "country": null,
+            "id": "cfaa4850-250c-497a-a12e-a17d6888af84",
+            "name": "Alecos Caracandas"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "writer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "d62a056d-7cc8-4bab-b3b7-724532c6fe7b",
+            "name": "George Chatziathanassiou",
+            "country": null,
+            "sort-name": "Chatziathanassiou, George",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Greek drummer/percussionist"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "writer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Δημήτρης Κατακουζηνός",
+            "id": "50fada6a-3a68-4bb1-b8a3-6c7d0795dbcd",
+            "sort-name": "Katakouzinos, Dimitris",
+            "country": "GR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+        },
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Demis Visvikis",
+            "id": "caf7a4f1-c7bc-4527-b962-355d88575fbd",
+            "sort-name": "Visvikis Demis",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "writer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "0b8c988c-ffc2-492f-9636-d49f9b06b1ce",
+      "languages": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": null,
+      "attributes": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "eng",
+      "aliases": [
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "All By Myself",
+          "ended": false,
+          "begin": null,
+          "sort-name": "All By Myself"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "000418 971 69",
+          "type": "SUISA ID",
+          "type-id": "034f35ae-d250-3749-95e7-854e606d5960"
+        },
+        {
+          "value": "17658079100",
+          "type": "SIAE ID",
+          "type-id": "2e4f9e12-d094-4bd0-b4dd-a560cc5c4977"
+        },
+        {
+          "type": "SGAE ID",
+          "type-id": "6a200b13-ca08-3b32-87a9-7aaa46368d75",
+          "value": "2.076.971"
+        },
+        {
+          "value": "10852170",
+          "type-id": "4439b1a5-47da-4774-9caa-8b8589129297",
+          "type": "SAYCO ID"
+        },
+        {
+          "type": "SAYCE ID",
+          "type-id": "4bcbb212-a973-46ee-8160-e9f0f89ca6ef",
+          "value": "10852170"
+        },
+        {
+          "type": "SACEM ID",
+          "type-id": "d08147e2-d167-3c2b-bbe4-af6643a194f9",
+          "value": "75 085 973 11"
+        },
+        {
+          "value": "005165600",
+          "type-id": "b2e4067b-a9e4-44fb-bfcd-3c1fc41dc06d",
+          "type": "SABAM ID"
+        },
+        {
+          "type": "PRS tune code",
+          "type-id": "cd76035f-b94e-4e47-850d-aa2cd825d1a6",
+          "value": "16686BN"
+        },
+        {
+          "type-id": "01eeee67-f514-3801-bdce-279e04872f91",
+          "type": "GEMA ID",
+          "value": "1346315-001"
+        },
+        {
+          "value": "6283942",
+          "type": "ECAD ID",
+          "type-id": "d37a8c27-8f83-47c7-954d-175d35759990"
+        },
+        {
+          "value": "16784074",
+          "type-id": "d37a8c27-8f83-47c7-954d-175d35759990",
+          "type": "ECAD ID"
+        },
+        {
+          "type-id": "5ea37343-be89-4cd0-8a37-f471738df641",
+          "type": "COMPASS ID",
+          "value": "2274762"
+        },
+        {
+          "type": "COMPASS ID",
+          "type-id": "5ea37343-be89-4cd0-8a37-f471738df641",
+          "value": "7336847"
+        },
+        {
+          "type": "COMPASS ID",
+          "type-id": "5ea37343-be89-4cd0-8a37-f471738df641",
+          "value": "234540"
+        },
+        {
+          "value": "13349434",
+          "type-id": "5ea37343-be89-4cd0-8a37-f471738df641",
+          "type": "COMPASS ID"
+        },
+        {
+          "value": "W-000287307",
+          "type-id": "a6492434-b847-4f1b-9869-9184ade990ed",
+          "type": "BUMA/STEMRA ID"
+        },
+        {
+          "value": "GW00471463",
+          "type-id": "bdf50af8-0881-322a-8ab7-f031a4935d04",
+          "type": "APRA ID"
+        },
+        {
+          "type": "AKM ID",
+          "type-id": "eee68598-7f51-44a7-bd5a-fc728f1854d2",
+          "value": "38249101"
+        },
+        {
+          "value": "0A0-7516-1",
+          "type-id": "31048fcc-3dbb-3979-8f85-805afb933e0c",
+          "type": "JASRAC ID"
+        },
+        {
+          "value": "20362",
+          "type-id": "c8ac7e55-fd45-3002-9f89-e8b43911a479",
+          "type": "BMI ID"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Carmen, Eric",
+            "country": "US",
+            "name": "Eric Carmen",
+            "id": "4e6daf86-a5c9-42ea-9bd2-9482a71c38d4",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU"
+          },
+          "target-credit": "Sergei Rachmaninov",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Eric Carmen",
+            "id": "4e6daf86-a5c9-42ea-9bd2-9482a71c38d4",
+            "country": "US",
+            "sort-name": "Carmen, Eric"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "All by Myself",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "id": "0cbe78b4-201e-32ca-a162-17728d62d8c0",
+      "iswcs": [
+        "T-900.765.682-8"
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "0ed4bcb6-cb63-4ab6-9d48-491d11625268",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 8",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "eng",
+      "aliases": [],
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "0f6a2efd-7122-4cc5-81fc-12bce39e9b43",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "writer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "attribute-values": {},
+          "target-credit": "A. Horovitz",
+          "artist": {
+            "id": "e3fd8e3d-df64-43cb-b68e-cf6d65315e4b",
+            "name": "Ad‐Rock",
+            "sort-name": "Ad‐Rock",
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Bad Lay-Dee",
+            "id": "a2d430be-8c3a-4f7e-b684-dad3884c5a14",
+            "sort-name": "Bad Lay-Dee",
+            "country": null,
+            "type": null,
+            "type-id": null,
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "type": "writer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "writer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "M. Caldato Jr.",
+          "artist": {
+            "country": "US",
+            "sort-name": "Caldato, Mario Jr.",
+            "id": "92762a95-0762-4604-b5bf-0d4ff3961de3",
+            "name": "Mario Caldato Jr.",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {}
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "writer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "N. Conway",
+          "artist": {
+            "sort-name": "Conway, Neal",
+            "country": "US",
+            "name": "Neal Conway",
+            "id": "bd20fa3d-277c-483f-bd0e-5f8d8ae011c6",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist"
+        },
+        {
+          "type": "writer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "artist": {
+            "disambiguation": "member of Beastie Boys",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "D, Mike",
+            "country": "US",
+            "name": "Mike D",
+            "id": "a8797304-f0b3-497b-a592-c09eac0fd9c8"
+          },
+          "target-credit": "M. Diamond",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "writer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "Rachmaninoff",
+          "artist": {
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+        },
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Vegas, Timmy",
+            "country": "GB",
+            "id": "4a5d5bf7-3b6c-4976-b9a2-c90c5bfb457b",
+            "name": "Timmy Vegas",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "writer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "id": "8f4c7ad3-c95c-4d62-a554-3416fb5204f4",
+            "name": "Crystal Waters",
+            "sort-name": "Waters, Crystal",
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "C. Waters",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "writer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "artist": {
+            "country": "US",
+            "sort-name": "Yauch, Adam",
+            "name": "Adam Yauch",
+            "id": "0d3bf21a-5eec-443c-9a37-b305598b0840",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "A. Yauch",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "writer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Another Dimension",
+      "type": "Song"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E-flat minor"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1912",
+          "ended": true,
+          "begin": "1912",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "Russian writer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "sort-name": "Pushkin, Alexander",
+            "name": "Александр Пушкин",
+            "id": "1e71c53c-d327-4fe9-8324-eafda9af855c"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "14 Romances, op. 34 no. 3: The Storm",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "id": "11795165-9995-469d-8e2a-86ea3d3d9899",
+      "iswcs": []
+    },
+    {
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 31",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "1242b1ca-90fe-3ecb-9a6d-4f2a19e26b90",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "1281bdfc-6818-406f-94f3-a0624020496c",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1906",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1906"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "15 Romances, op. 26: no. 10 \"Before my Window\" in A major"
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "13025603-f175-4c87-83f2-4c80991ada09",
+      "disambiguation": "for piano, Kursanov",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Сергей Курсанов",
+            "id": "a8fe4e6b-d3fa-48fd-af63-24fca9f19963",
+            "country": "RU",
+            "sort-name": "Kursanov, Sergei"
+          },
+          "attributes": [],
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1906",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "15 Romances, op. 26: no. 5 \"Beloved, let us forsake\" in A-flat major",
+      "type": null
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "15 Romances, op. 26: no. 9 \"I'm alone again\" in D minor",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "1403e314-ee7f-491f-a220-468346176af5",
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "D minor",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1892",
+          "ended": true,
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "title": "Aleko, TN ii/70: 5. Women's Dance",
+      "languages": [],
+      "iswcs": [],
+      "id": "193a15cb-721f-4d2c-8d97-2dfd475179a2",
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "1abec7cb-166f-497b-956e-4e8bd136126f",
+      "languages": [
+        "zxx"
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 14",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 23",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "22bcbf01-ce7c-4de3-b332-06896a029c7f",
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "id": "24b1c94b-2779-3964-bc2e-3c5d4137f3f9",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": "Song",
+      "title": "14 Romances, op. 34 no. 14: Vocalise",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1912",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1912",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "for voice and piano, original version",
+      "attributes": [
+        {
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "C-sharp minor"
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Songs, Op. 34: No. 14 \"Vocalise\"",
+          "name": "Songs, Op. 34: No. 14 \"Vocalise\"",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "name": "Vocalise",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Vocalise",
+          "locale": "en",
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Vocalise, Op. 34, No. 14",
+          "begin": null,
+          "ended": false,
+          "name": "Vocalise, Op. 34, No. 14"
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Vocalise, Op. 34/14",
+          "name": "Vocalise, Op. 34/14",
+          "ended": false
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Vocalize Op. 34, No. 14",
+          "begin": null,
+          "sort-name": "Vocalize Op. 34, No. 14"
+        },
+        {
+          "locale": "ru",
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "name": "Vokaliz",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Vokaliz"
+        },
+        {
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "ru",
+          "type": "Work name",
+          "end": null,
+          "ended": false,
+          "name": "Вокализ",
+          "begin": null,
+          "sort-name": "Вокализ"
+        }
+      ],
+      "language": "zxx",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "id": "289e1650-70a4-4fb6-bbbe-b7ab49b9e28e",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 11",
+      "type": null
+    },
+    {
+      "id": "298e88a3-9b6c-4a11-8cde-a131abcb5053",
+      "iswcs": [
+        "T-902.481.270-2"
+      ],
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "title": "14 Romances, op. 34 no. 5: Arion",
+      "relations": [
+        {
+          "begin": "1912",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian writer",
+            "name": "Александр Пушкин",
+            "id": "1e71c53c-d327-4fe9-8324-eafda9af855c",
+            "sort-name": "Pushkin, Alexander",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "value": "D major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key"
+        }
+      ],
+      "aliases": [
+        {
+          "end": null,
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name",
+          "begin": null,
+          "sort-name": "Arion, op. 34 no. 5",
+          "ended": false,
+          "name": "Arion, op. 34 no. 5"
+        }
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1892",
+          "direction": "backward",
+          "ended": true,
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Aleko, TN ii/70: 3. Old Gypsy's Story",
+      "type": null,
+      "languages": [
+        "rus"
+      ],
+      "id": "2a39f159-ead4-4b00-8b91-a42d8fd65f3a",
+      "iswcs": [
+        "T-902.833.638-1"
+      ],
+      "language": "rus",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "2afaa02f-8151-46d1-9d0d-67acc9ca14dc",
+      "iswcs": [
+        "T-071.961.457-9"
+      ],
+      "languages": [
+        "rus"
+      ],
+      "type": null,
+      "title": "Aleko, TN ii/70: 10. Aleko's Cavatina",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1892",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "rus"
+    },
+    {
+      "languages": [
+        "rus"
+      ],
+      "id": "2bd9f082-1054-425c-a5ab-d23ee2a4c70e",
+      "iswcs": [
+        "T-003.005.258-4"
+      ],
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1892",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892"
+        },
+        {
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian theatre director",
+            "name": "Владимир Немирович-Данченко",
+            "id": "dd373d02-3dfe-4e97-8cbb-f017122ae8c3",
+            "sort-name": "Nemirovich-Danchenko, Vladimir",
+            "country": "RU"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": "Opera",
+      "title": "Aleko, TN ii/70",
+      "attributes": [],
+      "aliases": [],
+      "language": "rus",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "2ca88939-bb07-4cdd-901f-e657b39450aa",
+      "iswcs": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "RU",
+            "sort-name": "Kursanov, Sergei",
+            "id": "a8fe4e6b-d3fa-48fd-af63-24fca9f19963",
+            "name": "Сергей Курсанов"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        },
+        {
+          "attribute-values": {},
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "for piano, Kursanov",
+      "type": null,
+      "title": "15 Romances, op. 26: no. 2 \"He Took All from Me\" in F-sharp minor",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 2",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "2f11c837-16f1-4e62-8744-35a4fe1c08c9",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "sort-name": "Carnaval, Op. 9: Arlequin",
+          "begin": null,
+          "name": "Carnaval, Op. 9: Arlequin",
+          "ended": false,
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "ended": false,
+          "name": "Carnaval, Op. 9: Arlequin (Harlequin)",
+          "begin": null,
+          "sort-name": "Carnaval, Op. 9: Arlequin (Harlequin)",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "32add338-f218-3a22-a9c0-2c0a4b8435ae",
+      "iswcs": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1834",
+          "direction": "backward",
+          "ended": true,
+          "end": "1835",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Carnaval, op. 9: III. Arlequin"
+    },
+    {
+      "languages": [
+        "rus"
+      ],
+      "id": "36b4d9fe-b7c9-4ff0-9053-40c4036505cc",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1912",
+          "direction": "backward",
+          "ended": true,
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Polonsky, Yakov",
+            "country": "RU",
+            "name": "Яков Полонский",
+            "id": "98a7e695-6747-4ced-b79f-2a0de5331498",
+            "disambiguation": "XIX c. poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": ""
+        }
+      ],
+      "title": "14 Romances, op. 34 no. 8: Music",
+      "type": "Song",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E-flat minor"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "aliases": []
+    },
+    {
+      "id": "3a4dfd48-bbc8-4160-bf98-3676b5e2ecc0",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Aleko, TN ii/70: 11. Intermezzo",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892",
+          "ended": true,
+          "begin": "1892",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "3a62d885-1457-41bb-ac4c-d38868576077",
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1906",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "title": "15 Romances, op. 26: no. 12 \"Night is Mournful\" in B minor",
+      "type": "Song",
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 6",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "3abbe0a7-d0cb-3ede-aca4-144f0d644f60"
+    },
+    {
+      "id": "3f89040d-7e69-4c91-b08a-fa2fe27c5238",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Ballade no. 2, S. 171",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "name": "Franz Liszt",
+            "country": "HU",
+            "sort-name": "Liszt, Franz"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1853",
+          "ended": true,
+          "begin": "1853",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Ballade no. 2 in B minor",
+          "begin": null,
+          "ended": false,
+          "name": "Ballade no. 2 in B minor"
+        }
+      ]
+    },
+    {
+      "title": "14 Romances, op. 34 no. 10: I Remember That Day",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1912",
+          "direction": "backward",
+          "ended": true,
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "XIX c. poet, lyricist, translator, diplomat and official",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "sort-name": "Tyutchev, Fyodor",
+            "name": "Фёдор Тютчев",
+            "id": "1da384be-e92f-40c3-9ce9-bde0b1c421a7"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "id": "43327c93-3e70-4535-9220-c6f7d8a4e20c",
+      "iswcs": [],
+      "languages": [
+        "rus"
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [
+        {
+          "sort-name": "Morn Of Life, op. 34 no. 10, The",
+          "begin": null,
+          "name": "The Morn Of Life, op. 34 no. 10",
+          "ended": false,
+          "end": null,
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false
+        }
+      ],
+      "attributes": [
+        {
+          "value": "A-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "45cab950-b2f7-43a5-af91-1ac82a3e506a",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1892",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892"
+        }
+      ],
+      "title": "Aleko, TN ii/70: 1. Introduction",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "14 Romances, op. 34 no. 14: Vocalise",
+      "type": null,
+      "disambiguation": "for violin and piano, Butorac",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "arranger",
+            "id": "c1238e91-11cf-41b7-a7e5-422377dcb3cc",
+            "name": "Tomislav Butorac",
+            "sort-name": "Butorac, Tomislav",
+            "country": null
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1912",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1912",
+          "direction": "backward"
+        }
+      ],
+      "id": "4629b0e2-c362-4d0a-a701-07cb0f78bf51",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [
+        {
+          "ended": false,
+          "name": "We Shall Rest, op. 26 no. 3",
+          "sort-name": "We Shall Rest, op. 26 no. 3",
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "locale": "en",
+          "end": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "value": "D minor"
+        }
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1906",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1906",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "15 Romances, op. 26: no. 3 \"Let Us Rest\" in D minor",
+      "languages": [
+        "rus"
+      ],
+      "id": "4a75ef35-69e3-404c-a85c-534b59c8d3fb",
+      "iswcs": [
+        "T-902.481.370-5"
+      ]
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "32 Variationen für Klavier in C major",
+          "name": "32 Variationen für Klavier in C major",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "name": "32 Variations on an Original Theme in C minor",
+          "ended": false,
+          "sort-name": "32 Variations on an Original Theme in C minor",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "32 Variations on an original theme in C minor",
+          "ended": false,
+          "begin": null,
+          "sort-name": "32 Variations on an original theme in C minor"
+        },
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Trente deux variations pour piano en do mineur sur un thème origonal, WoO 80: Tema. Allegretto",
+          "begin": null,
+          "name": "Trente deux variations pour piano en do mineur sur un thème origonal, WoO 80: Tema. Allegretto",
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C minor",
+          "type": "Key",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1806",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1806",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "508ec4b1-9549-38cd-a61e-1f0d120a6118",
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Carnaval, Op. 9: I. Préamble",
+          "begin": null,
+          "name": "Carnaval, Op. 9: I. Préamble",
+          "ended": false
+        },
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Carnaval, Op. 9: Preamble",
+          "ended": false,
+          "sort-name": "Carnaval, Op. 9: Preamble",
+          "begin": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Carnaval, Op. 9: Preambule",
+          "ended": false,
+          "name": "Carnaval, Op. 9: Preambule",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        },
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "Carnaval, Op. 9: Préambule",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Carnaval, Op. 9: Préambule"
+        }
+      ],
+      "attributes": [],
+      "title": "Carnaval, op. 9: I. Préambule",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1834",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "end": "1835",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "iswcs": [],
+      "id": "521e6d1d-cbe6-3560-88e0-7d88d86a0285",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "5468aafb-fd48-48dc-bd6c-0a5fa9e9b468",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 5"
+    },
+    {
+      "aliases": [],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "15 Romances, op. 26: no. 11 \"The Fountain\" in D major",
+      "languages": [
+        "rus"
+      ],
+      "id": "58862e11-fc07-4dac-9878-bcf66d5d1b13",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Carnaval, Op. 9: Pierrot",
+          "sort-name": "Carnaval, Op. 9: Pierrot",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "5b2efa67-9cae-39b5-80a8-3f6a0a19a0d9",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1834",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1835",
+          "target-type": "artist",
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "country": "DE",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German classical composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Carnaval, op. 9: II. Pierrot"
+    },
+    {
+      "attributes": [
+        {
+          "value": "C-sharp minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83"
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Obrochnik",
+          "ended": false,
+          "name": "Obrochnik",
+          "end": null,
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "ru",
+          "type": "Work name"
+        },
+        {
+          "sort-name": "Holy Gonfalon Held Aloft in My Right Hand, oip. 34 no. 11, The",
+          "begin": null,
+          "name": "The Holy Gonfalon Held Aloft in My Right Hand, oip. 34 no. 11",
+          "ended": false,
+          "end": null,
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false
+        },
+        {
+          "sort-name": "With Holy Banner Firmly Held, op. 34 no. 11",
+          "begin": null,
+          "ended": false,
+          "name": "With Holy Banner Firmly Held, op. 34 no. 11",
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "locale": "en"
+        },
+        {
+          "name": "Оброчник",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Оброчник",
+          "locale": "ru",
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null
+        }
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "5b9f7da1-179e-44da-98ef-0ce324e4103c",
+      "iswcs": [],
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "title": "14 Romances, op. 34 no. 11: The Peasant",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-type": "artist",
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1912",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "4c0eb348-c21b-48f4-be4c-0fdbaa465cc8",
+            "name": "Афанасий Фет",
+            "country": "RU",
+            "sort-name": "Fet, Afanasy",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "id": "600449b8-ee83-4a7b-990d-ad19ee7aa14b",
+      "languages": [
+        "zxx"
+      ],
+      "title": "Canon in E minor, TN ii/14",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1890",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1891",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "id": "60e7a6ee-a295-46b8-bd38-bfeef5a56639",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 10",
+      "type": null
+    },
+    {
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ],
+      "type": "Song",
+      "title": "14 Romances, op. 34 no. 9: You Knew Him",
+      "relations": [
+        {
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1912",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "id": "62460131-b035-464e-b012-aec0117aa898",
+      "iswcs": [],
+      "languages": [
+        "rus"
+      ]
+    },
+    {
+      "id": "6bb5f446-974b-368a-b69d-a8de10a0f26a",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Ballades, op. 10: No. 2 in D major. Andante",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1854",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1854",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D major"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Balladen op. 10 - Andante - Allegro non troppo - Molto staccato e leggiero - Andante",
+          "begin": null,
+          "ended": false,
+          "name": "Balladen op. 10 - Andante - Allegro non troppo - Molto staccato e leggiero - Andante"
+        },
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Ballades, Op. 10 No. 2: Andante",
+          "begin": null,
+          "name": "Ballades, Op. 10 No. 2: Andante",
+          "ended": false
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Ballades, Op. 10: II. Andante",
+          "name": "Ballades, Op. 10: II. Andante",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "id": "6d3952b7-fea9-477e-8f60-e69901589327",
+      "iswcs": [],
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer, pianist, and conductor",
+            "id": "6b5b9082-135e-4422-9f71-27ba78b33e4e",
+            "name": "Александр Шефер",
+            "country": "RU",
+            "sort-name": "Schaefer, Alexander"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1906",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": "for piano, Schaefer",
+      "type": null,
+      "title": "15 Romances, op. 26: no. 15 \"All Things Pass By\" in E-flat minor"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1892",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Aleko, TN ii/70: 7. Chorus",
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "75b22444-8876-4eb6-8a9d-6d8be33ce74c",
+      "aliases": [],
+      "language": "rus",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1906",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1906"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "15 Romances, op. 26: no. 13 \"When Yesterday We Met\" in D minor",
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "774d3447-7510-4ab9-9628-144c8fc2343b",
+      "aliases": [
+        {
+          "locale": "en",
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "name": "Yesterday We Met, op. 26 no. 13",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Yesterday We Met, op. 26 no. 13"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "14 Romances, op. 34 no. 7: It Cannot Be",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "catch-all arrangement",
+      "id": "77d26cb7-9c8a-4a0d-9ae1-581ddc5b16a9",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "id": "78868ef8-d233-44ae-9701-9c8729ac277b",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "Aleko, TN ii/70: 1. Introduction",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1892",
+          "ended": true,
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "iswcs": [],
+      "id": "79807669-dde4-3919-ac53-9835d539c159",
+      "languages": [
+        "zxx"
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 19",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "iswcs": [],
+      "id": "7bc575ba-b832-4acf-9c31-bbc672abaea8",
+      "languages": [
+        "rus"
+      ],
+      "title": "14 Romances, op. 34 no. 13: Dissonance",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1912",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "98a7e695-6747-4ced-b79f-2a0de5331498",
+            "name": "Яков Полонский",
+            "sort-name": "Polonsky, Yakov",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "XIX c. poet"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b",
+          "value": "E-flat minor"
+        }
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 25. Leggieramente",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "id": "7dc610e7-c688-348c-b31f-d177f5b3bf45",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "7ee8d74e-4e02-4355-96f2-4ef02a8bc9b3",
+      "relations": [
+        {
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Japanese composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Yokoyama, Shin-Itchiro",
+            "country": "JP",
+            "name": "横山真一郎",
+            "id": "5cffdc9b-af5f-48c5-ae38-408af7ac92a1"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1912",
+          "ended": true,
+          "begin": "1912",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "for violin, viola or cello and piano, Yokoyama",
+      "type": null,
+      "title": "14 Romances, op. 34 no. 14: Vocalise"
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major"
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Ballad No. 3",
+          "sort-name": "Ballad No. 3",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        },
+        {
+          "sort-name": "Ballade No. 3 in A Flat, Op. 47",
+          "begin": null,
+          "name": "Ballade No. 3 in A Flat, Op. 47",
+          "ended": false,
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Ballade No. 3 in A flat major, Op. 47",
+          "ended": false,
+          "sort-name": "Ballade No. 3 in A flat major, Op. 47",
+          "begin": null
+        },
+        {
+          "ended": false,
+          "name": "Ballade No. 3 in A flat major, Op. 47: Allegretto",
+          "sort-name": "Ballade No. 3 in A flat major, Op. 47: Allegretto",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Ballade No. 3 in A-Flat, Op. 47",
+          "begin": null,
+          "ended": false,
+          "name": "Ballade No. 3 in A-Flat, Op. 47"
+        },
+        {
+          "ended": false,
+          "name": "Ballade No. 3 in A-flat",
+          "sort-name": "Ballade No. 3 in A-flat",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Ballade No. 3 in A-flat minor, Op. 47",
+          "begin": null,
+          "sort-name": "Ballade No. 3 in A-flat minor, Op. 47"
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Ballade No. 3 in A-flat, Op. 47",
+          "name": "Ballade No. 3 in A-flat, Op. 47",
+          "ended": false
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Ballade in A Flat Major, Op. 47",
+          "begin": null,
+          "ended": false,
+          "name": "Ballade in A Flat Major, Op. 47"
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Ballade in A Flat major, op.47",
+          "begin": null,
+          "ended": false,
+          "name": "Ballade in A Flat major, op.47"
+        },
+        {
+          "sort-name": "Ballade in A Flat, Op. 47",
+          "begin": null,
+          "ended": false,
+          "name": "Ballade in A Flat, Op. 47",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null
+        },
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Ballade in A-flat Major, Op. 47",
+          "sort-name": "Ballade in A-flat Major, Op. 47",
+          "begin": null
+        },
+        {
+          "ended": false,
+          "name": "Ballade in A-flat major No. 3, Op. 47",
+          "begin": null,
+          "sort-name": "Ballade in A-flat major No. 3, Op. 47",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Ballade in A-flat major, Op. 47",
+          "ended": false,
+          "name": "Ballade in A-flat major, Op. 47",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        },
+        {
+          "ended": false,
+          "name": "Ballade no. 3 in A flat major op. 47",
+          "begin": null,
+          "sort-name": "Ballade no. 3 in A flat major op. 47",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "iswcs": [],
+      "id": "8133796b-6eb1-3e5b-a797-5906630b57a1",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Ballade no. 3 in A‐flat major, op. 47",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1841",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Chopin, Fryderyk",
+            "country": "PL",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "name": "Fryderyk Chopin",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1841",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "dedication",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Noailles, Pauline de",
+            "country": null,
+            "name": "Pauline de Noailles",
+            "id": "fe4c984d-cd29-4d71-82b7-a05c30afe897"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 24",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "855e2dd8-970a-4897-8528-50713f596dcc"
+    },
+    {
+      "id": "86fddb67-c13f-3f41-aa3b-a327a48c7628",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 12. Maggiore",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "type": "Song",
+      "title": "Album leaf (transcription of Daisies, op. 38/3 from Rachmaninoff)",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Austrian‐American violinist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "sort-name": "Kreisler, Fritz",
+            "id": "590fcad4-2ba4-43bc-a22f-a4bb9b496fe8",
+            "name": "Fritz Kreisler"
+          },
+          "attributes": [
+            "piano",
+            "violin"
+          ],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1926",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "direction": "backward",
+          "begin": null,
+          "attribute-credits": {},
+          "ended": true,
+          "type": "instrument arranger",
+          "source-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+            "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+          }
+        }
+      ],
+      "disambiguation": "for violin+piano, Kreisler",
+      "id": "8ec59c1a-31eb-4435-a14c-237a357d8625",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "19 Hungarian Rhapsodies for Piano, S 244 no. 2 in C-sharp minor",
+          "ended": false,
+          "begin": null,
+          "sort-name": "19 Hungarian Rhapsodies for Piano, S 244 no. 2 in C-sharp minor"
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Hungarian Rhapsody No. 2",
+          "name": "Hungarian Rhapsody No. 2",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "name": "Hungarian Rhapsody No. 2 in C-sharp minor",
+          "sort-name": "Hungarian Rhapsody No. 2 in C-sharp minor",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        },
+        {
+          "ended": false,
+          "name": "Hungarian Rhapsody in C-sharp minor, S 244 No. 2",
+          "begin": null,
+          "sort-name": "Hungarian Rhapsody in C-sharp minor, S 244 No. 2",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        },
+        {
+          "ended": false,
+          "name": "Hungarian rhapsody No. 2 in C-sharp minor",
+          "sort-name": "Hungarian rhapsody No. 2 in C-sharp minor",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 2 in C‐sharp minor",
+      "type": null,
+      "disambiguation": "original piano solo version",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "country": "HU"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "90929826-5064-3212-89c1-689be90e1d4d",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "id": "939783ad-57bb-330a-8e12-d895058b981a",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 9. Espressivo",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "language": "rus",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1892",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Aleko, TN ii/70: 13. Duet and Finale",
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "9428e9d7-6856-41b6-8232-f01a6f75e647"
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Aleko: Men's Dance",
+          "begin": null,
+          "ended": false,
+          "name": "Aleko: Men's Dance"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "id": "97cfe358-f56c-455c-8524-df2791b66003",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Aleko, TN ii/70: 6. Men's Dance",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1892",
+          "ended": true,
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "97d1c893-95ff-4a20-b0b1-1043894818cc",
+      "iswcs": [],
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "title": "15 Romances, op. 26: no. 8 \"I beg for mercy!\" in A minor",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "value": "A minor"
+        }
+      ],
+      "aliases": [
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "locale": "en",
+          "end": null,
+          "ended": false,
+          "name": "I Pray For Mercy, op. 26 no. 8",
+          "sort-name": "I Pray For Mercy, op. 26 no. 8",
+          "begin": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus"
+    },
+    {
+      "type": "Song",
+      "title": "15 Romances, op. 26: no. 2 \"He Took All from Me\" in F-sharp minor",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "id": "99393d76-3e96-4da1-8f56-9d026d0a2111",
+      "iswcs": [],
+      "languages": [
+        "rus"
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Vengeful God Has Taken Everything, op. 26 no. 2",
+          "ended": false,
+          "name": "Vengeful God Has Taken Everything, op. 26 no. 2",
+          "end": null,
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name"
+        }
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [
+        {
+          "value": "F-sharp minor",
+          "type": "Key",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1892",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Aleko, TN ii/70: 4. Scene and Chorus",
+      "type": null,
+      "languages": [
+        "rus"
+      ],
+      "id": "9a37b472-8047-4f9b-a429-403c63d12ee6",
+      "iswcs": [],
+      "type-id": null,
+      "language": "rus",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "id": "9beb7e43-13e9-44d2-86f6-9bce502c6486",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 26",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 3",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a3934391-1ce7-36a2-8bdd-a10d4cf5f2fc"
+    },
+    {
+      "iswcs": [],
+      "id": "a4cb145d-d25b-340e-85db-4a16194f7339",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 22",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "type": null,
+      "title": "14 Romances, op. 34 no. 14: Vocalise",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "US",
+            "sort-name": "Wild, Earl",
+            "id": "30e360cb-01ca-48da-90f6-0d0a00b7c263",
+            "name": "Earl Wild",
+            "disambiguation": "pianist, composer and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for solo piano, Earl Wild",
+      "iswcs": [],
+      "id": "ad7c2a18-437f-4cff-b58d-9e7f18a14a04",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "b2491b00-b189-4c3e-92df-c9ad2f492446",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 13",
+      "type": null
+    },
+    {
+      "iswcs": [
+        "T-902.481.357-8"
+      ],
+      "id": "b4a3b6b2-b018-4176-96bb-81460af3899a",
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "title": "15 Romances, op. 26: no. 5 \"Beloved, let us forsake\" in A-flat major",
+      "relations": [
+        {
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "value": "A-flat major",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [
+        {
+          "sort-name": "My Love, Let Us Escape, op. 26 no. 5",
+          "begin": null,
+          "ended": false,
+          "name": "My Love, Let Us Escape, op. 26 no. 5",
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "locale": "en"
+        }
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "languages": [],
+      "id": "b85dca99-7c22-4d5b-871a-c323e29dda39",
+      "iswcs": [],
+      "relations": [
+        {
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1892",
+          "ended": true
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "title": "Aleko, TN ii/70: 6. Men's Dance",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "rus",
+      "aliases": [],
+      "iswcs": [],
+      "id": "b8c4d121-dd4f-4bf1-856a-91a8979e5b1a",
+      "languages": [
+        "rus"
+      ],
+      "title": "Aleko, TN ii/70: 9. Scene by the Cradle",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1892",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": "01ef2ab4-d58d-3ef9-b309-eef98b58435f",
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1892",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1894",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Symphonic poem",
+      "title": "Caprice Bohémien, op. 12",
+      "languages": [],
+      "iswcs": [],
+      "id": "bca8d396-4464-4022-b2f2-bcde0ade6102"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "id": "c145f753-cd06-4a71-98b8-50fa0b828d84",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 7"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "c486de4e-e105-43fb-9daa-bd121fee6706",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 4"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "F minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Merezhkovsky, Dmitry",
+            "country": "RU",
+            "id": "552cb9d5-c52a-4696-89a6-1ae438d9a024",
+            "name": "Дмитрий Мережковский",
+            "disambiguation": "writer, poet, critic, translator, historian, religious philosopher",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": ""
+        }
+      ],
+      "title": "15 Romances, op. 26: no. 6 \"Christ is Risen\" in F minor",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "id": "c550fcf9-5efa-423b-bb57-388014ee30e5",
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "language": "rus",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1892",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "Aleko, TN ii/70: 12. The Young Gypsy's Romance",
+      "type": null,
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [
+        "T-902.874.612-5"
+      ],
+      "id": "ce170784-7321-476e-9a60-06eda99c52c0"
+    },
+    {
+      "languages": [
+        "rus"
+      ],
+      "id": "cfe5ae43-b2eb-423d-8c9b-70655744fa8f",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1906",
+          "direction": "backward",
+          "ended": true,
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "15 Romances, op. 26: no. 15 \"All Things Pass By\" in E-flat minor",
+      "type": "Song",
+      "attributes": [],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [
+        {
+          "sort-name": "All Things Pass Away, op. 26 no. 15",
+          "begin": null,
+          "ended": false,
+          "name": "All Things Pass Away, op. 26 no. 15",
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Aleko: Dance of the Young Gypsy Maidens (Women's Dance)",
+          "ended": false,
+          "sort-name": "Aleko: Dance of the Young Gypsy Maidens (Women's Dance)",
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "id": "d2136fb9-d4a2-461d-8f8a-52b76b04043b",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Aleko, TN ii/70: 5. Women's Dance",
+      "relations": [
+        {
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1892",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "542796a9-6339-4a8b-a2cb-7f50fc3c2118",
+            "name": "Анатолий Андреевич Брандуков",
+            "sort-name": "Brandukov, Anatoliy",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1912",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "for cello and piano, Brandukov",
+      "type": null,
+      "title": "14 Romances, op. 34 no. 14: Vocalise",
+      "languages": [
+        "zxx"
+      ],
+      "id": "d2b0e4a3-c0b4-4a4a-ae99-a20ea01b1b68",
+      "iswcs": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1919"
+        }
+      ],
+      "title": "Cadenza for Liszt's Hungarian Rhapsody no. 2, TN iii/6",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "d2c948fd-c7f3-4748-a9ef-12591e47789f",
+      "iswcs": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "d3da4654-482d-42e9-805b-d45d999db112",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 27",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "id": "d924c6bd-14aa-49f8-8083-2edf7de85976",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 1",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "aliases": [],
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "d9453190-b7ff-44b7-bba3-a2eec4d82808",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "15 Romances, op. 26: no. 7 \"To the Children\" in F major",
+      "type": "Song"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "e50cc45a-51b0-497f-bbff-68a7394da512",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "title": "Canon in E minor",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "id": "e642e305-c95f-49d9-bf0c-d800cc185d84",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Andante in F major",
+      "type": null,
+      "disambiguation": "harmonium part from Trio élégiaque no. 2",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1893",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1893",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "e91886f7-3ab7-4917-bc51-3e9c9b0abe13",
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "name": "Ludwig van Beethoven"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 28",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1912",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian poet",
+            "name": "Алексей Хомяков",
+            "id": "c03af1e3-de97-421f-8d68-a19f342c2fae",
+            "sort-name": "Khomyakov, Aleksey",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "14 Romances, op. 34 no. 6: The Raising of Lazarus",
+      "languages": [
+        "rus"
+      ],
+      "id": "e9ffb898-ee17-4409-822b-b70d2862da7b",
+      "iswcs": [
+        "T-902.481.255-3"
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "The Raising of Lazarus. op. 34 no. 6",
+          "ended": false,
+          "name": "The Raising of Lazarus. op. 34 no. 6",
+          "end": null,
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name"
+        }
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [
+        {
+          "value": "F minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "rus",
+      "aliases": [],
+      "id": "ec5657b7-cbe0-44e1-b9f0-2713a5c31d4d",
+      "iswcs": [],
+      "languages": [
+        "rus"
+      ],
+      "title": "Aleko, TN ii/70: 8. Duettino",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1892",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "type": "Song",
+      "title": "14 Romances, op. 34 no. 7: It Cannot Be",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1912",
+          "ended": true,
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "Russian poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "RU",
+            "sort-name": "Maikov, Apollon",
+            "id": "94700de7-3801-4e9b-9e26-df4fad7d8bfb",
+            "name": "Аполлон Майков"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "ecb22a31-db7a-4f21-94dc-58740c24c24e",
+      "languages": [
+        "rus"
+      ],
+      "aliases": [
+        {
+          "locale": "en",
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "name": "It Cannot Be!, op. 34 no. 7",
+          "ended": false,
+          "begin": null,
+          "sort-name": "It Cannot Be!, op. 34 no. 7"
+        }
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b",
+          "value": "E-flat minor"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "conductor, arranger",
+            "name": "Ray Farr",
+            "id": "b1e92c9a-dc89-4b17-ba7e-01c781732084",
+            "sort-name": "Farr, Ray",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "end": "1907",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for band and cornet, Farr",
+      "type": null,
+      "title": "Adagio from Symphony no. 2",
+      "languages": [
+        "zxx"
+      ],
+      "id": "efa7c990-f795-4fd3-8edd-12cfdca873d8",
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "artist": {
+            "name": "Earl Wild",
+            "id": "30e360cb-01ca-48da-90f6-0d0a00b7c263",
+            "sort-name": "Wild, Earl",
+            "country": "US",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist, composer and conductor"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1906",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": "for piano, Wild",
+      "type": null,
+      "title": "15 Romances, op. 26: no. 7 \"To the Children\" in F major",
+      "languages": [
+        "zxx"
+      ],
+      "id": "f0574f8b-0c33-49d8-92be-a043924754fd",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "f119fcf9-aa67-4535-a8cf-987ff61b4cb8",
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1906",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "15 Romances, op. 26: no. 1 \"There are Many Sounds\" in D-flat major",
+      "type": "Song",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D-flat major"
+        }
+      ],
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [
+        {
+          "sort-name": "Heart's Secret, op. 26 no. 1, The",
+          "begin": null,
+          "name": "The Heart's Secret, op. 26 no. 1",
+          "ended": false,
+          "end": null,
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "rus",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "f28b53e2-c244-4c95-9e90-0bf2f9dff56b",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1892",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "Aleko, TN ii/70: 2. Chorus",
+      "type": null
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "32 Variations for Piano in C minor on an Original Theme, WoO 80: Variation 32",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "iswcs": [],
+      "id": "f683de23-c935-4705-8bd5-42e19660829c",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "rus",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [
+        {
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name",
+          "end": null,
+          "ended": false,
+          "name": "Two Partings, op. 26 no. 4",
+          "begin": null,
+          "sort-name": "Two Partings, op. 26 no. 4"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C minor",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1906",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1906",
+          "direction": "backward"
+        }
+      ],
+      "title": "15 Romances, op. 26: no. 4 \"Two Partings\" in C minor",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "id": "f7159db0-b06b-49d5-b618-8374b4f249a3",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "languages": [],
+      "id": "f743a03e-10a2-43f7-98d4-efb6fea333cd",
+      "iswcs": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "title": "15 Romances, op. 26: no. 12 \"Night is Mournful\" in B minor"
+    },
+    {
+      "iswcs": [],
+      "id": "f89133f9-1260-4c66-a46f-38d61b811407",
+      "languages": [
+        "zxx"
+      ],
+      "title": "Barcarolle no. 5, op. 93 no. 7",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "0f4d7f2c-69e9-4795-90f8-024b29a67cbe",
+            "name": "Антон Григорьевич Рубинштейн",
+            "sort-name": "Rubinstein, Anton Grigorevich",
+            "country": "RU"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "A minor",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "sort-name": "Barcarolle no. 5 in A minor, op. 93 (Book 3)",
+          "begin": null,
+          "ended": false,
+          "name": "Barcarolle no. 5 in A minor, op. 93 (Book 3)",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null
+        }
+      ]
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "aliases": [],
+      "attributes": [],
+      "title": "15 Romances, op. 26: no. 14 \"The Ring\" in B minor",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1906",
+          "direction": "backward",
+          "ended": true,
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [
+        "T-902.481.280-4"
+      ],
+      "id": "fa6f2ae9-c963-4c3c-8d58-8b65a15c4ace",
+      "languages": [
+        "rus"
+      ]
+    },
+    {
+      "id": "fcc0ac79-be86-43cc-ba9a-3235909895e2",
+      "iswcs": [],
+      "languages": [
+        "rus"
+      ],
+      "title": "14 Romances, op. 34 no. 12: What Happiness",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1912",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1912"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Fet, Afanasy",
+            "country": "RU",
+            "id": "4c0eb348-c21b-48f4-be4c-0fdbaa465cc8",
+            "name": "Афанасий Фет"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "rus",
+      "aliases": [
+        {
+          "name": "What Wealth Of Rapture , op. 34 no. 12",
+          "ended": false,
+          "begin": null,
+          "sort-name": "What Wealth Of Rapture , op. 34 no. 12",
+          "locale": "en",
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "rus",
+      "languages": [
+        "rus"
+      ],
+      "iswcs": [],
+      "id": "fdfbb4c3-98d7-45c9-8eba-88eeca589f97",
+      "relations": [
+        {
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "country": "RU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1906",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "15 Romances, op. 26"
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "created": "2026-08-20T08:30:36.546Z",
+  "count": 3,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Joseph Haydn",
+      "sort-name": "Haydn, Joseph",
+      "gender": "male",
+      "country": "AT",
+      "area": {
+        "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Austria",
+        "sort-name": "Austria",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "cca887f7-eb85-4bf4-9e7d-8faea705082c",
+        "type": "Municipality",
+        "type-id": "17246454-5ac4-36a1-b81a-4753eb2dab20",
+        "name": "Rohrau",
+        "sort-name": "Rohrau",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "afff1a94-a98b-4322-8874-3148139ab6da",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Wien",
+        "sort-name": "Wien",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "composer",
+      "ipis": [
+        "00451594840"
+      ],
+      "isnis": [
+        "0000000121441049"
+      ],
+      "life-span": {
+        "begin": "1732-03-31",
+        "end": "1809-05-31",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Йозеф Гайдн",
+          "name": "Йозеф Гайдн",
+          "locale": "ru",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Joseph Haydn (Attributed to Leopold Hoffman)",
+          "name": "Joseph Haydn (Attributed to Leopold Hoffman)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Joseph Haydon",
+          "name": "Joseph Haydon",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ハイドン",
+          "name": "ハイドン",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn, F. J.",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "F. J. Haydn",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn, Franz Josef",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Franz Josef Haydn",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Joseph Hayden",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Joseph Hayden",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "J. Haydn",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "J. Haydn",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haynd",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Haynd",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Franz Haydn",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Franz Haydn",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn, Franz Josepf",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Franz Josepf Haydn",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn, F J",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Haydn, F J",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Haydn",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Joseph Hadyn",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Joseph Hadyn",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn, Franz Joseph (1732-1809 )",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Haydn, Franz Joseph (1732-1809 )",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn Franz-Joseph",
+          "name": "Franz-Joseph Haydn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "フランツ・ヨーゼフ・ハイドン",
+          "name": "フランツ・ヨーゼフ・ハイドン",
+          "locale": "ja",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn, Joseph",
+          "name": "Haydn, Joseph",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Hayd",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Hayd",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haydn, Franz Joseph",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Franz Joseph Haydn",
+          "locale": null,
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "하이든",
+          "name": "하이든",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 9,
+          "name": "classical"
+        },
+        {
+          "count": 1,
+          "name": "opera"
+        },
+        {
+          "count": 5,
+          "name": "austrian"
+        },
+        {
+          "count": 5,
+          "name": "composer"
+        },
+        {
+          "count": 3,
+          "name": "european"
+        },
+        {
+          "count": 1,
+          "name": "classical music"
+        },
+        {
+          "count": 2,
+          "name": "symphony"
+        },
+        {
+          "count": -1,
+          "name": "grieg"
+        },
+        {
+          "count": 1,
+          "name": "mass"
+        },
+        {
+          "count": 1,
+          "name": "concerto"
+        },
+        {
+          "count": 4,
+          "name": "classical period"
+        },
+        {
+          "count": 0,
+          "name": "sonata"
+        },
+        {
+          "count": 2,
+          "name": "schöpfung"
+        },
+        {
+          "count": 1,
+          "name": "austrian composer"
+        },
+        {
+          "count": -2,
+          "name": "bernstein"
+        },
+        {
+          "count": 2,
+          "name": "150 cd"
+        },
+        {
+          "count": 0,
+          "name": "haydn: seven last words"
+        }
+      ]
+    },
+    {
+      "id": "9ed62e30-f2bc-4558-91f0-b0f79c79bc54",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 56,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Joseph Haydn Parry",
+      "sort-name": "Parry, Joseph Haydn",
+      "gender": "male",
+      "country": "GB",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "begin": "1864-05-27",
+        "end": "1894-03-29",
+        "ended": true
+      }
+    },
+    {
+      "id": "b7189923-2fe6-4f0d-ace9-eeaabde7fb71",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 50,
+      "name": "Trio des Joseph Haydn Konservatoriums",
+      "sort-name": "Trio des Joseph Haydn Konservatoriums",
+      "life-span": {
+        "ended": null
+      }
+    }
+  ]
+}

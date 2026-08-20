@@ -1,0 +1,5238 @@
+{
+  "work-count": 408,
+  "works": [
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx",
+      "id": "0122d426-7f5e-325d-bb98-e09d8db748c9",
+      "title": "Four Preludes, op. 39: No. 1 in F-sharp major. Allegro",
+      "attributes": [
+        {
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type": "Key",
+          "value": "F-sharp major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "orchestrator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "type": "Person",
+            "name": "Александр Павлович Немтин",
+            "disambiguation": "",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "01c6d863-c300-4088-8431-e62c48dabaf4",
+      "title": "Nuances"
+    },
+    {
+      "id": "03087af4-8bf3-33b3-8d1a-20c0ca0d8ef3",
+      "title": "Four Preludes, op. 39: No. 4 in A-flat major",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": "Sonata",
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1903",
+          "end": "1903"
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F-sharp major",
+          "type": "Key"
+        }
+      ],
+      "id": "083a476b-1330-4b60-82b1-c391ffa3248f",
+      "title": "Piano Sonata no. 4 in F-sharp major, op. 30",
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": "1892"
+        }
+      ],
+      "type": "Sonata",
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type": "Key",
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "0b05f1af-850e-406c-a85d-32e974a7c87b",
+      "title": "Piano Sonata no. 1 in F minor, op. 6"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F minor"
+        }
+      ],
+      "id": "0cb08c80-813f-4b82-acb0-4d799366fc4b",
+      "title": "Fugue in F minor, WoO 13",
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1892",
+          "attribute-ids": {},
+          "end": "1892",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "language": null,
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "Piano Sonata No. 3 in F-sharp minor, Op. 23: I. Drammatico",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Piano Sonata No. 3 in F-sharp minor, Op. 23: I. Drammatico",
+          "locale": null
+        },
+        {
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Piano Sonata No. 3, Op. 23: I. Dramatico",
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Piano Sonata No. 3, Op. 23: I. Dramatico",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Sonata No. 3 in F-sharp minor, Op. 23: I. Dramatico",
+          "ended": false,
+          "type": null,
+          "name": "Sonata No. 3 in F-sharp minor, Op. 23: I. Dramatico"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1898",
+          "begin": "1897",
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "id": "0f2ee94a-68af-3729-bb92-605830fa13cd",
+      "title": "Piano Sonata no. 3 in F-sharp minor, op. 23: I. Drammàtico",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F-sharp minor",
+          "type": "Key"
+        }
+      ],
+      "id": "11d5d876-e7b1-3da5-8a2b-8a8a92c9fa7a",
+      "title": "Four Preludes, op. 31: No. 2 in F-sharp minor. Con stravaganza",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F-sharp major",
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08"
+        }
+      ],
+      "title": "Four Preludes, op. 48: No. 1 in F-sharp major. Impetuoso fiero",
+      "id": "120b9d30-5d77-3507-95b1-4e742ca332d0",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          }
+        }
+      ]
+    },
+    {
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1907",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "type": "Sonata",
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Piano Sonata No. 5 in F-sharp major, Op. 53: Allegro imperioso - Con stravaganza - Languid - Presto con allegrezza",
+          "begin": null,
+          "type": null,
+          "name": "Piano Sonata No. 5 in F-sharp major, Op. 53: Allegro imperioso - Con stravaganza - Languid - Presto con allegrezza",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "name": "Piano Sonata No. 5 in F-sharp major, Op. 53: Allegro. Prestro con allegrezza. Meno vivo. Prestissimo",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Piano Sonata No. 5 in F-sharp major, Op. 53: Allegro. Prestro con allegrezza. Meno vivo. Prestissimo",
+          "locale": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "language": null,
+      "id": "13596d4b-c49e-3185-9b19-13eb48616400",
+      "title": "Piano Sonata no. 5, op. 53",
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ],
+      "id": "15f07fd2-2b6d-4923-bcbe-08e244a14002",
+      "title": "Fugue, WoO 12",
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1888",
+          "attribute-ids": {},
+          "end": "1888"
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "F-sharp minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304"
+        }
+      ],
+      "id": "17be064b-f158-45c4-a813-59b82b1dec1e",
+      "title": "Piano Concerto in F-sharp minor, op. 20",
+      "language": "zxx",
+      "relations": [
+        {
+          "end": "1897",
+          "attribute-ids": {},
+          "begin": "1896",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "type-id": "5cc8cfb5-cca0-4395-a44b-b7d3c1777608",
+          "artist": {
+            "sort-name": "RMS Orchestra",
+            "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+            "disambiguation": "",
+            "type": "Orchestra",
+            "name": "RMS Orchestra",
+            "country": "RU",
+            "id": "407d288c-1a57-4089-8b52-cd48d2a2deb1"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": "1897-10-23",
+          "begin": "1897-10-23",
+          "attribute-ids": {},
+          "type": "premiere",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "type": "premiere",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1897-10-23",
+          "begin": "1897-10-23",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "5cc8cfb5-cca0-4395-a44b-b7d3c1777608",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Safonov, Vasily",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "e9483a6d-f0a2-42ff-b367-3c746ec26c19",
+            "type": "Person",
+            "name": "Василий Сафонов"
+          }
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "5cc8cfb5-cca0-4395-a44b-b7d3c1777608",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "premiere",
+          "begin": "1897-10-23",
+          "attribute-ids": {},
+          "end": "1897-10-23"
+        }
+      ],
+      "type": "Concerto",
+      "aliases": [
+        {
+          "name": "Piano Concerto in F-sharp minor, op. 20",
+          "type": "Work name",
+          "ended": false,
+          "locale": "en",
+          "sort-name": "Piano Concerto in F-sharp minor, op. 20",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "end": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "locale": "nl",
+          "sort-name": "Pianoconcert in fis mineur, opus 20",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "end": null,
+          "ended": false,
+          "name": "Pianoconcert in fis mineur, opus 20",
+          "type": "Work name"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272"
+    },
+    {
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1892",
+          "attribute-ids": {},
+          "end": "1897",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": "Sonata",
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Sonata-Fantasy in G-sharp minor",
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Sonata-Fantasy in G-sharp minor",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "Piano Sonata no. 2 in G-sharp minor, op. 19 \"Sonata-Fantasy\"",
+      "id": "1d09596d-ee5a-4b21-a0a7-9d23238c61b3",
+      "attributes": [
+        {
+          "value-id": "3af619c1-635c-366d-91a0-718f0ef2e221",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G-sharp minor"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "id": "1e306f2e-71aa-3d2f-aeb5-ca1c5b843661",
+      "title": "Four Preludes, op. 48: No. 4 in C major. Festivamente",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major",
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "1887",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1887",
+          "end": "1887",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "Klavierstück b-Moll",
+      "id": "27315e69-0e88-425e-9a59-6355e6a901fa",
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "title": "Nuances: XII. Allegretto (Masque, op. 63 no. 1)",
+      "id": "2d2a08d2-830b-3473-a6cc-e573af91fd34",
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Павлович Немтин",
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "type": "orchestrator",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "2e27a526-3024-3c8b-b4db-c8d9a246d864",
+      "title": "Four Preludes, op. 33: No. 1 in E major",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E major",
+          "type": "Key",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Prelude in C major, Op. 33 No. 1",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "sort-name": "Prelude in C major, Op. 33 No. 1",
+          "locale": null,
+          "end": null,
+          "primary": null,
+          "begin": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F-sharp minor",
+          "type": "Key",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304"
+        }
+      ],
+      "id": "2f34e8d0-4595-3225-ad10-a43b3a6fa6ec",
+      "title": "Piano Concerto in F-sharp minor, op. 20: III. Allegro moderato",
+      "language": "zxx",
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "type": "Work name",
+          "name": "Piano Concerto in F-sharp minor, op. 20: III. Allegro moderato",
+          "begin": null,
+          "primary": false,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "Piano Concerto in F-sharp minor, op. 20: III. Allegro moderato",
+          "locale": "en"
+        },
+        {
+          "type": "Work name",
+          "name": "Pianoconcert in fis mineur, opus 20: III. Allegro moderato",
+          "ended": false,
+          "end": null,
+          "primary": false,
+          "locale": "nl",
+          "sort-name": "Pianoconcert in fis mineur, opus 20: III. Allegro moderato",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null
+        }
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": "1892",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "Piano Sonata No.1 in F minor, Op. 6: IV. Funèbre",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Piano Sonata No.1 in F minor, Op. 6: IV. Funèbre",
+          "locale": null
+        },
+        {
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Sonata No.1, Op. 6: Marche funèbre",
+          "begin": null,
+          "type": null,
+          "name": "Sonata No.1, Op. 6: Marche funèbre",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "title": "Piano Sonata no. 1 in F minor, op. 6: IV. Funèbre",
+      "id": "300b2f68-9b70-3ce0-aecd-3c115ea07559",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "begin": "1887",
+          "attribute-ids": {},
+          "end": "1889"
+        }
+      ],
+      "attributes": [],
+      "title": "Piano Sonata in E-flat minor: I.",
+      "id": "30cb868a-328a-4294-81d9-56419b6e102d",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "language": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": "1892",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "type": null,
+          "name": "Piano Sonata No.1 in F minor, Op. 6: III. Presto",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "sort-name": "Piano Sonata No.1 in F minor, Op. 6: III. Presto",
+          "locale": null,
+          "type-id": null,
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "id": "368f9e2b-b376-3783-98d4-a14f24642c79",
+      "title": "Piano Sonata no. 1 in F minor, op. 6: III. Presto"
+    },
+    {
+      "attributes": [],
+      "id": "36f167e4-548b-38e8-ac44-d88779b5fd0a",
+      "title": "Nuances: X. Fantastique (Poème, op. 71 no. 1)",
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "type": "orchestrator",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "country": "RU",
+            "name": "Александр Павлович Немтин",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Nemtin, Alexander Pavlovich"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B minor",
+          "type": "Key"
+        }
+      ],
+      "id": "3a3b414e-beea-4217-9cf2-2100dc840869",
+      "title": "Mazurka in B minor, WoO 15",
+      "language": "zxx",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1889",
+          "end": "1889",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "2 Mazurkas, op. posth.: No. 2 in B minor. Allegretto",
+          "ended": false,
+          "type": null,
+          "name": "2 Mazurkas, op. posth.: No. 2 in B minor. Allegretto"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "3a9cd343-c781-485d-afeb-2d205bdd5a5b",
+      "title": "Four Preludes, op. 31",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ]
+    },
+    {
+      "id": "3bc3fdab-9600-3fb7-bfae-153377ddfe52",
+      "title": "Four Preludes, op. 37: No. 3 in B major. Andante",
+      "attributes": [
+        {
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B major",
+          "type": "Key"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "3e50d0d1-28d0-3b87-8499-994f956ed140",
+      "title": "Nuances: XIII. Gracieux, délicat (Étrangeté, op. 63 no. 2)",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "type": "orchestrator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "name": "Александр Павлович Немтин",
+            "type": "Person",
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          }
+        }
+      ],
+      "language": null
+    },
+    {
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1884",
+          "end": "1884",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "id": "3f3cd06f-bb45-4fc0-96ce-f362e3ef87a0",
+      "title": "Mazurka, WoO 14",
+      "attributes": [
+        {
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key",
+          "value": "D minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "408cc127-ab19-30b9-a1c9-6797701d9e6b",
+      "title": "Four Preludes, op. 22: No. 4 in B minor. Andantino",
+      "attributes": [
+        {
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "value": "B minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          }
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "42591c22-60da-42c7-8bb7-f76d78a7ab6f",
+      "title": "Four Preludes, op. 39",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "46c664a2-1294-3424-9c69-3ccc0a947fff",
+      "title": "Piano Sonata no. 4 in F-sharp major, op. 30: I. Andante",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1903",
+          "attribute-ids": {},
+          "end": "1903",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [
+        {
+          "name": "Piano Sonata No. 2 in G-sharp minor, Op.19 \"Sonata-Fantasy\": II. Presto",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "sort-name": "Piano Sonata No. 2 in G-sharp minor, Op.19 \"Sonata-Fantasy\": II. Presto",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null
+        }
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1892",
+          "attribute-ids": {},
+          "end": "1897",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "title": "Piano Sonata no. 2 in G-sharp minor, op. 19 \"Sonata-Fantasy\": II. Presto",
+      "id": "4ab3a80c-a46d-38d5-93cd-7e900de654ca",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "5522f7b2-2048-36d9-a39a-b7df1861873b",
+      "title": "Four Preludes, op. 37: No. 1 in B-flat minor. Mesto",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat minor",
+          "value-id": "59ae90dc-b0aa-3996-a0aa-2ed634e86c16"
+        }
+      ]
+    },
+    {
+      "id": "560fae64-d296-3c05-beed-c0cabcf1f9e8",
+      "title": "Piano Concerto in F-sharp minor, op. 20: I. Allegro",
+      "attributes": [
+        {
+          "value": "F-sharp minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "end": null,
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "sort-name": "Piano Concerto in F-sharp minor, op. 20: I. Allegro",
+          "ended": false,
+          "type": "Work name",
+          "name": "Piano Concerto in F-sharp minor, op. 20: I. Allegro"
+        },
+        {
+          "name": "Pianoconcert in fis mineur, opus 20: I. Allegro",
+          "type": "Work name",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "Pianoconcert in fis mineur, opus 20: I. Allegro",
+          "locale": "nl",
+          "primary": false,
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "57d10c52-e4f5-398a-8192-ad0fcf9ec867",
+      "title": "Four Preludes, op. 22: No. 3 in B major. Allegretto",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B major",
+          "type": "Key",
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": "1911",
+          "attribute-ids": {},
+          "end": "1911",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": "Sonata",
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "Piano Sonata No. 6, Op. 62",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Piano Sonata No. 6, Op. 62",
+          "locale": null
+        },
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Piano Sonata No.6 Op.62",
+          "locale": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "Piano Sonata No.6 Op.62"
+        },
+        {
+          "ended": false,
+          "name": "Sonata for Piano No. 6 in G major, Op. 62",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Sonata for Piano No. 6 in G major, Op. 62",
+          "primary": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "5987ba83-a521-317a-af49-d54dea1feadc",
+      "title": "Piano Sonata no. 6, op. 62. Modéré. Mysterieux, concentré"
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G-sharp minor",
+          "value-id": "3af619c1-635c-366d-91a0-718f0ef2e221"
+        }
+      ],
+      "id": "5d7ace75-b90f-3562-9681-9fffcc874e76",
+      "title": "Four Preludes, op. 22: No. 1 in G-sharp minor. Andante",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Александр Павлович Немтин",
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a"
+          },
+          "type": "orchestrator",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "id": "5ee8c8bc-36d3-3c86-81c3-e7102d9124bf",
+      "title": "Nuances: III. Con delicatezza (Feuillet d'album, op. 58)",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "artist": {
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Александр Павлович Немтин",
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "id": "65f331d3-7068-31dc-9a1a-ba5a8815679e",
+      "title": "Nuances: VI. Avec enchantment (Caresse dansée, op. 57 no. 2)",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "title": "Four Preludes, op. 39: No. 2 in D major. Elevato",
+      "id": "6936ba3c-6485-32e2-8c71-8a6f1ff45a96",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "country": "RU",
+            "name": "Александр Павлович Немтин",
+            "type": "Person"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "6a970113-bbe8-3cea-9a77-9e1f48d1e82c",
+      "title": "Nuances: II. Allegretto (Poème, op. 59 no. 1)",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "id": "6bf3759f-9d52-45e7-8297-886fe4c5adad",
+      "title": "Piano Sonata in C‐sharp minor, Anh. 11",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1887",
+          "attribute-ids": {},
+          "begin": "1887"
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Piano Sonata no. 3, op. 23",
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "Piano Sonata no. 3, op. 23",
+          "type": null
+        }
+      ],
+      "type": "Sonata",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1897",
+          "end": "1898",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "value": "F-sharp minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "6d14b9eb-e77e-47ba-be2c-9f9efde78b4d",
+      "title": "Piano Sonata no. 3 in F-sharp minor, op. 23"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "id": "6ff7ddc2-c390-463c-97c6-bb5ea8bf7ed4",
+      "title": "Piano Concerto in F-sharp minor, op. 20: IId. Variation 3",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "primary": null,
+          "end": null,
+          "sort-name": "Piano Concerto in F-sharp minor, Op. 20: II. Andante",
+          "locale": null,
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Piano Concerto in F-sharp minor, Op. 20: II. Andante",
+          "ended": false
+        },
+        {
+          "sort-name": "Piano Concerto in F-sharp minor, op. 20: II. Andante – Allegro scherzando – Adagio – Allegretto – Tempo 1",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "primary": false,
+          "begin": null,
+          "name": "Piano Concerto in F-sharp minor, op. 20: II. Andante – Allegro scherzando – Adagio – Allegretto – Tempo 1",
+          "type": "Work name",
+          "ended": false
+        },
+        {
+          "name": "Pianoconcert in fis mineur, opus 20: II. Andante – Allegro scherzando – Adagio – Allegretto – Tempo 1",
+          "type": "Work name",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "nl",
+          "sort-name": "Pianoconcert in fis mineur, opus 20: II. Andante – Allegro scherzando – Adagio – Allegretto – Tempo 1",
+          "end": null,
+          "primary": false,
+          "begin": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "zxx",
+      "id": "72bff14f-8baa-38c3-84a2-694774fb732c",
+      "title": "Piano Concerto in F-sharp minor, op. 20: II. Andante – Allegro scherzando – Adagio – Allegretto – Tempo 1",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F-sharp minor",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1984",
+          "attribute-ids": {},
+          "end": "1986",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "id": "72c445d5-f77a-4621-be82-1e3f4554a7d5",
+      "title": "Nocturne, WoO 3",
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major"
+        }
+      ]
+    },
+    {
+      "id": "746bab83-716e-33b2-942f-f583fdbaaef5",
+      "title": "Four Preludes, op. 31: No. 3 in E-flat minor. Presto",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E-flat minor",
+          "type": "Key",
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b"
+        }
+      ],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "title": "Piano Concerto in F-sharp minor, op. 20: IIc. Variation 2",
+      "id": "7e9ea8d5-53e5-40e6-9782-ca446336c6bc",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          }
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "7f3ab37d-f369-3286-afe3-dba4c92cf4d6",
+      "title": "Piano Sonata no. 1 in F minor, op. 6: II. []",
+      "attributes": [],
+      "type": null,
+      "aliases": [
+        {
+          "type": null,
+          "name": "Piano Sonata No. 1 in F minor, Op. 6: II. crochet = 40 (Adagio)",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Piano Sonata No. 1 in F minor, Op. 6: II. crochet = 40 (Adagio)",
+          "locale": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Piano Sonata No.1 in F minor, Op. 6: II. crochet=40 (Adagio)",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "Piano Sonata No.1 in F minor, Op. 6: II. crochet=40 (Adagio)",
+          "type": null
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1892",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true
+        }
+      ],
+      "language": null
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Александр Павлович Немтин",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "disambiguation": ""
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "orchestrator",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "title": "Nuances: IX. Fier, belliquex (Prélude, op. 74 no. 5)",
+      "id": "816b5b08-37b7-308b-9f66-8949a729d3f5",
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "disambiguation": "arr. Sergei Pavchinsky for piano",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "id": "d7655ad6-78a8-4a42-8bec-5b1e55c5538a",
+            "country": null,
+            "name": "Sergei Pavchinsky",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Pavchinsky, Sergei"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1954",
+          "attribute-ids": {},
+          "begin": "1954",
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1905",
+          "attribute-ids": {},
+          "end": "1908",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "id": "81d8acb1-278b-47ca-a0d8-9e1ecf56a88a",
+      "title": "Le Poème de l'extase, op. 54"
+    },
+    {
+      "id": "82580460-0e1d-3b74-806e-cd71c0e9c51e",
+      "title": "Nuances: XIV. Molto vivace (Étude, op. 65 no. 3)",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Павлович Немтин",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Nemtin, Alexander Pavlovich"
+          },
+          "type": "orchestrator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "82ff8f41-ac78-3b01-999e-5cedc9b40b17",
+      "title": "Nuances: VIII. Avec une grâce capricieuse (Poème-nocturne, op. 61)",
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "country": "RU",
+            "name": "Александр Павлович Немтин",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Nemtin, Alexander Pavlovich"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "orchestrator",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key",
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "83bfe250-a053-3fc7-9b17-cac2a1da0a28",
+      "title": "Four Preludes, op. 39: No. 3 in G major. Languido",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "8550aec3-80b3-4f34-9607-c9d7b50dd762",
+      "title": "Piano Concerto in F-sharp minor, op. 20: IIb. Variation 1",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "89469927-40a7-4bc6-8fca-bfc75087188e",
+      "title": "Flowerbouquette no. 43E",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1993",
+          "attribute-ids": {},
+          "end": "1993",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "321c8d9a-a787-44d8-9713-2e4bac2ddf0c",
+            "country": "FI",
+            "type": "Person",
+            "name": "Leif Segerstam",
+            "disambiguation": "Finnish composer and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Segerstam, Leif"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "dedication",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "artist": {
+            "country": "FR",
+            "id": "dbe921e2-a7a7-4d4c-b2f8-109da1cd1e3a",
+            "type": "Person",
+            "name": "Ernest Chausson",
+            "disambiguation": "composer",
+            "sort-name": "Chausson, Ernest",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "dedication",
+          "artist": {
+            "type": "Person",
+            "name": "Peeter Lilje",
+            "id": "ca81f569-e37e-4625-9f8c-134cb4be6eb8",
+            "country": "EE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Lilje, Peeter",
+            "disambiguation": "conductor"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "dedication",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ]
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "8b24182f-d710-404b-aab9-0ceb5648995b",
+      "title": "Piano Concerto in F-sharp minor, op. 20: IIe. Variation 4 - Tempo 1. Andante",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          }
+        }
+      ],
+      "language": null
+    },
+    {
+      "type": null,
+      "aliases": [
+        {
+          "type-id": null,
+          "sort-name": "Piano Sonata No. 3, Op. 23: II. Allegretto",
+          "locale": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Piano Sonata No. 3, Op. 23: II. Allegretto",
+          "type": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Sonata no. 3 in F-sharp minor, op. 23: II. Allegretto",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Sonata no. 3 in F-sharp minor, op. 23: II. Allegretto",
+          "locale": null
+        }
+      ],
+      "relations": [
+        {
+          "end": "1898",
+          "begin": "1897",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "id": "8b63aa0c-0181-3c25-a4ce-bb9910475b81",
+      "title": "Piano Sonata no. 3 in F-sharp minor, op. 23: II. Allegretto",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type": "Sonata",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1887",
+          "attribute-ids": {},
+          "end": "1889",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "id": "91357bbe-d47d-4902-9072-70816e9b3fbc",
+      "title": "Piano Sonata in E-flat minor",
+      "attributes": [
+        {
+          "value": "E-flat minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "G minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "id": "951d137b-bf57-371e-b027-fa38de27bc21",
+      "title": "Four Preludes, op. 37: No. 4 in G minor. Irato impetuoso"
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1889",
+          "begin": "1889",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "name": "2 Mazurkas, op. posth.: No. 1 in F major. Vivace",
+          "type": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "2 Mazurkas, op. posth.: No. 1 in F major. Vivace",
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ],
+      "id": "956ff472-e041-4e71-b80f-a793eee406d9",
+      "title": "Mazurka in F major, WoO 16",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "9dc2847a-fd61-4620-994b-d05bf488cd25",
+      "title": "Mazurka, WoO 11",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1886",
+          "end": "1886"
+        }
+      ],
+      "language": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "id": "a106b4e5-4db6-4c2d-82e9-2b01e03cf86c",
+      "title": "Four Preludes, op. 22",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F minor",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ],
+      "title": "Fugue, WoO 13",
+      "id": "a1928d04-01a0-4cc1-9f89-97660765a4cc",
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1888",
+          "end": "1888",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "id": "a2ca7fae-c9bd-4d7a-aa93-c4c86e4472af",
+      "title": "Four Preludes, op. 37",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "sort-name": "Piano Sonata No. 3, Op. 23: IV. Presto con fuoco (meno mosso)",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Piano Sonata No. 3, Op. 23: IV. Presto con fuoco (meno mosso)",
+          "type": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Sonata No. 3 in F-sharp minor, Op. 23: IV. Presto con fuoco - maestoso",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Sonata No. 3 in F-sharp minor, Op. 23: IV. Presto con fuoco - maestoso"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1897",
+          "attribute-ids": {},
+          "end": "1898",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "id": "a93fea73-5dc4-3f8b-88b1-00bc71ec727c",
+      "title": "Piano Sonata no. 3 in F-sharp minor, op. 23: IV. Presto con fuoco",
+      "attributes": []
+    },
+    {
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          }
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "name": "Александр Павлович Немтин",
+            "type": "Person"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "orchestrator",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "a9ac8f05-52b2-3d74-9f54-7ef1f1373179",
+      "title": "Nuances: XI. Sauvage, belliqueux (Prélude, op. 59 no. 2)",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "aaca2c78-ef51-395f-90a5-ee05e9eb88a2",
+      "title": "Piano Sonata no. 3 in F-sharp minor, op. 23: III. Andante",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1898",
+          "attribute-ids": {},
+          "begin": "1897",
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Piano Sonata No. 3, Op. 23: III: Andante",
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Piano Sonata No. 3, Op. 23: III: Andante",
+          "type": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Sonata no. 3 in F-sharp minor, op. 23: III. Andante - attacca",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Sonata no. 3 in F-sharp minor, op. 23: III. Andante - attacca",
+          "locale": null
+        }
+      ],
+      "language": null
+    },
+    {
+      "attributes": [],
+      "id": "ac5d6307-d234-32a4-8b58-8f11b1fb88a3",
+      "title": "Five Preludes, op. 74: No. 5. Fier, belliqueux",
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "value": "A-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "aebfc6f0-578d-4bc1-af19-c18523ed5979",
+      "title": "Nocturne in A-flat major",
+      "language": "zxx",
+      "relations": [
+        {
+          "end": "1885",
+          "begin": "1884",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "af466eb3-3e39-3b17-b239-89843617d22d",
+      "title": "Nuances: IV. Vivo (Poème ailé, op. 51 no. 3)",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "type": "Person",
+            "name": "Александр Павлович Немтин",
+            "disambiguation": "",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "orchestrator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "Piano Concerto in F-sharp minor, op. 20: IIa. Andante",
+      "id": "af6ee947-37e9-4992-ae52-d17752301eac",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx",
+      "id": "afbfbd68-6d9c-3fc7-954b-b82ad355f189",
+      "title": "Four Preludes, op. 33: No. 4 in A-flat major. Ardito, bellicoso",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "title": "Nuances: VII. Allegro fantastico (Étude, op. 65 no. 1)",
+      "id": "afe8b16a-4c1d-3149-925b-5f7f7f6a46f6",
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "country": "RU",
+            "name": "Александр Павлович Немтин",
+            "type": "Person"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da"
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "id": "b24f1788-b160-3b73-af92-758c91bd381a",
+      "title": "Four Preludes, op. 31: No. 4 in C major. Lento",
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major",
+          "type": "Key"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73",
+          "value": "D-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "b383342b-d110-363e-bc91-fd1a233f4604",
+      "title": "Four Preludes, op. 48: No. 3 in D-flat major. Capricciosamente affannato",
+      "language": "zxx",
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Prelude, Op. 48 No. 3",
+          "type": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Prelude, Op. 48 No. 3",
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          }
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1905",
+          "end": "1908",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "artist": {
+            "country": "RU",
+            "id": "09902f3c-f707-4dfa-abee-4b2d2f0cebbc",
+            "type": "Person",
+            "name": "Лев Эдуардович Конюс",
+            "disambiguation": "Lev Conus, Russian pianist",
+            "sort-name": "Conus, Lev",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1908",
+          "attribute-ids": {},
+          "end": "1908",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "instrument arranger"
+        }
+      ],
+      "type": "Symphonic poem",
+      "aliases": [],
+      "attributes": [],
+      "id": "b6c3a38d-427e-42ad-9ee7-bd9ddf79e498",
+      "title": "Le Poème de l'extase, op. 54",
+      "type-id": "01ef2ab4-d58d-3ef9-b309-eef98b58435f",
+      "disambiguation": "two pianos verion by Lev Conus",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": "1887",
+          "begin": "1887",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "title": "Piano Piece in B‐flat minor, Anh. 16",
+      "id": "b86623b9-85d7-4117-892d-2cebe8b87963",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Four Preludes, op. 48",
+      "id": "b8e3aa6a-7536-4119-8efd-5a1076964d79"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": "01ef2ab4-d58d-3ef9-b309-eef98b58435f",
+      "attributes": [],
+      "title": "Le Poème de l'extase, op. 54 \"Symphony no. 4\"",
+      "id": "bc2d0194-97b0-3c0c-aacf-8679c71130a7",
+      "language": null,
+      "aliases": [
+        {
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Le Poeme de l'extase, Op. 54",
+          "begin": null,
+          "type": null,
+          "name": "Le Poeme de l'extase, Op. 54",
+          "ended": false
+        },
+        {
+          "type": null,
+          "name": "Le Poème de l'extase, Op. 54",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Le Poème de l'extase, Op. 54",
+          "begin": null
+        },
+        {
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "Poem of Ecstasy, op. 54",
+          "locale": null,
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "Poem of Ecstasy, op. 54",
+          "type": "Work name"
+        },
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Poème de l’extase, op. 54",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "type": "Work name",
+          "name": "Poème de l’extase, op. 54"
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": null,
+          "sort-name": "Symphony no. 4, op. 54, “The Poem of Ecstasy”",
+          "begin": null,
+          "type": "Work name",
+          "name": "Symphony no. 4, op. 54, “The Poem of Ecstasy”",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": "Work name",
+          "name": "The Poem of Ecstacy",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "The Poem of Ecstacy",
+          "locale": null
+        }
+      ],
+      "type": "Symphonic poem",
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1905",
+          "end": "1908"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value": "C-sharp minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83"
+        }
+      ],
+      "title": "Four Preludes, op. 22: No. 2 in C-sharp minor. Andante",
+      "id": "c0a44de9-a580-37bb-8ce1-b6eb84f486b8",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          }
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "id": "c3397977-b834-4ce9-b263-f1c1aa6d12d4",
+      "title": "Le poème de l’extase, op. 54",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "artist": {
+            "id": "c37dc7b6-3293-4beb-9870-e99d62ad1bc7",
+            "country": "IL",
+            "type": "Person",
+            "name": "Юрий Аранович",
+            "disambiguation": "conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ahronovich, Yuri"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1905",
+          "end": "1908"
+        }
+      ],
+      "language": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "version with choral ending by Yuri Ahronovitch",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "cdb8ae09-967b-3513-a7e8-8b8c1c670d5d",
+      "title": "Four Preludes, op. 31: No. 1 in D-flat major. Andante",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D-flat major",
+          "type": "Key",
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": "1892",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Piano Sonata No.1 in F minor, Op. 6: I. Allegro con fuoco",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Piano Sonata No.1 in F minor, Op. 6: I. Allegro con fuoco",
+          "primary": null,
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": null,
+      "id": "ce163761-b475-3085-ac3c-5d304d6c3d77",
+      "title": "Piano Sonata no. 1 in F minor, op. 6: I. Allegro con fuoco",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1887",
+          "end": "1889",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "title": "Piano Sonata in E-flat minor: III.",
+      "id": "cedcde97-c0e4-4d7e-b121-03ebdf862870",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "d114a122-134c-3f4d-9431-54db44f9a494",
+      "title": "Nuances: I. Pas vite (Poème languide, op. 52 no. 3)",
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a",
+            "name": "Александр Павлович Немтин",
+            "type": "Person"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da"
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "id": "d414647b-c7e2-353b-bf1b-7155f9ea602b",
+      "title": "Four Preludes, op. 48: No. 2 in C major. Poetico con delizio",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1884",
+          "begin": "1884",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "d4232eb6-3a19-47d8-8b4b-a7f9dd1bc603",
+      "title": "Mazurka in B minor, WoO 14",
+      "attributes": [
+        {
+          "value": "B minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "d5b71231-cf8e-4a2b-8706-82d165800605",
+      "title": "Four Preludes, op. 33",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "id": "d61bd516-7564-3bb9-8cef-edc3ad98d82b",
+      "title": "Four Preludes, op. 33: No. 3 in C major",
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "d73e5646-a86d-330f-9dbb-beb0259cbe08",
+      "title": "Four Preludes, op. 33: No. 2 in F-sharp major. Vagamente",
+      "attributes": [
+        {
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F-sharp major",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "title": "Piano Sonata in E-flat minor: II.",
+      "id": "d9131c7c-16b6-35bf-87e0-7717a9a8b7f3",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1889",
+          "attribute-ids": {},
+          "begin": "1887"
+        },
+        {
+          "end": null,
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          },
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "65f531fc-6f17-428f-9e3a-3e84063fa270",
+            "country": "GB",
+            "type": "Person",
+            "name": "Stephen Coombs",
+            "disambiguation": "pianist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Coombs, Stephen"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [
+            "additional"
+          ]
+        }
+      ],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "language": "eng",
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Nah, Youn Sun",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "KR",
+            "id": "79de65f4-4f6e-4118-9f1d-87787d15d247",
+            "name": "나윤선",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "writer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "writer",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "id": "dd97572e-1934-4245-8350-9255759bb0a2",
+      "title": "Lento",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "languages": [
+        "eng"
+      ],
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "id": "e6bc2775-8497-3142-90e2-af02eb819869",
+      "title": "Piano Sonata no. 4 in F-sharp major, op. 30: II. Prestissimo volando",
+      "language": "zxx",
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1903",
+          "end": "1903"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "title": "Piano Sonata in G‐sharp minor, Anh. 39",
+      "id": "eadd5d26-cec8-4738-bfff-3d6c14c9f530",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1982",
+          "attribute-ids": {},
+          "begin": "1982",
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU"
+          }
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "ecd08c06-bf4c-426b-8b79-abe5063ffe0c",
+      "title": "Fuge (à 4) f-Moll",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин",
+            "disambiguation": "pianist and composer",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1888",
+          "begin": "1888",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1892",
+          "end": "1892",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type": "Person",
+            "name": "Александр Николаевич Скрябин"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "id": "ed2b3cf9-48aa-40d2-9c5e-0d4efee31d56",
+      "title": "Fugue a 5, WoO 20",
+      "attributes": [
+        {
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type": "Key",
+          "value": "E minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F-sharp major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5a39055d-65ab-379d-bd0d-c106586eea08"
+        }
+      ],
+      "title": "Four Preludes, op. 37: No. 2 in F-sharp major. Maestoso, fiero",
+      "id": "edb1a983-88d7-3164-9d70-334fbb918808",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist and composer",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "country": "RU",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "f0064aa5-ad0b-3b9a-b564-e5c36becf23b",
+      "title": "Nuances: V. Con delicatezza cristallina (Désir, op. 57 no. 1)",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "disambiguation": "pianist and composer"
+          }
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Nemtin, Alexander Pavlovich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Александр Павлович Немтин",
+            "type": "Person",
+            "country": "RU",
+            "id": "9de8728b-6ebf-4d87-9bb1-03e6cfa4212a"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "f79a4493-129d-3ffa-87ca-30ac684810f9",
+      "title": "Piano Sonata no. 2 in G-sharp minor, op. 19 \"Sonata-Fantasy\": I. Andante",
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1892",
+          "end": "1897",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "Piano Sonata No. 2 in G-sharp minor, Op.19 \"Sonata-Fantasy\": I. Andante",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Piano Sonata No. 2 in G-sharp minor, Op.19 \"Sonata-Fantasy\": I. Andante",
+          "locale": null,
+          "type-id": null
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scriabin, Alexander Nikolayevich",
+            "id": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+            "country": "RU",
+            "name": "Александр Николаевич Скрябин",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1892",
+          "end": "1892"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "fac10874-8a9e-43a8-8b7c-82506d278b35",
+      "title": "Fugue in E minor",
+      "attributes": [
+        {
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E minor"
+        }
+      ]
+    }
+  ],
+  "work-offset": 200
+}

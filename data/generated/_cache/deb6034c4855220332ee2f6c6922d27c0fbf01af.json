@@ -1,0 +1,5054 @@
+{
+  "work-offset": 0,
+  "work-count": 4432,
+  "works": [
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Antifona: Salve Regina, RV 616: 4. Eja ergo",
+          "sort-name": "Antifona: Salve Regina, RV 616: 4. Eja ergo",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "languages": [],
+      "id": "007cc8a5-c94c-38e6-b73f-4bdd0500648f",
+      "iswcs": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Antiphon in C minor, RV 616 \"Salve Regina\": IV. Allegro \"Eia ergo\""
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "language": "ita",
+      "iswcs": [],
+      "id": "025bc45e-5804-4094-a1a1-b691dc01d5c3",
+      "languages": [
+        "ita"
+      ],
+      "type": "Opera",
+      "title": "Arsilda, regina di Ponto, RV 700",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          }
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "18th century librettist",
+            "name": "Domenico Lalli",
+            "id": "ec3346ac-093c-42fb-a79a-4307c0235b67",
+            "sort-name": "Lalli, Domenico",
+            "country": "IT"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "language": "lat",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "A major"
+        }
+      ],
+      "title": "Ascende laeta, RV 635: III. Aria \"Sternite, Angeli\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "0435fcb4-b4e6-3b8b-8db6-07bba6d69fb8",
+      "languages": [
+        "lat"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "id": "04481d35-e0ab-338d-9267-b584afc9c98b",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "Antifona al Magnificat",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [
+        "ita"
+      ],
+      "id": "0919e9f2-c749-4e24-9565-fba12fb854a5",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "45e4a6ed-ca5b-464f-b39b-8e2e5db8e429",
+            "name": "Agostino Piovene",
+            "country": "IT",
+            "sort-name": "Piovene, Agostino",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Bajazet, RV 703: Atto I",
+      "type": null,
+      "attributes": [],
+      "language": "ita",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "1152ed37-2387-4d29-a467-3d3f0fd276d2",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Andreas N. Tarkmann",
+            "id": "5b40cf8a-e77c-42db-a79a-6ed4b05c2bc8",
+            "country": "DE",
+            "sort-name": "Tarkmann, Andreas N."
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "arr. Andreas N. Tarkmann",
+      "type": null,
+      "title": "Air for Chalumeau “La Tortora”",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "title": "Bajazet, RV 703",
+      "type": "Opera",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Piovene, Agostino",
+            "name": "Agostino Piovene",
+            "id": "45e4a6ed-ca5b-464f-b39b-8e2e5db8e429",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null
+        }
+      ],
+      "id": "11b529ef-cebb-49b6-ad73-9b0369c8ed9b",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "language": "ita",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "title": "Allegro",
+      "type": "Concerto",
+      "languages": [
+        "zxx"
+      ],
+      "id": "1473ed61-fce9-42e5-ac59-3b8f93d718e2",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "language": "ita",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "aliases": [],
+      "languages": [
+        "ita"
+      ],
+      "id": "154ea1a9-4480-4fcc-ad0c-99cbceacb006",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Argippo, RV Anh. 137",
+      "type": "Opera"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Arsilda, regina di Ponto, RV 700: Ballo primo",
+      "languages": [],
+      "id": "16f475ad-5f9b-44cd-bb32-95dafa6a94f0",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "lat",
+      "iswcs": [],
+      "id": "1cf3272d-f462-38fe-b307-5e95f4daf72a",
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "title": "Ascende laeta, RV 635: II. Recitativo \"Quam pulchri, quam formosi\"",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [],
+      "id": "1e0167d7-64a8-4f37-9481-9956d1cc20ab",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "PL",
+            "sort-name": "Chopin, Fryderyk",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "name": "Fryderyk Chopin",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "F. Chopin",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "ES",
+            "sort-name": "Elenorth, Sathorys",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6",
+            "name": "Sathorys Elenorth",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Purcell, Henry",
+            "id": "ddea5540-2c7d-4266-8507-b367c2635d35",
+            "name": "Henry Purcell",
+            "disambiguation": "Baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        },
+        {
+          "target-type": "artist",
+          "artist": {
+            "country": "ES",
+            "sort-name": "Elenorth, Sathorys",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6",
+            "name": "Sathorys Elenorth",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "attribute-values": {},
+          "artist": {
+            "name": "Sathorys Elenorth",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6",
+            "country": "ES",
+            "sort-name": "Elenorth, Sathorys",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "writer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "Abyssus abyssum vocat in voce",
+      "type": "Song",
+      "attributes": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "id": "2355cfa3-96a1-3f99-8431-0659364fcb2d",
+      "iswcs": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Andromeda liberata: Sovente il sole (Perseo)"
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "sort-name": "Antifona: Salve Regina, RV 616: 3. Ad te suspiramus",
+          "begin": null,
+          "name": "Antifona: Salve Regina, RV 616: 3. Ad te suspiramus",
+          "ended": false,
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Antiphon in C minor, RV 616 \"Salve Regina\": III. Larghetto \"Ad te suspiramus\"",
+      "type": null,
+      "languages": [],
+      "id": "2369fb1a-950e-3dca-9a06-8ce4d80e0ea8",
+      "iswcs": []
+    },
+    {
+      "language": "lat",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key",
+          "value": "A major"
+        }
+      ],
+      "title": "Ascende laeta, RV 635: I. Aria \"Ascende Laeta\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "id": "2380f152-e2f1-3534-baa6-ba88a26cb32b",
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ]
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "title": "12 concerti, op. 7",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "id": "273f4211-cb0c-4eaa-a78a-2711a387c463",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "librettist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Palazzo, Giovanni",
+            "country": null,
+            "id": "05bfd0a7-612b-4be4-bbd4-94d7e718f191",
+            "name": "Giovanni Palazzo"
+          },
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Armida al campo d'Egitto, RV 699: Atto III",
+      "languages": [
+        "ita"
+      ],
+      "id": "2acb746c-5784-41ee-9593-73003abe164b",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "ita",
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Antiphon in C minor, RV 616 \"Salve Regina\": II. Allegro \"Ad te clamamus\"",
+      "languages": [],
+      "id": "2b8e858e-5ad1-375b-8455-ce86a56abb47",
+      "iswcs": [],
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Antifona: Salve Regina, RV 616: 2. Ad te clamamus",
+          "ended": false,
+          "name": "Antifona: Salve Regina, RV 616: 2. Ad te clamamus"
+        }
+      ],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "type": "Song",
+      "title": "Autumn 1",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "1b0aeeb7-88b1-471a-bed7-c6134ab61175",
+            "name": "George Kentros",
+            "country": "US",
+            "sort-name": "Kentros, George",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Swedish sound artist",
+            "name": "Mattias Petersson",
+            "id": "5b5be791-b335-4a2c-bbb2-43a69fe6dc1e",
+            "country": "SE",
+            "sort-name": "Petersson, Mattias"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "There Are No More Four Seasons",
+      "iswcs": [],
+      "id": "2fc70d0e-ed9a-4f91-ba2e-2d38ebe2a623",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "31023ec4-6925-4e59-9403-2889296905e5",
+      "iswcs": [],
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "2016",
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Scottish musician and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Meredith, Anna",
+            "country": "GB",
+            "name": "Anna Meredith",
+            "id": "6fc10cdb-04ce-412c-993f-fea0f4e6b95f"
+          },
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "2016"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Anno: Winter: Embers",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "Armida al campo d'Egitto, RV 699: Atto I",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": null,
+            "sort-name": "Palazzo, Giovanni",
+            "id": "05bfd0a7-612b-4be4-bbd4-94d7e718f191",
+            "name": "Giovanni Palazzo",
+            "disambiguation": "librettist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "310fe06a-6bb2-47cb-9714-5079c50942d7",
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Arsilda, regina di Ponto, RV 700: Ballo primo: I. Largo",
+      "languages": [],
+      "iswcs": [],
+      "id": "31309ea7-5cfb-4cd8-8a6c-5139496d7744",
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "id": "33efc3f9-0dce-494c-94a0-a55dfd353da7",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "Arsilda: La tiranna e avversa sorte",
+      "type": null,
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "title": "Andante",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "35d03f2b-ede9-3ac6-8d70-dd0370f7f43f",
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "title": "Armida al campo d'Egitto, RV 699: Sinfonia",
+      "type": "Symphony",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "id": "379c9424-0216-4328-8b3f-2e722f05ec85",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "39805c84-71a0-4963-b704-ddd591f5665a",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Armida al campo d'Egitto, RV 699: Sinfonia: I. Allegro",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "iswcs": [],
+      "id": "3c04a577-807b-4dee-83dc-0889049122ef",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Anno: Spring: Dawn",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "ended": true,
+          "begin": "2016",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "2016",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Scottish musician and composer",
+            "name": "Anna Meredith",
+            "id": "6fc10cdb-04ce-412c-993f-fea0f4e6b95f",
+            "sort-name": "Meredith, Anna",
+            "country": "GB"
+          }
+        },
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "3f6ec56c-aeab-4b15-88ba-057b967277d8",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "title": "Bajazet, RV 703: Act III",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "45e4a6ed-ca5b-464f-b39b-8e2e5db8e429",
+            "name": "Agostino Piovene",
+            "sort-name": "Piovene, Agostino",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "type": null,
+      "title": "6 Flute Concertos, op. 10",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "40b35a3c-0790-4d6b-a336-cb5bdf2ae802",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "title": "Autumn 3",
+      "type": "Song",
+      "disambiguation": "There Are No More Four Seasons",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "1b0aeeb7-88b1-471a-bed7-c6134ab61175",
+            "name": "George Kentros",
+            "country": "US",
+            "sort-name": "Kentros, George"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "country": "SE",
+            "sort-name": "Petersson, Mattias",
+            "name": "Mattias Petersson",
+            "id": "5b5be791-b335-4a2c-bbb2-43a69fe6dc1e",
+            "disambiguation": "Swedish sound artist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "id": "46ad6f11-953c-45d8-91a2-270ca5900268",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Argippo, RV 697: Act I",
+      "languages": [
+        "ita"
+      ],
+      "id": "46ff03d2-577a-43ac-9537-38311740003c",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "ita",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "4876d586-fc7c-4d14-9844-ca0b3ca09b0a",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "country": "GB",
+            "sort-name": "Meredith, Anna",
+            "id": "6fc10cdb-04ce-412c-993f-fea0f4e6b95f",
+            "name": "Anna Meredith",
+            "disambiguation": "Scottish musician and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "2016",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "direction": "backward",
+          "begin": "2016",
+          "ended": true,
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Anno: Autumn: Slumber",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+      "languages": [
+        "zxx"
+      ],
+      "id": "4a6ff7cf-2d36-4e96-b07d-d64972e4de0e",
+      "iswcs": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": "Symphony",
+      "title": "Arsilda, regina di Ponto, RV 700: Sinfonia"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "type-id": null,
+      "id": "52303954-bbdc-45d6-8e8d-63cb2abe9e9a",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "title": "Arsilda, regina di Ponto, RV 700: Act II",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "18th century librettist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Lalli, Domenico",
+            "id": "ec3346ac-093c-42fb-a79a-4307c0235b67",
+            "name": "Domenico Lalli"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "56b35ef9-969d-40fe-8730-6e7f0afaf7f4",
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "Arsilda, regina di Ponto, RV 700: Sinfonia: II. Andante",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "disambiguation": "reconstructed by Olivier Fourés",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "reconstructed by",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "61c21c94-eb60-40eb-b300-42eab21f07ce",
+            "name": "Olivier Fourés",
+            "country": null,
+            "sort-name": "Fourés, Olivier"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "cb887d1b-5267-4f3d-badb-5b3fba7349f6"
+        }
+      ],
+      "title": "Ballo Primo de “Arsilda Regina di Ponto”, RV 700: I. Largo",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "56e2add5-f641-4705-ae55-529128886867",
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "title": "Anno: Summer: Heat",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Scottish musician and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "sort-name": "Meredith, Anna",
+            "name": "Anna Meredith",
+            "id": "6fc10cdb-04ce-412c-993f-fea0f4e6b95f"
+          },
+          "target-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "2016",
+          "ended": true,
+          "begin": "2016",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "57a2d89e-9c6d-4e1c-9f02-2a227c109679",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "5bbbb7bb-f9ae-44b1-a4de-0bce69143cfb",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "title": "Bajazet, RV 703: Sinfonia",
+      "type": "Symphony",
+      "attributes": [],
+      "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "id": "5fc45224-a731-4cd9-9274-a194fc5a947f",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "Artabano, re de’ parti, RV 701, Act 3: \"Cada pur sul capo audace\" (Artabano)",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "title": "Anno: Summer: Thunder",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Meredith, Anna",
+            "country": "GB",
+            "name": "Anna Meredith",
+            "id": "6fc10cdb-04ce-412c-993f-fea0f4e6b95f",
+            "disambiguation": "Scottish musician and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "2016",
+          "ended": true,
+          "direction": "backward",
+          "begin": "2016",
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "id": "6136d2be-54a2-4507-a5a5-0967067bd7dd",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "languages": [],
+      "id": "615baa33-d2c5-4a2f-b735-a81adda5e71c",
+      "iswcs": [],
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Arsilda, regina di Ponto, RV 700: Ballo primo: II. Allegro"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "id": "63388992-7cf3-4ca7-873f-ed111e44c525",
+      "iswcs": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Arsilda, regina di Ponto, RV 700: Sinfonia: III. Presto"
+    },
+    {
+      "attributes": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "ita",
+      "aliases": [],
+      "iswcs": [],
+      "id": "6691fe92-c9c1-4138-ad1c-ddb3ebd3c164",
+      "languages": [
+        "ita"
+      ],
+      "title": "Arsilda, regina di Ponto, RV 700: Lo sento in questo sento",
+      "type": "Aria",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "7332f109-ad51-4af0-aca3-daacfd3c7552",
+      "iswcs": [],
+      "relations": [],
+      "disambiguation": "",
+      "type": null,
+      "title": "Allegro",
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Cello Sonatas, op. 14",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1739",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1739",
+          "ended": true
+        }
+      ],
+      "iswcs": [],
+      "id": "7462b5c1-bb26-4ac8-9e74-fd9cb1f76e86",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "Arsilda, regina di Ponto, RV 700: Act III",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "18th century librettist",
+            "id": "ec3346ac-093c-42fb-a79a-4307c0235b67",
+            "name": "Domenico Lalli",
+            "sort-name": "Lalli, Domenico",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist"
+        }
+      ],
+      "iswcs": [],
+      "id": "7638e19d-1bd5-47a0-9914-3a00c0e91207",
+      "languages": [
+        "ita"
+      ],
+      "language": "ita",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "id": "7a8567e6-4485-4ac2-8aa0-24b18d29e340",
+      "iswcs": [],
+      "languages": [],
+      "title": "Argippo, RV 697 - Act II: Io son rea dell'onor mio",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ]
+    },
+    {
+      "id": "7d38b918-2741-4711-94b4-b1ad5dccc44d",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "title": "Argippo, RV 697: Act II",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "8078da53-f75a-37e1-a2cc-1830aab7521d",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Antifona al Laudate pueri: Maria Virgo assumpta est",
+      "type": null
+    },
+    {
+      "iswcs": [],
+      "id": "835672b8-0ee1-3de8-a211-f089d5ea1d0c",
+      "languages": [],
+      "title": "Antifona: Pulchra es et decora",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "type-id": null,
+      "languages": [
+        "ita"
+      ],
+      "id": "858584da-25ef-4cc1-b6ff-a5c9f9f918db",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "librettist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": null,
+            "sort-name": "Palazzo, Giovanni",
+            "name": "Giovanni Palazzo",
+            "id": "05bfd0a7-612b-4be4-bbd4-94d7e718f191"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Armida al campo d'Egitto, RV 699: Atto II"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [],
+      "iswcs": [],
+      "id": "8bd522be-2a68-4e10-b2d9-f1f93c2e5665",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "name": "Fryderyk Chopin",
+            "sort-name": "Chopin, Fryderyk",
+            "country": "PL"
+          },
+          "target-credit": "F. Chopin",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Elenorth, Sathorys",
+            "country": "ES",
+            "name": "Sathorys Elenorth",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Baroque composer",
+            "name": "Henry Purcell",
+            "id": "ddea5540-2c7d-4266-8507-b367c2635d35",
+            "sort-name": "Purcell, Henry",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Sathorys Elenorth",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6",
+            "country": "ES",
+            "sort-name": "Elenorth, Sathorys",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "writer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Sathorys Elenorth",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6",
+            "country": "ES",
+            "sort-name": "Elenorth, Sathorys"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Ascension, Part I"
+    },
+    {
+      "iswcs": [],
+      "id": "8d8db5d7-ba96-433e-89ed-18decf5562e0",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "12 Trio Sonatas, op. 1",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Ave Maris Stella",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "iswcs": [],
+      "id": "8fc4df8d-1695-3d9a-a215-d35192550eeb",
+      "languages": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "name": "Il Tamerlano: Sinfonia: II. Andante molto",
+          "ended": false,
+          "sort-name": "Il Tamerlano: Sinfonia: II. Andante molto",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Bajazet, RV 703: Sinfonia: II. Andante molto",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "923cf0e2-c581-4abe-9a10-2d9addf5e381"
+    },
+    {
+      "title": "Antiphon in C minor, RV 616 \"Salve Regina\": I. Andante \"Salve Regina\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "id": "9514e86b-6fcd-3097-b157-4e858ff4a8a8",
+      "iswcs": [],
+      "languages": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Antifona: Salve Regina, RV 616: 1. Salve Regina",
+          "ended": false,
+          "name": "Antifona: Salve Regina, RV 616: 1. Salve Regina"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Anno: Autumn: Chase",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "begin": "2016",
+          "direction": "backward",
+          "ended": true,
+          "end": "2016",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Scottish musician and composer",
+            "name": "Anna Meredith",
+            "id": "6fc10cdb-04ce-412c-993f-fea0f4e6b95f",
+            "country": "GB",
+            "sort-name": "Meredith, Anna"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "iswcs": [],
+      "id": "951c5e93-820a-488d-aec4-22a2518f1514",
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "97909cdf-3b3f-31a5-aee3-3ee3ce91350b",
+      "languages": [],
+      "type": null,
+      "title": "Antiphon in C minor, RV 616 \"Salve Regina\": VI. Andante \"O clemens\"",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Antifona: Salve Regina, RV 616: 6. O clemens",
+          "sort-name": "Antifona: Salve Regina, RV 616: 6. O clemens",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        }
+      ],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "type": null,
+      "title": "1. daļa no koncerta \"Alla Rustica\"",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "id": "9d264b3a-89c3-30ff-9bd4-fb95c7e40122",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "type": null,
+      "title": "6 concerti, op. 11",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "9e283dd5-0420-42b4-85cb-27ea1d08b4af",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "language": "ita",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "librettist",
+            "id": "05bfd0a7-612b-4be4-bbd4-94d7e718f191",
+            "name": "Giovanni Palazzo",
+            "sort-name": "Palazzo, Giovanni",
+            "country": null
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Armida al campo d'Egitto, RV 699",
+      "type": "Opera",
+      "languages": [
+        "ita"
+      ],
+      "iswcs": [],
+      "id": "a4d5bc11-d478-4883-a86d-1f744a83ef7c"
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "sort-name": "Il Tamerlano: Sinfonia: III. Allegro",
+          "begin": null,
+          "name": "Il Tamerlano: Sinfonia: III. Allegro",
+          "ended": false,
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a5273172-f621-498d-ad19-7102dcae3e94",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Bajazet, RV 703: Sinfonia: III. Allegro",
+      "type": null
+    },
+    {
+      "attributes": [
+        {
+          "value": "D major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a5489b18-eaf2-4bc9-9fd6-cd6699eafeb7",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Concerto",
+      "title": "Adagio Affetuoso"
+    },
+    {
+      "title": "Bajazet, RV 703: Act II",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Piovene, Agostino",
+            "country": "IT",
+            "name": "Agostino Piovene",
+            "id": "45e4a6ed-ca5b-464f-b39b-8e2e5db8e429"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "librettist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "id": "a7684a14-6ccf-4a11-a86f-cd5f3546f53b",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "language": "ita",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "language": "ita",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "aliases": [],
+      "languages": [
+        "ita"
+      ],
+      "id": "a9fb2799-92a8-4683-97b2-964f55b0c4b2",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Lalli, Domenico",
+            "id": "ec3346ac-093c-42fb-a79a-4307c0235b67",
+            "name": "Domenico Lalli",
+            "disambiguation": "18th century librettist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Argippo, RV 697: Aria \"Se lento ancora il fulmine\"",
+      "type": "Aria"
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "Armida al campo d'Egitto, RV 699: Sinfonia: II.",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "aa33e545-42df-4aeb-a172-275fd0479a2b",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "ita",
+      "attributes": [],
+      "type": "Aria",
+      "title": "Arsilda, regina di Ponto, RV 700: Ah non sò, se quel ch’io sento",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "ab186ed7-fd4f-49c7-835b-5ca532fd4cdf",
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "acf48f25-a6ba-498f-a617-a44b64e0ab2e",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "title": "Argippo, RV 697: Act III",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "ita"
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "title": "Arsilda, regina di Ponto: \"Io son quel gelsomino\"",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "ae3087d5-febb-4ef2-9bec-2f9e7a94c447",
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [],
+      "type": null,
+      "title": "Antifona al Lauda Jerusalem: Pulchra es et decora",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "id": "aff77a6d-b705-38cb-b72e-a9815e5fad18",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Antifona: Assumpta est Maria in caelo",
+      "languages": [],
+      "id": "afff14cf-2bdb-3130-94ef-7ee8fa4c1a3c",
+      "iswcs": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Arsilda, Regina di Ponto, RV 700: \"Tornar voglio al primo ardore\" (Barzane)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "iswcs": [],
+      "id": "b47e84c3-91c7-3c83-905a-0e91f86fe747",
+      "languages": []
+    },
+    {
+      "type": null,
+      "title": "Anno: Spring: Meadow",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "2016",
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Scottish musician and composer",
+            "id": "6fc10cdb-04ce-412c-993f-fea0f4e6b95f",
+            "name": "Anna Meredith",
+            "sort-name": "Meredith, Anna",
+            "country": "GB"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "2016"
+        },
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "id": "b49ba4dd-fa16-44d9-a794-65842f9393d0",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "b888772e-ff6a-45ee-9d0f-e4a0967c1401",
+      "languages": [],
+      "title": "Ascension, Part II",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "F. Chopin",
+          "artist": {
+            "sort-name": "Chopin, Fryderyk",
+            "country": "PL",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "name": "Fryderyk Chopin",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Elenorth, Sathorys",
+            "country": "ES",
+            "name": "Sathorys Elenorth",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Purcell, Henry",
+            "country": "GB",
+            "id": "ddea5540-2c7d-4266-8507-b367c2635d35",
+            "name": "Henry Purcell",
+            "disambiguation": "Baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "ES",
+            "sort-name": "Elenorth, Sathorys",
+            "name": "Sathorys Elenorth",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6"
+          },
+          "attributes": [],
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "f2e1347f-c26c-4bfb-9fb5-56c2dc63ecb6",
+            "name": "Sathorys Elenorth",
+            "country": "ES",
+            "sort-name": "Elenorth, Sathorys"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "writer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "disambiguation": "There Are No More Four Seasons",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "George Kentros",
+            "id": "1b0aeeb7-88b1-471a-bed7-c6134ab61175",
+            "sort-name": "Kentros, George",
+            "country": "US",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "SE",
+            "sort-name": "Petersson, Mattias",
+            "name": "Mattias Petersson",
+            "id": "5b5be791-b335-4a2c-bbb2-43a69fe6dc1e",
+            "disambiguation": "Swedish sound artist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "Autumn 2",
+      "type": "Song",
+      "languages": [
+        "zxx"
+      ],
+      "id": "b8e54b03-0310-4bed-880c-a3014c5b905b",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "C minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type": "Key"
+        }
+      ],
+      "type-id": null,
+      "language": "lat",
+      "aliases": [],
+      "id": "baf7d58d-a97d-4975-b557-de7d321e3017",
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "title": "Antiphon in C minor, RV 616 \"Salve Regina\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "title": "6 Violin Sonatas, op. 5",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "c37a2839-4ed9-4180-b86b-304dfa24ce4b",
+      "iswcs": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "18th century librettist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Lalli, Domenico",
+            "id": "ec3346ac-093c-42fb-a79a-4307c0235b67",
+            "name": "Domenico Lalli"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "title": "Arsilda, regina di Ponto, RV 700: Atto I. Aria “Del goder la bella speme” (Arsilda)",
+      "type": "Aria",
+      "languages": [
+        "ita"
+      ],
+      "id": "c3ebeaee-524a-4cc0-b72d-a5ee839fb183",
+      "iswcs": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "ita",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "c487e7e1-6c65-4e87-a73d-a09a3f6b5a86",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "6 concerti, op. 12",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "id": "c9602ea0-543a-3639-af3a-246e4ad6d3e7",
+      "iswcs": [],
+      "languages": [],
+      "title": "\"Ziema\". 4. daļa no koncertcikla \"Gadalaiki\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          }
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "id": "cae09dda-653b-314b-8e5b-8a3fb337ddce",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Antifona: Maria Virgo assumpta est",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "type": null,
+      "title": "Antifona al Laetatus sum: In odorem unguentorum",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "id": "cf9d4af4-4901-3ea0-afde-439ebbbc2524",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Antifona: Benedicta filia tua Domino",
+      "languages": [],
+      "id": "d32fa72b-262b-37be-a289-7b88d49b1885",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "d4856f62-276f-4164-a8e7-9b69b827b7f1",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "12 Violin Sonatas, op. 2",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "id": "d5f8dfbd-05ac-35b3-b93a-f127f574e291",
+      "iswcs": [],
+      "languages": [],
+      "title": "Antiphon in C minor, RV 616 \"Salve Regina\": V. Andante molto \"Et Jesum\"",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Antifona: Salve Regina, RV 616: 5. Et Jesum",
+          "begin": null,
+          "name": "Antifona: Salve Regina, RV 616: 5. Et Jesum",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1726",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Andromeda liberata",
+      "languages": [
+        "ita"
+      ],
+      "id": "d76f1549-1be6-40a1-bc68-93c5978d939c",
+      "iswcs": [],
+      "aliases": [],
+      "language": "ita",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "title": "Bajazet, RV 703: Sinfonia: I. Allegro",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "id": "dc8d73e5-9718-455c-846b-3a183f4b7054",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Il Tamerlano: Sinfonia: I. Allegro",
+          "sort-name": "Il Tamerlano: Sinfonia: I. Allegro",
+          "begin": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": "de81e7e5-88d2-4b20-b097-3e1fcedc0998",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "6 concerti, op. 6",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "Antifona: In odorem unguentorum",
+      "type": null,
+      "languages": [],
+      "id": "e4becb1c-f747-3956-b782-801a24d381d6",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "languages": [
+        "ita"
+      ],
+      "id": "e7c19ee4-3144-431a-88d2-5f89ffb3b877",
+      "iswcs": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "18th century librettist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Lalli, Domenico",
+            "country": "IT",
+            "id": "ec3346ac-093c-42fb-a79a-4307c0235b67",
+            "name": "Domenico Lalli"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": "Opera",
+      "title": "Argippo, RV 697"
+    },
+    {
+      "title": "[unknown work by Antonio Vivaldi]",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "iswcs": [],
+      "id": "ed03c8b9-6812-4ccb-b607-b66106083713",
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "ed7a9c51-cf37-4df1-adc2-ba623c1b6bfa",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Armida al campo d'Egitto, RV 699: Sinfonia: III. Allegro molto",
+      "type": null
+    },
+    {
+      "id": "f0f6b001-5731-4eb0-9e27-4b819d488e5b",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "title": "Arsilda, regina di Ponto, RV 700: Ben conosco a poco",
+      "type": "Aria",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "125ec42a-7229-4250-afc5-e057484327fe",
+            "name": "[unknown]",
+            "country": "XW",
+            "sort-name": "[unknown]",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "type": "Other",
+            "disambiguation": "Special Purpose Artist – Do not add releases here, if possible."
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "title": "Ascende laeta, RV 635",
+      "type": "Motet",
+      "languages": [
+        "lat"
+      ],
+      "id": "f5fe2813-ebc5-4c02-b709-ebed0fddf690",
+      "iswcs": [],
+      "language": "lat",
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Anna Meredith",
+            "id": "6fc10cdb-04ce-412c-993f-fea0f4e6b95f",
+            "country": "GB",
+            "sort-name": "Meredith, Anna",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Scottish musician and composer"
+          },
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "2016",
+          "ended": true,
+          "direction": "backward",
+          "begin": "2016",
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Anno: Winter: Ice",
+      "languages": [
+        "zxx"
+      ],
+      "id": "fb3f3259-7cff-4b87-ae65-b1add7d6b0a7",
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "title": "Arsilda, regina di Ponto, RV 700: Act I",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian baroque composer and violinist"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "librettist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "18th century librettist",
+            "id": "ec3346ac-093c-42fb-a79a-4307c0235b67",
+            "name": "Domenico Lalli",
+            "sort-name": "Lalli, Domenico",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "fdeec5fd-8bad-4b96-8dff-15eaf4fe2000",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "ita",
+      "attributes": []
+    },
+    {
+      "type": null,
+      "title": "Arsilda, regina di Ponto, RV 700: Sinfonia: I. Allegro",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "fe76c344-efc8-49d2-838a-3651ccf6e858",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "language": "zxx",
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Concerto",
+      "title": "Allegro Vivace",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "fea2283e-5c2c-4192-97b4-804d6c58da9c"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "id": "fef00245-668a-338a-8d99-0858be948f24",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "Antifona al Nisi Dominus: Benedicta filia tua Domino",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Vivaldi, Antonio",
+            "country": "IT",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c",
+            "name": "Antonio Vivaldi"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "ffea08e4-7313-4c54-adbe-8d673917736e",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Italian baroque composer and violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Vivaldi, Antonio",
+            "name": "Antonio Vivaldi",
+            "id": "ad79836d-9849-44df-8789-180bbc823f3c"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1728"
+        }
+      ],
+      "disambiguation": "Venetian version, earlier manuscripts, no real publication",
+      "type": null,
+      "title": "6 Flute Concertos, op. 10"
+    }
+  ]
+}

@@ -1,0 +1,6159 @@
+{
+  "works": [
+    {
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "L'Enfant et les sortilèges: Tableau I. « Arrière ! Je réchauffe les bons »",
+      "id": "0226a868-7e4a-4f42-9b26-5ad8baf4ea97",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "disambiguation": "French novelist",
+            "name": "Colette",
+            "type": "Person",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR"
+          },
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1915",
+          "begin": "1915",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "fra"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for piano four hands, Garban",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Garban, Lucien",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "8a33a0ee-a877-492e-b824-0f9c40a3e8fb",
+            "type": "Person",
+            "name": "Lucien Garban"
+          },
+          "type": "arranger",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1920",
+          "begin": "1920",
+          "attribute-ids": {}
+        },
+        {
+          "end": "1920",
+          "begin": "1919",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "title": "La Valse",
+      "id": "02c9d071-d338-4d78-9e6e-d4f0c5f1c2bc",
+      "attributes": []
+    },
+    {
+      "title": "L'Heure espagnole: Scène III. « Il reste, voilà bien ma chance ! »",
+      "id": "03b05ff1-57b4-46eb-8c9d-c37aab644daa",
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1911-05-19",
+          "begin": "1907",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "end": "1904",
+          "attribute-ids": {},
+          "begin": "1904",
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1919",
+          "attribute-ids": {},
+          "end": "1925",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "artist": {
+            "name": "Colette",
+            "type": "Person",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "disambiguation": "French novelist"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1915",
+          "attribute-ids": {},
+          "end": "1915",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist"
+        }
+      ],
+      "language": "fra",
+      "id": "06b666a8-7bc9-4347-b946-b137b8960c9d",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Keng-ça-fou, mah-jong »",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano duo",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": "1920",
+          "end": "1920",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1919",
+          "end": "1920"
+        }
+      ],
+      "aliases": [
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "La Valse, transcription for two pianos, four hands",
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "La Valse, transcription for two pianos, four hands",
+          "type": null,
+          "ended": false
+        },
+        {
+          "primary": null,
+          "end": null,
+          "sort-name": "La Valse: Poème chorégraphique",
+          "locale": null,
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "La Valse: Poème chorégraphique",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "La Valse",
+      "id": "074284a9-9251-4e83-9673-cd8a3fed1792",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "orchestrated by Matthews",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1905",
+          "attribute-ids": {},
+          "begin": "1904"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "English composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Matthews, Colin",
+            "id": "1ebf6f25-cf08-4550-94cc-3cbf215106f0",
+            "country": "GB",
+            "type": "Person",
+            "name": "Colin Matthews"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "id": "080eaaaa-7c15-4197-a6d1-f76d08a26f51",
+      "title": "La vallée des cloches",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "104bb26f-68b3-4c28-86e5-1880ab736033",
+      "title": "L'Heure espagnole: Scène XV. « En dépit de cette inhumaine »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1907",
+          "end": "1911-05-19"
+        },
+        {
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "librettist",
+          "begin": "1904",
+          "attribute-ids": {},
+          "end": "1904",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null
+    },
+    {
+      "id": "124fa564-7a3f-3b30-ba01-203446d99a67",
+      "title": "L'éventail de Jeanne: I. Fanfare",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1927",
+          "end": "1927",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [
+        {
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "L'évantail de Jeanne: Fanfare",
+          "begin": null,
+          "type": null,
+          "name": "L'évantail de Jeanne: Fanfare",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "id": "15330825-712a-40c3-90c0-947e8aadcc33",
+      "title": "L'Heure espagnole",
+      "attributes": [],
+      "type": "Opera",
+      "relations": [
+        {
+          "end": "1911-05-19",
+          "attribute-ids": {},
+          "begin": "1907",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1904",
+          "attribute-ids": {},
+          "begin": "1904",
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          }
+        }
+      ],
+      "aliases": [],
+      "language": "fra"
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "18148ea1-6cfe-45c9-93d8-7def73d44ac5",
+      "title": "L'Heure espagnole: Scène VI. « Maintenant pas de temps à perdre ! »",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1907",
+          "end": "1911-05-19"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type": "Person",
+            "name": "Franc-Nohain"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": "1904",
+          "begin": "1904",
+          "attribute-ids": {},
+          "type": "librettist",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "language": "fra"
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "18db025a-b00e-4d1e-a779-b573d3ea9699",
+      "title": "La Nuit",
+      "language": "fra",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1902",
+          "end": "1902",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "id": "18f6a99c-6336-40ab-a98f-f03327c6b1f8",
+      "title": "L'Heure espagnole: Scène XX. « Il n'est, pour l'horloger »",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1911-05-19",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1904",
+          "begin": "1904",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          }
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "1a7f6c01-c3a6-4493-9181-b1c33241ce56",
+      "title": "L'Heure Espagnole : Scène XVIII (Ramiro, Gonzalve)",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "librettist",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "for organ, Wiersinga",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "Le tombeau de Couperin",
+      "id": "1b40c797-1826-463c-b273-a48c00dfd750",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "Dutch organist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Wiersinga, Erwin",
+            "id": "e4621c97-e70d-441c-9365-6619365bab5c",
+            "country": null,
+            "type": "Person",
+            "name": "Erwin Wiersinga"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "id": "1b59cd12-1fc5-402a-9a05-863c56ee278a",
+      "title": "L'Heure espagnole: Scène V. « C'est fait, l'horloge est à sa place »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1907",
+          "end": "1911-05-19",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1904",
+          "begin": "1904",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          }
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "1d6db118-5ac2-42df-acda-3315e842ff26",
+      "title": "L'Heure espagnole: Scène XIII. « Voilà l'objet ! »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": "1911-05-19",
+          "attribute-ids": {},
+          "begin": "1907",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "begin": "1904",
+          "attribute-ids": {},
+          "end": "1904",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type": "Person",
+            "name": "Franc-Nohain"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "id": "1e4e7be5-ac3f-43e7-959f-b85a8b633e05",
+      "title": "L'Enfant et les sortilèges: Tableau II. « Il a pansé la plaie... »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": "1925",
+          "attribute-ids": {},
+          "begin": "1919",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist",
+            "type": "Person",
+            "name": "Colette",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": "1915",
+          "begin": "1915",
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        },
+        {
+          "type": "librettist",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1915",
+          "attribute-ids": {},
+          "begin": "1915",
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist",
+            "type": "Person",
+            "name": "Colette",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec"
+          }
+        }
+      ],
+      "language": "fra",
+      "title": "L'Enfant et les sortilèges: Tableau II. « Il est bon, l'enfant, il est sage »",
+      "id": "1f440415-668a-4a86-ab33-6fce023aad8a",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": "1911-05-19",
+          "begin": "1907",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "type": "librettist",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1904",
+          "begin": "1904",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "language": "fra",
+      "id": "1fb28fec-09e2-46f9-bd5c-570fb86bc4e4",
+      "title": "L'Heure espagnole: Scène II. « Totor ! »",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "title": "Le tombeau de Couperin",
+      "id": "2443b5bb-ed33-3acd-b8a1-3700eefa5efd",
+      "attributes": [],
+      "type": "Suite",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1914",
+          "attribute-ids": {},
+          "end": "1917",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for solo piano",
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb"
+    },
+    {
+      "language": "fra",
+      "relations": [
+        {
+          "end": "1911-05-19",
+          "attribute-ids": {},
+          "begin": "1907",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "artist": {
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1904",
+          "attribute-ids": {},
+          "end": "1904",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "L'Heure espagnole: Scène VII. « Salut à la belle horlogère ! »",
+      "id": "25efae33-b6d4-4d59-adc2-4ff1290ec0bc",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "name": "Kocsis Zoltán",
+            "type": "Person",
+            "id": "84f1d4a8-4eb4-41fc-9fff-ec9ec6bffa84",
+            "country": "HU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Kocsis, Zoltán",
+            "disambiguation": "pianist, conductor"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "orchestrator",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "27a49146-db5a-4a40-8473-231cf3c4ebe3",
+      "title": "Le tombeau de Couperin: Fugue. Allegro moderato",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "orch. Zoltán Kocsis"
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "28fe8e9f-a422-4702-86fd-2e684132eb15",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Ça m'est égal ! »",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1919",
+          "end": "1925",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "artist": {
+            "name": "Colette",
+            "type": "Person",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1915",
+          "attribute-ids": {},
+          "end": "1915",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist"
+        }
+      ],
+      "language": "fra"
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "librettist"
+        }
+      ],
+      "language": null,
+      "title": "L'Heure Espagnole : Scène XIII (les mêmes, Ramiro)",
+      "id": "2b702d09-4cab-45a5-9ea7-d7f6f54214ed",
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "30908006-5a11-4e20-a193-8a4d2a4ec8f3",
+      "title": "La parade",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": "1896",
+          "attribute-ids": {},
+          "begin": "1896",
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "artist": {
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "librettist"
+        }
+      ],
+      "attributes": [],
+      "title": "L'Heure Espagnole : Scène VII (Inigo, Concepcion)",
+      "id": "3642fd1b-9091-470c-8a13-c091a761c6d1"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": "1911-05-19",
+          "begin": "1907",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38"
+          },
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1904",
+          "attribute-ids": {},
+          "begin": "1904"
+        }
+      ],
+      "language": "fra",
+      "id": "370d46af-ce57-48f9-9e21-bc01262f2ee8",
+      "title": "L'Heure espagnole: Scène XVI. « Voilà ce que j'appelle une femme charmante ! »",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "type": "Person",
+            "name": "Franc-Nohain"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "L'Heure Espagnole : Scène XXI (tous)",
+      "id": "3888ffb2-bffb-48a4-8dc6-cd129e6ef7a2",
+      "attributes": []
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "type": "Person",
+            "name": "Colette",
+            "disambiguation": "French novelist",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "id": "3ba945d4-fe07-4c3d-b6e4-490920de04f3",
+      "title": "L'enfant et les sortilèges : Seconde partie. \"Ké ké ké ké ké Côâc\"",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "librettist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "title": "L'Heure Espagnole : Scène VI (Concepcion, Gonzalve)",
+      "id": "3c81a6fe-fb47-4726-b4e3-0ecd5d893e2e",
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "3eb4bb27-5564-4af4-80b0-cbdc5f0ab4da",
+      "title": "L'Heure Espagnole : Scène II (les mêmes, Concepcion)",
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1911-05-19"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "begin": "1904",
+          "attribute-ids": {},
+          "end": "1904"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra",
+      "id": "416a9413-1497-4473-a6b9-db9c20e24c6e",
+      "title": "L'Heure espagnole: Scène XXI. « Un financier... Et un poète »",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "language": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "La Valse (extrait)",
+      "id": "54ad8042-df92-4456-a95e-50f9eaad0e94"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1925",
+          "attribute-ids": {},
+          "begin": "1919",
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "French novelist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "type": "Person",
+            "name": "Colette"
+          },
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1915",
+          "attribute-ids": {},
+          "begin": "1915"
+        }
+      ],
+      "language": "fra",
+      "id": "61893b44-d156-42ab-881a-04420f330eaf",
+      "title": "L'Enfant et les sortilèges: Tableau II.",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "language": "fra",
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1907",
+          "end": "1911-05-19",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist",
+          "begin": "1904",
+          "attribute-ids": {},
+          "end": "1904",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "647bb631-cd20-41f6-b299-810a1dd5e41f",
+      "title": "L'Heure espagnole: Scène XII. « Enfin, il part ! »"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1907",
+          "end": "1911-05-19",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          },
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1904",
+          "begin": "1904",
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra",
+      "id": "65d72f63-6d22-4415-b20f-96bd9f38dea3",
+      "title": "L'Heure espagnole: Scène XIV. « Ah ! vous, n'est-ce pas, preste ! leste ! »",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1919",
+          "attribute-ids": {},
+          "end": "1925"
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Colette",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "disambiguation": "French novelist"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "librettist",
+          "attribute-ids": {},
+          "begin": "1915",
+          "end": "1915"
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "id": "66ca8819-14b2-4590-889e-054a4a791f07",
+      "title": "L'Enfant et les sortilèges: Tableau I. « J'ai pas envie de faire ma page ! »",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "682b3e03-f4f9-4fd4-9730-125ebd4c0dd0",
+      "title": "L'Heure espagnole: Scène VIII. « Voilà !... Et maintenant à l'autre ! »",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1911-05-19"
+        },
+        {
+          "end": "1904",
+          "attribute-ids": {},
+          "begin": "1904",
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "fra"
+    },
+    {
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "name": "Colette",
+            "type": "Person",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "disambiguation": "French novelist"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1915",
+          "end": "1915",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist"
+        }
+      ],
+      "attributes": [],
+      "id": "69175699-18f6-442c-83e8-765f0d6b7b65",
+      "title": "L'Enfant et les sortilèges: Tableau II. « Sauve-toi, sotte ! Et la cage ? La cage ? »",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1919",
+          "end": "1920",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "La Valse",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "La Valse"
+        },
+        {
+          "begin": null,
+          "sort-name": "La Valse Poème choréographique: Mouvement de Valse viennoise. Un peu plus modéré ler mouvement (Assez animé)",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "La Valse Poème choréographique: Mouvement de Valse viennoise. Un peu plus modéré ler mouvement (Assez animé)",
+          "type": null
+        },
+        {
+          "type-id": null,
+          "sort-name": "La Valse, Poème choréographique",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "La Valse, Poème choréographique",
+          "type": null,
+          "ended": false
+        },
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "La Valse: 18 - 26",
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "La Valse: 18 - 26",
+          "type": null,
+          "ended": false
+        },
+        {
+          "begin": null,
+          "locale": null,
+          "sort-name": "La Valse: 26 - 41",
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "La Valse: 26 - 41",
+          "type": null
+        },
+        {
+          "begin": null,
+          "sort-name": "La Valse: 41 - 46",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "La Valse: 41 - 46",
+          "type": null
+        },
+        {
+          "ended": false,
+          "name": "La Valse: 46 - 50",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "La Valse: 46 - 50",
+          "end": null,
+          "primary": null
+        },
+        {
+          "type": null,
+          "name": "La Valse: 50 - 76",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "La Valse: 50 - 76",
+          "locale": null,
+          "begin": null
+        },
+        {
+          "type": null,
+          "name": "La Valse: 76 - fin",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "La Valse: 76 - fin",
+          "begin": null
+        },
+        {
+          "ended": false,
+          "name": "La Valse: Mouvement de valse viennoise",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "sort-name": "La Valse: Mouvement de valse viennoise",
+          "locale": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "type": null,
+          "name": "La Valse: Mouvement de valse viennoise - 18",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "sort-name": "La Valse: Mouvement de valse viennoise - 18",
+          "locale": null,
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "La valse",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "name": "La valse"
+        }
+      ],
+      "language": "zxx",
+      "id": "698cf12e-ea7f-3271-91f4-41a7edc4bbed",
+      "title": "La Valse",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for orchestra"
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "id": "69962681-b823-4fd9-9e24-6e9cf0b13731",
+      "title": "Le tombeau de Couperin: I. Prélude",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "language": null
+    },
+    {
+      "attributes": [],
+      "id": "6c9e8958-d44a-48cf-8b53-5d1301688f88",
+      "title": "L'Heure Espagnole : Scène XX (les mêmes, Torquemada)",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          },
+          "type": "librettist",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "6e90e74c-9f70-4a79-9759-5ebe18d1958c",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Oh ! Ma tête ! »",
+      "language": "fra",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a"
+          }
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1915",
+          "attribute-ids": {},
+          "begin": "1915",
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Colette",
+            "type": "Person",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "71eee024-5fa2-40f1-a56c-dbabf254d908",
+      "title": "L'Heure Espagnole : Scène XIX (Inigo, Gonzalve)",
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "librettist",
+          "artist": {
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "730aa21e-207e-4d00-9a69-5bd669b67116",
+      "title": "L'Heure Espagnole : Scène V (les mêmes, Ramiro)",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          }
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          }
+        }
+      ]
+    },
+    {
+      "disambiguation": "2008 Urtext edition, Breitkopf & Härtel",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "73fc3334-d9ce-4d0d-a43c-57e303332f94",
+      "title": "La Valse",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1919-12",
+          "end": "1920-04",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "revised by",
+          "attribute-ids": {},
+          "begin": null,
+          "end": "2007",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Monnard, Jean‐François",
+            "id": "704604b3-4143-4ac4-8248-572af5f65add",
+            "country": "CH",
+            "type": "Person",
+            "name": "Jean‐François Monnard"
+          },
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "760895ef-30ed-44aa-b73b-08d1ad4d32e2",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Deux robinets coulent dans un réservoir ! »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": "1925",
+          "attribute-ids": {},
+          "begin": "1919",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "attribute-ids": {},
+          "begin": "1915",
+          "end": "1915",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "artist": {
+            "name": "Colette",
+            "type": "Person",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "79db7226-efe1-4d0e-9bbe-3f0ce3ba209d",
+      "title": "L'Heure espagnole: Scène XXI. « Pardieu, déménageur, vous venez à propos ! »",
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": "1911-05-19",
+          "attribute-ids": {},
+          "begin": "1907",
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": "",
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": "1904",
+          "attribute-ids": {},
+          "begin": "1904",
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra"
+    },
+    {
+      "attributes": [],
+      "id": "7ac48464-c8ba-4afe-88e4-0054361c1760",
+      "title": "Le tombeau de Couperin",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {}
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Colette",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "disambiguation": "French novelist"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "attribute-ids": {},
+          "begin": "1915",
+          "end": "1915"
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "title": "L'Enfant et les sortilèges: Tableau II. « Ah ! C'est l'enfant au couteau ! »",
+      "id": "7f9b51af-9d7d-41f6-b14f-5805cb6c2a17",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "81d17772-5529-4bf3-8612-262c45feeb08",
+      "title": "L'Heure Espagnole : Scène XI (Concepcion, Ramiro)",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "L'Enfant et les sortilèges: Tableau I. « Ding, ding, ding, ding »",
+      "id": "83cca0d4-ed23-47c4-b181-1500d91c969c",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {}
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1915",
+          "attribute-ids": {},
+          "begin": "1915",
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "French novelist",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "name": "Colette",
+            "type": "Person"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra"
+    },
+    {
+      "attributes": [],
+      "id": "8603a2a3-7250-4e6d-81f1-188877a21f84",
+      "title": "L'Enfant et les sortilèges: Tableau II. « Où es-tu ? Je te cherche... »",
+      "language": "fra",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1919",
+          "end": "1925"
+        },
+        {
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1915",
+          "attribute-ids": {},
+          "begin": "1915",
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "disambiguation": "French novelist",
+            "name": "Colette",
+            "type": "Person",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "88216478-78a1-4a49-93e7-490301000ce9",
+      "title": "L'Enfant et les sortilèges: Tableau II. « Danse des rainettes »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1919",
+          "attribute-ids": {},
+          "end": "1925"
+        },
+        {
+          "artist": {
+            "name": "Colette",
+            "type": "Person",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1915",
+          "end": "1915",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "8c66cfc0-3253-4b2e-bf20-6720c3b7844c",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Ah ! C'est elle ! C'est elle ! »",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {}
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "name": "Colette",
+            "type": "Person",
+            "disambiguation": "French novelist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1915",
+          "attribute-ids": {},
+          "begin": "1915",
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          }
+        }
+      ],
+      "language": null,
+      "id": "913c7732-80ef-43e9-af8f-ccad920a15be",
+      "title": "L'Heure Espagnole : Scène X (Ramiro, Inigo)",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": "1919",
+          "attribute-ids": {},
+          "end": "1925",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "type": "librettist",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1915",
+          "begin": "1915",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist",
+            "name": "Colette",
+            "type": "Person",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec"
+          }
+        }
+      ],
+      "attributes": [],
+      "id": "926b9b48-8806-4183-9616-a4fcb24d8cc7",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Bébé a été sage ? »"
+    },
+    {
+      "language": "fra",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1919",
+          "attribute-ids": {},
+          "end": "1925",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "type": "Person",
+            "name": "Colette",
+            "disambiguation": "French novelist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "begin": "1915",
+          "attribute-ids": {},
+          "end": "1915"
+        }
+      ],
+      "attributes": [],
+      "title": "L'Enfant et les sortilèges: Tableau I.",
+      "id": "93ae1b2f-cef9-4584-8f9f-680e1dfac715",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "arranged for solo piano by Glenn Gould",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "instrument arranger",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Glenn Gould",
+            "id": "7002bf88-1269-4965-a772-4ba1e7a91eaa",
+            "country": "CA",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Gould, Glenn",
+            "disambiguation": "pianist"
+          },
+          "attribute-credits": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "title": "La Valse",
+      "id": "93b3dc4d-40f4-4db9-b1a1-5cacf8e3c976",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "94502758-74ce-4947-ad8f-d6caeab235b5",
+      "title": "L'Heure espagnole: Scène IV. « Il était temps, voici Gonzalve ! »",
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1911-05-19"
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1904",
+          "attribute-ids": {},
+          "begin": "1904",
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra"
+    },
+    {
+      "id": "985c7f49-026d-4a33-b6c8-4f683787a077",
+      "title": "L'Heure Espagnole : Introduction",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": "",
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "9abf3371-ebe2-432a-ba98-c9cf62b9db26",
+      "title": "L'Heure espagnole: Scène XIX. « Mon œil anxieux interroge »",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1911-05-19",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1904",
+          "begin": "1904",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "arranger",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1920",
+          "begin": "1920",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          }
+        },
+        {
+          "begin": "1919",
+          "attribute-ids": {},
+          "end": "1920",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "zxx",
+      "id": "9dd33df8-3293-4b4a-a74b-13ed64c28cdd",
+      "title": "La Valse",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for piano solo"
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1911-05-19",
+          "begin": "1907",
+          "attribute-ids": {}
+        },
+        {
+          "begin": "1904",
+          "attribute-ids": {},
+          "end": "1904",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "fra",
+      "id": "a13f0a1f-42c5-4583-b474-4a6a297b6c6e",
+      "title": "L'Heure espagnole: Scène XI. « Monsieur, ah ! Monsieur ! »",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for wind quintet, Jones",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "French horn player",
+            "sort-name": "Jones, Mason",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US",
+            "id": "b711af67-8bc0-4942-8717-f78572d0b5b3",
+            "type": "Person",
+            "name": "Mason Jones"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "arranger",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        },
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "a490d6b9-16c6-4b5b-93e2-5e25e577066f",
+      "title": "Le tombeau de Couperin",
+      "attributes": []
+    },
+    {
+      "id": "a6630dad-fec7-4585-b767-a79606684d10",
+      "title": "La vida breve: Acto II. Danza española",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Gendron, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "cellist",
+            "type": "Person",
+            "name": "Maurice Gendron",
+            "country": "FR",
+            "id": "b671fcf8-b5b3-40ee-a58e-c4a396a00eac"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "arrangement for cello and piano by Maurice Gendron",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "type": "librettist",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          }
+        }
+      ],
+      "language": null,
+      "id": "a714f9f4-8f23-4047-92f3-0e4675d05046",
+      "title": "L'Heure Espagnole : Scène IV (Concepcion, Gonzalve)",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "a885b24a-7066-4a66-9261-7e15319feb7b",
+      "title": "Le tombeau de Couperin: I. Prélude",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "arranger",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "name": "Erwin Wiersinga",
+            "type": "Person",
+            "id": "e4621c97-e70d-441c-9365-6619365bab5c",
+            "country": null,
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Wiersinga, Erwin",
+            "disambiguation": "Dutch organist"
+          }
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "for organ, Wiersinga",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "L'Heure Espagnole : Scène I (Ramiro, Torquemada)",
+      "id": "b4b0b78a-cdeb-4684-a0d7-6cc92076ae3c",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "language": "fra",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1911-05-19",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "begin": "1904",
+          "end": "1904",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "id": "bc8cae8c-7e48-4064-8d2e-835fa05df9cb",
+      "title": "L'Heure espagnole: Scène XVIII. « Voilà !... Et maintenant, Señora »"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": null,
+      "title": "L'Heure Espagnole : Scène IX (Inigo)",
+      "id": "bc94451b-4c90-40ae-ad89-9e055fa5c72c",
+      "attributes": []
+    },
+    {
+      "id": "c0f4b60c-a761-4d5e-9da5-98629694a5fd",
+      "title": "L'Heure espagnole: Scène IX. « Évidemment, elle me congédie »",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1911-05-19",
+          "attribute-ids": {},
+          "begin": "1907",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        },
+        {
+          "end": "1904",
+          "begin": "1904",
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "title": "L'Heure Espagnole : Scène XII (Inigo, Concepcion)",
+      "id": "c158d6a0-5977-4aaf-9947-7c7f6773e55e",
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "id": "c94133aa-4125-4f03-b242-d5ac11b0440d",
+      "title": "L'Heure Espagnole : Scène XVI (Ramiro)",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "librettist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "c94d6fad-f4fc-4605-bdea-738e354906fc",
+      "title": "Le Tombeau de Couperin: Fugue",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "orchestrator",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "disambiguation": "British composer",
+            "sort-name": "Hesketh, Kenneth",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "id": "6aec2047-6d5c-48bd-b37a-6bf3b3715dc8",
+            "name": "Kenneth Hesketh",
+            "type": "Person"
+          }
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "orch. Kenneth Hesketh",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1911-05-19",
+          "attribute-ids": {},
+          "begin": "1907",
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          }
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1904",
+          "attribute-ids": {},
+          "begin": "1904",
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain"
+          }
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "id": "cc1ec1e4-2b66-4b33-9e05-c4b9d8d38ccf",
+      "title": "L'Heure espagnole: Scène XIX. « Adieu, cellule, adieu, donjon ! »",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "L'Heure Espagnole : Scène XV (Gonzalve)",
+      "id": "cc5a8d79-d21b-4f70-abfb-1d38ef3f40f6",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "ce7dc38d-d71c-441d-88d1-fe8994d02e52",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Adieu, pastourelles ! »",
+      "language": "fra",
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1919",
+          "attribute-ids": {},
+          "end": "1925"
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "disambiguation": "French novelist",
+            "type": "Person",
+            "name": "Colette",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1915",
+          "end": "1915",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "d324aa49-1760-45b3-9b12-f8d35e03bcfb",
+      "title": "L'Heure espagnole: Scène X. « Voilà ce que j'appelle une femme charmante »",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1907",
+          "end": "1911-05-19",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38"
+          },
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1904",
+          "begin": "1904",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "fra"
+    },
+    {
+      "attributes": [],
+      "id": "d41b046d-8f1d-42e8-885d-d5afa4b3bc74",
+      "title": "L'Enfant et les sortilèges: Tableau II. « Ah ! Quelle joie de te retrouver, Jardin ! »",
+      "language": "fra",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1919",
+          "end": "1925",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "end": "1915",
+          "attribute-ids": {},
+          "begin": "1915",
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type": "Person",
+            "name": "Colette",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "title": "L'Heure Espagnole : Scène XIV (Concepcion, Gonzalve)",
+      "id": "d5e05a85-f955-40f0-94bf-7fa95ca38a43",
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "name": "Franc-Nohain",
+            "type": "Person"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "librettist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "language": "fra",
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Blanche, Francis",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "043431a9-1234-4d2e-bf17-673ff9000280",
+            "name": "Francis Blanche",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        },
+        {
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Dac, Pierre",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Pierre Dac",
+            "country": "FR",
+            "id": "18ededbb-5fdd-474d-891f-2877b8e01a3a"
+          }
+        }
+      ],
+      "attributes": [],
+      "id": "d6b2d394-fcc7-42dc-9a36-9f44591aaae8",
+      "title": "Le Parti d’en rire",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for cello and piano, Castelnuovo-Tedesco",
+      "type-id": null,
+      "id": "d90966be-5364-4f27-8a17-b138c04f3350",
+      "title": "La Vallée des cloches",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "artist": {
+            "disambiguation": "Italian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Castelnuovo‐Tedesco, Mario",
+            "id": "2085b44c-f939-41cc-8745-9f7d63868118",
+            "country": "IT",
+            "type": "Person",
+            "name": "Mario Castelnuovo‐Tedesco"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1904",
+          "attribute-ids": {},
+          "end": "1905",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "type": "Suite",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1914",
+          "attribute-ids": {},
+          "end": "1917",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "orchestrator",
+          "begin": "1919",
+          "attribute-ids": {},
+          "end": "1919"
+        }
+      ],
+      "language": "zxx",
+      "title": "Le Tombeau de Couperin",
+      "id": "db3d1dec-edc6-496f-8dfe-63d1036da7a2",
+      "attributes": [],
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for orchestra"
+    },
+    {
+      "title": "L'Enfant et les sortilèges: Tableau II. « La cage, c'était pour mieux voir ta prestesse »",
+      "id": "de12fcb2-fdca-45c3-9bfc-937226645fdd",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1919",
+          "end": "1925",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist",
+          "begin": "1915",
+          "attribute-ids": {},
+          "end": "1915",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French novelist",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "type": "Person",
+            "name": "Colette"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "language": "fra",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "de900cff-18fa-48c5-b05b-5fbf6d9b87bf",
+      "title": "L'Enfant et les sortilèges: Tableau II. « Musique d'insectes, de rainettes, etc. »",
+      "language": "fra",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {}
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist",
+          "begin": "1915",
+          "attribute-ids": {},
+          "end": "1915",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French novelist",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "name": "Colette",
+            "type": "Person"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "languages": [],
+      "iswcs": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1920",
+          "attribute-ids": {},
+          "begin": "1919",
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "e449c3af-f07a-43ca-b7e4-b0bd7a6bdd41",
+      "title": "La Valse"
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1919",
+          "end": "1925",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French novelist",
+            "type": "Person",
+            "name": "Colette",
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec"
+          },
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1915",
+          "begin": "1915",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "fra",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Votre serviteur humble, Bergère »",
+      "id": "e4fc73ac-cb2a-4f1b-9f76-97a126f64897",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "e805b57a-748d-490e-bc1f-1f5ada059829",
+      "title": "L'Enfant et les sortilèges: Tableau II. Ronde des chauves-souris : « Rends-la moi... Tsk, Tsk... »",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "type": "Person",
+            "name": "Colette",
+            "disambiguation": "French novelist",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": "1915",
+          "begin": "1915",
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        }
+      ],
+      "language": "fra",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Le Tombeau de Couperin: I. Prelude. Vif",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "sort-name": "Le Tombeau de Couperin: I. Prelude. Vif",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null
+        },
+        {
+          "name": "Le tombeau de Couperin I. Prelude",
+          "type": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Le tombeau de Couperin I. Prelude",
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null
+        },
+        {
+          "name": "Le tombeau de Couperin: Prélude",
+          "type": null,
+          "ended": false,
+          "sort-name": "Le tombeau de Couperin: Prélude",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "id": "e8a2445b-755a-3d7d-a301-1707c10f6fa4",
+      "title": "Le tombeau de Couperin: I. Prélude",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "E minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for solo piano"
+    },
+    {
+      "attributes": [],
+      "title": "L'Heure Espagnole : Scène VIII (les mêmes, Ramiro)",
+      "id": "ee63c895-3611-4eb7-835b-ee2e641a2f83",
+      "language": null,
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type": "Person",
+            "name": "Franc-Nohain"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "librettist"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "L'Enfant et les sortilèges: Tableau I. « Oh ! Ma belle tasse chinoise ! »",
+      "id": "eeb2dc1c-9939-44a8-acc0-19992aa7635c",
+      "language": "fra",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1925",
+          "attribute-ids": {},
+          "begin": "1919",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist",
+          "begin": "1915",
+          "attribute-ids": {},
+          "end": "1915",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French novelist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "name": "Colette",
+            "type": "Person"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1911-05-19",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "attribute-ids": {},
+          "begin": "1904",
+          "end": "1904"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "f3dd1901-6f51-4464-80f2-aee3458ab101",
+      "title": "L'Heure espagnole: Introduction",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1907",
+          "attribute-ids": {},
+          "end": "1911-05-19"
+        },
+        {
+          "artist": {
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "disambiguation": "",
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1904",
+          "attribute-ids": {},
+          "end": "1904",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "librettist"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra",
+      "id": "f7a12cfc-b5e2-403e-a9f6-4bb9a716f8e1",
+      "title": "L'Heure espagnole: Scène XVII. « Oh ! la pitoyable aventure ! » (Concepción, Gonzalve)",
+      "attributes": []
+    },
+    {
+      "language": "fra",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1919",
+          "end": "1925",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette",
+            "disambiguation": "French novelist",
+            "type": "Person",
+            "name": "Colette",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1915",
+          "end": "1915",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "librettist"
+        }
+      ],
+      "attributes": [],
+      "id": "f86c9502-1d4f-4d71-862f-a48ab1795064",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Toi, le cœur de la rose »",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": []
+    },
+    {
+      "id": "fa40f2c5-54f2-4fe3-bb1f-e1339ad734cf",
+      "title": "L'Heure Espagnole : Scène XVII (Concepcion, Gonzalve)",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Maurice Ravel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "sort-name": "Franc-Nohain",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Franc-Nohain",
+            "type": "Person",
+            "country": "FR",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38"
+          },
+          "type": "librettist",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "fb43abd7-b117-4462-899b-703d4c08764b",
+      "title": "L'Enfant et les sortilèges: Tableau I. « How's your mug? »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "type": "Person",
+            "name": "Maurice Ravel",
+            "disambiguation": "French composer",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1925",
+          "begin": "1919",
+          "attribute-ids": {}
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "FR",
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "type": "Person",
+            "name": "Colette",
+            "disambiguation": "French novelist",
+            "sort-name": "Colette",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": "1915",
+          "begin": "1915",
+          "attribute-ids": {},
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "country": "FR",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "sort-name": "Ravel, Maurice",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": "1925",
+          "attribute-ids": {},
+          "begin": "1919",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward"
+        },
+        {
+          "begin": "1915",
+          "attribute-ids": {},
+          "end": "1915",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "librettist",
+          "artist": {
+            "id": "9ccc1da1-58e2-4f87-a0ed-de17aaab1aec",
+            "country": "FR",
+            "name": "Colette",
+            "type": "Person",
+            "disambiguation": "French novelist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Colette"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "fra",
+      "id": "fc62bef4-edb4-4831-aabd-250c4d7ed1cb",
+      "title": "L'Enfant et les sortilèges: Tableau I. « Duo miaulé »",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1911-05-19",
+          "attribute-ids": {},
+          "begin": "1907",
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "disambiguation": "French composer",
+            "name": "Maurice Ravel",
+            "type": "Person",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR"
+          }
+        },
+        {
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1904",
+          "attribute-ids": {},
+          "begin": "1904",
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type": "Person",
+            "name": "Franc-Nohain"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra",
+      "id": "fd73dd6c-95dd-4d08-b3cd-b24d1251b7c5",
+      "title": "L'Heure espagnole: Scène I. « Señor Torquemada, horloger de Tolède ? »",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "language": null,
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ravel, Maurice",
+            "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+            "country": "FR",
+            "name": "Maurice Ravel",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type": "Person",
+            "name": "Franc-Nohain",
+            "id": "feabcd9b-b60f-4a45-908f-344e0589ed38",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franc-Nohain",
+            "disambiguation": ""
+          },
+          "type": "librettist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "feaef1b4-c466-4e90-9b2c-64414bc92de1",
+      "title": "L'Heure Espagnole : Scène III (Concepcion, Ramiro)",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    }
+  ],
+  "work-offset": 200,
+  "work-count": 646
+}

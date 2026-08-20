@@ -1,0 +1,5064 @@
+{
+  "work-offset": 100,
+  "works": [
+    {
+      "id": "05f90717-5ba5-40e8-8149-e592c7941e44",
+      "title": "12 Ländler, D. 790: Nr. 7",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ],
+      "id": "07bd01cc-94de-36bb-a17b-dc8ec81a5862",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 3 in F minor. Allegro moderato",
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Moment Musical No. 3 en Fa mineur D. 780",
+          "locale": null,
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "Moment Musical No. 3 en Fa mineur D. 780",
+          "type": null
+        },
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Moment Musical Nr. 3 in f-Moll, D 780",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Moment Musical Nr. 3 in f-Moll, D 780",
+          "type": null
+        },
+        {
+          "type": null,
+          "name": "Moment Musical in F minor",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Moment Musical in F minor",
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "ended": false,
+          "name": "Moment Musical in F minor, D. 780 No. 3 (piano: Andor Földes)",
+          "type": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Moment Musical in F minor, D. 780 No. 3 (piano: Andor Földes)",
+          "type-id": null,
+          "end": null,
+          "primary": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Moment musical in F minor, D 780 No. 3",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "ended": false,
+          "name": "Moment musical in F minor, D 780 No. 3",
+          "type": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments Musicaux, D 780 No. 3 in F minor: Allegro moderato",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Moments Musicaux, D 780 No. 3 in F minor: Allegro moderato",
+          "locale": null,
+          "type-id": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux No. 3 in F minor",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "sort-name": "Moments musicaux No. 3 in F minor",
+          "locale": null,
+          "type-id": null
+        },
+        {
+          "ended": false,
+          "name": "Moments musicaux No. 3 in F minor, D.780",
+          "type": null,
+          "begin": null,
+          "sort-name": "Moments musicaux No. 3 in F minor, D.780",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux Nr. 3 in f-Moll, D 780: Allegro moderato",
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Moments musicaux Nr. 3 in f-Moll, D 780: Allegro moderato",
+          "type": null,
+          "ended": false
+        },
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux, D 780 Book 1. No. 3 in F minor: Allegro moderato",
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Moments musicaux, D 780 Book 1. No. 3 in F minor: Allegro moderato",
+          "type": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux, D. 780 No. 3 in F minor",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Moments musicaux, D. 780 No. 3 in F minor",
+          "locale": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux, D. 780: No. 3 in F minor: Allegretto moderato",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Moments musicaux, D. 780: No. 3 in F minor: Allegretto moderato",
+          "locale": null
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "07f2906b-a3dd-4eb9-9094-625dcef1f462",
+      "title": "12 Ecossaises, D. 299",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": "1815",
+          "attribute-ids": {},
+          "begin": "1815",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "0c354493-15f3-4218-a7a4-78d695f2afff",
+      "title": "11 Ecossaises, D. 781: Nr. 3",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "id": "10c06ad6-69fc-4143-9079-360c2fb7c37d",
+      "title": "6 Polonaises, D. 824: No. 2 in F major",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1826",
+          "attribute-ids": {},
+          "begin": "1826"
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "G minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "title": "6 Grand Marches and Trios for piano duet, op. 40, D. 819: March no. 2 in G minor",
+      "id": "116b8b80-6dcd-448f-b1c7-4a62ef77b190",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "12 Ländler, D. 790: Nr. 8",
+      "id": "13628d38-d213-44d6-ab0b-4700ea000511"
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "12 German Dances, D. 420: 2. German Dance in A major",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null,
+          "ended": false,
+          "name": "12 German Dances, D. 420: 2. German Dance in A major",
+          "type": "Work name"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1816",
+          "end": "1816",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "id": "167ac0ad-f41f-40c9-8a3c-3dd8ff3b0c32",
+      "title": "12 Deutsche Tänze, D. 420: 2. Deutscher Tanz A-dur",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "title": "8 Ländler in B-flat major, D. 378: No. 2",
+      "id": "1f0917d3-1944-4651-a8f5-369326450c5f",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1815",
+          "attribute-ids": {},
+          "end": "1815",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Ecossaises, D. 299: No. 8",
+      "id": "2058d579-f311-40a3-819c-dcea93bb7d1f",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1816",
+          "begin": "1816",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 5. German Dance in D major",
+          "ended": false,
+          "primary": true,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "sort-name": "12 German Dances, D. 420: 5. German Dance in D major",
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "id": "20f5f997-0e57-4dfe-b01f-6cee0d0f53e2",
+      "title": "12 Deutsche Tänze, D. 420: 5. Deutscher Tanz D-dur",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "8 Ländler in B-flat major, D. 378: No. 8",
+      "id": "22d96a26-1e11-46da-bc49-c7c6907932e7"
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "id": "2759d7ee-e607-4135-b8f5-99b506bac790",
+      "title": "12 Ländler, D. 790: Nr. 2",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "2d31944e-a828-3de5-9319-a82a7943f04b",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 6 in A-flat major. Allegretto",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ],
+      "aliases": [
+        {
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "6 Moments Musicaux, D 780 No. 6 in F minor",
+          "locale": null,
+          "begin": null,
+          "type": null,
+          "name": "6 Moments Musicaux, D 780 No. 6 in F minor",
+          "ended": false
+        },
+        {
+          "type": null,
+          "name": "Moment Musical in A-flat major, D. 780 No. 5 (piano: Andor Földes)",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "sort-name": "Moment Musical in A-flat major, D. 780 No. 5 (piano: Andor Földes)",
+          "locale": null,
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Moments Musicaux, D 780 No. 6 in A-flat major: Allegretto",
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "Moments Musicaux, D 780 No. 6 in A-flat major: Allegretto"
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux No. 6 in A-flat major, D.780",
+          "begin": null,
+          "type": null,
+          "name": "Moments musicaux No. 6 in A-flat major, D.780",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux No. 6 in A-flat minor",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Moments musicaux No. 6 in A-flat minor",
+          "locale": null
+        },
+        {
+          "type": null,
+          "name": "Moments musicaux Nr. 6 in As-Dur, D 780: Allegretto",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux Nr. 6 in As-Dur, D 780: Allegretto",
+          "begin": null
+        },
+        {
+          "type": null,
+          "name": "Moments musicaux, D 780 Book 2. No. 6 in A-flat major: Allegretto",
+          "ended": false,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux, D 780 Book 2. No. 6 in A-flat major: Allegretto",
+          "begin": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux, D. 780 No. 6 in A-flat major",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Moments musicaux, D. 780 No. 6 in A-flat major",
+          "locale": null,
+          "type-id": null
+        },
+        {
+          "ended": false,
+          "name": "Moments musicaux, D. 780: No. 6 in A-flat major: Allegretto",
+          "type": null,
+          "begin": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux, D. 780: No. 6 in A-flat major: Allegretto",
+          "end": null,
+          "primary": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "8 Ländler in B-flat major, D. 378: No. 3",
+      "id": "2e5a6843-3394-4e45-8012-de948f91f56e",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "orchestrated by Webern",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat major",
+          "type": "Key"
+        }
+      ],
+      "id": "309b71eb-9e59-4a9f-9d79-0043fe6e4d6c",
+      "title": "6 Deutsche Tänze, D. 820: Nr. 5 in B-Dur",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "orchestrator",
+          "artist": {
+            "id": "7be0b588-030c-4904-836f-71ff43a2dfec",
+            "country": "AT",
+            "type": "Person",
+            "name": "Anton Webern",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Webern, Anton"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "id": "33c94315-2c05-47a2-be57-20dd10ab6a1d",
+      "title": "12 Deutsche Tänze, D. 420: 3. Deutscher Tanz D-dur",
+      "language": "zxx",
+      "relations": [
+        {
+          "end": "1816",
+          "attribute-ids": {},
+          "begin": "1816",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 3. German Dance in D major",
+          "ended": false,
+          "primary": true,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "sort-name": "12 German Dances, D. 420: 3. German Dance in D major",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "3549afa4-7593-47f1-a9f2-2f4e0ddc7cdb",
+      "title": "8 Ländler in B-flat major, D. 378: No. 4",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          }
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major"
+        }
+      ],
+      "id": "37502491-713f-4bf7-ab00-0d52a8ef1b54",
+      "title": "6 Écossaises in A-flat major, D. 697: No. 3",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "id": "38cf6284-322d-4bd4-a0a1-8a4d1bcfb709",
+      "title": "11 Ecossaises, D. 781: Nr. 11",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [
+        {
+          "value": "A-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ],
+      "id": "3af74984-55ad-4737-9891-239d9b3eb17a",
+      "title": "6 Écossaises in A-flat major, D. 697: No. 4",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "12 Ländler, D. 790: Nr. 10",
+      "id": "3d37f3e3-6e5f-435a-817c-dec539669dd9",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "title": "6 Ecossaisen, D. 421: Ecossaise no. 4",
+      "id": "41166b58-d42b-49d6-a8cb-2fba7453b671",
+      "attributes": []
+    },
+    {
+      "id": "45688b71-867b-3501-bfeb-1ea78b41e8c9",
+      "title": "6 Deutsche Tänze, D. 820: Nr. 4 in B-Dur",
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat major",
+          "type": "Key"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "artist": {
+            "name": "Anton Webern",
+            "type": "Person",
+            "id": "7be0b588-030c-4904-836f-71ff43a2dfec",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Webern, Anton",
+            "disambiguation": "composer"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "orchestrator"
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "orchestrated by Webern",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "piano sketch",
+      "type-id": null,
+      "id": "45c72135-152e-4f1d-a5c2-ae0363bccd31",
+      "title": "6 Minuets for Wind Instruments, D. 2d: No. 2 in F major",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F major",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          }
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "id": "f5b8d14c-3adb-4cd3-aa97-140a557c7302",
+            "country": "PL",
+            "type": "Person",
+            "name": "Leopold Godowsky",
+            "disambiguation": "pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Godowsky, Leopold"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 3 in F minor. Allegro moderato",
+      "id": "476080d8-83c7-4579-9925-3fda59e75456",
+      "attributes": [
+        {
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F minor"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano, Godowsky"
+    },
+    {
+      "id": "48e21863-7e58-4c14-a8c8-678b2f530d61",
+      "title": "11 Ecossaises, D. 781: Nr. 5",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "title": "8 Ländler in B-flat major, D. 378: No. 6",
+      "id": "499d680a-42be-4ce2-80d3-5eb000fc364f",
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "id": "4d33a3ab-650e-416f-883e-1517f72c0a8f",
+      "title": "11 Ecossaises, D. 781: Nr. 1",
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "4db9e487-c807-3eaa-bd4c-cc6bb0022746",
+      "title": "12 Ländler, D. 790: Nr. 3 in D-Dur",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "for violin, Auer",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [
+            "violin"
+          ],
+          "source-credit": "",
+          "attribute-credits": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "artist": {
+            "disambiguation": "Hungarian violinist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Auer, Leopold",
+            "id": "1d0aaa34-a59f-466b-9a5f-d8057151b6e5",
+            "country": "HU",
+            "type": "Person",
+            "name": "Leopold Auer"
+          },
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1899",
+          "begin": "1899",
+          "attribute-ids": {
+            "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+          }
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "4e44cd9c-8d00-4741-94fe-c1ee223332b7",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 3 in F minor"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "id": "504d853e-627e-3d55-9a8f-af9bded91a80",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 1 in C major. Moderato",
+      "language": "zxx",
+      "type": null,
+      "aliases": [
+        {
+          "type": null,
+          "name": "6 Moments Musicaux, D 780 No. 1 in C major",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "6 Moments Musicaux, D 780 No. 1 in C major",
+          "locale": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Moment Musical in C major, D. 780 No. 1 (piano: Andor Földes)",
+          "locale": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "Moment Musical in C major, D. 780 No. 1 (piano: Andor Földes)"
+        },
+        {
+          "begin": null,
+          "locale": null,
+          "sort-name": "Moments Musicaux, D 780 No. 1 in C major: Moderato",
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Moments Musicaux, D 780 No. 1 in C major: Moderato",
+          "type": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux No. 1 in C major",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux No. 1 in C major"
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux No. 1 in C major, D.780",
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux No. 1 in C major, D.780"
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux Nr. 1 in C-Dur, D 780: Moderato",
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux Nr. 1 in C-Dur, D 780: Moderato"
+        },
+        {
+          "sort-name": "Moments musicaux, D 780 Book 1. No. 1 in C major: Moderato",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Moments musicaux, D 780 Book 1. No. 1 in C major: Moderato",
+          "type": null,
+          "ended": false
+        },
+        {
+          "name": "Moments musicaux, D. 780 No. 1 in C major",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "sort-name": "Moments musicaux, D. 780 No. 1 in C major",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null
+        },
+        {
+          "type": null,
+          "name": "Moments musicaux, D. 780: No. 1 in C major: Moderato",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux, D. 780: No. 1 in C major: Moderato",
+          "begin": null
+        }
+      ],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "id": "505cfb64-fd8b-4af4-a3b2-f6ec87b1573c",
+      "title": "6 Ecossaisen, D. 421: Ecossaise no. 3",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "5813ddba-932f-44b9-97d9-efef35e7e273",
+      "title": "12 Deutsche Tänze, D. 420: 1. Deutscher Tanz D-dur",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1816",
+          "begin": "1816",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 1. German Dance in D major",
+          "begin": null,
+          "primary": true,
+          "end": null,
+          "locale": "en",
+          "sort-name": "12 German Dances, D. 420: 1. German Dance in D major",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25"
+        },
+        {
+          "sort-name": "Twelve German Dances, D. 420: 1. German Dance in D major",
+          "locale": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Twelve German Dances, D. 420: 1. German Dance in D major",
+          "type": "Search hint",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": null,
+          "sort-name": "Zwölf Deutsche Tänze, D. 420: 1. Deutscher Tanz D-dur",
+          "ended": false,
+          "type": "Work name",
+          "name": "Zwölf Deutsche Tänze, D. 420: 1. Deutscher Tanz D-dur"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "5fb39038-b932-4452-b9ff-370c545940ff",
+      "title": "6 Minuets for Wind Instruments, D. 2d: No. 1 in C major"
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "id": "608b647f-c85e-4986-a312-ffd6a53f0690",
+      "title": "11 Ecossaises, D. 781: Nr. 4",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "6456dca6-468c-4664-834e-f1c9c6f3c4d9",
+      "title": "6 Deutsche Tänze, D. 820: Nr. 5 in B-Dur",
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "id": "66920490-c7e7-4808-bc56-46fb0ae3e108",
+      "title": "12 Ländler, D. 790: Nr. 6",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "id": "67666975-4468-4ac0-a0b8-2dc27cf16c40",
+      "title": "8 Écossaises, D. 977",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1826",
+          "begin": "1826",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "69019b62-afb6-4934-8188-ca6bd819762a",
+      "title": "6 Polonaises, D. 824: No. 1 in D minor",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "696af63b-82e4-4da2-81e4-e0adef25c968",
+      "title": "12 Deutsche Tänze, D. 420: 10. Deutscher Tanz A-dur",
+      "language": "zxx",
+      "aliases": [
+        {
+          "sort-name": "12 German Dances, D. 420: 10. German Dance in A major",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null,
+          "begin": null,
+          "name": "12 German Dances, D. 420: 10. German Dance in A major",
+          "type": "Work name",
+          "ended": false
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1816",
+          "attribute-ids": {},
+          "begin": "1816"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "title": "11 Ecossaises, D. 781: Nr. 9",
+      "id": "7684967d-eccd-47c7-b371-52ae7c02285a",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "aliases": [
+        {
+          "begin": null,
+          "end": null,
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "sort-name": "12 German Dances, D. 420: 7. German Dance in E major",
+          "ended": false,
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 7. German Dance in E major"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "end": "1816",
+          "begin": "1816",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          }
+        }
+      ],
+      "attributes": [],
+      "id": "7a3e03c9-4131-4447-844c-377da5d1300d",
+      "title": "12 Deutsche Tänze, D. 420: 7. Deutscher Tanz E-dur",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type": "Key",
+          "value": "A-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "7c1455fa-fc75-4c61-9d6f-4b9bce51a4ad",
+      "title": "6 Deutsche Tänze, D. 820: Nr. 3 in As-Dur",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "orchestrator",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "sort-name": "Webern, Anton",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Anton Webern",
+            "type": "Person",
+            "country": "AT",
+            "id": "7be0b588-030c-4904-836f-71ff43a2dfec"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "orchestrated by Webern",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "primary": true,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "12 German Dances, D. 420: 11. German Dance in D major",
+          "locale": "en",
+          "ended": false,
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 11. German Dance in D major"
+        }
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1816",
+          "end": "1816"
+        }
+      ],
+      "attributes": [],
+      "id": "7ff5a4e4-22c3-40f9-a21a-2f34601a0c34",
+      "title": "12 Deutsche Tänze, D. 420: 11. Deutscher Tanz D-dur",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          }
+        }
+      ],
+      "language": "zxx",
+      "id": "86c6d09d-485c-402d-8a7d-a67045438034",
+      "title": "8 Ländler in B-flat major, D. 378",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1826",
+          "attribute-ids": {},
+          "begin": "1826",
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "8c4efb20-1d99-413f-9a9c-febe4fdab4d4",
+      "title": "6 Polonaises, D. 824: No. 4 in D major"
+    },
+    {
+      "attributes": [],
+      "id": "8ed573fa-b29f-4039-819d-ed45908efb48",
+      "title": "12 Ländler, D. 790: Nr. 5",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "9304d2fc-2028-46f8-b14c-54b9ffc78cbb",
+      "title": "12 Ländler, D. 681",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "12 Danses Allemandes, D. 790 (piano: Cyprien Katsaris)",
+          "begin": null,
+          "type": null,
+          "name": "12 Danses Allemandes, D. 790 (piano: Cyprien Katsaris)",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "12 German Dances, D 790: Danses Allemandes",
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "12 German Dances, D 790: Danses Allemandes"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Ländler, D. 790",
+      "id": "97c1440d-6782-369c-bf94-a644eca8557a",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "98d7d21e-4e3d-4c15-8d17-6ad45021ef33",
+      "title": "6 Minuets for Wind Instruments, D. 2d: No. 2 in F major",
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "value": "A-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "9cbaaefe-d4d9-4def-add6-410284df5d1f",
+      "title": "6 Deutsche Tänze, D. 820: Nr. 3 in As-Dur"
+    },
+    {
+      "id": "9ebc2778-2e3f-4bc8-894e-5247dad61e8f",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 3",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "artist": {
+            "disambiguation": "Austrian‐American violinist and composer",
+            "sort-name": "Kreisler, Fritz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "590fcad4-2ba4-43bc-a22f-a4bb9b496fe8",
+            "name": "Fritz Kreisler",
+            "type": "Person"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for violin and piano, Kreisler",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "a0e76a3e-0e4c-4721-abba-39bfc4744361",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1823",
+          "attribute-ids": {},
+          "end": "1828",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "a2c81187-cf05-405b-8790-1bb9c5af3c07",
+      "title": "8 Ländler in B-flat major, D. 378: No. 5",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "Stokowski orchestration",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Leopold Stokowski",
+            "type": "Person",
+            "id": "cf446851-7c71-4822-a3b9-333b87ff2b60",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Stokowski, Leopold",
+            "disambiguation": "conductor"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "orchestrator",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "id": "a3978fe7-b8d4-4fb8-bdb3-0cdbeac5e2bb",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 3 in F minor. Allegro moderato",
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "a443d3e3-a721-4154-bcfa-765aa789895d",
+      "title": "6 Ecossaisen, D. 421: Ecossaise no. 6",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "type": "Key"
+        }
+      ],
+      "id": "a5bcd45f-7e4d-488d-9f1f-912f08d6e121",
+      "title": "6 Écossaises in A-flat major, D. 697: No. 2",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type": "Key",
+          "value": "A-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "a99f0649-813a-4c40-b21a-29eedc62e9b2",
+      "title": "6 Écossaises in A-flat major, D. 697: No. 1",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ]
+    },
+    {
+      "id": "abe43555-4cdd-34d1-b3de-f84c395d69ef",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 4 in C-sharp minor. Moderato",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C-sharp minor",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "sort-name": "Moment Musical in C-sharp minor, D. 780 No. 3 (piano: Andor Földes)",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Moment Musical in C-sharp minor, D. 780 No. 3 (piano: Andor Földes)",
+          "type": null,
+          "ended": false
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Moments Musicaux, D 780 No. 4 in C-sharp minor: Moderato",
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "Moments Musicaux, D 780 No. 4 in C-sharp minor: Moderato"
+        },
+        {
+          "begin": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux No. 4 in C-sharp minor, D.780",
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Moments musicaux No. 4 in C-sharp minor, D.780",
+          "type": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux Nr. 4 in cis-Moll, D 780: Moderato",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "sort-name": "Moments musicaux Nr. 4 in cis-Moll, D 780: Moderato",
+          "locale": null,
+          "type-id": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux, D 780 Book 2. No. 4 in C-sharp minor: Moderato",
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "sort-name": "Moments musicaux, D 780 Book 2. No. 4 in C-sharp minor: Moderato",
+          "locale": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux, D. 780: No. 4 in C-sharp minor: Moderato",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux, D. 780: No. 4 in C-sharp minor: Moderato"
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "ac71264e-f27c-4fe0-8284-e503ba23140f",
+      "title": "11 Ecossaises, D. 781: Nr. 10",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "begin": "1816",
+          "attribute-ids": {},
+          "end": "1816",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "sort-name": "12 German Dances, D. 420: 4. German Dance in A major",
+          "end": null,
+          "primary": true,
+          "ended": false,
+          "name": "12 German Dances, D. 420: 4. German Dance in A major",
+          "type": "Work name"
+        }
+      ],
+      "language": "zxx",
+      "id": "ae9560ea-88c9-472f-b5d6-2272a392ad67",
+      "title": "12 Deutsche Tänze, D. 420: 4. Deutscher Tanz A-dur",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "title": "11 Ecossaises, D. 781: Nr. 7",
+      "id": "afa253df-e428-4365-81ab-93c4dcfe9974",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "type": "Key"
+        }
+      ],
+      "id": "b1beabea-18b1-4fbd-a8bc-433a554af32d",
+      "title": "6 Écossaises in A-flat major, D. 697: No. 5",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "b456d698-fb48-46e8-af3a-26b8116f6528",
+      "title": "12 Grazer Walzer, D. 924",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "end": null,
+          "primary": true,
+          "sort-name": "12 German Dances, D. 420: 6. German Dance in A major",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 6. German Dance in A major"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1816",
+          "end": "1816",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Deutsche Tänze, D. 420: 6. Deutscher Tanz A-dur",
+      "id": "b506994e-36c7-4228-b846-3d44bfb60f0f",
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "b7f3714c-839d-494a-a595-91f5458f0ee7",
+      "title": "6 Deutsche Tänze, D. 820: Nr. 6 in B-Dur",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "ba40107b-ba0a-449a-8ea1-ed6e2254c2df",
+      "title": "12 Ländler, D. 790: Nr. 9"
+    },
+    {
+      "attributes": [],
+      "id": "bc48853a-350c-46d3-acfe-66d0f756da3c",
+      "title": "6 Polonaises, D. 824",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1826",
+          "attribute-ids": {},
+          "end": "1826",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "bcafc810-3795-43b1-af11-7741199fd5f4",
+      "title": "6 Minuets for Wind Instruments, D. 2d",
+      "type-id": null,
+      "disambiguation": "formerly D. 995",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "bd7694b3-a6b1-4fbc-8d29-9881d33e8833",
+      "title": "12 Deutsche Tänze, D. 420: 8. Deutscher Tanz A-dur",
+      "language": "zxx",
+      "aliases": [
+        {
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 8. German Dance in A major",
+          "ended": false,
+          "end": null,
+          "primary": true,
+          "locale": "en",
+          "sort-name": "12 German Dances, D. 420: 8. German Dance in A major",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1816",
+          "attribute-ids": {},
+          "end": "1816",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "aliases": [
+        {
+          "begin": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "11 Ecossaisen, D 781",
+          "locale": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "11 Ecossaisen, D 781"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "id": "bf1add58-70ad-3687-922f-5ef65d46a4da",
+      "title": "11 Ecossaises, D. 781"
+    },
+    {
+      "id": "c072c84a-bf9e-4aef-8bf3-b41010b278d0",
+      "title": "6 Écossaises in A-flat major, D. 697: No. 6",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          }
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "c1f1df14-dd19-4a4d-9571-ff882581a19a",
+      "title": "6 Polonaises, D. 824: No. 3 in B-flat major",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": "1826",
+          "attribute-ids": {},
+          "end": "1826",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "title": "6 Ecossaisen, D. 421: Ecossaise no. 2",
+      "id": "c2e380c3-b7bc-4be0-962e-563b759d2d36"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1826",
+          "attribute-ids": {},
+          "begin": "1826",
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          }
+        }
+      ],
+      "language": "zxx",
+      "id": "c4b4e416-2d1f-4c91-a9d7-ee6d52d56d5a",
+      "title": "6 Polonaises, D. 824: No. 6 in E major",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "id": "c52ca689-fbb7-4128-9ff8-f4b9172f1282",
+      "title": "11 Ecossaises, D. 781: Nr. 8"
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "begin": "1827",
+          "attribute-ids": {},
+          "end": "1827",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "title": "8 Variations on a Theme from Herold's \"Marie\" in C major, D. 908",
+      "id": "c74b62a1-b80a-4ea5-9c66-01cd935f4e62",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "ended": false,
+          "name": "12 German Dances, D. 420",
+          "type": "Work name",
+          "begin": null,
+          "sort-name": "12 German Dances, D. 420",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null
+        },
+        {
+          "end": null,
+          "primary": false,
+          "locale": "en",
+          "sort-name": "Twelve German Dances, D. 420",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "type": "Work name",
+          "name": "Twelve German Dances, D. 420",
+          "ended": false
+        },
+        {
+          "locale": null,
+          "sort-name": "Zwölf Deutsche Tänze, D. 420",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Zwölf Deutsche Tänze, D. 420",
+          "type": "Work name",
+          "ended": false
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1816",
+          "end": "1816",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Deutsche Tänze, D. 420",
+      "id": "cd8eb8b0-3022-43a8-b817-5f2c95a8f916",
+      "attributes": []
+    },
+    {
+      "title": "12 Ländler, D. 790: Nr. 11 in As-Dur",
+      "id": "d6ff8dc8-4a61-305f-bd8e-9097bcf15f25",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "da12be65-6889-317a-b860-88fb83a6d767",
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 5 in F minor. Allegro vivace",
+      "language": "zxx",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Moment Musical in F minor, D. 780 No. 4 (piano: Andor Földes)",
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Moment Musical in F minor, D. 780 No. 4 (piano: Andor Földes)",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Moments Musicaux, D 780 No. 5 in F minor: Allegro vivace",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "name": "Moments Musicaux, D 780 No. 5 in F minor: Allegro vivace"
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "Moments musicaux No. 5 in F minor, D.780",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Moments musicaux No. 5 in F minor, D.780",
+          "type-id": null
+        },
+        {
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Moments musicaux Nr. 5 in f-Moll, D 780: Allegro vivace",
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Moments musicaux Nr. 5 in f-Moll, D 780: Allegro vivace",
+          "ended": false
+        },
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Moments musicaux, D 780 Book 2. No. 5 in F minor: Allegro vivace",
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Moments musicaux, D 780 Book 2. No. 5 in F minor: Allegro vivace",
+          "type": null,
+          "ended": false
+        },
+        {
+          "locale": null,
+          "sort-name": "Moments musicaux, D. 780: No. 5 in F minor: Allegro vivace",
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Moments musicaux, D. 780: No. 5 in F minor: Allegro vivace",
+          "type": null,
+          "ended": false
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "df94f4a5-6c19-4266-ba89-fc9b47386a96",
+      "title": "8 Ländler in B-flat major, D. 378: No. 1",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "orchestrated by Webern",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "orchestrator",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Webern, Anton",
+            "id": "7be0b588-030c-4904-836f-71ff43a2dfec",
+            "country": "AT",
+            "name": "Anton Webern",
+            "type": "Person"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da"
+        }
+      ],
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "title": "6 Deutsche Tänze, D. 820: Nr. 6 in B-Dur",
+      "id": "e0cdfb0c-3cc8-485b-ae6f-850930d7f596"
+    },
+    {
+      "id": "e1331829-2ccb-4461-8d7b-d3f44eecd942",
+      "title": "10 Variations in F major, D. 156",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F major",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1815-02-15",
+          "attribute-ids": {},
+          "begin": "1815-02-15"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "e2d27b0d-21f6-4ed4-ac87-a6ada258dc84",
+      "title": "11 Ecossaises, D. 781: Nr. 6"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "end": "1816",
+          "attribute-ids": {},
+          "begin": "1816",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "primary": true,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "sort-name": "12 German Dances, D. 420: 12. German Dance in A major",
+          "begin": null,
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 12. German Dance in A major",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "id": "e3028f34-d10e-4aaf-9ed7-f3cccf244500",
+      "title": "12 Deutsche Tänze, D. 420: 12. Deutscher Tanz A-dur"
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "e87f0daf-b6c0-4222-8c74-d38b20353e1c",
+      "title": "8 Ländler in B-flat major, D. 378: No. 7",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "edc715b8-fc63-4dd1-9486-9eafd0e7cbfe",
+      "title": "6 Minuets for Wind Instruments, D. 2d: No. 1 in C major",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "piano sketch",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1826",
+          "end": "1826"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Polonaises, D. 824: No. 5 in A major",
+      "id": "eeb41462-8cda-4c09-9849-2d054abafcff"
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "id": "f20f641b-e81e-47ba-a261-82d69e8ff73e",
+      "title": "6 Deutsche Tänze, D. 820: Nr. 4 in B-Dur",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat major",
+          "type": "Key",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "title": "11 Ecossaises, D. 781: Nr. 2",
+      "id": "f2d81492-82c4-471f-bc95-3aaef7e01ab2",
+      "language": "zxx",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type": "Key",
+          "value": "B minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "title": "6 Grand Marches and Trios for piano duet, op. 40, D. 819: March no. 3 in B minor",
+      "id": "f30cfee6-dfb8-4e4b-88e5-998176fe020b"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "f322abd5-93b6-4083-85c6-a30876727cd6",
+      "title": "12 Deutsche Tänze, D. 420: 9. Deutscher Tanz D-dur",
+      "language": "zxx",
+      "type": null,
+      "aliases": [
+        {
+          "end": null,
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "12 German Dances, D. 420: 9. German Dance in D major",
+          "locale": "en",
+          "begin": null,
+          "type": "Work name",
+          "name": "12 German Dances, D. 420: 9. German Dance in D major",
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "begin": "1816",
+          "attribute-ids": {},
+          "end": "1816",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major"
+        }
+      ],
+      "title": "6 Moments musicaux for Piano, op. 94, D. 780: No. 2 in A-flat major. Andantino",
+      "id": "f638f132-f88b-349c-8d9c-61d613c5255e",
+      "language": "zxx",
+      "aliases": [
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "6 Moments Musicaux, D 780 No. 2 in A flat major",
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "6 Moments Musicaux, D 780 No. 2 in A flat major",
+          "type": null,
+          "ended": false
+        },
+        {
+          "name": "Moment Musical in A-flat major, D. 780 No. 2 (piano: Andor Földes)",
+          "type": null,
+          "ended": false,
+          "sort-name": "Moment Musical in A-flat major, D. 780 No. 2 (piano: Andor Földes)",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "begin": null
+        },
+        {
+          "type": null,
+          "name": "Moments Musicaux, D 780 No. 2 in A-flat major: Andantino",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "sort-name": "Moments Musicaux, D 780 No. 2 in A-flat major: Andantino",
+          "locale": null,
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "type-id": null,
+          "sort-name": "Moments musicaux No. 2 in A-flat major, D.780",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Moments musicaux No. 2 in A-flat major, D.780",
+          "type": null,
+          "ended": false
+        },
+        {
+          "sort-name": "Moments musicaux Nr. 2 in As-Dur, D 780: Andantino",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Moments musicaux Nr. 2 in As-Dur, D 780: Andantino",
+          "type": null,
+          "ended": false
+        },
+        {
+          "end": null,
+          "primary": null,
+          "sort-name": "Moments musicaux, D 780 Book 1. No. 2 in A-flat major: Andantino",
+          "locale": null,
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Moments musicaux, D 780 Book 1. No. 2 in A-flat major: Andantino",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "Moments musicaux, D. 780: No. 2 in A-flat major: Andantino",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Moments musicaux, D. 780: No. 2 in A-flat major: Andantino",
+          "type": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ]
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "f6a81c55-4084-494b-ba43-29046357dfa5",
+      "title": "12 Ländler, D. 790: Nr. 1",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "fab3a66f-838c-48fd-a214-0d099ef78235",
+      "title": "6 Ecossaisen, D. 421: Ecossaise no. 1",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "title": "6 Ecossaisen, D. 421: Ecossaise no. 5",
+      "id": "fb1ab575-5bc5-49b2-a2b7-b213200a0719",
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1820-05",
+          "end": "1820-05"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "fb713ca1-00a8-473a-9a7e-3c9255848785",
+      "title": "6 Écossaises in A-flat major, D. 697",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "title": "12 Ländler, D. 790: Nr. 4",
+      "id": "fcf7cce2-845a-47ac-9d56-e1f809c668e7",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          }
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "fd242da4-eb08-43c2-9c53-a289735b0be2",
+      "title": "6 Ecossaisen, D. 421",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    }
+  ],
+  "work-count": 2827
+}

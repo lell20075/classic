@@ -1,0 +1,6144 @@
+{
+  "works": [
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "iswcs": [],
+      "id": "000fd7e2-a998-4913-995f-83b7c70dead5",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Hommage à Joseph Haydn, L. 115, CD 123",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1909-05",
+          "direction": "backward",
+          "ended": true,
+          "end": "1909-05",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for piano"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "attributes": [],
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Camille Saint‐Saëns",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "sort-name": "Saint‐Saëns, Camille",
+            "country": "FR"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "arr. Debussy for 2 pianos",
+      "type": null,
+      "title": "Étienne Marcel: III. Musette guerrière",
+      "languages": [
+        "zxx"
+      ],
+      "id": "021abd2d-dadf-4c6e-ac7f-33d0c7017553",
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1905",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1909",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "Images pour orchestre, L. 122, CD 118: III. Rondes de printemps",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "030c111d-e53f-338d-b129-c0ae88d74916",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "id": "0822ac3c-d967-4139-b35e-d01932d2bc68",
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1881",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1881",
+          "direction": "backward"
+        },
+        {
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Girod, André",
+            "country": "FR",
+            "id": "e784e9f3-3ee0-490b-8062-11b29bac7c0e",
+            "name": "André Girod",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Fleurs des blés, L. 7, CD 16 \"Le long des blés que la brise fait onduler\"",
+      "type": null,
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "type": null,
+      "title": "Fantaisie pour piano et orchestre, L. 73, CD 72 : III. Allegro molto",
+      "relations": [
+        {
+          "end": "1890-04",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1889-10",
+          "ended": true
+        }
+      ],
+      "disambiguation": "",
+      "id": "097c011e-147a-427a-9f20-11b785a23c96",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "id": "0b5def1a-3892-4716-a7a2-2ee02b10c55f",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Images, Livre 1, L. 110, CD 105",
+      "type": null,
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1905",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1901",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "iswcs": [],
+      "id": "118f4233-ab39-48f5-beda-a3fd5ac19a13",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Images oubliées, L. 87: Sarabande. Avec une élégance grave et lente",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1894",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "end": null,
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "pianist, conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Kocsis, Zoltán",
+            "country": "HU",
+            "id": "84f1d4a8-4eb4-41fc-9fff-ec9ec6bffa84",
+            "name": "Kocsis Zoltán"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "orchestrator",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "orch. Zoltán Kocsis"
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Images II, L. 111: II. Et la lune descend sur le temple qui fut",
+          "name": "Images II, L. 111: II. Et la lune descend sur le temple qui fut",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Images II: II. Et la lune descend sur le temple qui fut",
+          "ended": false,
+          "name": "Images II: II. Et la lune descend sur le temple qui fut"
+        },
+        {
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "locale": "en",
+          "type": "Work name",
+          "end": null,
+          "ended": false,
+          "name": "Images, Book II: 2. Et la lune descend sur le temple qui fut",
+          "begin": null,
+          "sort-name": "Images, Book II: 2. Et la lune descend sur le temple qui fut"
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Images, Deuxième Livre: II. Et la lune descend sur le temple qui fut",
+          "ended": false,
+          "name": "Images, Deuxième Livre: II. Et la lune descend sur le temple qui fut"
+        },
+        {
+          "begin": null,
+          "sort-name": "bilder: månen over templet",
+          "name": "bilder: månen over templet",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "name": "images: And the moon descends over the temple",
+          "ended": false,
+          "sort-name": "images: And the moon descends over the temple",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "name": "映像 第２集：荒れた寺にかかる月",
+          "ended": false,
+          "sort-name": "映像 第２集：荒れた寺にかかる月",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "title": "Images, Livre 2, L. 111, CD 120 : No. 2. Et la lune descend sur le temple qui fut",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1907-10",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1907-10",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "dedication",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Laloy, Louis",
+            "country": "FR",
+            "id": "70ac63ff-2508-43f3-80da-831ea8c56978",
+            "name": "Louis Laloy"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "id": "125fdf95-8019-31d8-9885-81eb93701e5c",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "language": "zxx",
+      "aliases": [],
+      "iswcs": [],
+      "id": "139405fa-60a3-3493-8d04-b97543646f5e",
+      "languages": [
+        "zxx"
+      ],
+      "title": "Études, L. 136: IV. Pour les sixtes",
+      "type": "Étude",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1915-09-29",
+          "ended": true,
+          "begin": "1915-07-23",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "1d8490f8-2bc0-427d-91f1-b46d3da5dc8f",
+      "languages": [],
+      "title": "Images, Livre 1, L. 110, CD 105 : No. 3. Mouvement",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1901",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1905",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "id": "1fd65297-c845-4154-99f5-a181c11da20f",
+      "iswcs": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1891",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Verlaine, Paul",
+            "country": "FR",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "name": "Paul Verlaine",
+            "disambiguation": "French poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "for voice and piano",
+      "type": "Song",
+      "title": "Fêtes galantes (1er recueil), L. 80, CD 86 : II. Fantoches “Scaramouche et Pulcinella”",
+      "attributes": [],
+      "aliases": [],
+      "language": "fra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "220f84a2-1a71-45f6-b245-c0c81b7e4c6f",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song-cycle",
+      "title": "Fêtes galantes (1er recueil), L. 80, CD 86",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1891",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Verlaine, Paul",
+            "country": "FR",
+            "name": "Paul Verlaine",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "disambiguation": "French poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist"
+        }
+      ],
+      "disambiguation": "for voice and piano",
+      "attributes": [],
+      "aliases": [],
+      "language": "fra",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "22b38581-2e90-4159-89ea-d2fbc908a07f",
+      "iswcs": [],
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "end": "1894",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1894",
+          "ended": true
+        },
+        {
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "target-credit": "Yvonne Lerolle",
+          "artist": {
+            "name": "Yvonne Rouart",
+            "id": "fa12f5db-7198-4b1a-8ec1-4fb40b6fc13d",
+            "sort-name": "Rouart, Yvonne",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "dedication",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "Images oubliées, L. 87, CD 94",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "sort-name": "Children's Corner, L. 113: No. 6. Golliwog's Cake-walk",
+          "begin": null,
+          "name": "Children's Corner, L. 113: No. 6. Golliwog's Cake-walk",
+          "ended": false,
+          "end": null,
+          "type": "Work name",
+          "locale": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "id": "22d8ab8e-9fc9-42bb-ad6c-e4374b1d9b24",
+      "iswcs": [],
+      "disambiguation": "for violin and piano, arr. Heifetz",
+      "relations": [
+        {
+          "end": "1908-07",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1906-06",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [
+            "piano",
+            "violin"
+          ],
+          "artist": {
+            "disambiguation": "violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Heifetz, Jascha",
+            "country": "US",
+            "id": "eb7fb527-e324-441c-a0e9-63b5f899d990",
+            "name": "Jascha Heifetz"
+          },
+          "target-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+            "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+          },
+          "source-credit": "",
+          "type": "instrument arranger",
+          "ended": false,
+          "attribute-credits": {},
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Golliwog’s Cakewalk",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "En sourdine",
+          "begin": null,
+          "sort-name": "En sourdine"
+        }
+      ],
+      "language": "fra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "id": "23de7097-d71b-4815-bbdc-6032ab55333e",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "title": "Fêtes galantes (1er recueil), L. 80, CD 86 : I. En sourdine “Calmes dans le demi-jour”",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1891",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Verlaine, Paul",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "name": "Paul Verlaine",
+            "disambiguation": "French poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "disambiguation": "for voice and piano"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "2a3dfc97-4587-44c8-91d8-82cd36730c59",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "name": "Camille Saint‐Saëns",
+            "country": "FR",
+            "sort-name": "Saint‐Saëns, Camille",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "arr. Debussy for 2 pianos",
+      "type": null,
+      "title": "Étienne Marcel: IV. Pavane",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Images. Premier livre: II. Hommage à Rameau",
+      "type": null,
+      "disambiguation": "orch. Colin Matthews",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "type": "orchestrator",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Matthews, Colin",
+            "name": "Colin Matthews",
+            "id": "1ebf6f25-cf08-4550-94cc-3cbf215106f0",
+            "disambiguation": "English composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "iswcs": [],
+      "id": "2bb1c592-6968-40ee-b722-a4e75a47e3da",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Images, Livre 1, L. 110, CD 105 : No. 2. Hommage à Rameau",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1905",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1901",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "id": "2df6d4ad-a849-43ac-9e18-5f1575f83259",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "type": null,
+      "title": "Hymnis, L. 37",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1882",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1882",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Banville, Théodore de",
+            "country": "FR",
+            "id": "4e2a9f6f-7dcd-4f36-8d95-e2784c3b4535",
+            "name": "Théodore de Banville"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "for soloist, choir, and orchestra",
+      "id": "32a08d0e-e38f-41c7-965c-4f4c4de0b326",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "language": "fra",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "disambiguation": "for voice and piano",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1891",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {}
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French poet",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "name": "Paul Verlaine",
+            "sort-name": "Verlaine, Paul",
+            "country": "FR"
+          },
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "title": "Fêtes galantes (1er recueil), L. 80, CD 86 : III. Clair de lune “Votre âme est un paysage choisi”",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "id": "32d61023-74f7-4fc7-9387-b9708ee70f48",
+      "language": "fra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1882-06-21",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882-06-21",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "attributes": []
+        }
+      ],
+      "disambiguation": "for piano 4-hands",
+      "type": null,
+      "title": "Intermezzo, L. 27, CD 40",
+      "languages": [
+        "zxx"
+      ],
+      "id": "3682999b-b1c0-4e7c-bd76-96421ff6019c",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "39a4597e-b24b-49e0-b196-f0dbd01a6764",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1881",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1881",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Fugue pour le concours de fugue 1881",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "André Caplet",
+            "id": "698d6fa5-003a-46d3-af1c-12298f4ef94a",
+            "sort-name": "Caplet, André",
+            "country": "FR"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1905",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1912",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "for piano four hands, Caplet",
+      "type": null,
+      "title": "Images, L 122",
+      "languages": [
+        "zxx"
+      ],
+      "id": "3c15b03c-9886-4260-b637-410801541cf8",
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Intermezzo, L. 27, CD 40",
+      "type": null,
+      "disambiguation": "for cello and orchestra",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882-06-21",
+          "ended": true,
+          "begin": "1882-06-21",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "iswcs": [],
+      "id": "3dca1a1b-bae9-46c3-b749-6c3a14a94abe",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "language": "zxx",
+      "iswcs": [],
+      "id": "432418e5-105b-35af-8252-045ec5868ff5",
+      "languages": [
+        "zxx"
+      ],
+      "type": "Étude",
+      "title": "Études, L. 136: V. Pour les octaves",
+      "relations": [
+        {
+          "end": "1915-09-29",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1915-07-23",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "47e5b457-0ba2-36f0-8481-bf8ab8eee2c2",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1915-07-23",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1915-09-29",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": "Étude",
+      "title": "Études, L. 136: VIII. Pour les agréments",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "language": "zxx"
+    },
+    {
+      "type": "Étude",
+      "title": "Étude retrouvée",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1915",
+          "direction": "backward",
+          "ended": true,
+          "end": "1915",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "4ac3fde2-6bd6-4dd6-b638-6f0f576514ee",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "attributes": []
+    },
+    {
+      "title": "Étienne Marcel: VI. Entrée des Bohémiens",
+      "type": null,
+      "disambiguation": "arr. Debussy for 2 pianos",
+      "relations": [
+        {
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Camille Saint‐Saëns",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "sort-name": "Saint‐Saëns, Camille",
+            "country": "FR"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "id": "4c85a69b-86c9-4af7-b497-1e44bcc4044f",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Images II: I. Cloches trevers les feuilles",
+          "begin": null,
+          "sort-name": "Images II: I. Cloches trevers les feuilles"
+        },
+        {
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "locale": "en",
+          "sort-name": "Images, Book II: 1. Cloches à travers les feuilles",
+          "begin": null,
+          "ended": false,
+          "name": "Images, Book II: 1. Cloches à travers les feuilles"
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Images, Deuxième Livre: I. Cloches à travers les feuiles",
+          "begin": null,
+          "sort-name": "Images, Deuxième Livre: I. Cloches à travers les feuiles"
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Images, Livre 2, L. 111 No. 1 : Cloches à travers les feuilles",
+          "begin": null,
+          "ended": false,
+          "name": "Images, Livre 2, L. 111 No. 1 : Cloches à travers les feuilles"
+        },
+        {
+          "ended": false,
+          "name": "bilder: lyden av klokker gjennom blad",
+          "sort-name": "bilder: lyden av klokker gjennom blad",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "images: the sound of Bells through the leaves",
+          "ended": false,
+          "name": "images: the sound of Bells through the leaves"
+        },
+        {
+          "begin": null,
+          "sort-name": "映像 第２集：葉ずえを渡る鐘の音",
+          "name": "映像 第２集：葉ずえを渡る鐘の音",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "id": "4ecb3381-bc65-3892-860e-ba240239f18e",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Images, Livre 2, L. 111, CD 120 : No. 1. Cloches à travers les feuilles",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1907-10",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1907-10",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Charpentier, Alexandre",
+            "name": "Alexandre Charpentier",
+            "id": "b8d916f4-eeb9-4fe1-998f-e9ad4c299ad6",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "dedication",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "4f788f60-e1be-4196-8fa0-d0925ddaaa2a",
+      "languages": [],
+      "title": "Fêtes galantes II, L. 104: I. Les Ingénus",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1904",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1904"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French poet",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "name": "Paul Verlaine",
+            "sort-name": "Verlaine, Paul",
+            "country": "FR"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1904",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1904",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": []
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French poet",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "name": "Paul Verlaine",
+            "sort-name": "Verlaine, Paul",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Fêtes galantes II, L. 104: III. Colloque sentimental",
+      "languages": [],
+      "iswcs": [],
+      "id": "53e7d397-cd7e-44d0-83d2-6403927e3ad1",
+      "aliases": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": []
+    },
+    {
+      "type": "Étude",
+      "title": "Études, L. 136: VI. Pour les huits doigts",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1915-07-23",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1915-09-29",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "544e6b62-3e96-3ec2-9cb5-5c57bf0019b7",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "id": "5bc257d9-6d19-4448-add6-1dcce2d24e88",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Jeux",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Bon, Maarten",
+            "country": "NL",
+            "id": "ebd83889-54f6-4f1a-a6cc-c350136ac35a",
+            "name": "Maarten Bon"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1913-04",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1908-12",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "for four pianos, Maarten Bon",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Caplet, André",
+            "country": "FR",
+            "id": "698d6fa5-003a-46d3-af1c-12298f4ef94a",
+            "name": "André Caplet"
+          },
+          "target-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1909",
+          "direction": "backward",
+          "ended": true,
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for piano four hands, Caplet",
+      "type": null,
+      "title": "Images, L 122: I. Gigues",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "5d197066-367a-4fbf-9bfb-bb69755a9bcd",
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "61ed17f4-8f33-3377-b80f-42389a6906de",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1915-09-29",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1915-07-23",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "title": "Études, L. 136: X. Pour les sonorités opposées",
+      "type": "Étude",
+      "attributes": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "62ebbe93-a5f5-4b25-9d83-9567ed204b1a",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Matthews, Colin",
+            "country": "GB",
+            "id": "1ebf6f25-cf08-4550-94cc-3cbf215106f0",
+            "name": "Colin Matthews",
+            "disambiguation": "English composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null
+        }
+      ],
+      "disambiguation": "orch. Colin Matthews",
+      "type": null,
+      "title": "Images. Premier livre: III. Mouvement"
+    },
+    {
+      "disambiguation": "orch. Colin Matthews",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "type": "orchestrator",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "GB",
+            "sort-name": "Matthews, Colin",
+            "name": "Colin Matthews",
+            "id": "1ebf6f25-cf08-4550-94cc-3cbf215106f0",
+            "disambiguation": "English composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "Images. Premier livre: I. Reflets dans l’eau",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "67281e1e-3e1b-4995-b000-e7b1006d0cc0",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "fra",
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "attributes": [],
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1883-05-05",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1883-05-11"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "c699b762-8609-4775-99dd-ecaf85bb5966",
+            "name": "Alphonse de Lamartine",
+            "sort-name": "Lamartine, Alphonse de",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "for male chorus and orchestra",
+      "type": "Cantata",
+      "title": "Invocation, L. 40, CD 51 \"Élevez-vous voix de mon âme\"",
+      "languages": [
+        "fra"
+      ],
+      "id": "67bbe5a5-5646-4539-ab69-cfbf472ab053",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "6c32debc-4699-414f-854f-1871e122693c",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "artist": {
+            "name": "André Caplet",
+            "id": "698d6fa5-003a-46d3-af1c-12298f4ef94a",
+            "country": "FR",
+            "sort-name": "Caplet, André",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "attributes": [],
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1909",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1905",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "for piano four hands, Caplet",
+      "type": null,
+      "title": "Images, L 122: III. Rondes de printemps"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "6c459692-b2ab-4616-978e-61f574c1691a",
+      "iswcs": [],
+      "disambiguation": "arr. Debussy for 2 pianos",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "FR",
+            "sort-name": "Saint‐Saëns, Camille",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "name": "Camille Saint‐Saëns",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "title": "Étienne Marcel: VII. Final",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "id": "6cc5435a-06b0-3790-9a86-769774bce1dd",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Images pour orchestre, L. 122, CD 118: I. Gigues",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1912",
+          "ended": true
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "id": "6d7c429f-32ec-46a3-9f4e-2c574a9b9e97",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Fantaisie pour piano et orchestre, L. 73, CD 72 : I. Andante - Allegro",
+      "relations": [
+        {
+          "begin": "1889-10",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1890-04",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "id": "70161866-1bb6-4b9b-8032-3970788d97a7",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "title": "Fleurs des blés, L. 7, CD 16 \"Le long des blés que la brise fait onduler\"",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1881",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1881",
+          "direction": "backward"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "e784e9f3-3ee0-490b-8062-11b29bac7c0e",
+            "name": "André Girod",
+            "sort-name": "Girod, André",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "disambiguation": "for voice and piano",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "fra"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "732c6498-cc95-43a7-be0a-f2092396bd88",
+      "relations": [
+        {
+          "end": "1907-10",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1907-10",
+          "ended": true
+        }
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "title": "Images, Livre 2, L. 111, CD 120",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "type": "Ballet",
+      "title": "Jeux, L. 126",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1913",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1912",
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "for piano",
+      "id": "7382bc42-98ee-4cc4-868d-b4674620d7cd",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "6a90744c-1e07-3b88-b394-cd44cd68bd63",
+      "attributes": []
+    },
+    {
+      "disambiguation": "Satie’s Gymnopédie no. 1 orchestrated by Debussy",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1888",
+          "ended": true,
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Satie, Erik",
+            "country": "FR",
+            "name": "Erik Satie",
+            "id": "e1d521ea-5b97-4981-987c-ba988b2a87d7",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "orchestrator",
+          "begin": "1897",
+          "direction": "backward",
+          "ended": true,
+          "end": "1897",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "title": "Gymnopédies: II. Lent et douloureux",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "73f63a36-e886-31c7-ac67-c24f8addb8d3",
+      "iswcs": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Images I, L. 110: III. Mouvement",
+          "begin": null,
+          "sort-name": "Images I, L. 110: III. Mouvement",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Images I: III. Mouvement",
+          "begin": null,
+          "ended": false,
+          "name": "Images I: III. Mouvement"
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Images für Klavier: Mouvement",
+          "begin": null,
+          "sort-name": "Images für Klavier: Mouvement"
+        },
+        {
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "locale": "en",
+          "sort-name": "Images, Book I: 3. Mouvement",
+          "begin": null,
+          "ended": false,
+          "name": "Images, Book I: 3. Mouvement"
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Images, Premier Livre: III. Mouvement",
+          "begin": null,
+          "ended": false,
+          "name": "Images, Premier Livre: III. Mouvement"
+        },
+        {
+          "name": "bilder, til klaver: bevegelser",
+          "ended": false,
+          "sort-name": "bilder, til klaver: bevegelser",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "ended": false,
+          "name": "images for piano: motion",
+          "sort-name": "images for piano: motion",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        },
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "images for piano: movement",
+          "sort-name": "images for piano: movement",
+          "begin": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "映像 第１集：動き",
+          "begin": null,
+          "ended": false,
+          "name": "映像 第１集：動き"
+        }
+      ],
+      "id": "7aef4b74-ea40-3636-a2df-4ebd0c6522ad",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Images, Livre 1, L. 110, CD 105 : No. 3. Mouvement",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1901",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1905",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "type": null,
+      "title": "Intermezzo, L. 27, CD 40",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1882-06-21",
+          "ended": true,
+          "end": "1882-06-21",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "for cello and piano",
+      "iswcs": [],
+      "id": "7c8003be-e4a1-4f5a-ae72-ad12603c1d31",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "id": "7caf75aa-62b1-4c46-a7d5-c407f1aefe50",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Intermezzo",
+      "type": null,
+      "disambiguation": "for solo piano",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null
+        },
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1880-09",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1880-10"
+        }
+      ]
+    },
+    {
+      "disambiguation": "arr. Debussy for 2 pianos",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Camille Saint‐Saëns",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "country": "FR",
+            "sort-name": "Saint‐Saëns, Camille"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "Étienne Marcel: V. Valse",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "7d515e72-b9da-441f-ad72-86d0aa31404f",
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "7e0733a3-b69b-4f72-9b7c-95ea662795c1",
+      "iswcs": [],
+      "disambiguation": "for violin and piano, Heifetz",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1891",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894-09"
+        },
+        {
+          "type": "instrument arranger",
+          "attribute-ids": {
+            "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+          },
+          "source-credit": "",
+          "ended": true,
+          "attribute-credits": {},
+          "direction": "backward",
+          "begin": "1930",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "end": "1930",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Heifetz, Jascha",
+            "country": "US",
+            "id": "eb7fb527-e324-441c-a0e9-63b5f899d990",
+            "name": "Jascha Heifetz",
+            "disambiguation": "violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [
+            "violin"
+          ]
+        },
+        {
+          "attribute-credits": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1930",
+          "type": "instrument arranger",
+          "source-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US",
+            "sort-name": "Heifetz, Jascha",
+            "name": "Jascha Heifetz",
+            "id": "eb7fb527-e324-441c-a0e9-63b5f899d990"
+          },
+          "attributes": [
+            "piano"
+          ],
+          "attribute-values": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "end": "1930"
+        }
+      ],
+      "title": "Extract from “The Afternoon of a Faun”",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Caplet, André",
+            "id": "698d6fa5-003a-46d3-af1c-12298f4ef94a",
+            "name": "André Caplet",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1905",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1908"
+        }
+      ],
+      "disambiguation": "for piano four hands, Caplet",
+      "type": null,
+      "title": "Images, L 122: II. Ibéria: c. Le Matin d'un jour de fête",
+      "languages": [
+        "zxx"
+      ],
+      "id": "826bec76-e8fe-459f-b458-da066f667bef",
+      "iswcs": []
+    },
+    {
+      "id": "850ccd87-4ec1-439b-aa6e-cbf1d9bd801f",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Images oubliées, L. 87: Quelques aspects de “Nous n’irons plus au bois” parce qu’il fait un temps insupportable",
+      "type": null,
+      "disambiguation": "orch. Zoltán Kocsis",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1894",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "end": null,
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Kocsis, Zoltán",
+            "country": "HU",
+            "name": "Kocsis Zoltán",
+            "id": "84f1d4a8-4eb4-41fc-9fff-ec9ec6bffa84",
+            "disambiguation": "pianist, conductor",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "orchestrator",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "language": "fra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "id": "862853e8-0b25-411f-946e-c7fe5a10515b",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "title": "Fête galante, L. 23, CD 31 \"Voilà Sylandre et Lycas et Myrtil\"",
+      "type": "Song",
+      "disambiguation": "for voice and piano",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1882",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1882",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "type": "dedication",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Marie-Blanche Vasnier",
+            "id": "079e09f3-3d7c-4dc2-9e60-167bf30d7cc8",
+            "sort-name": "Vasnier, Marie-Blanche",
+            "country": null
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Théodore de Banville",
+            "id": "4e2a9f6f-7dcd-4f36-8d95-e2784c3b4535",
+            "country": "FR",
+            "sort-name": "Banville, Théodore de"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "87623a71-a800-442c-8567-0672fd589a91",
+      "languages": [
+        "fra"
+      ],
+      "title": "Flots, palmes, sables, L. 25, CD 38 \"Loin des yeux du monde\"",
+      "type": "Song",
+      "disambiguation": "for voice and piano (and harp)",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882-06-02",
+          "target-type": "artist",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1882-06-02"
+        },
+        {
+          "type": "dedication",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "country": null,
+            "sort-name": "Vasnier, Marie-Blanche",
+            "name": "Marie-Blanche Vasnier",
+            "id": "079e09f3-3d7c-4dc2-9e60-167bf30d7cc8",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "1eb5e0d6-3475-4eb7-b3a8-958da99af654",
+            "name": "Armand Renaud",
+            "sort-name": "Armand Renaud",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "language": "fra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "id": "88db36ee-8b29-394b-81e2-56cf3e0a69e2",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": "Étude",
+      "title": "Études, L. 136: II. Pour les tierces",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1915-09-29",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1915-07-23"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "698d6fa5-003a-46d3-af1c-12298f4ef94a",
+            "name": "André Caplet",
+            "sort-name": "Caplet, André",
+            "country": "FR"
+          },
+          "target-type": "artist"
+        },
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1908-12-25",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1905",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "for piano four hands, Caplet",
+      "type": null,
+      "title": "Images, L 122: II. Ibéria",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "8ab6cceb-18b6-445c-94f3-110ed60b8e55"
+    },
+    {
+      "id": "8e902770-5b34-33ef-8784-79db1a248b3b",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Images pour orchestre, L 122: IIb. Ibéria - Les Parfums de la nuit",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1908",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1905",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [
+        {
+          "name": "Iberia (No. 2 From Images pour orchestre): II. Les Parfums de la nuit",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Iberia (No. 2 From Images pour orchestre): II. Les Parfums de la nuit",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "name": "Iberia No. 2 from \"Images\" for Orchestra: II. The Perfumes of the Night",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Iberia No. 2 from \"Images\" for Orchestra: II. The Perfumes of the Night",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Iberia: Les Parfums de la nuit",
+          "ended": false,
+          "name": "Iberia: Les Parfums de la nuit",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "id": "8edcc1b4-c200-4874-b225-ae7083cc4d83",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1882",
+          "ended": true,
+          "end": "1882",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Fugue pour le concours de fugue 1882",
+      "type": null
+    },
+    {
+      "disambiguation": "première version, for voice and piano",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1882-01-08",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882-01-08",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "dedication",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Marie-Blanche Vasnier",
+            "id": "079e09f3-3d7c-4dc2-9e60-167bf30d7cc8",
+            "sort-name": "Vasnier, Marie-Blanche",
+            "country": null,
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Verlaine, Paul",
+            "country": "FR",
+            "name": "Paul Verlaine",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "disambiguation": "French poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "Fantoches, L. 21, CD 26 “Scaramouche et Pulcinella”",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "id": "929b960e-fec7-4222-85ef-40498b483dd1",
+      "iswcs": [
+        "T-004.104.830-9"
+      ],
+      "language": "fra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "9b5d007b-f35f-4a60-9736-5f192ebee7f1",
+      "iswcs": [],
+      "languages": [],
+      "type": null,
+      "title": "Fêtes galantes II, L. 104: II. Le Faune",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1904",
+          "ended": true,
+          "begin": "1904",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "id": "9eec5902-4d9b-4ffc-806e-87e1e154ca4a",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Images pour orchestre, L. 122, CD 118",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1905",
+          "direction": "backward",
+          "ended": true,
+          "end": "1912",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "target-type": "artist"
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "daughter of composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Debussy, Claude-Emma",
+            "country": "FR",
+            "name": "Claude-Emma Debussy",
+            "id": "11f41606-14d6-4d1e-b22e-454da3805b49"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "dedication"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "language": "fra",
+      "attributes": [],
+      "relations": [
+        {
+          "end": "1904",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1904",
+          "ended": true
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "dedication",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Emma Bardac",
+            "id": "20f0ed3c-99b3-4a74-8d28-1663a44ea2a7",
+            "country": "FR",
+            "sort-name": "Bardac, Emma",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d"
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French poet",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "name": "Paul Verlaine",
+            "country": "FR",
+            "sort-name": "Verlaine, Paul"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song-cycle",
+      "title": "Fêtes galantes (Deuxième recueil), L. 104, CD 114",
+      "languages": [
+        "fra"
+      ],
+      "id": "a48b35d0-76ff-449a-8275-06bc1926e3dd",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a6aa3ec6-04c4-3646-ad17-9a749232a6b6",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1915-09-29",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1915-07-23"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Étude",
+      "title": "Études, L. 136: I. Pour les « cinq doigts » d'après monsieur Czerny",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "a80de783-4c65-3a77-ab3a-cd237acf3e5f",
+      "iswcs": [],
+      "relations": [
+        {
+          "end": "1894",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1894",
+          "ended": true
+        }
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "title": "Images oubliées, L. 87, CD 94 : I. Lent (mélancolique et doux)",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "value": "F-sharp minor"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "type": "Étude",
+      "title": "Études, L. 136: IX. Pour les notes répétées",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1915-09-29",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1915-07-23",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "id": "a966171b-210e-3c4c-bc20-dfda9916c323",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Iberia (No. 2 From Images pour orchestre): I. Par les rues et par les chemins",
+          "name": "Iberia (No. 2 From Images pour orchestre): I. Par les rues et par les chemins",
+          "ended": false
+        },
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "Iberia No. 2 from \"Images\" for Orchestra: I. Through the Streets and Roads",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Iberia No. 2 from \"Images\" for Orchestra: I. Through the Streets and Roads"
+        },
+        {
+          "sort-name": "Iberia: Par les rues et par les chemins",
+          "begin": null,
+          "ended": false,
+          "name": "Iberia: Par les rues et par les chemins",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "id": "ac2c5ab0-8693-3053-aa2f-b5d7fe1f18d0",
+      "iswcs": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1905",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1908",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Images pour orchestre, L 122: IIa. Ibéria - Par les rues et par les chemins"
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "title": "Fantaisie pour piano et orchestre, L. 73, CD 72",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1890-04",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1889-10",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "type": "dedication",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "René Chansarel",
+            "id": "d2634902-229d-4e72-96fd-94ade05c6a3c",
+            "country": null,
+            "sort-name": "Chansarel, René"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "bccb3d23-4e75-43a4-b398-0133cfb1f998",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "fra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [
+        "T-004.032.979-0"
+      ],
+      "id": "bec74574-8453-4dfb-a78e-6a15f1f214e4",
+      "disambiguation": "Chanson écossaise, for voice and piano",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1881",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1881"
+        },
+        {
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Marie-Blanche Vasnier",
+            "id": "079e09f3-3d7c-4dc2-9e60-167bf30d7cc8",
+            "sort-name": "Vasnier, Marie-Blanche",
+            "country": null,
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "dedication",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "artist": {
+            "id": "53ef06f1-0aa9-44c7-ab5d-d49fb9b0df67",
+            "name": "Leconte de Lisle",
+            "sort-name": "Lisle, Leconte de",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "Jane, L. 19, CD 13 \"Je pâlis et tombe en langueur\"",
+      "type": "Song"
+    },
+    {
+      "title": "Gymnopédies",
+      "type": null,
+      "disambiguation": "orchestrated by Debussy",
+      "relations": [
+        {
+          "begin": "1888",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "name": "Erik Satie",
+            "id": "e1d521ea-5b97-4981-987c-ba988b2a87d7",
+            "sort-name": "Satie, Erik",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "direction": "backward",
+          "begin": "1897",
+          "ended": true,
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1897",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da"
+        }
+      ],
+      "iswcs": [
+        "T-003.010.186-0"
+      ],
+      "id": "c29c5a25-8859-3957-b0fa-3988a7dcaf75",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "c49f85d8-b5b7-4552-a3a8-967cb705eccc",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Fugue pour le concours d'essai, Prix de Rome Competition, 1882",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1882",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "languages": [],
+      "iswcs": [
+        "T-900.011.507-1"
+      ],
+      "id": "c7a8f423-c7e4-496c-95cb-c3e35c23d81e",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Ball, Eric",
+            "country": "GB",
+            "name": "Eric Ball",
+            "id": "0d04bf79-fe9e-41e7-a963-ebde90c49867",
+            "disambiguation": "UK brass band composer and conductor",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "for brass band, Ball",
+      "type": null,
+      "title": "Golliwog’s Cakewalk"
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "c8040a00-69b3-4a6f-b11d-82281a9fc49b",
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1904",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1904",
+          "ended": true
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French poet",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "name": "Paul Verlaine",
+            "country": "FR",
+            "sort-name": "Verlaine, Paul"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Fêtes galantes II, L. 104: II. Le Faune",
+      "type": "Song"
+    },
+    {
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "c8da6f5a-3021-3152-86ff-24e71dd2b605",
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1894",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": ""
+        }
+      ],
+      "title": "Images oubliées, L. 87, CD 94 : III. Quelques aspects de ‘Nous n’irons plus au bois’ parce qu’il fait un temps insupportable",
+      "type": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "c9e80209-0eb0-4c71-b439-5fe08bf9f01a",
+      "iswcs": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1883",
+          "ended": true,
+          "begin": "1883",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Fugue pour le concours de fugue 1883",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [
+        "T-004.104.825-2"
+      ],
+      "id": "cb54194f-ba75-424f-9ff3-73fbbff23237",
+      "relations": [
+        {
+          "end": "1881",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1881",
+          "ended": true
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "artist": {
+            "id": "53ef06f1-0aa9-44c7-ab5d-d49fb9b0df67",
+            "name": "Leconte de Lisle",
+            "country": "FR",
+            "sort-name": "Lisle, Leconte de",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "for soprano, mixed choir and orchestra",
+      "type": "Song",
+      "title": "Helène, L. 20 bis, CD 14 \"Franchis les mers icariennes\"",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "fra"
+    },
+    {
+      "title": "Fugue [incomplete] pour le concours d'essai, Prix de Rome Competition, 1883",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1883",
+          "ended": true,
+          "end": "1883",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "id": "cbec95f8-9826-4b27-980c-2a375a1b3670",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "cc295add-f5e9-4c74-a7bf-0529a017b56d",
+      "iswcs": [],
+      "languages": [],
+      "title": "Fantaisie pour piano et orchestre, L. 73, CD 72 : II. Lento e molto espressivo",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1890-04",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1889-10",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "id": "d005cfa0-ece5-4ff2-b82c-ebe0707d8760",
+      "iswcs": [],
+      "disambiguation": "for voice and piano",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1882",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1882",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "4e2a9f6f-7dcd-4f36-8d95-e2784c3b4535",
+            "name": "Théodore de Banville",
+            "sort-name": "Banville, Théodore de",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Il dort encore, CD 34 \"Il dort encore, une main sur la lyre\"",
+      "type": "Song",
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "fra",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1908-12-25",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1905",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Images pour orchestre, L. 122, CD 118: II. Ibéria",
+      "languages": [
+        "zxx"
+      ],
+      "id": "d18bb4d8-7f25-4740-956e-12b9eb57b68d",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "id": "d3508c18-d5d9-4547-88d9-a13d98317550",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Étienne Marcel: I. Introduction",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Camille Saint‐Saëns",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "sort-name": "Saint‐Saëns, Camille",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "arr. Debussy for 2 pianos"
+    },
+    {
+      "type-id": null,
+      "language": "fra",
+      "aliases": [],
+      "attributes": [],
+      "title": "Fêtes galantes, ballade en 3 tableaux",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1915",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy"
+          },
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1912"
+        },
+        {
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Laloy, Louis",
+            "country": "FR",
+            "id": "70ac63ff-2508-43f3-80da-831ea8c56978",
+            "name": "Louis Laloy",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "artist": {
+            "country": "FR",
+            "sort-name": "Verlaine, Paul",
+            "name": "Paul Verlaine",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "disambiguation": "French poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "id": "d513cade-bafe-4615-b291-3c4e6d7fecb4",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ]
+    },
+    {
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Images I, L. 110: II. Hommage à Rameau",
+          "begin": null,
+          "sort-name": "Images I, L. 110: II. Hommage à Rameau"
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Images I: II. Hommages Rameau",
+          "name": "Images I: II. Hommages Rameau",
+          "ended": false
+        },
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "Images für Klavier: Hommage à Rameau",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Images für Klavier: Hommage à Rameau"
+        },
+        {
+          "locale": "en",
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "name": "Images, Book I: 2. Hommage à Rameau",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Images, Book I: 2. Hommage à Rameau"
+        },
+        {
+          "name": "Images, Premier Livre: II. Hommage à Rameau",
+          "ended": false,
+          "sort-name": "Images, Premier Livre: II. Hommage à Rameau",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "in honor of Rameau",
+          "ended": false,
+          "name": "in honor of Rameau"
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "映像 第１集：ラモーを讃えて",
+          "ended": false,
+          "name": "映像 第１集：ラモーを讃えて"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1905",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1901",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Images, Livre 1, L. 110, CD 105 : No. 2. Hommage à Rameau",
+      "languages": [
+        "zxx"
+      ],
+      "id": "d650beb5-3a7f-3c61-847d-85b6a418dece",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "d83af13c-83c7-49e3-8df6-479bcca0e238",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Caplet, André",
+            "country": "FR",
+            "id": "698d6fa5-003a-46d3-af1c-12298f4ef94a",
+            "name": "André Caplet"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "end": "1908",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": "1905",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "disambiguation": "for piano four hands, Caplet",
+      "type": null,
+      "title": "Images, L 122: II. Ibéria: a. Par les rues et par les chemins",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "type": null,
+      "title": "Images, L 122: II. Ibéria: b. Les Parfums de la nuit",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "sort-name": "Caplet, André",
+            "id": "698d6fa5-003a-46d3-af1c-12298f4ef94a",
+            "name": "André Caplet"
+          },
+          "target-type": "artist"
+        },
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1905",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1908",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR"
+          },
+          "attributes": []
+        }
+      ],
+      "disambiguation": "for piano four hands, Caplet",
+      "id": "dd64fb66-e30d-4639-8168-8d2ed638a061",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "dee1781b-957f-30bc-8fcb-48640f5a8caa",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1894",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "title": "Images oubliées, L. 87, CD 94 : II. Dans le mouvement d’une ‘Sarabande’, c’est-à-dire avec une élégance grâve et lente, même un peu vieux portrait, souvenir du Louvre, etc.",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83",
+          "value": "C-sharp minor"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "end": "1915-09-29",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1915-07-23",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "Études, L. 136: XI. Pour les arpèges composés",
+      "type": "Étude",
+      "languages": [
+        "zxx"
+      ],
+      "id": "e0cc6236-8900-37d1-a7c8-23098a0cc54b",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Étude No XI pour les arpèges composés",
+          "ended": false,
+          "name": "Étude No XI pour les arpèges composés"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Images oubliées, L. 87: Lent (Mélancolique et doux)",
+      "type": null,
+      "disambiguation": "orch. Zoltán Kocsis",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1894",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "attribute-values": {}
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "orchestrator",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Kocsis, Zoltán",
+            "country": "HU",
+            "name": "Kocsis Zoltán",
+            "id": "84f1d4a8-4eb4-41fc-9fff-ec9ec6bffa84",
+            "disambiguation": "pianist, conductor",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null
+        }
+      ],
+      "iswcs": [],
+      "id": "e540d1e7-de78-4eac-b794-970807f36fc7",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Images I, L. 110: I. Reflets dans l'eau",
+          "begin": null,
+          "name": "Images I, L. 110: I. Reflets dans l'eau",
+          "ended": false
+        },
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Images I: I. Reflets dans l'eau",
+          "ended": false,
+          "sort-name": "Images I: I. Reflets dans l'eau",
+          "begin": null
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Images für Klavier: Reflets dans l'eau",
+          "name": "Images für Klavier: Reflets dans l'eau",
+          "ended": false
+        },
+        {
+          "end": null,
+          "type": "Work name",
+          "locale": "en",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "sort-name": "Images, Book I: 1. Reflets dans l’eau",
+          "begin": null,
+          "name": "Images, Book I: 1. Reflets dans l’eau",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "sort-name": "Images, Premier Livre: I. Reflets dans l'eau",
+          "name": "Images, Premier Livre: I. Reflets dans l'eau",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "sort-name": "Reflections in Water",
+          "begin": null,
+          "ended": false,
+          "name": "Reflections in Water",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null
+        },
+        {
+          "name": "water reflection",
+          "ended": false,
+          "begin": null,
+          "sort-name": "water reflection",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "映像 第１集：水の反映",
+          "name": "映像 第１集：水の反映",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "eb7155d9-3bba-34da-bbf6-6ff2584e2d4b",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1901",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1905"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Images, Livre 1, L. 110, CD 105 : No. 1. Reflets dans l’eau"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "eb82bd5d-067d-33a6-ba7a-c23455a93ec6",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1915-09-29",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1915-07-23",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Études, L. 136: XII. Pour les accords",
+      "type": "Étude",
+      "attributes": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Camille Saint‐Saëns",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "country": "FR",
+            "sort-name": "Saint‐Saëns, Camille"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "arr. Debussy for 2 pianos",
+      "type": null,
+      "title": "Étienne Marcel: II. Entrée des écoliers",
+      "languages": [
+        "zxx"
+      ],
+      "id": "ef467a92-c094-441a-839f-e1a553bc990d",
+      "iswcs": []
+    },
+    {
+      "type": "Étude",
+      "title": "Études, L. 136: III. Pour les quartes",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1915-07-23",
+          "direction": "backward",
+          "ended": true,
+          "end": "1915-09-29",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "id": "ef88c079-6a68-3ba4-8d40-8237015c3294",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Homenaje \"Le Tombeau de Claude Debussy\"",
+          "name": "Homenaje \"Le Tombeau de Claude Debussy\"",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Homenaje (Pour le tombeau de Debussy)",
+          "ended": false,
+          "sort-name": "Homenaje (Pour le tombeau de Debussy)",
+          "begin": null
+        },
+        {
+          "sort-name": "Homenaje a Debussy",
+          "begin": null,
+          "ended": false,
+          "name": "Homenaje a Debussy",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Homenaje pour \"Le tombeau de Claude Debussy\" (for Guitar), G. 56",
+          "ended": false,
+          "name": "Homenaje pour \"Le tombeau de Claude Debussy\" (for Guitar), G. 56"
+        },
+        {
+          "name": "Hommage au tombeau de Debussy",
+          "ended": false,
+          "sort-name": "Hommage au tombeau de Debussy",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "id": "f21bf203-f5d5-4cda-9445-4fcde937f0ca",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Homenaje, pour le tombeau de Claude Debussy, G. 56",
+      "relations": [
+        {
+          "begin": "1920-08",
+          "direction": "backward",
+          "ended": true,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "id": "17268036-f51c-427c-a8a2-241fac69d39f",
+            "name": "Manuel de Falla",
+            "sort-name": "Falla, Manuel de",
+            "country": "ES",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Spanish composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1920-08",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "dedication"
+        }
+      ],
+      "disambiguation": "for guitar"
+    },
+    {
+      "iswcs": [],
+      "id": "f2997b31-b1ec-382b-8b9b-679db8be353d",
+      "languages": [
+        "zxx"
+      ],
+      "title": "Images, Livre 2, L. 111, CD 120 : No. 3. Poissons d’or",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1907-10",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "target-type": "artist",
+          "end": "1907-10",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "dedication",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "6dac484a-6561-4dbb-96a6-9c879bcada9a",
+            "name": "Ricardo Viñes",
+            "sort-name": "Viñes, Ricardo",
+            "country": "ES"
+          },
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "name": "Images II, L. 111: III. Poissons d'or",
+          "ended": false,
+          "sort-name": "Images II, L. 111: III. Poissons d'or",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Images II: III. Poissons d'or",
+          "ended": false,
+          "name": "Images II: III. Poissons d'or"
+        },
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "locale": "en",
+          "end": null,
+          "ended": false,
+          "name": "Images, Book II: 3. Poissons d’or",
+          "sort-name": "Images, Book II: 3. Poissons d’or",
+          "begin": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Images, Deuxième Livre: III. Poissons d'or",
+          "ended": false,
+          "name": "Images, Deuxième Livre: III. Poissons d'or"
+        },
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "bilder: gullfisk",
+          "sort-name": "bilder: gullfisk",
+          "begin": null
+        },
+        {
+          "ended": false,
+          "name": "images: goldfish",
+          "begin": null,
+          "sort-name": "images: goldfish",
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "映像 第２集：金色の魚",
+          "begin": null,
+          "sort-name": "映像 第２集：金色の魚"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "f5d678c0-f916-48c0-b20e-4f6eda4281a7",
+      "iswcs": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "id": "17268036-f51c-427c-a8a2-241fac69d39f",
+            "name": "Manuel de Falla",
+            "sort-name": "Falla, Manuel de",
+            "country": "ES",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Spanish composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1920-08",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1920-08",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "dedication",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "catch‐all for arrangements",
+      "type": null,
+      "title": "Homenaje, pour le tombeau de Claude Debussy, G. 56"
+    },
+    {
+      "attributes": [],
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Gymnopedie for piano No.1",
+          "sort-name": "Gymnopedie for piano No.1",
+          "begin": null
+        },
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Gymnopédies : No. 1 (orch. by Debussy)",
+          "sort-name": "Gymnopédies : No. 1 (orch. by Debussy)",
+          "begin": null
+        },
+        {
+          "name": "Gymnopédies : No. 3 (orch. by Debussy)",
+          "ended": false,
+          "sort-name": "Gymnopédies : No. 3 (orch. by Debussy)",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [
+        "T-003.010.186-0"
+      ],
+      "id": "f684a145-0650-3acf-8761-c9ba2bdc7e30",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Erik Satie",
+            "id": "e1d521ea-5b97-4981-987c-ba988b2a87d7",
+            "country": "FR",
+            "sort-name": "Satie, Erik",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1888",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "direction": "backward",
+          "begin": "1897",
+          "ended": true,
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1897",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da"
+        }
+      ],
+      "disambiguation": "Satie’s Gymnopédie no. 3 orchestrated by Debussy",
+      "type": null,
+      "title": "Gymnopédies: I. Lent et grave"
+    },
+    {
+      "title": "Introduction et Rondo capriccioso en la mineur, op. 28",
+      "type": "Concerto",
+      "disambiguation": "for two pianos, Debussy",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "name": "Camille Saint‐Saëns",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "country": "FR",
+            "sort-name": "Saint‐Saëns, Camille",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-credits": {},
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "attributes": [
+            "piano"
+          ],
+          "target-credit": "",
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "attribute-values": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "end": null
+        }
+      ],
+      "id": "f957191c-7538-478b-b3b9-0ab3b35ba198",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "language": "zxx",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "language": "zxx",
+      "iswcs": [],
+      "id": "fc16882e-e1b0-396a-aaec-0d04a5ea742d",
+      "languages": [
+        "zxx"
+      ],
+      "type": "Étude",
+      "title": "Études, L. 136: VII. Pour les degrés chromatiques",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1915-09-29",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "French composer",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "name": "Claude Debussy",
+            "country": "FR",
+            "sort-name": "Debussy, Claude"
+          },
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1915-07-23"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "id": "ff18ead7-da71-4ebf-a163-3e6eb89a2f78",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Images. Premier livre",
+      "type": null,
+      "disambiguation": "orch. Colin Matthews",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "sort-name": "Debussy, Claude",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          }
+        },
+        {
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Colin Matthews",
+            "id": "1ebf6f25-cf08-4550-94cc-3cbf215106f0",
+            "country": "GB",
+            "sort-name": "Matthews, Colin",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "orchestrator",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ]
+    },
+    {
+      "title": "Images pour orchestre, L 122: IIc. Ibéria - Le Matin d'un jour de fête",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1905",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1908",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "sort-name": "Debussy, Claude",
+            "name": "Claude Debussy",
+            "id": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+            "disambiguation": "French composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "iswcs": [],
+      "id": "ffb21e25-83c7-3469-8971-954a3f459d98",
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "name": "Iberia (No. 2 From Images pour orchestre): III. Le Matin d'un jour de fête",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Iberia (No. 2 From Images pour orchestre): III. Le Matin d'un jour de fête",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Iberia No. 2 from \"Images\" for Orchestra: III. The Morning of a Holiday",
+          "begin": null,
+          "ended": false,
+          "name": "Iberia No. 2 from \"Images\" for Orchestra: III. The Morning of a Holiday"
+        },
+        {
+          "name": "Iberia: Le Matin d'un jour de fête",
+          "ended": false,
+          "sort-name": "Iberia: Le Matin d'un jour de fête",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "work-offset": 200,
+  "work-count": 1035
+}

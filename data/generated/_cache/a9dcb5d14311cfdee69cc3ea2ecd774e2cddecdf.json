@@ -1,0 +1,5553 @@
+{
+  "work-offset": 100,
+  "work-count": 1176,
+  "works": [
+    {
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "end": "1883",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": "1883",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "ended": false,
+          "type": "orchestrator",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "disambiguation": "British composer",
+            "name": "Joseph Horovitz",
+            "sort-name": "Horovitz, Joseph",
+            "id": "c46d6ba3-9544-4432-8d47-9cc7d364165f"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "sort-name": "Wallfisch, Benjamin",
+            "id": "9cba57da-0a50-48d0-8a7b-232e31e196a0",
+            "name": "Benjamin Wallfisch",
+            "disambiguation": "English score composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [
+            "additional"
+          ],
+          "target-credit": "",
+          "ended": false,
+          "type": "orchestrator"
+        }
+      ],
+      "title": "Cello Concerto after Cello Sonata, op. 36: II. Andante molto tranquillo",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "02f2af98-f6df-3db0-8b97-6a6790e59a7b"
+    },
+    {
+      "id": "03a8661b-a269-47f3-a608-b6273555a9d8",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "language": "nor",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "Album for Mandssang, op. 30 nr. 5: Dæ æ den storste Dårleheit",
+      "aliases": [],
+      "languages": [
+        "nor"
+      ],
+      "type": null
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "nor"
+      ],
+      "type": "Song",
+      "language": "nor",
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "title": "Album for Mandssang, op. 30: Nr. 1. Jag lagde mig sa sildig",
+      "aliases": [
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "end": null,
+          "type": "Work name",
+          "ended": false,
+          "sort-name": "Album for Male Song, op. 30: No. 1. I Lay Down so Late",
+          "begin": null,
+          "name": "Album for Male Song, op. 30: No. 1. I Lay Down so Late",
+          "locale": "en"
+        }
+      ],
+      "disambiguation": "",
+      "id": "0ce275fe-58d4-3993-addf-a647dea81bed",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "id": "0d23e749-b96d-3172-825d-32a639448aef",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 25 Rabnabryllup",
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 25: Raven Wedding in Kraakalund",
+          "locale": null,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 25: Raven Wedding in Kraakalund",
+          "begin": null
+        }
+      ]
+    },
+    {
+      "disambiguation": "for orchestra",
+      "id": "0e233fb0-6e4f-4ee1-ab30-4a8f12e66a06",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Adagio molto espressivo",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1890",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "begin": "1890"
+        }
+      ],
+      "language": null
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "relations": [
+        {
+          "begin": "1890",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1890",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "begin": "1900",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1905",
+          "attribute-ids": {},
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": true,
+          "type": "orchestrator"
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "An Old Norwegian Folksong with Variations, op. 51: Variations",
+          "begin": null,
+          "sort-name": "An Old Norwegian Folksong with Variations, op. 51: Variations",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "locale": null,
+          "name": "Gammel norsk melodi med variasjoner",
+          "begin": null,
+          "sort-name": "Gammel norsk melodi med variasjoner",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": true,
+          "type": null,
+          "ended": false,
+          "name": "Old Norwegian melody with variations, op. 51",
+          "locale": "en",
+          "sort-name": "Old Norwegian melody with variations, op. 51",
+          "begin": null
+        }
+      ],
+      "languages": [],
+      "type": null,
+      "id": "1045933e-1d45-3a19-a1b6-8a7163fb5714",
+      "disambiguation": "for orchestra",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "id": "12c1d4e3-4441-301d-95f7-a89240be7635",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "Dansen går, EG 112",
+      "type": null,
+      "languages": []
+    },
+    {
+      "id": "132c81c7-e434-3d01-873e-71374fea50d6",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 23 Såg du nokke kierringa mi",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 23: Peasant Song",
+          "begin": null,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 23: Peasant Song",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null
+        }
+      ],
+      "languages": [],
+      "type": null
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1864",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1864",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "language": null,
+      "title": "Danmark",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "EG 161",
+      "id": "13b1e8b2-bbf8-47a1-8d75-1b9179435b98"
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Maestoso",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1890",
+          "begin": "1890"
+        }
+      ],
+      "language": null,
+      "type": null,
+      "languages": [],
+      "id": "15b5482d-ff38-41f3-b5e2-cdc3ae7f6a39",
+      "disambiguation": "for orchestra",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "id": "1718e064-58d8-4725-9dff-ea690a956ea5",
+      "disambiguation": "for orchestra",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1890",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1890"
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Andante",
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "id": "18cf2ccf-19b9-415a-b02c-265f9d6615e4",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "deu",
+      "title": "Ases Tod",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "id": "21526726-fc2d-4caa-be00-c9b0415646bc",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "nor",
+      "relations": [
+        {
+          "end": "1864",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": "1864",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Claras sang, EG 124",
+      "aliases": [],
+      "languages": [
+        "nor"
+      ],
+      "type": "Song"
+    },
+    {
+      "disambiguation": "",
+      "id": "21f2f7a4-ad67-4bbf-b274-4ae7c3ecfbdf",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "Album for Mandssang, op. 30 nr. 10: Den store, hvide Flok",
+      "language": "nor",
+      "aliases": []
+    },
+    {
+      "disambiguation": "for orchestra",
+      "id": "22c1ac5b-ac94-48cc-a529-721c5fb0b003",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1890",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1890"
+        }
+      ],
+      "language": null,
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Allegro scherzando e leggiero"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "for orchestra",
+      "id": "24e2523d-4ef2-4746-81f6-0f549e7b9ae6",
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1890",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "begin": "1890",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Andante molto tranquillo",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Erhart-Schwertmann, Ursula",
+            "id": "23355224-c2d1-4896-8b19-d4b7da5604c3",
+            "disambiguation": "",
+            "name": "Ursula Erhart-Schwertmann",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "begin": null,
+          "type": "arranger",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "title": "Ballade op. 65/5",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "2563bfc2-3f8a-4257-9b02-2636e7dadfca",
+      "disambiguation": "for string orchestra",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "2c7901ce-475d-3abe-b878-603d82d20f08",
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          }
+        }
+      ],
+      "title": "Dans av dovergubbens datter, op. 23 no. 9",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "language": "nor",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Album for Mandssang, op. 30 nr. 2: Bådn-Låt",
+      "aliases": [],
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "id": "2e76128f-2f0a-4e9e-b9c8-05f83189ad9f",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "31505345-4e26-31cf-9440-6e6f1f87050c",
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null
+        }
+      ],
+      "title": "a-Moll Konzert",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "title": "Canon à 4 voci, EG 179",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "317160ac-1636-41dd-9087-0835b8470be7",
+      "disambiguation": ""
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1878",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "Norwegian organist and composer",
+            "name": "Ole Olsen",
+            "sort-name": "Olsen, Ole",
+            "id": "e7f46463-b1ba-4cf3-9ef9-6274995b4f40",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1878"
+        },
+        {
+          "type": "dedication",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null
+        }
+      ],
+      "title": "Asgaardsreien, op. 10",
+      "aliases": [
+        {
+          "sort-name": "Ride of Asgaard, op. 10, The",
+          "begin": null,
+          "name": "The Ride of Asgaard, op. 10",
+          "locale": "en",
+          "type": "Work name",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "end": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": "Symphonic poem",
+      "type-id": "01ef2ab4-d58d-3ef9-b309-eef98b58435f",
+      "iswcs": [],
+      "attributes": [],
+      "id": "370cfa5d-24e5-47ab-b147-29e546c751bc",
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "begin": "1890",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1890",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Energico",
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "37ad9356-f462-4948-8cda-eb2afa449024",
+      "disambiguation": "for orchestra"
+    },
+    {
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "title": "Barnlige sange, op. 61 nr. 2: Sang til juletreet",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "language": "nor",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "39c5d5e7-c714-4265-8cd9-c430f237f665"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "3c8a3c17-ef95-3b44-a10f-d38785d72bb8",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Adagio from Piano Concerto",
+          "begin": null,
+          "sort-name": "Adagio from Piano Concerto",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: II. Adagio",
+          "begin": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: II. Adagio"
+        },
+        {
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: II. Adagio",
+          "locale": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: II. Adagio",
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "begin": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: II. Adagio",
+          "locale": null,
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: II. Adagio",
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Concerto for Piano in A minor, Op. 16: II. Adagio",
+          "begin": null,
+          "sort-name": "Concerto for Piano in A minor, Op. 16: II. Adagio"
+        },
+        {
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "name": "Concerto per pianoforte e orchestra in La minore, Op. 16: II. Adagio",
+          "locale": null,
+          "sort-name": "Concerto per pianoforte e orchestra in La minore, Op. 16: II. Adagio",
+          "begin": null
+        },
+        {
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "name": "Concerto pour piano en la mineur, Op. 16: Adagio",
+          "locale": null,
+          "sort-name": "Concerto pour piano en la mineur, Op. 16: Adagio",
+          "begin": null
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null,
+          "begin": null,
+          "sort-name": "Concerto pour piano et orchestre en la mineur Op. 16: II. Adagio",
+          "locale": null,
+          "name": "Concerto pour piano et orchestre en la mineur Op. 16: II. Adagio"
+        },
+        {
+          "name": "Klaverkonsert i A-moll, Op. 16: II. Adagio",
+          "locale": null,
+          "sort-name": "Klaverkonsert i A-moll, Op. 16: II. Adagio",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "Klavierkonzert A-moll, Op. 16: II. Adagio",
+          "locale": null,
+          "sort-name": "Klavierkonzert A-moll, Op. 16: II. Adagio",
+          "begin": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Konzert für Klavier und Orchester a-Moll, Op. 16: II. Adagio",
+          "locale": null,
+          "name": "Konzert für Klavier und Orchester a-Moll, Op. 16: II. Adagio",
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "name": "Konzert für Klavier und Orchester a-Moll, Op. 16: II. Adagio",
+          "locale": null,
+          "sort-name": "Konzert für Klavier und Orchester a-Moll, Op. 16: II. Adagio",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "name": "Konzert für Klavier und Orchester a-Moll, Op. 16: II. Adagio",
+          "locale": null,
+          "sort-name": "Konzert für Klavier und Orchester a-Moll, Op. 16: II. Adagio",
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Op. 16, a-moll / in A-minor: 2. Adagio",
+          "begin": null,
+          "name": "Op. 16, a-moll / in A-minor: 2. Adagio",
+          "locale": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: Adagio",
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: Adagio",
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "name": "Piano Concerto in A minor, Op. 16: Adagio",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: Adagio",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "Piano Concerto in A minor, Op. 16: II. Adagio",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: II. Adagio",
+          "begin": null
+        },
+        {
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: II. Adagio",
+          "begin": null,
+          "name": "Piano Concerto in A minor, Op. 16: II. Adagio",
+          "locale": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: II. Adagio",
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: II. Adagio",
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Pianokonsertto nro 1 a-molli, Op. 16: II. Adagio",
+          "locale": null,
+          "name": "Pianokonsertto nro 1 a-molli, Op. 16: II. Adagio",
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null
+        }
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1868",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1868"
+        }
+      ],
+      "title": "Concerto in A minor for Piano and Orchestra, op. 16: II. Adagio",
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "primary": true,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "Children's Songs, op. 61",
+          "locale": "en",
+          "name": "Children's Songs, op. 61"
+        }
+      ],
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "begin": "1894",
+          "end": "1894",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "title": "Barnlige Sange",
+      "type": null,
+      "languages": [],
+      "id": "423730f8-3dad-454a-9d92-6658d6f8a3cf",
+      "disambiguation": "op. 61",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "language": null,
+      "relations": [
+        {
+          "begin": "1883",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1883",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Horovitz, Joseph",
+            "id": "c46d6ba3-9544-4432-8d47-9cc7d364165f",
+            "name": "Joseph Horovitz",
+            "disambiguation": "British composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "orchestrator"
+        },
+        {
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          },
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Benjamin Wallfisch",
+            "disambiguation": "English score composer",
+            "id": "9cba57da-0a50-48d0-8a7b-232e31e196a0",
+            "sort-name": "Wallfisch, Benjamin",
+            "type": "Person",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "type": "orchestrator",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [
+            "additional"
+          ],
+          "source-credit": ""
+        }
+      ],
+      "title": "Cello Concerto after Cello Sonata, op. 36: III. Introduzione - Allegro",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "424648f9-54f0-3bb3-8df5-41169738cf12",
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "nor",
+      "title": "Album for Mandssang, op. 30 nr. 11: Fantegutten",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "4258d6fb-b09c-4193-b1fa-8de84bce33c4",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "42b00f0d-9cc3-4fa6-9183-d38a62405f4a",
+      "disambiguation": "for voice and piano",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Ave, maris stella",
+          "begin": null,
+          "sort-name": "Ave, maris stella",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "title": "Ave, Maris Stella, EG 150",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1893",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1893"
+        }
+      ],
+      "language": "lat",
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "44a3ce7a-f83d-4605-ace0-c078c33754d3",
+      "disambiguation": "for organ, Gerhardt",
+      "title": "Ave maris stella",
+      "relations": [
+        {
+          "ended": false,
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Paul Gerhardt",
+            "disambiguation": "organist and composer",
+            "sort-name": "Gerhardt, Paul",
+            "id": "fbf5d557-efed-4d93-ae04-a6485516c7d2"
+          },
+          "begin": null
+        },
+        {
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1893",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person"
+          },
+          "begin": "1893"
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "disambiguation": "for orchestra",
+      "id": "46542714-4c3b-4d71-ba02-33cacd338a42",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1890",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": "1890"
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Poco allegro, ma tranquillo"
+    },
+    {
+      "id": "4792e490-7bce-3d6f-8f07-fa7fb36c4483",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "language": null,
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 18 Stabbelåten (Stumping Dance)",
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 18: Comic Dance",
+          "begin": null,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 18: Comic Dance",
+          "locale": null
+        }
+      ],
+      "languages": [],
+      "type": null
+    },
+    {
+      "id": "4a52985b-7896-4597-9bf8-1a41203667bf",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "language": "nor",
+      "relations": [
+        {
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Album for Mandssang, op. 30: Nr. 12. Røtnams Knut",
+      "type": null,
+      "languages": [
+        "nor"
+      ]
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "title": "Concerto in A minor for Piano and Orchestra, op. 16: I. Allegro molto moderato",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "begin": "1868",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1868",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "type": null,
+      "languages": [],
+      "id": "563d7067-86fa-3b10-b10d-3ed79d25b2d9",
+      "disambiguation": "catch-all for arrangements",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "5b18a316-ffab-3384-8f40-8bd869f56d92",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 20 Halling"
+    },
+    {
+      "disambiguation": "",
+      "id": "5b94dac2-03e9-39c9-a875-163827d74333",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 19 Hølje Dale"
+    },
+    {
+      "type-id": null,
+      "language": "nor",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Album for Mandssang, op. 30 nr. 8: Halling",
+      "aliases": [],
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "id": "5d1c2a8f-5272-44e4-9d02-7273284cdf6e",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "type": "Concerto",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1883",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "begin": "1883"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "orchestrator",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "name": "Joseph Horovitz",
+            "disambiguation": "British composer",
+            "sort-name": "Horovitz, Joseph",
+            "id": "c46d6ba3-9544-4432-8d47-9cc7d364165f"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attribute-ids": {}
+        },
+        {
+          "type": "orchestrator",
+          "ended": false,
+          "attributes": [
+            "additional"
+          ],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "type": "Person",
+            "sort-name": "Wallfisch, Benjamin",
+            "id": "9cba57da-0a50-48d0-8a7b-232e31e196a0",
+            "name": "Benjamin Wallfisch",
+            "disambiguation": "English score composer"
+          },
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "Cello Concerto after Cello Sonata, op. 36",
+      "aliases": [],
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "5da6b5ea-d32c-4108-9d8c-7699b4500784"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "5ea313c2-8cb4-4700-952f-937884ee0f5c",
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "nor",
+      "title": "Barnlige sange, op. 61 nr. 5: Kveldssang for Blakken",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [
+        {
+          "name": "Mountain Thrall, op. 32",
+          "locale": "en",
+          "sort-name": "Mountain Thrall, op. 32",
+          "begin": null,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "relations": [
+        {
+          "begin": "1878",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1878",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "Den bergtekne, op. 32",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "644e3d76-be49-4164-abd9-392de21196b8"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 13: Travel Song",
+          "begin": null,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 13: Travel Song",
+          "locale": null
+        }
+      ],
+      "language": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 13 Reiselåt",
+      "disambiguation": "",
+      "id": "655a2a1b-a23c-3b15-90b8-0c2f9543fe49",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "for cello and piano",
+      "id": "6e781b0f-4b8f-4b27-8027-e58b26a39bbf",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "value": "E minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Allegretto in E major",
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "title": "Album for Mandssang, op. 30: Nr. 4. Kvålins Halling",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "nor",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "720be6e0-33b2-3d00-b09b-ac412386a856"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "begin": null,
+          "sort-name": "Andante con moto for Piano Trio in C minor",
+          "locale": "en",
+          "name": "Andante con moto for Piano Trio in C minor"
+        }
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1877",
+          "end": "1877",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "Andante con moto i c-moll, EG 116",
+      "disambiguation": "",
+      "id": "76a14881-5f34-4ce5-bca5-9a86ab0d6f91",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "value": "C minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "language": null,
+      "title": "Andante",
+      "disambiguation": "EG 180",
+      "id": "7bfb0ed5-92e2-45de-bf84-d376775cdb0c",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "nor"
+      ],
+      "aliases": [],
+      "language": "nor",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "title": "Barnlige sange, op. 61 nr. 6: De norske fjelde",
+      "disambiguation": "",
+      "id": "7c4bba49-4df5-41f1-9ba2-9478d154cfd4",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "attribute-ids": {},
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Geirr Tveitt",
+            "disambiguation": "",
+            "id": "bfec8ab1-f39e-441f-ab8c-624648d8035c",
+            "sort-name": "Tveitt, Geirr"
+          },
+          "begin": null,
+          "type": "orchestrator",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Ballade, op. 24",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "orchestrated by Tveitt",
+      "id": "81515a0d-5eb3-32c6-a203-10975accb138"
+    },
+    {
+      "id": "832abc10-de4e-40c8-9769-1088c40a28b9",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "primary": true,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": "en",
+          "name": "Album for male voices, op. 30",
+          "begin": null,
+          "sort-name": "Album for male voices, op. 30"
+        }
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "Album for Mandssang, op. 30",
+      "type": null,
+      "languages": []
+    },
+    {
+      "id": "88807408-c0b0-39eb-9b5f-83c65404c34a",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "language": "nor",
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "Album for Mandssang, op. 30: Nr. 6. Springdands (Går e ut ein kveld)",
+      "aliases": [],
+      "languages": [
+        "nor"
+      ],
+      "type": null
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null
+        },
+        {
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "source-credit": "",
+          "ended": true,
+          "type": "instrument arranger",
+          "begin": "1990",
+          "attribute-credits": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": "1990",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "type": "Person",
+            "id": "607bc6a0-47c4-4cab-8d14-595624ea8721",
+            "sort-name": "Stevenson, Ronald",
+            "disambiguation": "",
+            "name": "Ronald Stevenson"
+          }
+        }
+      ],
+      "title": "Den bergtekne",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "id": "89a0f8b7-cfc6-40fd-8e35-2daf71aadeae",
+      "disambiguation": "for piano, Stevenson",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1883",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person"
+          },
+          "begin": "1883"
+        },
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "sort-name": "Horovitz, Joseph",
+            "id": "c46d6ba3-9544-4432-8d47-9cc7d364165f",
+            "disambiguation": "British composer",
+            "name": "Joseph Horovitz",
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "orchestrator"
+        },
+        {
+          "attributes": [
+            "additional"
+          ],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "orchestrator",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "English score composer",
+            "name": "Benjamin Wallfisch",
+            "id": "9cba57da-0a50-48d0-8a7b-232e31e196a0",
+            "sort-name": "Wallfisch, Benjamin",
+            "type": "Person",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null
+        }
+      ],
+      "language": null,
+      "title": "Cello Concerto after Cello Sonata, op. 36: I. Allegro agitato",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "8afb99df-84d0-3703-b96f-001f1cd8120d"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "language": "nor",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Barnlige sange, op. 61 nr. 3: Lok",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "8c24e171-08ec-49bf-8d9f-f08c3c946020",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "8f3e5e39-6889-44f0-98cd-5d231b42eeae",
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "language": "nor",
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "Album for Mandssang, op. 30 nr. 9: Dejligste blandt Kvinder",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "id": "91804b41-5d60-43af-8a16-724ab7d4271b",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "nor",
+      "relations": [
+        {
+          "begin": "1867",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1867",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4fe51f98-4dac-48a7-a6a3-4296db20cd68",
+            "sort-name": "Moe, Jørgen",
+            "name": "Jørgen Moe",
+            "disambiguation": "Norwegian writer and bishop"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "title": "Aftenstemning, EG 162 no. 1",
+      "aliases": [],
+      "languages": [
+        "nor"
+      ],
+      "type": "Song"
+    },
+    {
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "title": "Album for Mandssang, op. 30: Nr. 3. Torø liti",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "nor",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "96a997f0-f80f-3c13-914c-c281bef7d8f5"
+    },
+    {
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person"
+          }
+        }
+      ],
+      "language": "nor",
+      "title": "Barnlige sange, op. 61 nr. 1: Havet",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "96e25b36-b029-46c2-b0c6-bce41a0a6b67"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1890",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "begin": "1890"
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Allegro marcato",
+      "disambiguation": "for orchestra",
+      "id": "98bd8aa5-25e1-4382-9dc6-91e25373ee6a",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "Ase's Death",
+      "disambiguation": "",
+      "id": "996e5331-ee3c-3e5c-b89f-20136f2ed50b",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "aliases": [
+        {
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Fantaisie sur une danse norvegienne",
+          "begin": null,
+          "name": "Fantaisie sur une danse norvegienne",
+          "locale": null
+        }
+      ],
+      "language": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "arranger",
+          "ended": false,
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French jazz guitarist and composer",
+            "name": "Django Reinhardt",
+            "sort-name": "Reinhardt, Django",
+            "id": "650bf385-6f6d-4992-a3b9-779d144920a4"
+          }
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Danse norvégienne",
+      "type": "Song",
+      "languages": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [
+        "T-003.008.161-8"
+      ],
+      "id": "a10cc70d-6e53-362c-b0f4-401f5882061a",
+      "disambiguation": ""
+    },
+    {
+      "title": "Concerto in A minor for Piano and Orchestra, op. 16: III. Allegro moderato molto e marcato",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1868",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1868",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "language": "zxx",
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: III. Allegro moderato molto e marcato",
+          "locale": null,
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: III. Allegro moderato molto e marcato"
+        },
+        {
+          "locale": null,
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+          "begin": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: III. Allegro moderato molto e marcato – Quasi presto – Andante maestoso",
+          "begin": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: III. Allegro moderato molto e marcato – Quasi presto – Andante maestoso"
+        },
+        {
+          "begin": null,
+          "sort-name": "Concerto for Piano in A minor, Op. 16: III. Allegro moderato molto e marcato",
+          "locale": null,
+          "name": "Concerto for Piano in A minor, Op. 16: III. Allegro moderato molto e marcato",
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "name": "Concerto per pianoforte e orchestra in La minore, Op. 16: III. Allegro moderato molto e marcato",
+          "locale": null,
+          "sort-name": "Concerto per pianoforte e orchestra in La minore, Op. 16: III. Allegro moderato molto e marcato",
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "sort-name": "Concerto pour piano et orchestre en la mineur Op. 16: III. Allegro molto e marcato - Quasi presto - Andante maestoso",
+          "begin": null,
+          "name": "Concerto pour piano et orchestre en la mineur Op. 16: III. Allegro molto e marcato - Quasi presto - Andante maestoso",
+          "locale": null,
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "Klaverkonsert i A-moll, Op. 16: III. Allegro moderato molto e marcato",
+          "begin": null,
+          "name": "Klaverkonsert i A-moll, Op. 16: III. Allegro moderato molto e marcato",
+          "locale": null
+        },
+        {
+          "name": "Klavierkonzert A-moll, Op. 16: III. Allegro moderato e marcato, Quasi presto, Andante maestoso",
+          "locale": null,
+          "sort-name": "Klavierkonzert A-moll, Op. 16: III. Allegro moderato e marcato, Quasi presto, Andante maestoso",
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "Konzert für Klavier und Orchester a-Moll, Op. 16: III. Allegro moderato molto e marcato",
+          "locale": null,
+          "name": "Konzert für Klavier und Orchester a-Moll, Op. 16: III. Allegro moderato molto e marcato"
+        },
+        {
+          "name": "Konzert für Klavier und Orchester a-Moll, Op. 16: III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+          "locale": null,
+          "sort-name": "Konzert für Klavier und Orchester a-Moll, Op. 16: III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "Konzert für Klavier und Orchester a-Moll, Op. 16: III. Allegro molto e marcato - Quasi Presto - Andante maestoso",
+          "locale": null,
+          "name": "Konzert für Klavier und Orchester a-Moll, Op. 16: III. Allegro molto e marcato - Quasi Presto - Andante maestoso"
+        },
+        {
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: Allegro moderato",
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: Allegro moderato"
+        },
+        {
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro",
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro"
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato",
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato"
+        },
+        {
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato e marcato",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato e marcato",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato - Quasi Presto - Andante maestoso",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato - Quasi Presto - Andante maestoso",
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato - Quasi presto",
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato - Quasi presto"
+        },
+        {
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato – Andante maestoso",
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato – Andante maestoso"
+        },
+        {
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato – Quasi Presto – Andante maestoso",
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato – Quasi Presto – Andante maestoso",
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato – Quasi presto – Andante maestoso",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Allegro moderato molto e marcato – Quasi presto – Andante maestoso",
+          "begin": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: III. Andante maestoso",
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Andante maestoso"
+        },
+        {
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: III. Finale. Allegro moderato molto e marcato",
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: III. Finale. Allegro moderato molto e marcato",
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "locale": null,
+          "name": "Pianokonsertto nro 1 a-molli, Op. 16: III. Allegro moderato molto e marcato",
+          "begin": null,
+          "sort-name": "Pianokonsertto nro 1 a-molli, Op. 16: III. Allegro moderato molto e marcato",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "a28b383f-480c-33d5-8cc6-bd88a2562686",
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1870",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1870",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "language": null,
+      "title": "Bergmanden",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "a9a20c2d-496d-4c34-841e-62cf109cef5c",
+      "disambiguation": "EG 132"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "ad69e04e-0880-35b0-8517-18083189e515",
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward"
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 21 Sæbygga",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "aec53cc3-bb59-4582-94fa-3692cd7a73b1",
+      "disambiguation": "for orchestra",
+      "relations": [
+        {
+          "end": "1890",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": "1890",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Allegro leggiero",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "disambiguation": "for orchestra",
+      "id": "b11bb65a-193b-4108-86b7-80d61fd1e498",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1890",
+          "end": "1890",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "language": null,
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Poco andante"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "b413b652-aaa7-475d-8e49-5412e7e0b94f",
+      "languages": [
+        "nor"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1880",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1880",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "nor",
+      "title": "Attegløyma, EG 142",
+      "aliases": [
+        {
+          "name": "The Forgotten Maid, EG 142",
+          "locale": "en",
+          "sort-name": "The Forgotten Maid, EG 142",
+          "begin": null,
+          "type": "Work name",
+          "ended": false,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "b504b875-9697-45ec-bc8e-743b2be5026b",
+      "disambiguation": "for orchestra",
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1890",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "begin": "1890"
+        }
+      ],
+      "language": null,
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Presto",
+      "type": null,
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "id": "b95fea1e-8181-4b93-9779-1d0a414855dc",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A minor",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "type": "Concerto",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: I. Allegro molto moderato / II. Adagio - Attaca / III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+          "begin": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: I. Allegro molto moderato / II. Adagio - Attaca / III. Allegro moderato molto e marcato - Quasi presto - Andante maestoso",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1868",
+          "begin": "1868",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "Concerto in A minor for Piano and Orchestra, op. 16"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "ba99f07a-42e2-4c53-b878-39d53e5d76f9",
+      "type": "Song",
+      "languages": [
+        "nor"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "begin": null
+        }
+      ],
+      "language": "nor",
+      "title": "Barnlige Sange (Children's Songs), op. 61 nr. 5: III. Lok",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "bc86bc3e-509e-4a60-98f5-9e38d9f5a7f4",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "Andante con moto, EG 137",
+      "type": null,
+      "languages": []
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 24 Brurelåt",
+      "language": null,
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null,
+          "begin": null,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 24: Bridal Song",
+          "locale": null,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 24: Bridal Song"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "bcf18ffa-54a3-3527-9476-41bc0eab0eca"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "beb77ed6-5ff4-4c4a-8cec-7c5ad7e9f479",
+      "disambiguation": "",
+      "title": "Barnlige Sange (Children's Songs), op. 61 nr. 5: Kveldssang for Blakken (Goodnight Song for Dobbin)",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "Danse paysanne",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "c0193e91-3b79-3ce9-ad45-11f376740d55",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "id": "c091187c-b8b8-36bd-9ede-1d39b37a6425",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "Albumblad, EG 109",
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null
+        }
+      ],
+      "language": "nor",
+      "title": "Album for Mandssang, op. 30 nr. 7: Han Ole",
+      "type": null,
+      "languages": [
+        "nor"
+      ],
+      "id": "c1063699-fd4e-45f3-b93d-c6b787ce5a3e",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 14 Jeg sjunger med sorrigfuldt hjerte",
+      "language": null,
+      "aliases": [
+        {
+          "name": "Nordic Folksongs and Dances, op. 17 no. 14: I Sing with a Sorrowful Heart",
+          "locale": null,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 14: I Sing with a Sorrowful Heart",
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "c14f53da-3491-3673-95a3-1f535157cdfa"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "nor"
+      ],
+      "aliases": [
+        {
+          "name": "The Blueberry, EG 145",
+          "locale": "en",
+          "sort-name": "The Blueberry, EG 145",
+          "begin": null,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1896",
+          "artist": {
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1896",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "name": "Didrik Grønvold",
+            "disambiguation": "",
+            "sort-name": "Grønvold, Didrik",
+            "id": "9a68d09d-1ffd-4bdf-a0e5-5634d36d56b5",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          }
+        }
+      ],
+      "title": "Blåbæret, EG 145",
+      "language": "nor",
+      "disambiguation": "",
+      "id": "c4d9c858-8c68-448a-9ee3-f7b630d32d3b",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 16 Eg veit ei lita jente",
+      "language": null,
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 16: I Know a Little Girl",
+          "locale": null,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 16: I Know a Little Girl",
+          "begin": null
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "c763cbcc-6f27-388b-ac28-ed99bab90842"
+    },
+    {
+      "type-id": null,
+      "aliases": [
+        {
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 15: The Last Saturday Night",
+          "locale": null,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 15: The Last Saturday Night",
+          "begin": null
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 15 Den siste lørdagskvelden",
+      "type": null,
+      "languages": [],
+      "id": "cadaf5cb-ce4d-3a58-8f45-f2dd9474dc36",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "ce5d55bc-7667-37a7-bbd9-cd96c7b9de39",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "Bergliot, op. 42",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "ceb3da86-406f-4172-9e03-751eb6a9fcaa",
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "language": "nor",
+      "title": "Barnlige sange, op. 61 nr. 7: Fædrelandssalme",
+      "aliases": [],
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "begin": "1890",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1890",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Poco tranquillo - Tema. Andantino espressivo",
+      "aliases": [],
+      "disambiguation": "for orchestra",
+      "id": "cf485a5a-9623-3db9-861d-3678e82822b2",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "title": "A Dream (op. 48, no. 6)",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Bodenstedt, Friedrich von",
+            "id": "6688a495-1634-49ae-b9bd-31790e02d718",
+            "name": "Friedrich von Bodenstedt",
+            "disambiguation": ""
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": "translator",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "artist": {
+            "country": "XW",
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "id": "125ec42a-7229-4250-afc5-e057484327fe",
+            "sort-name": "[unknown]",
+            "name": "[unknown]",
+            "disambiguation": "Special Purpose Artist – Do not add releases here, if possible."
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null
+        }
+      ],
+      "language": "eng",
+      "aliases": [],
+      "languages": [
+        "eng"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "id": "cff264d7-11d1-4960-bfba-9a489c0a3862",
+      "disambiguation": "orchestrated version"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1876",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard"
+          },
+          "begin": "1875"
+        }
+      ],
+      "language": null,
+      "title": "Ballade, op. 24",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Ballade i form av variasjoner over en norsk folkvise i g-moll op. 24",
+          "begin": null,
+          "sort-name": "Ballade i form av variasjoner over en norsk folkvise i g-moll op. 24",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "name": "Ballade in the Form of Variations on a Norwegian Melody, op. 24",
+          "locale": null,
+          "sort-name": "Ballade in the Form of Variations on a Norwegian Melody, op. 24",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "disambiguation": "for piano",
+      "id": "d811e5b2-006d-4855-8984-ee8fdbb8d7ae",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [
+        {
+          "name": "The Fair-Haired Maid (I), EG 130",
+          "locale": "en",
+          "sort-name": "The Fair-Haired Maid (I), EG 130",
+          "begin": null,
+          "type": "Work name",
+          "ended": false,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1867",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1867",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "nor",
+      "title": "Den blonde Pige (I), EG 130",
+      "type": "Song",
+      "languages": [
+        "nor"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "id": "d899a56e-6888-48fc-ac6a-eb05a518f0ad",
+      "disambiguation": ""
+    },
+    {
+      "id": "d94d2e8b-78d3-3d2f-a71b-b60a7dfa2660",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "1st Movement from Piano Concerto in A minor, Op. 16",
+          "begin": null,
+          "name": "1st Movement from Piano Concerto in A minor, Op. 16",
+          "locale": null
+        },
+        {
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "name": "Allegro moderato from Piano Concerto in A minor, Op. 16",
+          "locale": null,
+          "sort-name": "Allegro moderato from Piano Concerto in A minor, Op. 16",
+          "begin": null
+        },
+        {
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "Concerto For Piano And Orchestra In A Minor Op. 16 Allegro Molto Moderato",
+          "locale": null,
+          "name": "Concerto For Piano And Orchestra In A Minor Op. 16 Allegro Molto Moderato"
+        },
+        {
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: I. Allegro moderato",
+          "locale": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: I. Allegro moderato",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "name": "Concerto for Piano and Orchestra in A minor, Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "sort-name": "Concerto for Piano and Orchestra in A minor, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Concerto for Piano in A minor, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "name": "Concerto for Piano in A minor, Op. 16: I. Allegro molto moderato",
+          "locale": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Concerto in A minor for Piano and Orchestra, Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "name": "Concerto in A minor for Piano and Orchestra, Op. 16: I. Allegro molto moderato",
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "locale": null,
+          "name": "Concerto per pianoforte e orchestra in La minore, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "sort-name": "Concerto per pianoforte e orchestra in La minore, Op. 16: I. Allegro molto moderato",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "name": "Concerto pour piano et orchestre en la mineur Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "sort-name": "Concerto pour piano et orchestre en la mineur Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "sort-name": "Klaverkonsert i A-moll, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "name": "Klaverkonsert i A-moll, Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "locale": null,
+          "name": "Klavierkonzert A-moll, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "sort-name": "Klavierkonzert A-moll, Op. 16: I. Allegro molto moderato",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "Klavierkonzert in a-Moll, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "name": "Klavierkonzert in a-Moll, Op. 16: I. Allegro molto moderato",
+          "locale": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Konzert für Klavier und Orchester a-Moll, Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "name": "Konzert für Klavier und Orchester a-Moll, Op. 16: I. Allegro molto moderato",
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Konzert für Klavier und Orchester a-Moll, Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "name": "Konzert für Klavier und Orchester a-Moll, Op. 16: I. Allegro molto moderato",
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "Piano Concerto in A minor, Op. 16: Allegro molto moderato",
+          "begin": null,
+          "name": "Piano Concerto in A minor, Op. 16: Allegro molto moderato",
+          "locale": null
+        },
+        {
+          "name": "Piano Concerto in A minor, Op. 16: Allegro molto moderato",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: Allegro molto moderato",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: I. Allegro",
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: I. Allegro",
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "Piano Concerto in A minor, Op. 16: I. Allegro moderato",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: I. Allegro moderato",
+          "begin": null
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null,
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: I. Allegro molto moderato"
+        },
+        {
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "name": "Piano Concerto in A minor, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: I. Allegro molto moderato"
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "Piano Concerto in A minor, Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, Op. 16: I. Allegro molto moderato",
+          "begin": null
+        },
+        {
+          "sort-name": "Piano Concerto in A minor, Op. 16: Theme from First Movement",
+          "begin": null,
+          "name": "Piano Concerto in A minor, Op. 16: Theme from First Movement",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "name": "Piano Concerto in A minor, op. 16: Allegro molto",
+          "locale": null,
+          "sort-name": "Piano Concerto in A minor, op. 16: Allegro molto",
+          "begin": null,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "name": "Pianokonsertto nro 1 a-molli, Op. 16: I. Allegro molto moderato",
+          "locale": null,
+          "sort-name": "Pianokonsertto nro 1 a-molli, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "for Piano and Orchestra in A minor, Op. 16: I. Allegro molto moderato",
+          "begin": null,
+          "name": "for Piano and Orchestra in A minor, Op. 16: I. Allegro molto moderato",
+          "locale": null
+        }
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1868",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1868",
+          "attributes": [],
+          "target-credit": "Edvard Grieg",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "Concerto in A minor for Piano and Orchestra, op. 16: I. Allegro molto moderato",
+      "type": null,
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "dfa766e5-c97f-4731-8a0b-f1bc15f0355d",
+      "languages": [
+        "nor"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "begin": "1874",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1874",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "language": "nor",
+      "title": "Den blonde Pige (II), EG 138",
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "The Fair-Haired Maid (II), EG 138",
+          "locale": "en",
+          "name": "The Fair-Haired Maid (II), EG 138",
+          "ended": false,
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "Barnlige sange, op. 61 nr. 4: Fiskervise",
+      "language": "nor",
+      "aliases": [],
+      "languages": [
+        "nor"
+      ],
+      "type": null,
+      "id": "e0b46403-43a8-4cc3-bd96-86009992c668",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "orchestrated version",
+      "id": "e184fb11-9b99-4e13-94d2-f26563295fb2",
+      "languages": [
+        "eng"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German poet",
+            "name": "Heinrich Heine",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "sort-name": "Heine, Heinrich"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "ef9e60c9-c738-4f61-8c1d-ece78093a613",
+            "sort-name": "Ibsen, Henrik",
+            "name": "Henrik Ibsen",
+            "disambiguation": ""
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "translator",
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "125ec42a-7229-4250-afc5-e057484327fe",
+            "sort-name": "[unknown]",
+            "name": "[unknown]",
+            "disambiguation": "Special Purpose Artist – Do not add releases here, if possible.",
+            "country": "XW",
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86"
+          }
+        }
+      ],
+      "language": "eng",
+      "title": "A Swan, op. 25 no. 2",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "for orchestra",
+      "id": "e4b776e7-b272-4d27-b272-95886f9f514b",
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1890",
+          "begin": "1890",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Tempo di Valse",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Ave maris stella, EG 150",
+          "begin": null,
+          "sort-name": "Ave maris stella, EG 150"
+        }
+      ],
+      "title": "Ave, maris stella, EG 150",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "arranger",
+          "ended": true,
+          "begin": "1898",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO"
+          },
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "1898"
+        },
+        {
+          "end": "1893",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": "1893",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "end": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Choir",
+            "country": "DK",
+            "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+            "disambiguation": "",
+            "name": "Cæciliaforeningens madrigalkor",
+            "id": "99cfa7db-cf44-4880-915f-e2d02da6c391",
+            "sort-name": "Cæciliaforeningens madrigalkor"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "dedication",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "lat",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "for mixed choir",
+      "id": "e7b747ee-5761-4930-b4b3-fe94084b1eed"
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "title": "Bønn fra \"Sigurd Jorsalfar\", op. 56 no. 1",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "e8d658e5-81b6-4bd2-932a-318c57bc64dd"
+    },
+    {
+      "id": "ead8da0b-dc53-3242-8ba1-3020c9a44a2e",
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "Anitra’s Dance",
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "disambiguation": "for orchestra",
+      "id": "ebabaf6e-325f-4dab-940b-74fdf044e450",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "sort-name": "Grieg, Edvard",
+            "type": "Person",
+            "country": "NO",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1890",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1890",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Tempo di Menuetto",
+      "language": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "ed7003f0-aaf9-39e0-bff2-21531e3b10cd",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "title": "Agitato, EG 106",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "name": "Edvard Grieg",
+            "disambiguation": "composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1890",
+          "begin": "1890",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "An Old Norwegian Folksong with Variations, op. 51: Finale. Allegro molto marcato - Pomposo - Prestissimo - Andante molto tranquillo",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "eef53058-9497-30d8-910b-289699f3f2e7",
+      "disambiguation": "for orchestra"
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "nor"
+      ],
+      "aliases": [],
+      "language": "nor",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1867",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1867"
+        },
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "id": "4fe51f98-4dac-48a7-a6a3-4296db20cd68",
+            "sort-name": "Moe, Jørgen",
+            "disambiguation": "Norwegian writer and bishop",
+            "name": "Jørgen Moe",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "title": "Bjørneskytteren, EG 162 no. 2",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "ef346a17-259c-40f1-b9fd-05c16d755aab"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 17 Kleggen og fluga",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "NO",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 17: The Big Fly and the Small Fly",
+          "begin": null,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 17: The Big Fly and the Small Fly"
+        }
+      ],
+      "disambiguation": "",
+      "id": "efec81dc-90e2-3702-a38d-aba149ac0f13",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "f2215e25-df48-40e0-84cc-5e87288f3a2a",
+      "languages": [
+        "nor"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "begin": "1873",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1873",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "nor",
+      "title": "Den hvite, røde rose, EG 137",
+      "aliases": [
+        {
+          "sort-name": "The White and Red, Red Roses, EG 137",
+          "begin": null,
+          "name": "The White and Red, Red Roses, EG 137",
+          "locale": "en",
+          "type-id": null,
+          "primary": false,
+          "end": null,
+          "type": null,
+          "ended": false
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "type": "arranger",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NO",
+            "type": "Person",
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg"
+          },
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "begin": null
+        },
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Halvorsen, Johan",
+            "id": "b0cba95f-2fd2-4d0e-82a8-2ba17bb3ac7d",
+            "name": "Johan Halvorsen",
+            "disambiguation": "Norwegian composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1895",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1895"
+        }
+      ],
+      "title": "Bojarenes inntogsmarsj, EG 183",
+      "language": null,
+      "disambiguation": "for piano, Grieg",
+      "id": "fc6ba321-d3b9-36ed-bb7b-4cd0b1dcd94d",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Grieg, Edvard",
+            "id": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+            "disambiguation": "composer",
+            "name": "Edvard Grieg",
+            "country": "NO",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null
+        }
+      ],
+      "title": "25 Norske Folkeviser og Danser, op. 17: No. 22 Kulokk",
+      "language": null,
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "Nordic Folksongs and Dances, op. 17 no. 22: Cow Call",
+          "begin": null,
+          "name": "Nordic Folksongs and Dances, op. 17 no. 22: Cow Call",
+          "locale": null
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "ff2da89a-c695-352a-8a2d-c2ee7c234ef8"
+    }
+  ]
+}

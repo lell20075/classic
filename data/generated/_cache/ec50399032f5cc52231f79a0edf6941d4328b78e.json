@@ -1,0 +1,4696 @@
+{
+  "work-count": 2827,
+  "work-offset": 200,
+  "works": [
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "title": "30 Minuets with Trios, D. 41",
+      "id": "00c8b52f-6a4e-4885-bfe4-2f54b9d889d5",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ],
+      "id": "0cc2eeb4-4fd7-44c3-8844-aeee78b71876",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 10 in F major",
+      "language": "zxx",
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "14fc4544-8b31-406e-9c4a-c929cf7d0f1c",
+      "title": "20 Ländler, Anh. Ia/6: No. 2",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "id": "18ce5e81-a29b-4eb5-85b0-4e600eeba535",
+      "title": "12 Lieder von Franz Schubert, S. 558",
+      "attributes": [],
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "sort-name": "R.243",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "R.243",
+          "type": null
+        },
+        {
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Raabe 243",
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Raabe 243",
+          "type": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": null,
+          "name": "S.558",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "S.558"
+        },
+        {
+          "sort-name": "Searle 558",
+          "locale": null,
+          "type-id": null,
+          "end": null,
+          "primary": null,
+          "begin": null,
+          "name": "Searle 558",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "artist": {
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "name": "Franz Liszt",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {},
+          "attributes": [
+            "piano"
+          ],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "instrument arranger"
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "name": "Julius Zellner",
+            "type": "Person",
+            "country": "AT",
+            "id": "39c20ae9-1ac9-4cc0-9142-e758f7b82e7c",
+            "sort-name": "Zellner, Julius",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          }
+        },
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "12 Valses Nobles, D. 969",
+      "id": "1916042e-0440-4429-aa6d-7de4c12c79b9",
+      "type-id": null,
+      "disambiguation": "arr. Julius Zellner for piano trio",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "19cefa95-e0e0-4a6a-a1c3-f060e81ad88d",
+      "title": "17 Ländler, D. 366: Nr. 4 in a-Moll",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "1bfe4864-f927-4491-afca-055c9e194a55",
+      "title": "12 Valses Nobles, D. 969: No. 8",
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "id": "1c6090e8-e202-4aa7-9d05-076430c936f3",
+      "title": "17 Ländler, D. 366: Nr. 8 in D-Dur",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "title": "12 Valses Nobles, D. 969: No. 9",
+      "id": "1faf6b6c-afed-4bf2-8c56-86add58d5e0f",
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "17 Ländler, D. 366: Nr. 13 in b-Moll",
+      "id": "2033a5d8-b459-4481-960a-e0cbd5929f78",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "2053b957-e41e-40df-b4c8-bab126b4e2dc",
+      "title": "17 Ländler, D. 366: Nr. 6 in C-Dur"
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx",
+      "id": "225a74c8-1063-4cd7-9dee-74028eecc607",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 12 in G minor",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "catch-all for arrangements"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 4 in A major",
+      "id": "22ca3763-019d-496d-b34a-f33f51cfc8c4"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "24726500-2bc5-4deb-909f-9c895277e5fc",
+      "title": "17 Ländler, D. 366: Nr. 14 in Des-Dur",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "24b1d6d2-e60e-4988-a804-62e73d74e48e",
+      "title": "17 Ländler, D. 366",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "id": "27b79dfe-8cca-4d6d-92a5-71b6443f42aa",
+      "title": "17 Ländler, D. 366: Nr. 15 in Des-Dur",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "2d53a53b-60f5-4351-ab32-379f3f001a77",
+      "title": "20 Ländler, Anh. Ia/6: No. 20",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "arranger",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Valses Nobles, D. 969: No. 2",
+      "id": "2e352944-9a0b-43f4-b300-7936a1d6a1da",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "id": "2f49020a-afd2-4ad6-85c9-d31d4fbe67ff",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 17 in B-flat major",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 4",
+      "id": "32bb68e0-81c9-32f4-95f7-07bfe8358247"
+    },
+    {
+      "attributes": [],
+      "id": "34b5ff9a-9a48-43c9-8fba-5cdedba38246",
+      "title": "20 Ländler, Anh. Ia/6: No. 7",
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "id": "371d1312-60ab-4009-aa64-996e556d4128",
+      "title": "20 Ländler, Anh. Ia/6: No. 17",
+      "attributes": []
+    },
+    {
+      "language": "deu",
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "id": "ef4b8b05-c3af-43e7-9842-a896fc17e670",
+            "country": "FR",
+            "type": "Person",
+            "name": "Bernard Cavanna",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Cavanna, Bernard"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger"
+        },
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "13 Lieder de Schubert",
+      "id": "3bcb6f74-1274-49e4-ab48-8ce93a37bfe2",
+      "type-id": null,
+      "disambiguation": "for soprano, violin, cello and accordion, Cavanna",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "20 Ländler, Anh. Ia/6: No. 14",
+      "id": "3c59016d-adbc-4864-bcf1-b754e39fd4a5",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 9",
+      "id": "431c506a-bfc9-3ade-9fd3-ab27cd63f377"
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          }
+        }
+      ],
+      "language": "zxx",
+      "id": "44741494-8038-450f-aa25-58b0da8fa52c",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 20 in D major",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "D major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "language": "zxx",
+      "id": "46eb1aed-e24c-467c-9b67-26cc0adf3209",
+      "title": "20 Ländler, Anh. Ia/6: No. 3",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F major"
+        }
+      ],
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 19 in F major",
+      "id": "49b5351a-e7cb-405b-a082-e5a206107ac8"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "id": "4e764730-e4ea-4965-9bb2-af4eabbd9328",
+      "title": "17 Ländler, D. 366: Nr. 11 in H-Dur"
+    },
+    {
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 16",
+      "id": "526d2454-4502-3224-944d-d5d098ba923a",
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 1",
+      "id": "53e6a6cb-0122-3171-8049-829c8c2ada6f"
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "541f1291-45e1-4b26-9dc9-90af810f9e4f",
+      "title": "20 Ländler, Anh. Ia/6: No. 15",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Deutscher Tanz Nr. 7 B-dur, D 783",
+          "primary": null,
+          "end": null,
+          "ended": false,
+          "name": "Deutscher Tanz Nr. 7 B-dur, D 783",
+          "type": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          }
+        }
+      ],
+      "attributes": [],
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 7",
+      "id": "576ca342-c6fb-3848-b3de-0b11e119b847"
+    },
+    {
+      "id": "5a07307d-d51b-416d-b1a5-4541384d2a3b",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: Ecossaise no. 2",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "id": "5b4f5db6-046c-4fae-80bf-a2dbc4389eeb",
+      "title": "12 Ländler, D. 790: Nr. 12",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "5bcc29bb-2b98-31d6-b32d-b0fcb335f405",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 3",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 6 in D major",
+      "id": "5d946b00-e092-459f-85d9-377c5b1fd62b",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "D major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "5efae344-5da7-425f-84cd-3180643a48cd",
+      "title": "20 Ländler, Anh. Ia/6: No. 5"
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B minor",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc"
+        }
+      ],
+      "id": "5fbdec71-6b9c-4301-a4cc-7aceec2f13a5",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 7 in B minor",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7"
+        }
+      ],
+      "id": "6012e007-5f47-414b-96a1-224ac06a64db",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 2 in A major",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "6179342e-d866-4f7e-b205-dd90faa3d781",
+      "title": "20 Ländler, Anh. Ia/6: No. 16",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "61cdea4c-4eac-4481-a454-436e0e772771",
+      "title": "12 Valses Nobles, D. 969: No. 4",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          }
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "6237b9dd-7ce1-4fe4-9cda-68bcb3c68029",
+      "title": "17 Ländler, D. 366: Nr. 5 in a-Moll",
+      "attributes": []
+    },
+    {
+      "title": "17 Ländler, D. 366: Nr. 17 in Es-Dur",
+      "id": "630c5787-a6fb-45e5-a553-16e6d66addfb",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "642038df-e8d6-4ec9-a80a-5da38604a993",
+      "title": "20 Ländler, Anh. Ia/6: No. 8",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger"
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "65324bee-3c99-4389-b1ad-11c8ef5ad89b",
+      "title": "20 Ländler, Anh. Ia/6: No. 19",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          }
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "id": "6c101697-e76a-43ba-8982-56047f20ad3f",
+      "title": "12 Valses Nobles, D. 969: No. 12",
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "id": "6c3b60fb-6672-402c-ac62-d126007e2411",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: Ecossaise no. 1"
+    },
+    {
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 12",
+      "id": "6c4f3787-7f1a-3bf0-939f-3c8441ddad6f",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "76afc095-66a9-4ad4-8333-8aa14679d6b3",
+      "title": "12 Valses Nobles, D. 969: No. 3",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "name": "Deutscher Tanz Nr. 6 B-dur, D 783",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Deutscher Tanz Nr. 6 B-dur, D 783",
+          "end": null,
+          "primary": null,
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 6",
+      "id": "799f5696-97d2-3246-88aa-07367346bc28",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "7aa3dc92-2008-4ee7-ada7-c821d7646e6e",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 16 in F major",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ]
+    },
+    {
+      "id": "7d8531a7-b9a7-365f-8fd1-aad991d18af5",
+      "title": "17 Ländler, D. 366: Nr. 1 in A-Dur",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "7ec68d6f-ad3c-344d-8696-442bad1814b7",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 10",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "7fa72217-343b-3951-9c5b-598561e9209a",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 13",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "80e27807-941e-4aee-bb13-25a0625c154e",
+      "title": "17 Ländler, D. 366: Nr. 16 in As-Dur",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 9 in C major",
+      "id": "894b9bfa-4253-4d4d-ad6f-08a96fbf1321",
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "id": "8b3058c3-40d6-4e5a-8b46-d0b40544aee7",
+      "title": "20 Ländler, Anh. Ia/6: No. 9"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "8cf1d327-b45d-4683-8e27-084f67db47af",
+      "title": "20 Ländler, Anh. Ia/6: No. 11",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for flute/violin and guitar, Schubert or Diabelli",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "id": "8e0cb1a2-6de2-4e34-9b1d-8479c950e45c",
+      "title": "15 Originaltänze aus D. 365",
+      "attributes": []
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "type": "Person"
+          }
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "8f13e46a-cae3-4a11-8dae-344ee5ba7e98",
+      "title": "20 Ländler, Anh. Ia/6: No. 6",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "type": null,
+          "name": "Deutsche Tänze, D 783: Deutscher Tanz Nr. 15 in As-Dur",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Deutsche Tänze, D 783: Deutscher Tanz Nr. 15 in As-Dur",
+          "begin": null
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "id": "903b0eea-a3ac-3522-9655-b031cf78a7fa",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 15",
+      "attributes": []
+    },
+    {
+      "title": "20 Ländler, Anh. Ia/6: No. 12",
+      "id": "92f907f4-7d83-4228-ae04-ce5713bdf13d",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "arranger",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "942ad4ad-ff04-3678-970f-6ed94e1bcd16",
+      "title": "12 Valses Nobles, D. 969",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "981b0ed1-7b36-4032-909e-aba2496fa96f",
+      "title": "17 Ländler, D. 366: Nr. 12 in es-Moll",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "9bb7bcd7-fee9-41aa-bddd-61c253cd7b64",
+      "title": "12 Valses Nobles, D. 969: No. 1",
+      "language": "zxx",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1815",
+          "attribute-ids": {},
+          "end": "1823",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "zxx",
+      "id": "9bca376c-6749-43c8-bd53-529e7c1c13bd",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\"",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "9da1a645-7823-4b6e-b080-47adb015dc88",
+      "title": "20 Ländler, Anh. Ia/6: No. 4",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger"
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major",
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "id": "a29ea527-ff2a-49a3-a7ee-ecc869d9f8d7",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 13 in C major"
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "id": "a6653e4b-6a34-3cb7-9805-97336ac3242f",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 14",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "id": "a7b33f9b-2efa-426c-be2d-4dc63bf0ba24",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 1 in D major",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major",
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          }
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "a87681dc-0cfd-44a7-ba4f-9fcad3bc450c",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 15 in B-flat major",
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat major"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "ac861886-2532-4356-a477-a0f9535a3ba6",
+      "title": "17 Ländler, D. 366: Nr. 7 in D-Dur",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "af52557f-f3f1-3b6d-88fb-3236cc1fa2f8",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "name": "16 deutsche Tänze, D 783",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "16 deutsche Tänze, D 783",
+          "end": null,
+          "primary": null,
+          "begin": null
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "af8e2fa0-75ca-47a6-bfa7-cf3c716c659e",
+      "title": "17 Ländler, D. 366: Nr. 9 in H-Dur",
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "id": "b1fa6422-6a90-4794-9ee2-ffda2637f282",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 14 in G major",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "id": "b31b4d01-775f-379a-a9c4-e299850344f3",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 5",
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "bbbd22ef-9175-47a9-b074-02b767ff9475",
+      "title": "12 Valses Nobles, D. 969: No. 11",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          }
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "c39a48a1-b521-41d6-a406-9ba83bc7ba7a",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 18 in B-flat major",
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key",
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "id": "c3d8b223-2861-4a9b-a6da-b2b0ca8444fc",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 11 in B-flat major",
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat major",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano",
+      "type-id": null,
+      "id": "c501c360-10ba-47ae-a344-0d6c5aa5170a",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 12 in G minor",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "G minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 11",
+      "id": "c96d0bd2-3ece-3058-bbc3-aa2e457fe705",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "id": "ccfa8797-0f8d-3444-94a4-658e0d8a4528",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 2",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "cd329fb8-2784-4174-87f2-a51da7c9a5fe",
+      "title": "20 Ländler, Anh. Ia/6: No. 10",
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "20 Ländler, Anh. Ia/6: No. 13",
+      "id": "ce5fdfe5-e697-4f0f-b580-367b5e3598d8",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "id": "cf42abaf-a01d-4f84-ad13-b0ccf32d4e02",
+      "title": "17 Ländler, D. 366: Nr. 3 in a-Moll",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "id": "d243fdd7-eff1-4b82-bdb1-15c6f2ee3516",
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "catch‐all for arrangements",
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "d9006b51-d642-42c9-b412-2746fa83ca2a",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 3 in E major",
+      "attributes": [
+        {
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "dd40015f-8771-45a8-ae94-8bab61179042",
+      "title": "12 Valses Nobles, D. 969: No. 7",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        },
+        {
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "dda8c8f3-ebbe-4b2b-a74e-140143ea59b9",
+      "title": "20 Ländler, Anh. Ia/6: No. 18",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "de6be1d3-af2e-4f2f-8825-2e0820b0700b",
+      "title": "17 Ländler, D. 366: Nr. 10 in h-Moll",
+      "attributes": []
+    },
+    {
+      "title": "12 Valses Nobles, D. 969: No. 10",
+      "id": "e51095ad-7160-49f8-9b63-90a60efde5bd",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "name": "Franz Schubert",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "transcriptions for piano/piano four-hands of Schubert's D. 366 & D. 814",
+      "type-id": null,
+      "title": "20 Ländler, Anh. Ia/6",
+      "id": "e7273f83-577e-3c90-91bd-0031c4ee7d19",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "type": "Person",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type": "arranger",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "eb5eeaa8-fbcd-4401-a93e-78deeea4fc88",
+      "title": "20 Ländler, Anh. Ia/6: No. 1",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "type": "Person",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger"
+        },
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Franz Schubert",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "ed6cb2cf-f167-4ad1-80b9-92581400df7c",
+      "title": "12 Valses Nobles, D. 969: No. 5",
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "16 German Dances and 2 Ecossaises, op. 33, D. 783: German Dance no. 8",
+      "id": "f36802cd-1aab-35b9-943f-279ed0c785e2",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "name": "Franz Schubert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "12 Valses Nobles, D. 969: No. 6",
+      "id": "f3f7e419-4448-489a-9bda-58263883f9dd"
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer",
+            "type": "Person",
+            "name": "Franz Schubert",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT"
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F major",
+          "type": "Key",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ],
+      "id": "f4d9461d-0820-4e3c-b546-fac77ecd7d31",
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 5 in F major",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "20 Waltzes, D. 146 \"Letzte Walzer\": No. 8 in G major",
+      "id": "ff1813ec-209d-4c35-a154-a3e0f5b9137d",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "17 Ländler, D. 366: Nr. 2 in A-Dur",
+      "id": "fffc672b-afb4-4a80-94d2-e26513560297",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Franz Schubert",
+            "type": "Person",
+            "country": "AT",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    }
+  ]
+}

@@ -1,0 +1,4755 @@
+{
+  "work-offset": 0,
+  "work-count": 1898,
+  "works": [
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false,
+          "sort-name": "Fantasiestücke (I à III)",
+          "begin": null,
+          "name": "Fantasiestücke (I à III)",
+          "locale": null
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1851",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Fantasiestücke, op. 111",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "032e3ed4-4bca-4a7d-8358-774f163c6353"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": II. Variation I",
+          "locale": null,
+          "sort-name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": II. Variation I",
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "\"Geistervariationen\" in E-flat major for piano solo, WoO 24: Variation I",
+      "disambiguation": "",
+      "id": "03962b81-77aa-3edc-8f6c-712a4b2cbfda",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "type": "Song-cycle",
+      "title": "6 Gesänge, op. 107",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "deu",
+      "aliases": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "03b3a141-68ab-41dd-8557-02aaa982749c"
+    },
+    {
+      "iswcs": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E-flat major",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type": "Key"
+        }
+      ],
+      "id": "054f14c0-8edf-43b5-8946-88f9bd6c3dc1",
+      "disambiguation": "",
+      "language": "zxx",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1854",
+          "end": "1854",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "\"Geistervariationen\" in E-flat major for piano solo, WoO 24",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\"",
+          "begin": null,
+          "sort-name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\"",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "id": "0568c0c4-44df-3a5d-a45a-f3ee97828a6b",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [
+        {
+          "sort-name": "Lehn deine Wang', Op. 142 No. 2",
+          "begin": null,
+          "name": "Lehn deine Wang', Op. 142 No. 2",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false
+        }
+      ],
+      "title": "4 Gesänge, op. 142: Nr. 2. Lehn deine Wang'",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German poet",
+            "name": "Heinrich Heine",
+            "sort-name": "Heine, Heinrich",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "deu"
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [
+        {
+          "sort-name": "Herzeleid, Op. 107 No. 1",
+          "begin": null,
+          "name": "Herzeleid, Op. 107 No. 1",
+          "locale": null,
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Titus Ullrich",
+            "disambiguation": "",
+            "sort-name": "Ullrich, Titus",
+            "id": "fc6ea654-1ac2-4421-887e-7a46f60c70d6"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "6 Gesänge, op. 107: Nr. 1. Herzeleid",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "09a3bc46-262a-4563-86d7-1f559d297dcd"
+    },
+    {
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "6 Gesänge, op. 107: Nr. 3. Der Gärtner",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "id": "09f57295-3e16-496c-a4b6-b8e66d8985e9",
+      "disambiguation": "arr. Busoni for clarinet, string quartet"
+    },
+    {
+      "disambiguation": "",
+      "id": "0e4ec478-a666-4bcc-a5c6-1c6bf11b4ffc",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "4 Duets, op. 78",
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "id": "0ef2543a-5e89-4d90-a475-e074750e6528",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1849",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1849",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: III. Nicht schnell, mit viel Ton zu spielen",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "for cello and piano",
+      "id": "11ad0f03-9671-42af-b90b-7b1e3d720269",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1849-12",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "begin": "1849-12",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Romanzen, op. 94: No. 3. Nicht schnell",
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1849",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "begin": "1849",
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: III. Nicht schnell, mit viel Ton zu spielen",
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "18c11898-8069-4bd9-a112-b9aa3722b044",
+      "disambiguation": "catch-all for arrangements"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "title": "5 Stücke im Volkston für Oboe und Klavier, op. 102: II. Langsam",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "1938ba97-adf8-433b-a568-5b07cfb42706"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "end": "1846",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": "1845",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 5 in F major",
+      "disambiguation": "",
+      "id": "1a38ba60-42b3-4ee8-beda-ef98942bf3a9",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "201c3279-35de-46a7-a2d3-1e49f41af17c",
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1848",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1848",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "*** (Urfassung von op. 68 Nr. 21), WoO 30.6",
+      "language": null,
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null
+        }
+      ],
+      "title": "6 Gesänge, op. 107: Nr. 5. Im Wald",
+      "language": "deu",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "id": "2c12e0c3-96ed-442e-9dd8-09fb45afd3d2",
+      "disambiguation": "arr. Busoni for clarinet, string quartet",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "title": "[Preludio], op. 68 Anh. Nr. 16 (WoO 30.13)",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "begin": "1848",
+          "end": "1848",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "language": null,
+      "type": null,
+      "languages": [],
+      "id": "2d641e88-015b-4f58-9a5a-44bf9fed7bd4",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "id": "2e54187b-d4bf-4cac-aff4-391717a7e533",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "deu",
+      "title": "4 Doppelchörige Gesänge, op. 141",
+      "type": null,
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1845",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1845"
+        }
+      ],
+      "language": null,
+      "title": "4 Fugues, op. 72, no. 3: Nicht schnell und sehr ausdrucksvoll",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "32fc9abc-c73a-4295-a34f-9c3fd8def531",
+      "disambiguation": ""
+    },
+    {
+      "id": "3939d45c-1dd6-4b27-a603-836da79088a4",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "relations": [
+        {
+          "end": "1848",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": "1848",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "[Fragment], WoO 30.8",
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "3a5c3f32-3f3c-36a8-8fce-c17bb0a62627",
+      "disambiguation": "",
+      "language": "deu",
+      "relations": [
+        {
+          "begin": "1851-03",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1851-03",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Lenau, Nikolaus",
+            "id": "4d9b9370-caf0-4c5a-bfed-5e31becd1489",
+            "disambiguation": "",
+            "name": "Nikolaus Lenau",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "4 Husarenlieder, op. 117: Nr. 2. Der leidige Frieden",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1851",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Fantasiestücke, op. 111: Nr. 3. Con forza, assai marcato",
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Drei Phantasiestücke op. 111: Nr. 3 Kräftig und sehr markiert",
+          "locale": "de",
+          "name": "Drei Phantasiestücke op. 111: Nr. 3 Kräftig und sehr markiert",
+          "ended": false,
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "3cb8ef47-56f0-388c-8058-3f580bdcfcb6",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1849",
+          "end": "1849",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: V. Stark und markiert",
+      "aliases": [],
+      "disambiguation": "catch-all for arrangements",
+      "id": "3ccf5c4b-923d-4a15-b525-f22f11924083",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "id": "3e230d49-aa09-37bd-9ede-06de4491671c",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German Romantic poet, † 1875",
+            "name": "Eduard Mörike",
+            "id": "e6dc6bd4-2b8a-4f49-aa91-b3650f9737a3",
+            "sort-name": "Mörike, Eduard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "6 Gesänge, op. 107: Nr. 3. Der Gärtner"
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "3 Zweistimmige Lieder, op. 43",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "id": "45f0fc44-56a9-48bf-a7c0-0d775ed72cfd",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "type": "Song-cycle",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Pfarrius, Gustav",
+            "id": "c33eada6-35f4-49f6-a8b8-571c657f447a",
+            "disambiguation": "",
+            "name": "Gustav Pfarrius"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null
+        }
+      ],
+      "title": "3 Gedichte, op. 119",
+      "disambiguation": "",
+      "id": "47a04945-9617-484d-8f15-7306b74be450",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "id": "47a60aae-bd22-4e09-b196-9d84f3f1fe92",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "title": "5 Variationen, Posth. Op. 13: I. Thema",
+      "type": null,
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "49e04e26-4048-40ea-8dcb-b7f9ebc8014e",
+      "disambiguation": "",
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 4 in B-flat major",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1846",
+          "begin": "1845"
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "title": "4 Fugues, op. 72, no. 4: Im mäßigen Tempo",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1845",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1845",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "4b2b5912-e5ea-4bc3-88ff-40ed9909de37",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: IV. Nicht zu rasch",
+      "relations": [
+        {
+          "end": "1849",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": "1849",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "4e6a252e-c1ba-414d-8ef5-0f31bb8a56ef",
+      "disambiguation": "catch-all for arrangements"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "511a5b25-9fcc-4ef2-93b3-e4ef19af48ba",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1845",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1846"
+        }
+      ],
+      "language": "zxx",
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 1 in B-flat major",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "id": "5335e837-8eae-342c-839c-a1039006ad6c",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German poet and dramatist",
+            "name": "Friedrich Hebbel",
+            "id": "54c15f0e-5d24-46df-a8b4-093afc57c832",
+            "sort-name": "Hebbel, Friedrich"
+          }
+        }
+      ],
+      "title": "2 Balladen, op. 122: Nr. 1. Ballade vom Heideknaben",
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": null
+    },
+    {
+      "aliases": [],
+      "title": "3 Lieder für 3 Frauenstimmen, op. 114",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "5635dc5c-7aa6-49fc-a9ff-025537655b37",
+      "disambiguation": ""
+    },
+    {
+      "id": "5700ce07-3ac3-4742-a201-33ef895b8f73",
+      "disambiguation": "catch-all for arrangements",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "end": "1849",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": "1849",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: I. Vanitas vanitatum (Mit Humor)",
+      "type": null,
+      "languages": []
+    },
+    {
+      "disambiguation": "",
+      "id": "586465f3-2d72-4504-8e72-5f7709225b8d",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1845",
+          "end": "1846",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "6 Fugues on B.A.C.H., op. 60"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1849-12",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1849-12",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "3 Romanzen, op. 94: No. 1. Nicht zu schnell",
+      "aliases": [],
+      "disambiguation": "for cello and piano",
+      "id": "5ae33ed1-9273-4bb3-934f-5ad91cc530f6",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1849",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1849",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "5b5854f8-8fed-47fc-89e3-0129af58856d",
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "61e99381-daf6-4271-ac94-0d2099da5025",
+      "disambiguation": "",
+      "language": "deu",
+      "relations": [
+        {
+          "end": "1851-03",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": "1851-03",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "4d9b9370-caf0-4c5a-bfed-5e31becd1489",
+            "sort-name": "Lenau, Nikolaus",
+            "disambiguation": "",
+            "name": "Nikolaus Lenau",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "4 Husarenlieder, op. 117",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song-cycle",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3"
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Titus Ullrich",
+            "sort-name": "Ullrich, Titus",
+            "id": "fc6ea654-1ac2-4421-887e-7a46f60c70d6"
+          }
+        }
+      ],
+      "language": "deu",
+      "title": "6 Gesänge, op. 107: Nr. 2. Die Fensterscheibe",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "61fb936a-c7ad-4114-9962-9e0406201bf3"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "674926b1-6f08-4f61-a785-41be8e900c5d",
+      "disambiguation": "",
+      "aliases": [],
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: V. Stark und markiert",
+      "relations": [
+        {
+          "begin": "1849",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1849",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null
+        }
+      ],
+      "title": "4 Gesänge, op. 142",
+      "type": "Song-cycle",
+      "languages": [
+        "deu"
+      ],
+      "id": "6ab10e48-2bad-4f76-a105-d0a085cdd1e8",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": V. Variation IV",
+          "locale": null,
+          "name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": V. Variation IV",
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "\"Geistervariationen\" in E-flat major for piano solo, WoO 24: Variation IV",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "6b1f0dac-af18-374a-b838-b50974d3711a",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "for cello and piano",
+      "id": "7049e294-6cf7-4398-8227-aab5a4371fe6",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1849-12",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "begin": "1849-12",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Romanzen, op. 94: No. 2. Einfach, innig"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1849",
+          "end": "1849",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: IV. Nicht zu rasch",
+      "language": "zxx",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "70e4feaa-1e38-4d37-81f5-5aef8d24dac6",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Gottfried Kinkel",
+            "disambiguation": "",
+            "sort-name": "Kinkel, Gottfried",
+            "id": "fe58dfc8-1ce1-46a4-b8a3-fadb03cabf61"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "language": "deu",
+      "title": "6 Gesänge, op. 107: Nr. 6. Abendlied",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "712928ac-a518-31e8-b5d4-61f0e2985f73"
+    },
+    {
+      "disambiguation": "",
+      "id": "720daf57-7213-461e-81f1-25b72f814dc7",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "title": "4 Fugues, op. 72, no. 1: Nicht schnell",
+      "relations": [
+        {
+          "begin": "1845",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1845",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1849",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1849",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: II. Langsam",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "75e0628f-b584-4e45-a45c-565065a4c1a4",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "",
+            "name": "Gustav Pfarrius",
+            "id": "c33eada6-35f4-49f6-a8b8-571c657f447a",
+            "sort-name": "Pfarrius, Gustav",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "3 Gedichte, op. 119: Nr. 2. Warnung",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "id": "774e6ef9-fef1-3a7b-a06a-217e37cfe2ea",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "423db63e-9641-4ff9-a57c-04f38602d1d6",
+            "sort-name": "Kerner, Justinus",
+            "disambiguation": "",
+            "name": "Justinus Kerner"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null
+        }
+      ],
+      "title": "4 Gesänge, op. 142: Nr. 1. Trost im Gesang",
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "id": "78655dd1-b891-3373-a34a-4944b8030326",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "",
+            "name": "Georg Friedrich Treitschke",
+            "id": "7ba82225-7020-4dab-8f0e-4c3f27192a3d",
+            "sort-name": "Treitschke, Georg Friedrich",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "title": "3 Zweistimmige Lieder, op. 43: No. 1. Wenn ich ein Vöglein wär!",
+      "language": "deu",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "7922238c-a814-4fea-92f1-3f14e04e6098"
+    },
+    {
+      "disambiguation": "",
+      "id": "7b8b63a3-2b08-38ca-9f8a-8391a72435b3",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": true,
+          "type": "composer",
+          "begin": "1851-03",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1851-03",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "id": "4d9b9370-caf0-4c5a-bfed-5e31becd1489",
+            "sort-name": "Lenau, Nikolaus",
+            "disambiguation": "",
+            "name": "Nikolaus Lenau",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "deu",
+      "title": "4 Husarenlieder, op. 117: Nr. 1. Der Husar, trara!",
+      "aliases": []
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "end": "1849",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": "1849",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: I. Vanitas vanitatum (Mit Humor)",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "7cd8f4fc-a20a-481f-8775-d59ae8a6e604",
+      "disambiguation": ""
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Gustav Pfarrius",
+            "disambiguation": "",
+            "sort-name": "Pfarrius, Gustav",
+            "id": "c33eada6-35f4-49f6-a8b8-571c657f447a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "3 Gedichte, op. 119: Nr. 1. Die Hütte",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "id": "7f7013c2-ba67-4dd2-9110-476e7e1e2083",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "82e4367a-7334-3f48-800d-1f3b3ba4799d",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": I. Theme: Moderato",
+          "locale": null,
+          "name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": I. Theme: Moderato"
+        }
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1854-02",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1854-02",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          }
+        }
+      ],
+      "language": "zxx",
+      "title": "\"Geistervariationen\" in E-flat major for piano solo, WoO 24: Thema: Moderato",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "for oboe and piano",
+      "id": "82fd9848-9cc5-4123-91de-28e60ffae2f3",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null,
+          "begin": null,
+          "sort-name": "Drei Romanzen für Klavier und Oboe, op. 94",
+          "locale": null,
+          "name": "Drei Romanzen für Klavier und Oboe, op. 94"
+        }
+      ],
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1849-12-12",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "begin": "1849-12-07"
+        }
+      ],
+      "title": "3 Romanzen, op. 94",
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "id": "8588fd07-561f-4d2a-946e-9e48b79175d1",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "instrument arranger",
+          "ended": true,
+          "attributes": [
+            "piano"
+          ],
+          "target-credit": "",
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": "1848",
+          "begin": "1848",
+          "attribute-credits": {}
+        }
+      ],
+      "title": "[Ein Stückchen von Gluck], op. 68 Anh. Nr. 21",
+      "type": null,
+      "languages": []
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "sort-name": "Heine, Heinrich",
+            "name": "Heinrich Heine",
+            "disambiguation": "German poet",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "4 Gesänge, op. 142: Nr. 4. Mein Wagen rollet langsam",
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "locale": null,
+          "name": "Mein Wagen rollet langsam, Op. 142 No. 4",
+          "begin": null,
+          "sort-name": "Mein Wagen rollet langsam, Op. 142 No. 4"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "879ff29d-45c3-353c-b578-695f4bf21113"
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1846",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "begin": "1845",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 3 in G minor",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "87c019d5-c5a3-46b3-b6ad-e4256d8636ed",
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 2 in B-flat major",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1846",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1845"
+        }
+      ],
+      "language": "zxx",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "8f82fba0-1a95-4bdd-a5a7-1837c4f6946b",
+      "disambiguation": ""
+    },
+    {
+      "id": "90420ef3-c7a0-4127-848f-94e725d1f858",
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1845",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1846"
+        }
+      ],
+      "language": null,
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 2 in B-flat major",
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "912b22f0-e188-3973-9d8b-a9b830583e4e",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null,
+          "begin": null,
+          "sort-name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": IV. Variation III: Poco più mosso",
+          "locale": null,
+          "name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": IV. Variation III: Poco più mosso"
+        }
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "\"Geistervariationen\" in E-flat major for piano solo, WoO 24: Variation III: Poco più moso",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Siegfried August Mahlmann",
+            "disambiguation": "",
+            "sort-name": "Mahlmann, Siegfried August",
+            "id": "fdbf2051-2fd1-4da1-94f0-1017d7e92bd7"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "3 Zweistimmige Lieder, op. 43: No. 2. Herbstlied",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "931fb47e-1307-4251-89ac-e031401feea5"
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "deu",
+      "title": "2 Balladen, op. 122",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "id": "93485a51-3d34-4c74-a062-abf0774638d4",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "id": "97a27ef2-9ec6-3f80-9251-20259e3c851c",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1851-03",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1851-03",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          }
+        },
+        {
+          "ended": false,
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "name": "Nikolaus Lenau",
+            "disambiguation": "",
+            "sort-name": "Lenau, Nikolaus",
+            "id": "4d9b9370-caf0-4c5a-bfed-5e31becd1489",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "4 Husarenlieder, op. 117: Nr. 3. Den grünen Zeigern"
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1845",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1845",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "4 Fugues, op. 72, no. 2: Sehr lebhaft",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "9838392b-7534-41ed-863b-4ec2acd2cdb4"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": true,
+          "type": "composer",
+          "begin": "1848",
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1848",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "language": null,
+      "title": "***, op. 68 Anh. Nr. 11",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "9a543ae8-850c-4c12-bade-032899a15d32",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "id": "9d35dbfc-3981-49e2-8910-b27adf42143b",
+      "disambiguation": "arr. Busoni for clarinet, string quartet",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "6 Gesänge, op. 107",
+      "type": "Song-cycle",
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "id": "a13aef4f-fd08-3c77-9486-18eff2da3c01",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1851",
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Fantasiestücke, op. 111: Nr. 1. Molto vivace et appasionatamente",
+      "aliases": [
+        {
+          "sort-name": "Drei Phantasiestücke op. 111: Nr. 1 Sehr rasch, mit leidenschaftlichem Vortrag",
+          "begin": null,
+          "name": "Drei Phantasiestücke op. 111: Nr. 1 Sehr rasch, mit leidenschaftlichem Vortrag",
+          "locale": "de",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "end": null,
+          "type": "Work name",
+          "ended": false
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "a1509ec8-e5af-3c53-b9ee-b542f75ea218",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "type": "Work name",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "end": null,
+          "sort-name": "Drei Phantasiestücke op. 111: Nr. 2 Ziemlich langsam",
+          "begin": null,
+          "name": "Drei Phantasiestücke op. 111: Nr. 2 Ziemlich langsam",
+          "locale": "de"
+        }
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1851",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null
+        }
+      ],
+      "title": "3 Fantasiestücke, op. 111: Nr. 2. Piuttosto lento",
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "language": "deu",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "6 Gesänge, op. 107: Nr. 1. Herzeleid",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "arr. Busoni for clarinet, string quartet",
+      "id": "a6653b2b-72a3-4c40-8236-010f6a9a101a"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "a8c54f89-9b5a-4d86-a571-761c2d5019ea",
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "6 Romanzen für Frauenstimmen, op. 69",
+      "type-id": null
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "6 Gesänge, op. 107: Nr. 4. Die Spinnerin",
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Paul Johann Ludwig von Heyse",
+            "disambiguation": "German writer",
+            "sort-name": "Heyse, Paul Johann Ludwig von",
+            "id": "ac10a73b-cef3-4c59-8515-b3cc9e2c6778"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "id": "a9b6acac-2e37-4cf7-97c3-d254da25dc77",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "af00ed37-1a85-45a6-86cf-4c3328a2fbb7",
+      "disambiguation": "",
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1846",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "begin": "1845",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 6 in B-flat major",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "type": "arranger",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": "1848",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": "1848"
+        }
+      ],
+      "language": null,
+      "title": "[Ein Stückchen von Beethoven], op. 68 Anh. Nr. 25",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "b0891595-fa33-4b9a-82db-124086bf86c4",
+      "disambiguation": "Variation theme from 3rd movement of op. 109",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "id": "b29116a0-b65b-47b5-a6b7-ff2de391b308",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 1 in B-flat major"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1849-12-12",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1849-12-07"
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Romanzen, op. 94",
+      "aliases": [],
+      "disambiguation": "for cello and piano",
+      "id": "b5f71245-2b69-492b-aaf1-99269df05a15",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "6 Romanzen für Frauenstimmen, op. 91",
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "id": "ba7fb803-fc06-4007-9c8e-5af4507947c4",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1848",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "begin": "1848"
+        }
+      ],
+      "language": null,
+      "title": "*** (Urfassung von op. 68 Nr. 26), WoO 30.7",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "c12953ae-e535-478a-97c8-f7a9721e1bd7"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "begin": "1845",
+          "end": "1846",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward"
+        }
+      ],
+      "title": "6 Fugues on B.A.C.H., op. 60: No. 5 in F major",
+      "aliases": [],
+      "disambiguation": "catch-all for arrangements",
+      "id": "c2a43a5f-b392-4a37-9937-1dcb5ae1fe38",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1851-03",
+          "begin": "1851-03"
+        },
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Lenau, Nikolaus",
+            "id": "4d9b9370-caf0-4c5a-bfed-5e31becd1489",
+            "disambiguation": "",
+            "name": "Nikolaus Lenau",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "title": "4 Husarenlieder, op. 117: Nr. 4. Da liegt der Feinde gestreckte Schar",
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "cadb139f-c521-352a-856f-615309bbf519"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "cce4f90a-e671-4f1d-ab8d-7b0914450d36",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "",
+            "name": "Gustav Pfarrius",
+            "sort-name": "Pfarrius, Gustav",
+            "id": "c33eada6-35f4-49f6-a8b8-571c657f447a",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "3 Gedichte, op. 119: Nr. 3. Der Bräutigam und die Birke",
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "arranger",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "HU",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "6b1a62f4-a1a5-4e24-b40b-3c39d59062d7",
+            "sort-name": "Joachim, Joseph",
+            "name": "Joseph Joachim",
+            "disambiguation": "Hungarian violinist and composer"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "6 Gesänge, op. 107: Nr. 6. Abendlied",
+      "aliases": [],
+      "disambiguation": "for violin and piano, Joachim",
+      "id": "d063562a-ac3a-4713-b03f-9c5ef5fef468",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Königswinter, Wolfgang Müller von",
+            "id": "809d202b-81bd-49f7-b7c2-728ada670bae",
+            "disambiguation": "",
+            "name": "Wolfgang Müller von Königswinter"
+          },
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "6 Gesänge, op. 107: Nr. 5. Im Wald",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "id": "d08497f9-4c3d-471f-a19c-01e4a5996e3f",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "d164096e-b391-3c78-b394-5a79cc79dcb7",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "title": "\"Geistervariationen\" in E-flat major for piano solo, WoO 24: Variation V",
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": VI. Variation V",
+          "locale": null,
+          "sort-name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": VI. Variation V",
+          "begin": null
+        }
+      ]
+    },
+    {
+      "id": "d3e3477c-4c05-4d38-a125-2f952e2ae6d5",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "language": "deu",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1846",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1846",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "4 Gesänge, op. 59",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": null
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "\"Geistervariationen\" in E-flat major for piano solo, WoO 24: Variation II: In canon form",
+      "aliases": [
+        {
+          "sort-name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": III. Variation II: In canon form",
+          "begin": null,
+          "name": "Variations in E-flat major on an Original Theme, WoO 24 \"Ghost Variations\": III. Variation II: In canon form",
+          "locale": null,
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "id": "d559ba02-486b-3dc6-aa2c-fb3695a0232e",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "id": "d56cfd9e-f335-4f4b-8bf7-7ee7c6ed3835",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1849",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1849",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "language": null,
+      "title": "5 Stücke im Volkston für Klavier und Cello, op. 102: II. Langsam",
+      "aliases": []
+    },
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "title": "5 Stücke im Volkston für Oboe und Klavier, op. 102: III. Nicht schnell, mit viel Ton zu spielen",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "dc530946-adac-4157-91c9-eb27b6903744"
+    },
+    {
+      "disambiguation": "",
+      "id": "dd007cb4-d31c-3f59-8517-a42582120764",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "ab01fe99-bff7-4bf9-ad46-71eb65a3c298",
+            "sort-name": "Shelley, Percy Bysshe",
+            "disambiguation": "",
+            "name": "Percy Bysshe Shelley"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "type": "translator",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German poet and dramatist",
+            "name": "Friedrich Hebbel",
+            "id": "54c15f0e-5d24-46df-a8b4-093afc57c832",
+            "sort-name": "Hebbel, Friedrich",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "2 Balladen, op. 122: Nr. 2. Die Flüchtlinge"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1849-12-12",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "begin": "1849-12-07",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "3 Romanzen, op. 94: No. 1. Nicht schnell",
+      "language": "zxx",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Drei Romanzen für Klavier und Oboe, op. 94: No. 1. Nicht schnell",
+          "begin": null,
+          "sort-name": "Drei Romanzen für Klavier und Oboe, op. 94: No. 1. Nicht schnell",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "for oboe and piano",
+      "id": "de477541-d1dd-401f-ac32-6fc6fdadb0ec"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "deu",
+      "title": "4 Duets, op. 34",
+      "disambiguation": "",
+      "id": "dea0a0ad-aab5-44d8-9285-4fc1b215bce3",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "type": "arranger",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Busoni, Ferruccio",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b",
+            "name": "Ferruccio Busoni",
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "mul",
+      "title": "6 Gesänge, Op. 107: No. 6, Abendlied (Arr. F. Busoni)",
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "begin": null,
+          "sort-name": "6 Gesänge, op. 107: Nr. 6. Abendlied",
+          "locale": null,
+          "name": "6 Gesänge, op. 107: Nr. 6. Abendlied"
+        }
+      ],
+      "languages": [
+        "zxx",
+        "deu"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "id": "e13cb553-3fcb-4ec3-908c-ceae46987df8",
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "orchestrated by Saint-Säens",
+      "id": "e1be6b4d-51a0-4a06-90c3-ae3aaaf4cbc5",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "attribute-ids": {},
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Camille Saint‐Saëns",
+            "disambiguation": "composer",
+            "sort-name": "Saint‐Saëns, Camille",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8"
+          },
+          "begin": null,
+          "type": "orchestrator",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "6 Gesänge, op. 107: Nr. 6. Abendlied",
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "e1eb4a2e-79f2-47e4-bf39-f301f9068768",
+      "disambiguation": "arr. Busoni for clarinet, string quartet",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "6 Gesänge, op. 107: Nr. 2. Die Fensterscheibe",
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          }
+        }
+      ],
+      "language": "zxx",
+      "title": "5 Stücke im Volkston für Oboe und Klavier, op. 102",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "e3ef1df2-de3e-4a96-b103-15cee7da1f55"
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "language": "deu",
+      "title": "6 Gesänge, op. 107: Nr. 4. Die Spinnerin",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "arr. Busoni for clarinet, string quartet",
+      "id": "ecdb7d48-9577-4c7d-847a-dc3faa5ca563"
+    },
+    {
+      "disambiguation": "",
+      "id": "eee612c2-1f7a-49fd-a22d-b799720d34f1",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "",
+            "name": "Lily Bernhard",
+            "id": "077da67c-a773-4f13-9abf-2b57eb430ec9",
+            "sort-name": "Bernhard, Lily",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": null
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "4 Gesänge, op. 142: Nr. 3. Mädchen-Schwermut"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "f14e50f2-31f8-4612-bd8e-7f9cd85217d1",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Reinick",
+            "disambiguation": "German poet",
+            "id": "3378ecc1-f83d-43ab-89d2-3dfe3ceacabd",
+            "sort-name": "Reinick, Robert"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "language": "deu",
+      "title": "3 Zweistimmige Lieder, op. 43: No. 3. Schõn Blümelein",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1849-12-12",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1849-12-07",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Romanzen, op. 94: No. 2. Einfach, innig",
+      "aliases": [
+        {
+          "sort-name": "Drei Romanzen für Klavier und Oboe, op. 94: No. 2. Einfach, innig",
+          "begin": null,
+          "name": "Drei Romanzen für Klavier und Oboe, op. 94: No. 2. Einfach, innig",
+          "locale": null,
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        }
+      ],
+      "disambiguation": "for oboe and piano",
+      "id": "f1f1eb87-0586-490e-9544-f6a2b65ff38a",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "title": "5 Stücke im Volkston für Oboe und Klavier, op. 102: IV. Nicht zu rasch",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "disambiguation": "",
+      "id": "f6554464-a089-4038-8e1b-09503a457cf8",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "name": "Drei Romanzen für Klavier und Oboe, op. 94: No. 3. Nicht schnell",
+          "begin": null,
+          "sort-name": "Drei Romanzen für Klavier und Oboe, op. 94: No. 3. Nicht schnell"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1849-12-07",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1849-12-12",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Romanzen, op. 94: No. 3. Nicht schnell",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "for oboe and piano",
+      "id": "fe3b3704-a3e9-4ffd-aa05-330b09105c5a"
+    }
+  ]
+}

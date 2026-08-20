@@ -1,0 +1,4527 @@
+{
+  "works": [
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "title": "Raccolta musicale di sonate per cembalo solo a cura di G.U. Haffner, Vol. 2: Sonata no. 5 in C major",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "05ba4805-1bba-4aff-a36c-60fda81be6b1",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "06917a9f-6717-4001-81f2-72ec00251cd0",
+      "relations": [
+        {
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "US",
+            "sort-name": "Corea, Chick",
+            "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+            "name": "Chick Corea",
+            "disambiguation": "jazz pianist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "e1a889b7-5e45-447f-baa0-b9c6cbc0d39f",
+            "name": "Béla Fleck",
+            "country": "US",
+            "sort-name": "Fleck, Béla"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Scarlatti Sonatas",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "id": "09e757d5-7038-46ca-8841-1c9d36a29346",
+      "languages": [],
+      "title": "Messe \"De Madrid\" à 4 voix: Credo",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "title": "Salve Regina: III. Ad te suspiramus",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "id": "116d9905-b459-4288-bc18-26ab2dc2e18a",
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "type-id": null,
+      "language": "lat",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "type-id": "6a90744c-1e07-3b88-b394-cd44cd68bd63",
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "id": "b5fc52b9-114c-4804-be56-68335077ac29",
+            "name": "Vincenzo Tommasini",
+            "sort-name": "Tommasini, Vincenzo",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Le donne de buon umore",
+      "type": "Ballet",
+      "languages": [],
+      "id": "117a1574-aabe-4480-929b-609e2d7e645f",
+      "iswcs": []
+    },
+    {
+      "id": "13179c2f-c1aa-4a83-bfa8-c35377c4a587",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 2. in B-flat major: III. Allegro",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "id": "1368d9c9-4f0f-4406-846f-6ee49792b762",
+      "iswcs": [],
+      "languages": [],
+      "title": "Canzoniere da Scarlatti - 6. Sonata in re maggiore, L. 448 / K. 359",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "name": "Salvatore Sciarrino",
+            "sort-name": "Sciarrino, Salvatore",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": []
+    },
+    {
+      "title": "Canzoniere da Scarlatti - 4. Sonata in la maggiore, L. 428 / K. 209",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "name": "Salvatore Sciarrino",
+            "country": "IT",
+            "sort-name": "Sciarrino, Salvatore",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "iswcs": [],
+      "id": "139c004e-f3b3-434a-a19c-45552793a9da",
+      "languages": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "languages": [],
+      "id": "143bc7a8-5a8f-48c9-8b97-86b1cf7e0591",
+      "iswcs": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Messe \"De Madrid\" à 4 voix: Agnus Dei"
+    },
+    {
+      "languages": [
+        "ita"
+      ],
+      "id": "150a80ae-a2c4-4e76-a69c-8942d085fb50",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Piangete occhi dolenti: II. Aria “Sono amante”",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "1c712948-4667-400d-ad6e-98636c336bff",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 1. in G major: II. Grave"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "lat",
+      "type-id": null,
+      "iswcs": [],
+      "id": "1f87af94-8a98-4fa2-b183-66358be60ccd",
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "title": "Salve Regina: II. Ad te clamamus",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "for soprano, alto, and continuo"
+    },
+    {
+      "type": null,
+      "title": "Che vidi oh ciel, che vidi: IV. Aria “Se nube oscura ricopre il giorno”",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "id": "207918a5-32ec-4cde-a86a-f394c1e1666a",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "ita",
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "Che vidi oh ciel, che vidi: II. Aria “Ben crudele e chi la mira”",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "id": "22bf1241-78ed-4318-9bfd-a5c2d29baf2a",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "iswcs": [],
+      "id": "22fedf74-14af-4972-804d-18fc43aad853",
+      "languages": [],
+      "type": null,
+      "title": "Pagine - II Bis. Sonata in re minore, L. 215 / K. 120 (Scarlatti)",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "name": "Salvatore Sciarrino",
+            "sort-name": "Sciarrino, Salvatore",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "id": "28d864a8-c929-4ebb-a9eb-cf1842fe40ab",
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "title": "Salve Regina: V. Nobis post hoc exsilium ostende",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "lat",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "296b9bf4-74d2-4055-8204-f83db913a96d",
+      "disambiguation": "arr. of Scarlatti's K 523",
+      "relations": [
+        {
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Polish pianist and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "PL",
+            "sort-name": "Friedman, Ignaz",
+            "name": "Ignaz Friedman",
+            "id": "9960842c-c605-4f53-bb12-a7f4d3707b60"
+          },
+          "attributes": []
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Gigue",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "id": "2a30cddb-bf2a-4ebe-a700-7254f03c6b07",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Missa breve, \"La stella\": Agnus Dei",
+      "type": null
+    },
+    {
+      "iswcs": [],
+      "id": "2a3db673-266f-4e32-b2d0-2649f37b18b4",
+      "languages": [
+        "zxx"
+      ],
+      "type": "Sonata",
+      "title": "Keyboard Sonata in D minor, K 90, L 106",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "for solo keyboard",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D minor"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0"
+    },
+    {
+      "type": "Sonata",
+      "title": "Organ Sonata in G major, K 328, L S27: Andante comodo",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "2e68a3e2-9b31-4079-a392-9d6d2eeb0beb",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "language": "zxx",
+      "attributes": [
+        {
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "G major"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Salvatore Sciarrino",
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "sort-name": "Sciarrino, Salvatore",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Canzoniere da Scarlatti - 5. Sonata in do maggiore, L. 439 / K. 255",
+      "type": null,
+      "languages": [],
+      "id": "32473cb5-a50a-4bb5-ae35-00cecb0d9939",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "ita",
+      "aliases": [],
+      "iswcs": [],
+      "id": "392b281d-cccc-4ee2-a7ba-a2ad39fa1716",
+      "languages": [
+        "ita"
+      ],
+      "title": "Che vidi oh ciel, che vidi: III. Recitativo “Priva del caro bene”",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "lat"
+      ],
+      "iswcs": [],
+      "id": "3c313e4e-5933-4191-ad7b-4494d994f4d5",
+      "disambiguation": "for soprano, alto, and continuo",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Salve Regina: V. O clemens",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "lat",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "lat",
+      "attributes": [],
+      "type": null,
+      "title": "Salve Regina: I. Salve Regina",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "3d32174b-8d78-48aa-9334-16aaebbbfdb3",
+      "languages": [
+        "lat"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "ita",
+      "id": "404e92e0-60e0-4a74-9c68-c7153091853d",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "title": "Ombre tacite e sole",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "id": "426fabe0-5a69-4e5e-a71e-2b040256a8a4",
+      "languages": [],
+      "title": "Pagine - 6. Sonata in mi maggiore, L. 257 / K. 206 (Scarlatti)",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "name": "Salvatore Sciarrino",
+            "country": "IT",
+            "sort-name": "Sciarrino, Salvatore"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "43617b42-e1ae-402c-8ebb-901c9588e73f",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "Essercizi per gravicembalo",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "4462f808-7cc6-3b49-a1dc-9d635b77f992",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Fandango"
+    },
+    {
+      "type": null,
+      "title": "Canzoniere da Scarlatti - 2. Sonata in fa maggiore, L. 230 / K. 350",
+      "relations": [
+        {
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Sciarrino, Salvatore",
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "name": "Salvatore Sciarrino",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "id": "4641e91a-6698-478e-82ba-8ca8f5b712a7",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "type": null,
+      "title": "Pagine - 5. Sonata in la minore, L. 223 / K. 532 (Scarlatti)",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Salvatore Sciarrino",
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "country": "IT",
+            "sort-name": "Sciarrino, Salvatore"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "id": "47c84f80-c642-43e3-9c34-f1a569eb69cb",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "type": null,
+      "title": "Salve Regina",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for solo voice and strings",
+      "iswcs": [],
+      "id": "4d414cd6-10e0-43ed-868a-875c6ecbb0d5",
+      "languages": [
+        "lat"
+      ],
+      "aliases": [],
+      "language": "lat",
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A major"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "ita",
+      "languages": [
+        "ita"
+      ],
+      "id": "54bc17c0-14dc-43c8-8589-24c5e2f7a2a6",
+      "iswcs": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Pur nel sonno almen talora: V. Aria “Parti con l’ombra e ver l’inganno et il piacer”"
+    },
+    {
+      "languages": [
+        "ita"
+      ],
+      "id": "57b4a4ab-98fc-4523-909b-bebe61eab74f",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "title": "Dir vorrei, ah m’arrossisco: II. Qual’or da te lontano mi vedo o vaga ninfa",
+      "type": null,
+      "attributes": [],
+      "language": "ita",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Vincenzo Tommasini",
+            "id": "b5fc52b9-114c-4804-be56-68335077ac29",
+            "country": "IT",
+            "sort-name": "Tommasini, Vincenzo"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "title": "Le donne de buon umore: V. Non presto, in tempo di ballo",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "5b2d78e3-10d9-4aeb-8825-6864993de443",
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "id": "5e78fbb6-48a3-484a-9a42-04af4123e3ce",
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "title": "Salve Regina: III. Eja ergo",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "for soprano, alto, and continuo",
+      "attributes": [],
+      "aliases": [],
+      "language": "lat",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "id": "5f8587ab-d9df-4618-8033-813482d11b71",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "title": "Dir vorrei, ah m’arrossisco: I. Dir vorrei – ah m’arrossisco",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "ita"
+    },
+    {
+      "languages": [
+        "ita"
+      ],
+      "id": "6300d671-c372-4faf-8b81-f5c4a2d7bee5",
+      "iswcs": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Cantata",
+      "title": "Dir vorrei, ah m’arrossisco",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "language": "ita"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type": null,
+      "title": "Fandango in D minor",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "id": "6398f2f7-498f-4185-8c94-be92d6bfb8e7",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type": null,
+      "title": "Pastorale",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "sort-name": "Friedman, Ignaz",
+            "country": "PL",
+            "name": "Ignaz Friedman",
+            "id": "9960842c-c605-4f53-bb12-a7f4d3707b60",
+            "disambiguation": "Polish pianist and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "arr. of Scarlatti's K 446",
+      "id": "65bd4a7f-1f74-42dc-90d8-1a1eeb09679a",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "id": "660138d7-da9e-4cfb-9e79-a0400bf1dade",
+      "iswcs": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Messe \"De Madrid\" à 4 voix: Sanctus"
+    },
+    {
+      "iswcs": [],
+      "id": "6625370c-abf6-47bd-be44-00e36eaac64a",
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "title": "Salve Regina: VII. Amen",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "lat",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 3. in G major: I. Allegro",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "67a5a18a-1930-44a9-9a44-adb315dc24fc",
+      "iswcs": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "title": "Messe \"De Madrid\" à 4 voix: Kyrie I",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "id": "6ac37db1-59e9-4ea8-baaa-0bd509d29d2f",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "6b49d455-e42e-4828-b078-7defe74e4f8d",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 3. in G major: II. Grave"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "6ca2c75c-8cd6-487e-9427-537cc180cee2",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Sonata",
+      "title": "Organ Sonata in D major, K 287, L S9: Andante allegro",
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "writer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "Scarlatti Sonata",
+      "languages": [],
+      "iswcs": [],
+      "id": "6d175cb1-880a-4041-9d57-6e1abd8031a4",
+      "aliases": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "iswcs": [],
+      "id": "70a03c5c-0d81-45f6-b4a7-f5f69c4b4b7e",
+      "languages": [
+        "zxx"
+      ],
+      "title": "Le donne de buon umore: II. Presto",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "b5fc52b9-114c-4804-be56-68335077ac29",
+            "name": "Vincenzo Tommasini",
+            "sort-name": "Tommasini, Vincenzo",
+            "country": "IT"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "type": "Song",
+      "title": "Scarlatti: Sonata in D Minor K9, L413 Allegro",
+      "relations": [
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "writer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "70fd9020-ca06-4ac4-8914-58b1fd249286",
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "lat",
+      "type-id": null,
+      "iswcs": [],
+      "id": "722b566e-6599-4829-a397-80959b8753cd",
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "title": "Salve Regina: IV. Eja ergo",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "72879d7c-2f1a-4d32-99bb-d9aff30cd526",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Tommasini, Vincenzo",
+            "country": "IT",
+            "id": "b5fc52b9-114c-4804-be56-68335077ac29",
+            "name": "Vincenzo Tommasini",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null
+        },
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Suite",
+      "title": "Le donne de buon umore"
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "G major"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "id": "732ce331-4ceb-4780-93fa-13fc9f217730",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 1. in G major: I. Allegro",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "Choralbearbeitung",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "name": "Johann Sebastian Bach"
+          },
+          "target-credit": ""
+        }
+      ],
+      "title": "Nun komm, der Heiden Heiland, BWV 599",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "77f2ab24-045d-3192-a4de-4e5d2866ed58",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "name": "Choralvorspiel, BWV 599 \"Nun komm, der Heiden Heiland\"",
+          "ended": false,
+          "sort-name": "Choralvorspiel, BWV 599 \"Nun komm, der Heiden Heiland\"",
+          "begin": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Nun komm' der Heiden Heiland, BWV 599",
+          "ended": false,
+          "name": "Nun komm' der Heiden Heiland, BWV 599",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Nun komm, der Heiden Heiland, BWV 599",
+          "name": "Nun komm, der Heiden Heiland, BWV 599",
+          "ended": false
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A minor"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "aliases": [],
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "A major"
+        }
+      ],
+      "disambiguation": "guitar arrangement",
+      "relations": [
+        {
+          "type": "arranger",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Abiton, Gérard",
+            "country": "FR",
+            "name": "Gérard Abiton",
+            "id": "0b3b60b2-aa64-44df-abb8-793204456f5e"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Keyboard Sonata in A major, Kk. 209, arr. for guitar",
+      "type": "Sonata",
+      "languages": [
+        "zxx"
+      ],
+      "id": "7cda31d5-e20d-4c7b-b32a-95e1e3f65f51",
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Pariati, Pietro",
+            "country": "IT",
+            "id": "240ea549-2d52-4eef-9caa-a1b27ee28fc9",
+            "name": "Pietro Pariati",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "f1f28cd0-b32c-4887-9752-af14332135a1",
+            "name": "Apostolo Zeno",
+            "sort-name": "Zeno, Apostolo",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "Rome, 1715",
+      "type": "Aria",
+      "title": "Ambleto, Act I Scene 8: Nella mia sfortunata prigionia",
+      "languages": [
+        "ita"
+      ],
+      "id": "7e9494de-93b7-4213-a140-59bd402b6a71",
+      "iswcs": [],
+      "aliases": [],
+      "language": "ita",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "86b67069-56ad-42c8-b028-a5248a0e51b4",
+      "languages": [],
+      "type": null,
+      "title": "Messe \"De Madrid\" à 4 voix: Kyrie II",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null
+    },
+    {
+      "attributes": [
+        {
+          "value": "D major",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "iswcs": [],
+      "id": "888f4857-170f-42d5-bc85-ba36fbb30203",
+      "languages": [
+        "zxx"
+      ],
+      "type": "Sonata",
+      "title": "Organ Sonata in D major, K 288, L 57: Allegro",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [
+        {
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "8aad2dc1-4eb3-48d0-b8a5-facea403df10",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "0b3b60b2-aa64-44df-abb8-793204456f5e",
+            "name": "Gérard Abiton",
+            "sort-name": "Abiton, Gérard",
+            "country": "FR"
+          },
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attributes": []
+        }
+      ],
+      "disambiguation": "for guitar, Abiton",
+      "type": "Sonata",
+      "title": "Keyboard Sonata in A major, Kk. 208, arr. for guitar"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "ita",
+      "attributes": [],
+      "type": null,
+      "title": "Piangete occhi dolenti: IV. Aria “Messagier di questo foglio”",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "8f8c610a-cb74-45b6-ba05-063d182cf57b",
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "E minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attributes": [
+            "piano"
+          ],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Carl Tausig",
+            "id": "522580de-99ec-420d-80c4-ab85ec76e687",
+            "country": "PL",
+            "sort-name": "Tausig, Carl"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "begin": null,
+          "direction": "backward",
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "source-credit": "",
+          "type": "instrument arranger"
+        }
+      ],
+      "title": "Capriccio in E minor",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "92260798-3c57-49ce-b550-8d0fafe01d82"
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "type": null,
+      "title": "Renaissance, Book IV: No. 19. Concert-Allegro",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "id": "f5b8d14c-3adb-4cd3-aa97-140a557c7302",
+            "name": "Leopold Godowsky",
+            "country": "PL",
+            "sort-name": "Godowsky, Leopold",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "pianist and composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "arranger",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "92a36866-6428-46c8-8476-635920d48109",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "lat"
+      ],
+      "id": "98d9089a-3364-4265-87b9-a968e8adb846",
+      "iswcs": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "for soprano, alto, and continuo",
+      "type": null,
+      "title": "Salve Regina: IV. Et Jesum benedictum",
+      "attributes": [],
+      "aliases": [],
+      "language": "lat",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "ita",
+      "attributes": [],
+      "type": null,
+      "title": "Dir vorrei, ah m’arrossisco: III. Quante furie ha il cieco averno",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "id": "9c0df74e-c607-4fed-afc3-50cdce341865",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "languages": [],
+      "id": "9e289462-bd7d-4265-ad46-5448378d893e",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Messe \"De Madrid\" à 4 voix: Christe",
+      "type": null,
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "lat"
+      ],
+      "iswcs": [],
+      "id": "a44c49f7-c886-45bc-b223-23daa61f2b84",
+      "disambiguation": "for soprano, alto, and continuo",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "Salve Regina: I. Salve Regina",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "lat",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "for solo keyboard",
+      "type": "Sonata",
+      "title": "Keyboard Sonata in E minor, K 81, L 271",
+      "languages": [
+        "zxx"
+      ],
+      "id": "a4f85d32-e495-4df8-9b80-68e06d008bb2",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "language": "zxx",
+      "attributes": [
+        {
+          "value": "E minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "type-id": "9fe2ca27-80b6-3a27-8c2b-895ec7f87917",
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1720",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1720",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          }
+        }
+      ],
+      "title": "Missa Quatuor vocum \"de Madrid\"",
+      "type": "Mass",
+      "languages": [],
+      "id": "a8727503-4758-47e3-b29c-c271335404e4",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "ita"
+      ],
+      "id": "ac276831-7e53-4b5a-b2cf-fd66c4ff00cd",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "Piangete occhi dolenti: III. Recitativo “Lumi non più, tergete quell’amor”",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "id": "ac6b5b86-8a73-4777-aad0-ca80676505da",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ],
+      "title": "Che vidi oh ciel, che vidi",
+      "type": "Cantata",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "id": "b6d423ca-6a57-40e4-9b8f-966405b65025",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 2. in B-flat major: II. Grave",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "Le donne de buon umore: I. Overture: Allegro",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Vincenzo Tommasini",
+            "id": "b5fc52b9-114c-4804-be56-68335077ac29",
+            "country": "IT",
+            "sort-name": "Tommasini, Vincenzo"
+          },
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "id": "b7da326a-40e5-4844-9ebd-90ef91cde7d5",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "be15b2e8-9587-49e5-8d7a-7fde0af23767",
+      "languages": [],
+      "title": "Canzoniere da Scarlatti - 3. Sonata in la minore, L. 222 / K. 404",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Sciarrino, Salvatore",
+            "country": "IT",
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "name": "Salvatore Sciarrino",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "bec02c06-63e1-4c17-92aa-fa2192c0a479",
+      "languages": [
+        "lat"
+      ],
+      "type": "Motet",
+      "title": "Iste confessor",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "language": "lat"
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0"
+        }
+      ],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        },
+        {
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Carl Tausig",
+            "id": "522580de-99ec-420d-80c4-ab85ec76e687",
+            "sort-name": "Tausig, Carl",
+            "country": "PL",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "type": "instrument arranger",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "source-credit": "",
+          "ended": false,
+          "attribute-credits": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "arr. of Scarlatti's K 9",
+      "type": "Sonata",
+      "title": "Pastorale in E minor",
+      "languages": [
+        "zxx"
+      ],
+      "id": "c11d516d-d0c5-4668-af94-9977bd40cd33",
+      "iswcs": []
+    },
+    {
+      "id": "c309d9ea-3ec7-4d9e-8aaf-b046add90cca",
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "title": "Salve Regina: VI. O clemens",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "language": "lat",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "lat",
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0",
+      "languages": [
+        "lat"
+      ],
+      "iswcs": [],
+      "id": "c983cbc3-2250-45a2-95ec-992a40ff1582",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Motet",
+      "title": "Domine, refugium factus es nobis"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "id": "c9e8f416-1863-4f11-a9b8-de36ac1aab41",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Pur nel sonno almen talora: I. Introduzione alla cantata"
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Salve Regina: II. Ad te clamamus",
+      "languages": [
+        "lat"
+      ],
+      "iswcs": [],
+      "id": "cc77ff52-ae46-4046-8434-b5b76477fb88",
+      "aliases": [],
+      "type-id": null,
+      "language": "lat",
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Che vidi oh ciel, che vidi: I. Recitativo “Che vidi oh ciel, che vidi”",
+      "languages": [
+        "ita"
+      ],
+      "iswcs": [],
+      "id": "ccf19350-cdf1-4059-903f-6a95fd07030b",
+      "aliases": [],
+      "language": "ita",
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "attributes": [],
+      "type": "Cantata",
+      "title": "Pur nel sonno almen talora",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "cd534649-9843-47d7-bf4a-a2218a5c81e6",
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 2. in B-flat major: I. Allegro",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "ce0d8485-8855-443f-a76d-87b1f60cca85",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "iswcs": [],
+      "id": "d06683f3-bdec-47a5-abc1-2f53c6c67a65",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Le donne de buon umore: VI. \"Cat's Fugue\" and Finale: Presto",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "b5fc52b9-114c-4804-be56-68335077ac29",
+            "name": "Vincenzo Tommasini",
+            "country": "IT",
+            "sort-name": "Tommasini, Vincenzo"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "aliases": [
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "Chorale Prelude, BWV 639 \"Ich ruf' zu dir, Herr Jesu Christ\"",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Chorale Prelude, BWV 639 \"Ich ruf' zu dir, Herr Jesu Christ\""
+        },
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Ich ruf' zu dir, Herr Jesu Christ",
+          "begin": null,
+          "name": "Ich ruf' zu dir, Herr Jesu Christ",
+          "ended": false
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Ich ruf'zu dir, Herr Jesu Christ, BWV 639",
+          "ended": false,
+          "name": "Ich ruf'zu dir, Herr Jesu Christ, BWV 639"
+        },
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Orgelbüchlein Choräle BWV 639, Ich Ruf, Zu Dir, Herr Jesu Christ'",
+          "begin": null,
+          "name": "Orgelbüchlein Choräle BWV 639, Ich Ruf, Zu Dir, Herr Jesu Christ'",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "F minor",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1713",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1715",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "name": "Johann Sebastian Bach",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "country": "DE"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Ich ruf zu dir, Herr Jesu Christ, BWV 639",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "d36844df-c927-3678-a1a4-5a47a7212220"
+    },
+    {
+      "aliases": [],
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "language": "zxx",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US",
+            "sort-name": "Fleck, Béla",
+            "name": "Béla Fleck",
+            "id": "e1a889b7-5e45-447f-baa0-b9c6cbc0d39f"
+          }
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "arr. Fleck",
+      "type": "Sonata",
+      "title": "Keyboard Sonata in C major, K. 159",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "d611eead-64bb-4e12-a139-c75f4d915c04"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "d84d1059-fce6-4562-896d-2f3172c0198f",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Pur nel sonno almen talora: II. Minuet"
+    },
+    {
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "language": "ita",
+      "aliases": [],
+      "attributes": [],
+      "title": "Piangete occhi dolenti",
+      "type": "Cantata",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "id": "d866c87e-fa85-4b4b-8b73-a41bb84c5efd",
+      "iswcs": [],
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "db0caad3-b7b2-4d9a-8868-e5af52818fb2",
+      "languages": [],
+      "type": null,
+      "title": "Messe \"De Madrid\" à 4 voix: Benedictus",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "id": "decbcd63-ce17-4b21-85bc-1847ef915931",
+      "languages": [],
+      "title": "Messe \"De Madrid\" à 4 voix: Et incarnatus est",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "dfe97367-599c-4c61-8996-21b756780f9f",
+      "languages": [
+        "ita"
+      ],
+      "title": "Piangete occhi dolenti: I. Recitativo “Piangete, piangete occhi dolenti”",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "language": "ita",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": []
+        }
+      ],
+      "title": "Pur nel sonno almen talora: III. Aria “Pur nel sonno almen talora”",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "iswcs": [],
+      "id": "dff38987-2566-4aee-95a5-10b41ce1b626",
+      "language": "ita",
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Vincenzo Tommasini",
+            "id": "b5fc52b9-114c-4804-be56-68335077ac29",
+            "sort-name": "Tommasini, Vincenzo",
+            "country": "IT"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Le donne de buon umore: III. Allegro",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "e0c04338-248d-4670-b98e-a48058bc3d2b"
+    },
+    {
+      "id": "e28c70d6-2172-4768-86f1-a871f036ed35",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 3. in G major: III. Allegro",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "e7c9da9c-7d89-4cc5-935a-5359dc14ad3f",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "id": "b5fc52b9-114c-4804-be56-68335077ac29",
+            "name": "Vincenzo Tommasini",
+            "country": "IT",
+            "sort-name": "Tommasini, Vincenzo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "Le donne de buon umore: IV. Andante",
+      "type": null,
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "e8ab15bc-2eed-4c05-80d5-ce9187def2d9",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "3 Sinfonias for Oboe, Strings & Continuo: No. 1. in G major: III. Minuet - Allegro",
+      "type": null,
+      "attributes": [],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "languages": [
+        "ita"
+      ],
+      "id": "ea61d584-6c90-4634-a7bb-7d40ba3d6eb1",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Pur nel sonno almen talora: IV. Recitativo “Pria dell’aurora o Fille”",
+      "type": null,
+      "attributes": [],
+      "language": "ita",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Sciarrino, Salvatore",
+            "name": "Salvatore Sciarrino",
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "Canzoniere da Scarlatti - 7. Sonata in sol maggiore, L. 445 / K. 153",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "eadedfc9-c376-41a5-84d6-c5b85c0c52a1"
+    },
+    {
+      "type-id": "9fe2ca27-80b6-3a27-8c2b-895ec7f87917",
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "Missa breve, \"La stella\"",
+      "type": "Mass",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "iswcs": [],
+      "id": "f0df08cf-e577-43a8-bbc2-b0bd1b01f960",
+      "languages": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "Messe \"De Madrid\" à 4 voix: Gloria",
+      "type": null,
+      "languages": [],
+      "id": "f17ec2d6-6b05-42cc-8005-186590c97428",
+      "iswcs": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "sort-name": "Sciarrino, Salvatore",
+            "name": "Salvatore Sciarrino",
+            "id": "78101aad-d417-4e39-b2b9-6779950d9c6b"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "Canzoniere da Scarlatti - 1. Sonata in la maggiore, L. 238 / K. 208",
+      "languages": [],
+      "iswcs": [],
+      "id": "f203e782-47ff-4837-b438-fa306ad03030",
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "value": "A minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type": "Key"
+        }
+      ],
+      "type-id": null,
+      "language": "lat",
+      "aliases": [],
+      "languages": [
+        "lat"
+      ],
+      "id": "f7347528-0a78-43d3-a350-5c121738ce33",
+      "iswcs": [],
+      "disambiguation": "for soprano, alto, and continuo",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Domenico Scarlatti",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "sort-name": "Scarlatti, Domenico",
+            "country": "IT"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Salve Regina",
+      "type": null
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": [],
+      "type": null,
+      "title": "30 essercizi per gravicembalo: No. 30, Fuga",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "IT",
+            "sort-name": "Scarlatti, Domenico",
+            "id": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+            "name": "Domenico Scarlatti",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "id": "f9674d05-fe3b-4db9-89c1-df769770ee1c",
+      "iswcs": [],
+      "languages": []
+    }
+  ],
+  "work-count": 761,
+  "work-offset": 0
+}

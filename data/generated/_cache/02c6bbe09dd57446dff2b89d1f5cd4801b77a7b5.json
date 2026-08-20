@@ -1,0 +1,5884 @@
+{
+  "works": [
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1882",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1882"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Silvestre, Paul-Armand",
+            "id": "62b575f8-8594-468f-9fe5-59f788ff62ee",
+            "disambiguation": "",
+            "name": "Paul-Armand Silvestre",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "language": "fra",
+      "title": "La Fée aux chansons, op. 27 no. 2",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "id": "01357a0d-0e7c-3540-9f26-4039832f7445",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "Masques et bergamasques, comédie musicale en 1 acte",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "027bee71-cd16-4d0d-a1a5-27a8fbbd9f3d",
+      "disambiguation": "original 8 part version",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Mazurka in B Flat Major, Op. 32",
+          "begin": null,
+          "name": "Mazurka in B Flat Major, Op. 32",
+          "locale": null
+        }
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": "1875",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": "1875"
+        }
+      ],
+      "title": "Mazurka in B‐flat major, op. 32",
+      "disambiguation": "",
+      "id": "07739f84-8bc8-4da1-af54-a21df1c16c9d",
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat major"
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "07d64888-b010-44f3-b746-d42236292f2a",
+      "languages": [],
+      "type": null,
+      "title": "Masques et bergamasques, comédie musicale en 1 acte : III. Madrigal",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "0844ad4a-1250-3440-85b0-f9f1d3850ad8",
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "language": "lat",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1881",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1881"
+        }
+      ],
+      "title": "Messe des Pêcheurs de Villerville: V. Agnus Dei",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "for voice, piano and string quintet",
+      "id": "0dd94969-599c-4373-b3d5-906df4e8879e",
+      "languages": [
+        "fra"
+      ],
+      "type": null,
+      "language": "fra",
+      "relations": [
+        {
+          "type": "arranger",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1898",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "begin": "1898"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "begin": "1892",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "artist": {
+            "name": "Paul Verlaine",
+            "disambiguation": "French poet",
+            "sort-name": "Verlaine, Paul",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "La Bonne Chanson, op. 61: VII. Donc, ce sera par un clair jour d'été",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [
+        {
+          "value": "D-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73"
+        }
+      ],
+      "disambiguation": "",
+      "id": "1454140e-b57b-3e32-b021-4630cf8cf4f3",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "end": "1894",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": "1894",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "Nocturne no. 6 en Ré bémol majeur, op. 63",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "arranger",
+          "begin": null,
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "US",
+            "disambiguation": "Australian composer 1882–1961",
+            "name": "Percy Grainger",
+            "id": "9d5a875f-9815-4384-9e4f-cd4ea4f2bc16",
+            "sort-name": "Grainger, Percy"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1878",
+          "begin": "1878",
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Nell, op. 18 no. 1",
+      "disambiguation": "arr. Percy Grainger for solo piano",
+      "id": "154f6cb9-0885-4e84-9d35-d4463bf65592",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "16c0644b-2551-344a-818f-41e572e145f2",
+      "attributes": [
+        {
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type": "Key",
+          "value": "B minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1908",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "begin": "1908",
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "Nocturne no. 9 en Si mineur, op. 97"
+    },
+    {
+      "id": "1a2088a2-3f76-421e-b52a-a098e30a0861",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "lat",
+      "title": "Messe basse: III. Benedictus",
+      "aliases": [],
+      "languages": [
+        "lat"
+      ],
+      "type": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "1df8aa33-2b57-3221-958c-13e3ff14cf5a",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "begin": "1919",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1919",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "",
+            "name": "Baronne Renée de Brimont",
+            "id": "8c183ab9-6835-4804-9d79-aeabd68b2a95",
+            "sort-name": "Brimont, Baronne Renée de",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "title": "Mirages, op. 113: 1. Cygne sur l'eau",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "language": "fra",
+      "relations": [
+        {
+          "begin": "1914",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1914",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person",
+            "sort-name": "Lerberghe, Charles van",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "name": "Charles van Lerberghe",
+            "disambiguation": ""
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Le Jardin clos, op. 106: 6. Dans la pénombre",
+      "disambiguation": "",
+      "id": "1e776b2f-dfad-3b9d-9477-e81a1a147e8b",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "1faa12e6-6f20-35cb-9c1d-0e9bcaaeea48",
+      "disambiguation": "for voice and piano",
+      "language": "fra",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": "1894",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": "1892"
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "sort-name": "Verlaine, Paul",
+            "disambiguation": "French poet",
+            "name": "Paul Verlaine",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null
+        }
+      ],
+      "title": "La Bonne Chanson, op. 61: VI. Avant que tu ne t'en ailles",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "disambiguation": "",
+      "id": "1ffa551c-7064-4aa9-b8d6-536c746c431b",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "title": "Masques et bergamasques, comédie musicale en 1 acte : II. Pastorale",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "title": "Les Berceaux, op. 23, no. 1",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "id": "20fb1e00-647b-4472-9bea-eea6002004af"
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "type": null,
+      "title": "La Naissance de Vénus, op. 29",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1882",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1882"
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Collin, Paul",
+            "id": "11b43ff8-cf74-49f8-95c9-c6944f4dfcd5",
+            "disambiguation": "French poet",
+            "name": "Paul Collin",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "language": "fra",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "234f7f20-31a4-48f1-9004-98ff12b167ce"
+    },
+    {
+      "type-id": null,
+      "language": "lat",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "Messe basse: I. Kyrie",
+      "aliases": [],
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "id": "23c10a02-1590-4d1e-99f2-2e1741c4d840",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "245e704a-06fb-31fe-8f75-20ce4d0f388b",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [
+        {
+          "name": "Les Roses d'lsphan, op. 39 no. 4",
+          "locale": null,
+          "sort-name": "Les Roses d'lsphan, op. 39 no. 4",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null,
+          "begin": null,
+          "sort-name": "Les roses d'Ispahan",
+          "locale": null,
+          "name": "Les roses d'Ispahan"
+        }
+      ],
+      "relations": [
+        {
+          "end": "1884",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": "1884",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "53ef06f1-0aa9-44c7-ab5d-d49fb9b0df67",
+            "sort-name": "Lisle, Leconte de",
+            "name": "Leconte de Lisle",
+            "disambiguation": ""
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "fra",
+      "title": "Les Roses d'lspahan, op. 39 no. 4",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "24924014-21da-414f-bee4-0ba6d9834d66",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "lat",
+      "title": "Messe basse: II. Sanctus",
+      "aliases": [],
+      "languages": [
+        "lat"
+      ],
+      "type": null
+    },
+    {
+      "relations": [
+        {
+          "begin": "1914",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1914",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "BE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Lerberghe, Charles van",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "disambiguation": "",
+            "name": "Charles van Lerberghe"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "title": "Le Jardin clos, op. 106: 3. La messagère",
+      "language": "fra",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "id": "2a617cc6-e4c4-35a1-9202-665590146219",
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "Masques et bergamasques, comédie musicale en 1 acte : VII. Gavotte",
+      "disambiguation": "",
+      "id": "2ac52b7d-b272-4866-a4bb-bbb12268b2c3",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "id": "2bc809ad-3848-3ece-80ee-fdf35f02b3da",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1910",
+          "begin": "1906",
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "BE"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95: No. 2. Prima verba",
+      "aliases": [
+        {
+          "name": "La Chanson d'Eve Op. 95: 2. Prima verba",
+          "locale": null,
+          "sort-name": "La Chanson d'Eve Op. 95: 2. Prima verba",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song"
+    },
+    {
+      "type-id": "45c0b285-6de1-33c5-a45b-ac980f2b0129",
+      "language": "fra",
+      "relations": [
+        {
+          "begin": "1919",
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1919",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Silvestre, Paul-Armand",
+            "id": "62b575f8-8594-468f-9fe5-59f788ff62ee",
+            "name": "Paul-Armand Silvestre",
+            "disambiguation": ""
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Madrigal, op. 35",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Madrigal",
+      "id": "2c464fb6-9398-4480-a894-c1650639eaea",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "type": null,
+      "title": "La Bonne Chanson, op. 61: VIII. N'est-ce pas ?",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": "1898",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "begin": "1898",
+          "ended": true,
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "begin": "1892",
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Verlaine, Paul",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "name": "Paul Verlaine",
+            "disambiguation": "French poet"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "language": "fra",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "for voice, piano and string quintet",
+      "id": "2f5f1675-7c00-4cc3-9361-ff82cf2bf862"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "2fb83e2b-8031-456b-8c77-77844a878e5c",
+      "type": "Song-cycle",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Charles van Lerberghe",
+            "disambiguation": "",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "type": "Person",
+            "country": "BE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "33c0c72f-2e91-3177-a464-cfa813f2b40d",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "language": "fra",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1887",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1887"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Auguste Villiers de l'Isle-Adam",
+            "disambiguation": "",
+            "id": "6809bf3e-f258-4c78-8a9d-f872bc198885",
+            "sort-name": "Villiers de l'Isle-Adam, Auguste"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "title": "Les Présents, op. 46 no. 1",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "3711bd0d-ae4f-3e10-8de1-b8a7432d08c9",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "2b41bd31-464c-3202-9c10-6fbc11a5ee83",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C-sharp minor"
+        }
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1898",
+          "begin": "1898",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "Nocturne no. 7 en Ut dièse mineur, op. 74",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null
+    },
+    {
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Le papillon et la fleur, op. 1 no. 1",
+          "begin": null,
+          "sort-name": "Le papillon et la fleur, op. 1 no. 1",
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "language": "fra",
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1861",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1861",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "c0c99c8f-4779-4c35-9497-67d60a73310a",
+            "sort-name": "Hugo, Victor",
+            "disambiguation": "French poet and novelist",
+            "name": "Victor Hugo"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Le Papillon et la fleur, op. 1 no. 1",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "id": "3870dfe2-a5a2-3bd1-8f5f-1ba7c236389c",
+      "disambiguation": ""
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1904",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1904",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          }
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "",
+            "name": "Paul-Armand Silvestre",
+            "sort-name": "Silvestre, Paul-Armand",
+            "id": "62b575f8-8594-468f-9fe5-59f788ff62ee"
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "language": "fra",
+      "title": "Le plus doux chemin, op. 87 no. 1",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "3ad9ff3e-c2ba-3207-b423-24bcedf13086",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "title": "Le Jardin clos, op. 106: 2. Quand tu plonges tes yeux dans mes yeux",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1914",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1914"
+        },
+        {
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person"
+          },
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "id": "3e52caae-df71-37af-a5aa-bff9681cb6c1",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "lat",
+      "title": "Messe basse: IV. Agnus Dei",
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "id": "3f95ff9c-7760-4031-837c-44763ce21d47",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "4186d4a3-8758-40dd-b945-ba8bc1c645b6",
+      "disambiguation": "catch-all for arrangements",
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Le Secret, op. 23, no. 3",
+      "type": null,
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "462fb304-ea22-4752-a1f1-50c33686cc62",
+      "languages": [
+        "fra"
+      ],
+      "type": null,
+      "title": "Les Djinns, op. 12",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "begin": "1875",
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1875",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        },
+        {
+          "ended": false,
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "id": "c0c99c8f-4779-4c35-9497-67d60a73310a",
+            "sort-name": "Hugo, Victor",
+            "disambiguation": "French poet and novelist",
+            "name": "Victor Hugo"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "fra",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [
+        {
+          "name": "La Chanson d'Eve Op. 95: 6. Eau vivante",
+          "locale": null,
+          "sort-name": "La Chanson d'Eve Op. 95: 6. Eau vivante",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "language": "fra",
+      "relations": [
+        {
+          "begin": "1906",
+          "end": "1910",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "BE"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "title": "La Chanson d'Ève, op. 95: No. 6. Eau vivante",
+      "disambiguation": "",
+      "id": "47ff3b60-3bd6-367f-96a6-ed13ad1eb4ed",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "4d4e4202-78c7-37f2-91fc-fda8fe550891",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "title": "La Rose, op. 51 no. 4",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1890",
+          "begin": "1890",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "",
+            "name": "Leconte de Lisle",
+            "id": "53ef06f1-0aa9-44c7-ab5d-d49fb9b0df67",
+            "sort-name": "Lisle, Leconte de",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "language": "fra",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1910",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1906",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "BE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Lerberghe, Charles van",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "name": "Charles van Lerberghe",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95: No. 10. O mort, poussière d'étoiles",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "La Chanson d'Eve Op. 95: 10. O mort, poussière d'étoiles",
+          "begin": null,
+          "sort-name": "La Chanson d'Eve Op. 95: 10. O mort, poussière d'étoiles",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "4ee2545d-2be5-3841-b568-0b4554eccc67"
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1892",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Verlaine, Paul",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "disambiguation": "French poet",
+            "name": "Paul Verlaine"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "language": "fra",
+      "title": "La Bonne Chanson, op. 61: VII. Donc, ce sera par un clair jour d'été",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "id": "4ee5c22a-2a61-397a-8926-2db9953de9c9",
+      "disambiguation": "for voice and piano"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "560a731f-1acd-33f2-b07c-61a99ed79548",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1879",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "begin": "1879"
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "id": "e4484609-4511-47e1-aa16-4739f7ff56b9",
+            "sort-name": "Prudhomme, Sully",
+            "name": "Sully Prudhomme",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "language": "fra",
+      "title": "Les Berceaux, op. 23 no. 1",
+      "aliases": [
+        {
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "sort-name": "Les Berceaux",
+          "begin": null,
+          "name": "Les Berceaux",
+          "locale": null
+        }
+      ],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "language": "fra",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1888",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888"
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Richepin, Jean",
+            "id": "b7435ae6-e142-42c1-b7c7-e1177e3aef6d",
+            "disambiguation": "",
+            "name": "Jean Richepin"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Larmes, op. 51 no. 1",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "5819f7de-6219-370e-9958-6d59361bd5b1"
+    },
+    {
+      "id": "5a04a75b-b680-4bfe-aee5-b30ce59f39d3",
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "La Chanson du pêcheur (Lamento), op. 4, no. 1",
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "disambiguation": "",
+      "id": "5a698dce-ea23-4c5b-9ff3-0cc9ee575c7e",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01",
+      "languages": [],
+      "type": "Overture",
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "Masques et bergamasques, comédie musicale en 1 acte : I. Ouverture",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "5b5d2077-5bbb-3cb8-8513-2dc47b16af01",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "title": "Mai, op. 1 no. 2",
+      "relations": [
+        {
+          "begin": "1862",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1862",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Hugo, Victor",
+            "id": "c0c99c8f-4779-4c35-9497-67d60a73310a",
+            "disambiguation": "French poet and novelist",
+            "name": "Victor Hugo",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "language": "fra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "fra",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1904",
+          "begin": "1904",
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "sort-name": "Silvestre, Paul-Armand",
+            "id": "62b575f8-8594-468f-9fe5-59f788ff62ee",
+            "name": "Paul-Armand Silvestre",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Le ramier, op. 87 no. 2",
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "name": "Le Ramier (madrigal), op. 87 no. 2",
+          "begin": null,
+          "sort-name": "Le Ramier (madrigal), op. 87 no. 2"
+        }
+      ],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "id": "5bdd393a-e1b5-47fe-8fcb-b1e0f8410f2c",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1903",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1903",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "Morceau de concours pour violon & piano (Concours 1903)",
+      "aliases": [
+        {
+          "sort-name": "Morceau de lecture à vue pour violon et piano en sol mineur",
+          "begin": null,
+          "name": "Morceau de lecture à vue pour violon et piano en sol mineur",
+          "locale": null,
+          "type": "Search hint",
+          "ended": false,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "5e39d3ac-f3c7-4254-b669-d3d74f4ca545",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "5f6754a9-0a20-3d2a-849f-9c417931b0b7",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "language": "fra",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1910",
+          "begin": "1906",
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "disambiguation": "",
+            "name": "Charles van Lerberghe"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "La Chanson d'Ève, op. 95: No. 7. Veilles-tu, ma senteur de soleil ?",
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "name": "La Chanson d'Eve Op. 95: 7. Veilles-tu, ma senteur de soleil ?",
+          "begin": null,
+          "sort-name": "La Chanson d'Eve Op. 95: 7. Veilles-tu, ma senteur de soleil ?"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "5fcf0ab0-8a43-49db-a213-c2e8521f7ae5",
+      "disambiguation": "for voice, piano and string quintet",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "title": "La Bonne Chanson, op. 61: V. J'ai presque peur, en vérité",
+      "relations": [
+        {
+          "ended": true,
+          "type": "arranger",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "end": "1898",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "begin": "1898"
+        },
+        {
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1894",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1892",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Paul Verlaine",
+            "disambiguation": "French poet",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "sort-name": "Verlaine, Paul"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "language": "fra",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": null
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "Masques et bergamasques, comédie musicale en 1 acte : VIII. Pavane",
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "62c4df05-a8a5-4912-a801-df7d042e5b5f",
+      "disambiguation": ""
+    },
+    {
+      "id": "66752fe8-449c-3bd4-b7c4-368836108a43",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "fra",
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1914",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1914",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "name": "Charles van Lerberghe",
+            "disambiguation": ""
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Le Jardin clos, op. 106: 1. Exaucement",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "694394ef-a44c-3497-84d4-42d9b650ed37",
+      "disambiguation": "",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1897",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1897"
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Lisle, Leconte de",
+            "id": "53ef06f1-0aa9-44c7-ab5d-d49fb9b0df67",
+            "name": "Leconte de Lisle",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "title": "Le Parfum impérissable, op. 76 no. 1",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "7252ede5-c512-47ca-b8b9-23e40efbde7c",
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "title": "Masques et bergamasques, comédie musicale en 1 acte : V. Menuet",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "81ef85d8-47a5-4eb4-8661-31c7d2d979ff",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1919",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": "1919"
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "name": "Baronne Renée de Brimont",
+            "disambiguation": "",
+            "id": "8c183ab9-6835-4804-9d79-aeabd68b2a95",
+            "sort-name": "Brimont, Baronne Renée de",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "title": "Mirages, op. 113",
+      "language": "fra",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song-cycle",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3"
+    },
+    {
+      "disambiguation": "",
+      "id": "84141012-7623-3382-a469-3e9ca6189b46",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "language": "fra",
+      "relations": [
+        {
+          "begin": "1919",
+          "end": "1919",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Baronne Renée de Brimont",
+            "disambiguation": "",
+            "id": "8c183ab9-6835-4804-9d79-aeabd68b2a95",
+            "sort-name": "Brimont, Baronne Renée de"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "Mirages, op. 113: 3. Jardin nocturne"
+    },
+    {
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "Nell, op. 18, no. 1",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "catch-all for arrangements",
+      "id": "844c8c8c-2708-4328-a065-7cf69037280e"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "85b675f1-eb0b-44bd-9659-5fcc47c6a1c1",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "language": "fra",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1881",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1881"
+        }
+      ],
+      "title": "Le Ruisseau, op. 22",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "begin": "1906",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1910",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "BE"
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95: No. 4. Comme Dieu rayonne",
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null,
+          "begin": null,
+          "sort-name": "La Chanson d'Eve Op. 95: 4. Comme Dieu rayonne",
+          "locale": null,
+          "name": "La Chanson d'Eve Op. 95: 4. Comme Dieu rayonne"
+        }
+      ],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "id": "872cddc4-ed5d-3c19-aaa9-f6986bae7ce6",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1884",
+          "end": "1884",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward"
+        }
+      ],
+      "title": "Nocturne no. 5 en Si bémol majeur, op. 37",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "87935a10-88e3-3b3c-88f1-348cab625918",
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "8a4ab2c6-8a2d-4bc0-b079-57834a6a07ff",
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "aliases": [],
+      "title": "Marie, mater gratiae, op. 47 no. 2",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": "1888"
+        }
+      ],
+      "language": "lat",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "8b91e236-71b2-344a-904b-4b4d7ddc7249",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "language": "fra",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1919",
+          "begin": "1919"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Brimont, Baronne Renée de",
+            "id": "8c183ab9-6835-4804-9d79-aeabd68b2a95",
+            "disambiguation": "",
+            "name": "Baronne Renée de Brimont",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "title": "Mirages, op. 113: 2. Reflets dans l’eau",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1903",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1903",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "Morceau de concours pour violon & piano",
+      "disambiguation": "catch-all for arrangements",
+      "id": "8dd06b09-84a4-4f93-ad51-318ba04cd755",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "Belgian playwriter & poet",
+            "name": "Maurice Maeterlinck",
+            "id": "aaef1f8c-2cc7-4ae1-8899-da18796c4e84",
+            "sort-name": "Maeterlinck, Maurice",
+            "type": "Person",
+            "country": "BE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "translator",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "name": "John William Mackail",
+            "disambiguation": "",
+            "id": "4e573f9f-de20-4924-94d7-a7619ae89029",
+            "sort-name": "Mackail, John William"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "language": "eng",
+      "title": "Mélisande's Song, op. posth.",
+      "disambiguation": "",
+      "id": "9804f6fe-456f-3ffc-bb0d-a99f8a341a50",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "997d2dd5-4481-4c2d-9dc9-90eed0033b4e",
+      "disambiguation": "for voice, piano and string quintet",
+      "language": "fra",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "arranger",
+          "begin": "1898",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "end": "1898",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          }
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1894",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1892",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "name": "Paul Verlaine",
+            "disambiguation": "French poet",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "sort-name": "Verlaine, Paul",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "title": "La Bonne Chanson, op. 61: VI. Avant que tu ne t'en ailles",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "id": "99ebee5a-d293-31d5-86a0-a517a110a06b",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "end": "1881",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": "1881",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "62b575f8-8594-468f-9fe5-59f788ff62ee",
+            "sort-name": "Silvestre, Paul-Armand",
+            "name": "Paul-Armand Silvestre",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "fra",
+      "title": "Le Secret, op. 23 no. 3"
+    },
+    {
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "Libera Me",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "9b9e80b8-1e84-4712-8fc3-c5417ee2e732"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "a1ba283c-8e63-48a0-939d-253db73b2712",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song-cycle",
+      "language": "fra",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1914",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "begin": "1914",
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "name": "Charles van Lerberghe",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Le Jardin clos, op. 106",
+      "aliases": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3"
+    },
+    {
+      "aliases": [],
+      "language": "fra",
+      "relations": [
+        {
+          "end": "1919",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": "1919",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "sort-name": "Brimont, Baronne Renée de",
+            "id": "8c183ab9-6835-4804-9d79-aeabd68b2a95",
+            "name": "Baronne Renée de Brimont",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "title": "Mirages, op. 113: 4. Danseuse",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "id": "a4295553-023d-37ce-9142-6f72bdf25068",
+      "disambiguation": ""
+    },
+    {
+      "language": "fra",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1914",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1914",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "BE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "name": "Charles van Lerberghe",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "title": "Le Jardin clos, op. 106: 5. Dans la Nymphée",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "id": "a626c715-49bb-39a8-ab51-bfac1a1ad4bd",
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "a6b535f1-19df-4c35-a741-14735a7ce57f",
+      "disambiguation": "",
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": null,
+      "title": "Masques et bergamasques, comédie musicale en 1 acte : VI. Clair de lune",
+      "type": null,
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "id": "a78cfb80-212b-484f-a1b2-2efdf50e6127",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "Mai, op. 1 no. 2"
+    },
+    {
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1894",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1892"
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "sort-name": "Verlaine, Paul",
+            "disambiguation": "French poet",
+            "name": "Paul Verlaine",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "language": "fra",
+      "title": "La Bonne Chanson, op. 61: VIII. N'est-ce pas ?",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "id": "aaabf37a-8ca2-3dc8-8700-a38e6a075e8e",
+      "disambiguation": "for voice and piano"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "ad403a6b-b5a3-3441-8aff-da9f1323f40e",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "begin": "1906",
+          "end": "1910",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "BE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95: No. 8. Dans un parfum de roses blanches",
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "name": "La Chanson d'Eve Op. 95: 8. Dans un parfum de roses blanches",
+          "begin": null,
+          "sort-name": "La Chanson d'Eve Op. 95: 8. Dans un parfum de roses blanches"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "disambiguation": "",
+      "id": "ad422446-7e41-32ca-b9d3-788d3157df69",
+      "attributes": [
+        {
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type": "Key",
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1884",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1884",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Nocturne no. 4 en Mi bémol majeur, op. 36"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "aeffcddf-0f8b-3f1c-bc60-c80a7f32382b",
+      "disambiguation": "",
+      "aliases": [],
+      "language": "fra",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1914",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1914",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "sort-name": "Lerberghe, Charles van",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "type": "Person",
+            "country": "BE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "title": "Le Jardin clos, op. 106: 4. Je me poserai sur ton coeur",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type": "Mass",
+      "languages": [
+        "lat"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1881",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1881",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "Messe basse",
+      "language": "lat",
+      "type-id": "9fe2ca27-80b6-3a27-8c2b-895ec7f87917",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "b0b85f7e-51cd-422e-ae3c-75ab645f233a"
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "Morceau de concours pour flûte et piano (Concours 1898)",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "b63a0356-2a06-4039-b4b3-d94d1cc3f217",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          }
+        }
+      ],
+      "title": "La Passion, N. 109 : Prélude",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "b6aafd16-224a-43d0-9262-04b221a059fd",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1881",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1881"
+        }
+      ],
+      "language": "zxx",
+      "title": "Nocturne no. 2 en Si majeur, op. 33 no. 2",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "b7e79cf2-1445-346c-98a9-da143d0ef94a",
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B major"
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "b9e96437-6bb3-3322-9155-c4f19fcc1480",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1906",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1906",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person",
+            "id": "8c3e1891-a1b9-4223-bb6b-d99b514abd98",
+            "sort-name": "Dominique, Jean",
+            "name": "Jean Dominique",
+            "disambiguation": ""
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "title": "Le Don silencieux, op. 92",
+      "language": "fra",
+      "aliases": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "title": "La Fée aux chansons",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "writer",
+          "begin": null,
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+        },
+        {
+          "ended": false,
+          "type": "writer",
+          "target-credit": "Armand Sylvestre",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "name": "Paul-Armand Silvestre",
+            "disambiguation": "",
+            "sort-name": "Silvestre, Paul-Armand",
+            "id": "62b575f8-8594-468f-9fe5-59f788ff62ee",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null
+        }
+      ],
+      "language": "fra",
+      "disambiguation": "",
+      "id": "bbbbd566-fdbd-420e-b599-0e56beeda068",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "id": "bc722ca7-d9d4-46c0-a899-eb7bbcdadff1",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "Le Papillon et la fleur, op. 1 no. 1",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "La Chanson d'Eve Op. 95: 3. Roses ardentes",
+          "locale": null,
+          "sort-name": "La Chanson d'Eve Op. 95: 3. Roses ardentes",
+          "begin": null
+        }
+      ],
+      "relations": [
+        {
+          "begin": "1906",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1910",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Lerberghe, Charles van",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95: No. 3. Roses ardentes",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "id": "bcaa5ea6-54dd-35cc-8dd9-a61cb8627273",
+      "disambiguation": ""
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1892",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1894"
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Verlaine, Paul",
+            "id": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+            "disambiguation": "French poet",
+            "name": "Paul Verlaine"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "fra",
+      "title": "La Bonne Chanson, op. 61: V. J'ai presque peur, en vérité",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "for voice and piano",
+      "id": "bd79d8ff-d512-38dd-9c44-03bd73d713e5"
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1881",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1881"
+        }
+      ],
+      "language": "lat",
+      "title": "Messe des Pêcheurs de Villerville: II. Gloria. Benedictus",
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "c037ab55-a728-3893-ab23-6c0d8389fee0",
+      "disambiguation": ""
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type": "Key",
+          "value": "A-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "c82ea9e9-8802-3c87-a181-af6fbaca9638",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1883",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1883",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          }
+        }
+      ],
+      "title": "Nocturne no. 3 en La bémol majeur, op. 33 no. 3",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "cc0b9853-114b-359f-9835-37ddfff64f7a",
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1871",
+          "end": "1871",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Charles Baudelaire",
+            "disambiguation": "",
+            "sort-name": "Baudelaire, Charles",
+            "id": "a6985818-3431-4e4f-a7e9-0d375fdb40f1"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "title": "La Rançon, op. 8 no. 2",
+      "language": "fra",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "La rançon",
+          "begin": null,
+          "sort-name": "La rançon",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null
+        }
+      ],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1908",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1908",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "Nocturne no. 10 en Mi mineur, op. 99",
+      "language": "zxx",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B minor"
+        }
+      ],
+      "disambiguation": "",
+      "id": "cc8af0ed-b00c-3206-9f23-2ada041217c2"
+    },
+    {
+      "id": "ccd3cefc-bd08-431c-ab9f-798c79ef4041",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null
+        }
+      ],
+      "title": "Masques et bergamasques, comédie musicale en 1 acte : IV. Le plus doux chemin",
+      "language": null,
+      "type": null,
+      "languages": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1870",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
+          },
+          "begin": "1870",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "ended": false,
+          "type": "lyricist",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "",
+            "name": "Théophile Gautier",
+            "id": "be583896-ebdf-4a5d-8d70-edbacdb487b0",
+            "sort-name": "Gautier, Théophile"
+          },
+          "begin": null
+        }
+      ],
+      "language": "fra",
+      "title": "Les Matelots, op. 2 no. 2",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "id": "d6ff8445-618c-34ee-ac93-d8bce6390c77",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "id": "db4fd90f-fccc-3b56-84f4-ccc2ab5132ff",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "lat"
+      ],
+      "type": null,
+      "language": "lat",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "begin": "1881",
+          "end": "1881",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward"
+        }
+      ],
+      "title": "Messe des Pêcheurs de Villerville: III. Sanctus",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "dcdfce99-88fb-3ced-a182-0c01eed73d53",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "language": "fra",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1914",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1914"
+        },
+        {
+          "ended": false,
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "country": "BE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null
+        }
+      ],
+      "title": "Le Jardin clos, op. 106: 8. Inscription sur le sable",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1884",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1884"
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Silvestre, Paul-Armand",
+            "id": "62b575f8-8594-468f-9fe5-59f788ff62ee",
+            "disambiguation": "",
+            "name": "Paul-Armand Silvestre"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "language": "fra",
+      "title": "Le Pays des rêves, op. 39 no. 3",
+      "disambiguation": "",
+      "id": "dfd62f48-0708-35e5-b087-aaf3b70c62b8",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1914",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1914"
+        },
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type": "Person",
+            "country": "BE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Charles van Lerberghe",
+            "disambiguation": "",
+            "sort-name": "Lerberghe, Charles van",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "language": "fra",
+      "title": "Le Jardin clos, op. 106: 7. Il m'est cher, amour, le bandeau",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "id": "e17fd050-0e45-35a0-aca8-75116c14afc3",
+      "disambiguation": ""
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "La Chanson d'Eve Op. 95: 5. L'aube blanche",
+          "locale": null,
+          "name": "La Chanson d'Eve Op. 95: 5. L'aube blanche",
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1910",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1906",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person",
+            "sort-name": "Lerberghe, Charles van",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "name": "Charles van Lerberghe",
+            "disambiguation": ""
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95: No. 5. L'Aube blanche",
+      "disambiguation": "",
+      "id": "e2a89578-fded-36a8-97cc-511b3adc5743",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "id": "e4e6d901-4f0e-31a6-bc9e-78dac1c06676",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "fra",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR",
+            "disambiguation": "",
+            "name": "Leconte de Lisle",
+            "sort-name": "Lisle, Leconte de",
+            "id": "53ef06f1-0aa9-44c7-ab5d-d49fb9b0df67"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "Lydia, op. 4 no. 2",
+      "aliases": [],
+      "languages": [
+        "fra"
+      ],
+      "type": "Song"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "ec7bea46-a3f1-32ae-8e09-ce73aea28cfe",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1910",
+          "begin": "1906",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Lerberghe, Charles van",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "name": "Charles van Lerberghe",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "BE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95: No. 1. Paradis",
+      "aliases": [
+        {
+          "name": "La Chanson d'Ève, Op. 95 No. 1: Paradis",
+          "locale": null,
+          "sort-name": "La Chanson d'Ève, Op. 95 No. 1: Paradis",
+          "begin": null,
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "edac3fb4-df3a-4642-818c-e9e5fe6b1753",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "9fe2ca27-80b6-3a27-8c2b-895ec7f87917",
+      "title": "Messe des Pêcheurs de Villerville",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Messager, André",
+            "id": "7d3968cf-a36a-402f-bcb2-4f967d39d642",
+            "disambiguation": "French composer",
+            "name": "André Messager"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "lat",
+      "aliases": [],
+      "languages": [
+        "lat"
+      ],
+      "type": "Mass"
+    },
+    {
+      "id": "f377bd11-f71d-3067-bb1f-323bd16055f1",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "language": "fra",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1902",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1902"
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "Catulle Mendès",
+            "disambiguation": "",
+            "id": "1c058881-4500-4c61-8bf3-e85dc8ca1d45",
+            "sort-name": "Mendès, Catulle",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "La fleur qui va sur l’eau, op. 85 no. 2",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ]
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "for voice and orchestra",
+      "id": "f6ae308d-1fcd-4f8f-8eea-41ce7fb7acd6",
+      "type": "Song",
+      "languages": [
+        "fra"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré"
+          },
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "orchestrator",
+          "ended": false
+        }
+      ],
+      "language": "fra",
+      "title": "Les Roses d'lspahan, op. 39 no. 4",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "fra"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1906",
+          "artist": {
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1910",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "name": "Charles van Lerberghe",
+            "id": "38653cbe-eb22-4c71-abc8-fe0001c8a124",
+            "sort-name": "Lerberghe, Charles van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "BE"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null
+        }
+      ],
+      "language": "fra",
+      "title": "La Chanson d'Ève, op. 95: No. 9. Crépuscule",
+      "aliases": [
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "name": "La Chanson d'Ève, Op. 95 No. 9: Crépuscule",
+          "locale": null,
+          "sort-name": "La Chanson d'Ève, Op. 95 No. 9: Crépuscule",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "f931e937-c825-305f-8f5c-37dc06b963bb",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [
+        {
+          "sort-name": "Nocturne No.1, op.33 No.1",
+          "begin": null,
+          "name": "Nocturne No.1, op.33 No.1",
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "type": null,
+          "ended": false
+        },
+        {
+          "type": "Work name",
+          "ended": false,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "name": "Nocturne no. 1 in E-flat minor, op. 33",
+          "locale": null,
+          "sort-name": "Nocturne no. 1 in E-flat minor, op. 33",
+          "begin": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Nocturne no. 1 in E-flat minor, op. 33 no. 1",
+          "locale": null,
+          "name": "Nocturne no. 1 in E-flat minor, op. 33 no. 1",
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "ended": false,
+          "type": "Work name"
+        }
+      ],
+      "title": "Nocturne no. 1 en Mi bémol mineur, op. 33 no. 1",
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "French composer",
+            "name": "Gabriel Fauré",
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "type": "Person",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1875",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1875",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E-flat minor"
+        }
+      ],
+      "iswcs": [],
+      "id": "fab25ebc-c4b0-383b-833b-72bd7797edc1",
+      "disambiguation": ""
+    },
+    {
+      "attributes": [
+        {
+          "type": "SADAIC ID",
+          "value": "803280",
+          "type-id": "d8aa6512-314a-478d-bd30-e8d7411509cb"
+        },
+        {
+          "value": "8129608J",
+          "type-id": "cd76035f-b94e-4e47-850d-aa2cd825d1a6",
+          "type": "PRS tune code"
+        },
+        {
+          "type": "COMPASS ID",
+          "value": "1984669",
+          "type-id": "5ea37343-be89-4cd0-8a37-f471738df641"
+        },
+        {
+          "value": "8945904",
+          "type-id": "b66d6f47-2a58-4bc1-ac75-b44c47a198f8",
+          "type": "APDAYC ID"
+        },
+        {
+          "type": "APA ID",
+          "type-id": "84afca1d-80dc-4d44-8d7a-e1e84e70aa65",
+          "value": "5266141"
+        },
+        {
+          "type": "ASCAP ID",
+          "value": "440333266",
+          "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76"
+        }
+      ],
+      "iswcs": [
+        "T-900.266.041-5"
+      ],
+      "id": "fbd2c22f-2be2-40fa-b8e6-5becd2b763e5",
+      "disambiguation": "",
+      "aliases": [],
+      "language": "eng",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Dennis, Cathy",
+            "id": "aee63f14-ab80-4b37-86e4-d06fe05a898c",
+            "disambiguation": "",
+            "name": "Cathy Dennis"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Fauré, Gabriel",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "name": "Gabriel Fauré",
+            "disambiguation": "French composer",
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "25031f0b-160d-4b10-99a4-0d1a478910a0",
+            "sort-name": "Fredenucci, Jean",
+            "disambiguation": "",
+            "name": "Jean Fredenucci"
+          },
+          "begin": null
+        },
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "country": "FR",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Ray, Norma",
+            "id": "830580bc-ce96-4303-bb91-662ce85ae0ce",
+            "disambiguation": "",
+            "name": "Norma Ray"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "artist": {
+            "disambiguation": "UK electronic producer/keyboardist, member of Republica",
+            "name": "Andy Todd",
+            "id": "a3b5ce2d-9b34-4fd9-8b5e-a16881498101",
+            "sort-name": "Todd, Andy",
+            "type": "Person",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "",
+            "name": "Cathy Dennis",
+            "id": "aee63f14-ab80-4b37-86e4-d06fe05a898c",
+            "sort-name": "Dennis, Cathy",
+            "type": "Person",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Jean Fredenucci",
+            "disambiguation": "",
+            "sort-name": "Fredenucci, Jean",
+            "id": "25031f0b-160d-4b10-99a4-0d1a478910a0",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "FR"
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Ray, Norma",
+            "id": "830580bc-ce96-4303-bb91-662ce85ae0ce",
+            "name": "Norma Ray",
+            "disambiguation": ""
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "type": "Person",
+            "sort-name": "Todd, Andy",
+            "id": "a3b5ce2d-9b34-4fd9-8b5e-a16881498101",
+            "name": "Andy Todd",
+            "disambiguation": "UK electronic producer/keyboardist, member of Republica"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "title": "Natural",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    }
+  ],
+  "work-count": 591,
+  "work-offset": 200
+}

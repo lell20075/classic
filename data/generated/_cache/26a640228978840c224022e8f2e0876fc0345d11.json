@@ -1,0 +1,5971 @@
+{
+  "work-count": 2119,
+  "work-offset": 200,
+  "works": [
+    {
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": "en",
+          "type-id": null,
+          "primary": true,
+          "sort-name": "6 Piano Pieces, op. 118: No. 4. Intermezzo in F minor. Allegretto un poco agitato",
+          "begin": null,
+          "name": "6 Piano Pieces, op. 118: No. 4. Intermezzo in F minor. Allegretto un poco agitato",
+          "ended": false
+        },
+        {
+          "ended": false,
+          "name": "Klavierstücke, Intermezzo in F minor, Op. 118 No. 4: Allegretto un poco agitato",
+          "sort-name": "Klavierstücke, Intermezzo in F minor, Op. 118 No. 4: Allegretto un poco agitato",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "F minor"
+        }
+      ],
+      "type": null,
+      "title": "6 Klavierstücke, op. 118: Nr. 4. Intermezzo in f-Moll. Allegretto un poco agitato",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "07b91e3a-3fd0-3012-90bd-0c0c378d2634",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1853",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1853",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "name": "Joseph von Eichendorff",
+            "country": "DE",
+            "sort-name": "Eichendorff, Joseph von"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Gesänge, op. 7: Nr. 2. Parole",
+      "languages": [
+        "deu"
+      ],
+      "id": "0a366bc3-ebc1-34e4-8e8b-8f16bd27d7aa",
+      "iswcs": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": []
+    },
+    {
+      "type": "Song",
+      "title": "6 Lieder und Romanzen, op. 93a: Nr. 6. Beherzigung",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Goethe, Johann Wolfgang von",
+            "name": "Johann Wolfgang von Goethe",
+            "id": "f66b7fa3-1731-40ec-a2d9-710aa9e07c5d",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "0e683ca1-66b5-4761-b401-e2738ddc8b0a",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "id": "0fd27ea0-ea93-45a9-81ab-666193488db4",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Otto Friedrich Gruppe",
+            "id": "7c4f6894-5575-469c-95a6-c413bca5e03c",
+            "sort-name": "Gruppe, Otto Friedrich",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "title": "5 Lieder, op. 107: Nr. 3. Das Mädchen spricht",
+      "type": "Song"
+    },
+    {
+      "attributes": [],
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "11caef62-74b6-40c7-9f46-36031eb2aa61",
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1869",
+          "direction": "backward",
+          "attribute-credits": {},
+          "ended": true,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "source-credit": "",
+          "type": "instrument arranger",
+          "attributes": [
+            "piano"
+          ],
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1869",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae"
+        }
+      ],
+      "title": "5 Studies, Anh. 1a",
+      "type": null
+    },
+    {
+      "id": "1204b7e9-9c43-3082-9d66-0baf1fd4a8c3",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "6 Gesänge, op. 6: Nr. 6. Nachtigallen schwingen",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1853",
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1853"
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "poet and composer",
+            "id": "011ec36a-3e10-4070-8bc6-8c4582a6806d",
+            "name": "August Heinrich Hoffmann von Fallersleben",
+            "sort-name": "Fallersleben, August Heinrich Hoffmann von",
+            "country": "DE"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "iswcs": [],
+      "id": "141fd1ee-2048-4847-aeef-c61bbbeddc16",
+      "languages": [
+        "deu"
+      ],
+      "title": "6 Lieder, op. 97: Nr. 1. Nachtigall",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Christian Reinhold Köstlin",
+            "id": "5e5d8e7a-fe47-43da-8fcd-417a8d48ad8d",
+            "sort-name": "Köstlin, Christian Reinhold",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song-cycle",
+      "title": "5 Romanzen und Lieder, op. 84",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "145f5540-dbb8-4e36-9555-f84abaa88204",
+      "aliases": [],
+      "language": "deu",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "1b9379af-25ea-4cec-acea-6e06d9d4093f",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1892",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "7 Fantasias, op. 116"
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "6 Quartette, op. 112",
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "1ccfe135-b176-484e-8307-3577259183c3",
+      "type-id": null,
+      "language": "deu",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "1d288e4a-3565-4896-b90a-c64525ef4043",
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "title": "5 Romanzen und Lieder, op. 84: Nr. 5. Spannung",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "country": "XW",
+            "sort-name": "[traditional]",
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "1e5f39b5-0bc3-417d-a05c-7efbc511b3ff",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1883",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1883",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "IT",
+            "sort-name": "Busoni, Ferruccio",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b",
+            "name": "Ferruccio Busoni",
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "dedication",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Etudes, op. 16, BV 203",
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "id": "21835066-cad8-4e90-981c-8b2cf2f8e208",
+      "iswcs": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Baltic-German composer and poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": null,
+            "sort-name": "Schmidt, Hans",
+            "name": "Hans Schmidt",
+            "id": "ae0960c7-f467-434a-8b8c-f5c5a668f471"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "5 Romanzen und Lieder, op. 84: Nr. 3. In den Beeren",
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": "Song",
+      "title": "5 Lieder, op. 107: Nr. 5. Mädchenlied",
+      "languages": [],
+      "iswcs": [],
+      "id": "23798be2-5f5e-419e-920f-81e7ad62e647",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": null,
+      "attributes": []
+    },
+    {
+      "title": "6 Gesänge, op. 3",
+      "type": "Song-cycle",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1852",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1853",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "id": "24df3921-e281-4c95-9255-988897a12813",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "language": "deu",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Heine, Heinrich",
+            "country": "DE",
+            "name": "Heinrich Heine",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "disambiguation": "German poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Lieder, op. 85: Nr. 1. Sommerabend",
+      "languages": [
+        "deu"
+      ],
+      "id": "29bb1479-11f7-48bf-be85-020426dfea52",
+      "iswcs": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "catch‐all for arrangements",
+      "type": "Song",
+      "title": "5 Lieder, op. 107: Nr. 3. Das Mädchen spricht",
+      "languages": [],
+      "id": "2ede1a52-7a02-4b3e-b5a1-9f75f790b64a",
+      "iswcs": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": "1853",
+          "ended": true,
+          "end": "1853",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Eichendorff, Joseph von",
+            "country": "DE",
+            "name": "Joseph von Eichendorff",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "title": "6 Gesänge, op. 3: Nr. 6. Lied",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "346df942-989d-339b-a000-4dbedabf6a64"
+    },
+    {
+      "aliases": [],
+      "language": "deu",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "attributes": [],
+      "type": "Song-cycle",
+      "title": "6 Lieder und Romanzen, op. 93a",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "id": "36458692-a9fd-4bea-ad0e-b0f2402cd626",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "36f68bce-308b-4d2e-bcb1-061728667226",
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1893",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1893",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Klavierstücke, op. 118",
+      "attributes": [],
+      "aliases": [
+        {
+          "name": "6 Piano Pieces, op. 118",
+          "ended": false,
+          "sort-name": "6 Piano Pieces, op. 118",
+          "begin": null,
+          "type": null,
+          "locale": "en",
+          "type-id": null,
+          "primary": true,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Gesänge, op. 7: Nr. 4. Volkslied \"Die Schwälble\"",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1852",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1852"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "country": "XW",
+            "sort-name": "[traditional]",
+            "name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "iswcs": [],
+      "id": "38a60bd2-0674-3fcb-961e-d6595214ba71",
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "41a7d416-3e68-4900-ad3e-7b1181524ef5",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {}
+        },
+        {
+          "type": "instrument arranger",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "attribute-credits": {},
+          "end": null,
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Ferruccio Busoni",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b",
+            "sort-name": "Busoni, Ferruccio",
+            "country": "IT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher"
+          },
+          "attributes": [
+            "piano"
+          ],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Chorale Preludes (after Brahms, op. 122), BV B 50: IV. Herzlich thut mich verlangen, op. 122, no. 9"
+    },
+    {
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1853",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1853",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "name": "Joseph von Eichendorff",
+            "country": "DE",
+            "sort-name": "Eichendorff, Joseph von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Gesänge, op. 7: Nr. 3. Anklänge",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "43f58fd2-dfc8-348c-87aa-6f897bd60c27"
+    },
+    {
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "value": "F major"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [],
+      "id": "44b66798-7aa4-39ce-a622-7bd42c3980fb",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "6 Quartette, op. 112: Nr. 2. Nächtens",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1888",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Franz Theodor Kugler",
+            "id": "8e370a57-5e16-4154-9808-8e38cceb7457",
+            "country": "DE",
+            "sort-name": "Kugler, Franz Theodor",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "language": "deu",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "6 Lieder, op. 85",
+      "type": "Song-cycle",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "47e5186a-d6cb-4e64-8b30-85197547776a"
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Kapper, Siegfried",
+            "name": "Siegfried Kapper",
+            "id": "77fbab8c-13f0-421a-b301-5a95add83686",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "6 Lieder und Romanzen, op. 93a: Nr. 2. Das Mädchen",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "49560a06-cd07-4a0b-b918-cea90c9a68a3",
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "4f6180b6-9602-3e79-9fe5-5a7581abc8d9",
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "begin": "1852",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1853",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "14bbabf3-4be0-49d9-b3db-3c6684abdf23",
+            "name": "Edouard Ferrand",
+            "country": "DE",
+            "sort-name": "Ferrand, Edouard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "title": "6 Gesänge, op. 7: Nr. 1. Treue Liebe",
+      "type": "Song"
+    },
+    {
+      "id": "51519a03-11a2-4912-b16d-c83a91679f5b",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "6 Lieder und Romanzen, op. 93a: Nr. 5. Der Falke",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "CZ",
+            "sort-name": "Kapper, Siegfried",
+            "name": "Siegfried Kapper",
+            "id": "77fbab8c-13f0-421a-b301-5a95add83686",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "523358be-af66-4d5b-be0a-24e2791fdc48",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1851",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1853",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song-cycle",
+      "title": "6 Gesänge, op. 7"
+    },
+    {
+      "iswcs": [],
+      "id": "53f50fdd-c0c1-444e-ac8d-e3eb088bea6a",
+      "languages": [
+        "deu"
+      ],
+      "title": "5 Lieder, op. 106: Nr. 4. Meine Lieder",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "Swiss writer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "CH",
+            "sort-name": "Frey, Adolf",
+            "id": "785b8f52-a61c-499b-b314-c72bf57d5b22",
+            "name": "Adolf Frey"
+          },
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "sort-name": "[traditional]",
+            "country": "XW",
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "title": "6 Lieder und Romanzen, op. 93a: Nr. 1. Der bucklichte Fiedler",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "58731815-5bd6-4ad4-a7a7-8c26bc34eb90",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "id": "598b0ca7-f224-49af-aa06-791205a64213",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "title": "6 Lieder, op. 97: Nr. 3. Entführung",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Alexis, Willibald",
+            "name": "Willibald Alexis",
+            "id": "aead38e3-966a-48c6-8673-a79709fa1323",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "attributes": [],
+      "type-id": null,
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "id": "5edbd2ce-3897-4a7e-968b-d6f8d836d620",
+      "iswcs": [],
+      "disambiguation": "Henry Wood arrangement",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Wood, Henry, Sir",
+            "country": "GB",
+            "name": "Sir Henry Wood",
+            "id": "9c1a1171-1c95-472e-bb1f-9da89d19ea4a",
+            "disambiguation": "English conductor",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "5 Romanzen und Lieder, op. 84: Nr. 4. Vergebliches Ständchen",
+      "type": null
+    },
+    {
+      "iswcs": [],
+      "id": "6329f108-3ff4-3abc-8040-c0dfddc8a68b",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "6 Klavierstücke, op. 118: Nr. 5. Romanze in F-Dur. Andante",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key",
+          "value": "F major"
+        }
+      ],
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": true,
+          "type": null,
+          "locale": "en",
+          "end": null,
+          "ended": false,
+          "name": "6 Piano Pieces, op. 118: No. 5. Romance in F major. Andante",
+          "sort-name": "6 Piano Pieces, op. 118: No. 5. Romance in F major. Andante",
+          "begin": null
+        },
+        {
+          "sort-name": "Klavierstücke, Romanze in F major, Op. 118 No. 5: Andante",
+          "begin": null,
+          "ended": false,
+          "name": "Klavierstücke, Romanze in F major, Op. 118 No. 5: Andante",
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "id": "633eaf6e-9657-4563-a77a-1836fcfe8ea8",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-credit": "",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1885",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1885",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "5e5d8e7a-fe47-43da-8fcd-417a8d48ad8d",
+            "name": "Christian Reinhold Köstlin",
+            "sort-name": "Köstlin, Christian Reinhold",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "title": "5 Lieder, op. 106: Nr. 5. Ein Wanderer",
+      "type": "Song"
+    },
+    {
+      "aliases": [
+        {
+          "end": null,
+          "primary": true,
+          "type-id": null,
+          "locale": "et",
+          "type": null,
+          "begin": null,
+          "sort-name": "Kuus laulu, Op. 85, nr. 3: Neiu laul",
+          "ended": false,
+          "name": "Kuus laulu, Op. 85, nr. 3: Neiu laul"
+        }
+      ],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "type": "Song",
+      "title": "6 Lieder, op. 85: Nr. 3. Mädchenlied \"Ach, und du mein kühles Wasser!\"",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Kapper, Siegfried",
+            "country": "CZ",
+            "name": "Siegfried Kapper",
+            "id": "77fbab8c-13f0-421a-b301-5a95add83686",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "655c82c7-9fe1-4d99-a421-78c3d6f46d45",
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "type-id": null,
+      "language": "deu",
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Quartette, op. 112: Nr. 5. Brennessel steht an Weges Rand",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Conrat, Hugo",
+            "name": "Hugo Conrat",
+            "id": "72cf1993-8f79-484b-9b70-e2b4f1f2502e"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "id": "673cfd96-d7ac-4573-b629-4126ea209ee6",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "id": "6cafbeac-1934-4e3c-a34e-21395775b1ca",
+      "iswcs": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Conrat, Hugo",
+            "country": "DE",
+            "id": "72cf1993-8f79-484b-9b70-e2b4f1f2502e",
+            "name": "Hugo Conrat"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Quartette, op. 112: Nr. 4. Rote Rosenknospen",
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": "1853",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1853",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Bodenstedt, Friedrich von",
+            "id": "6688a495-1634-49ae-b9bd-31790e02d718",
+            "name": "Friedrich von Bodenstedt",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "6 Gesänge, op. 3: Nr. 4. Lied aus dem Gedicht \"Ivan\"",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "6cfb0493-f91a-3982-9ce4-f93a8bba5e05",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1853",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1853",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "poet and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Fallersleben, August Heinrich Hoffmann von",
+            "name": "August Heinrich Hoffmann von Fallersleben",
+            "id": "011ec36a-3e10-4070-8bc6-8c4582a6806d"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Gesänge, op. 6: Nr. 5. Wie die Wolke nach der Sonne",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "71027bff-a234-3bd2-baec-fe31b8691858",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "attributes": []
+    },
+    {
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Gesänge, op. 7: Nr. 5. Die Trauernde",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1852",
+          "direction": "backward",
+          "ended": true,
+          "end": "1852",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "XW",
+            "sort-name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "name": "[traditional]",
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "type": "Other"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "id": "71677dbf-fe62-3798-b912-8c0a9364f40c",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Gesänge, op. 6: Nr. 2. Der Frühling",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1852",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1852",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Rousseau, Johann Baptist",
+            "id": "6dccbdef-3c5b-40e3-b6a2-7fc7bf2eec30",
+            "name": "Johann Baptist Rousseau",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "iswcs": [],
+      "id": "719eb50d-148f-33e3-a9e9-f0dc1659e369",
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "7229e565-e48b-44fc-af52-d7073bacfa2d",
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "title": "6 Lieder, op. 85: Nr. 6. In Waldeinsamkeit",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1878-05",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1878-05"
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Lemcke, Carl von",
+            "country": "DE",
+            "name": "Carl von Lemcke",
+            "id": "be00fdcc-51a9-4730-93dc-b436bc923d59"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "B major"
+        }
+      ],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Lieder, op. 85: Nr. 2. Mondenschein",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "iswcs": [],
+      "id": "733862a4-120d-4177-842b-5afa79a7720e",
+      "languages": []
+    },
+    {
+      "type": null,
+      "title": "6 Chorale Preludes (after Brahms, op. 122), BV B 50: VI. O Welt, ich muß dich lassen, op. 122, no. 11",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "type": "instrument arranger",
+          "attribute-credits": {},
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [
+            "piano"
+          ],
+          "target-credit": "",
+          "artist": {
+            "country": "IT",
+            "sort-name": "Busoni, Ferruccio",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b",
+            "name": "Ferruccio Busoni",
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "id": "75e632e7-a886-4ec0-809f-f893c8990643",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "attributes": [],
+      "type": "Song",
+      "title": "6 Lieder, op. 85: Nr. 4. Ade!",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "77fbab8c-13f0-421a-b301-5a95add83686",
+            "name": "Siegfried Kapper",
+            "country": "CZ",
+            "sort-name": "Kapper, Siegfried"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "id": "7ab9d260-68a6-4aa9-8423-fe3ebc75f5bf",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "id": "7b8c2df7-ceec-3d5f-9fd7-bf480c9d8667",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "6 Gesänge, op. 6: Nr. 3. Nachwirkung",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1852",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1852"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Alfred Meissner",
+            "id": "42cf23a9-251a-4749-8b21-9b070710227e",
+            "country": "AT",
+            "sort-name": "Meissner, Alfred",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "poet"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song-cycle",
+      "title": "5 Lieder, op. 107",
+      "languages": [
+        "deu"
+      ],
+      "id": "7be8bd50-cecc-4a04-86b5-a22db9ce5523",
+      "iswcs": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Chorale Preludes (after Brahms, op. 122), BV B 50: V. Herzlich thut mich verlangen, op. 122, no. 10",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "type": "instrument arranger",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "attribute-credits": {},
+          "ended": false,
+          "end": null,
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "artist": {
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Busoni, Ferruccio",
+            "country": "IT",
+            "name": "Ferruccio Busoni",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b"
+          },
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "id": "7dee5e63-cf52-4cc1-823e-456ee0bbf7ed",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "6 Piano Pieces, op. 118: No. 3. Ballade in G minor. Allegro energico",
+          "ended": false,
+          "name": "6 Piano Pieces, op. 118: No. 3. Ballade in G minor. Allegro energico",
+          "end": null,
+          "primary": true,
+          "type-id": null,
+          "locale": "en",
+          "type": null
+        },
+        {
+          "begin": null,
+          "sort-name": "Klavierstücke, Ballade in G minor, Op. 118 No. 3: Allegro energico",
+          "name": "Klavierstücke, Ballade in G minor, Op. 118 No. 3: Allegro energico",
+          "ended": false,
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor"
+        }
+      ],
+      "type": null,
+      "title": "6 Klavierstücke, op. 118: Nr. 3. Ballade in g-Moll. Allegro energico",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes"
+          },
+          "attributes": [],
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "7eec93ef-4c9b-3a11-95cd-94f0c2ab4235",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "6 Klavierstücke, op. 118: Nr. 2. Intermezzo in A-Dur. Andante teneramente",
+      "relations": [
+        {
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "iswcs": [],
+      "id": "7fe54d00-9d38-4ddd-a7f9-f4213577a8fc",
+      "languages": []
+    },
+    {
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "id": "804318ad-21ed-43ba-bf5b-1e5032c4c50f",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": null,
+            "sort-name": "Schmidt, Hans",
+            "name": "Hans Schmidt",
+            "id": "ae0960c7-f467-434a-8b8c-f5c5a668f471",
+            "disambiguation": "Baltic-German composer and poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "title": "5 Romanzen und Lieder, op. 84: Nr. 1. Sommerabend",
+      "type": "Song"
+    },
+    {
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": [],
+      "title": "6 Gesänge, op. 6: Nr. 4. Juchhe!",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1852",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1852",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Reinick, Robert",
+            "name": "Robert Reinick",
+            "id": "3378ecc1-f83d-43ab-89d2-3dfe3ceacabd",
+            "disambiguation": "German poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "id": "81358331-68be-3e7f-a0e6-b233d3cc69fc",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-credits": {},
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "type": "instrument arranger",
+          "attributes": [
+            "piano"
+          ],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b",
+            "name": "Ferruccio Busoni",
+            "country": "IT",
+            "sort-name": "Busoni, Ferruccio"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae"
+        }
+      ],
+      "title": "6 Chorale Preludes (after Brahms, op. 122), BV B 50: III. Es ist ein Ros' entsprungen, op. 122, no. 8",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "81c835c5-b767-4909-9eef-7c0c2844ff72"
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "end": null,
+          "primary": true,
+          "type-id": null,
+          "locale": "en",
+          "type": null,
+          "begin": null,
+          "sort-name": "6 Piano Pieces, op. 118: No. 1. Intermezzo in A minor. Allegro non assai, ma molto appassionato",
+          "ended": false,
+          "name": "6 Piano Pieces, op. 118: No. 1. Intermezzo in A minor. Allegro non assai, ma molto appassionato"
+        },
+        {
+          "begin": null,
+          "sort-name": "Intermezzo No. 1 in A minor, Op. 118: Allegro non assai, ma molto appassionato",
+          "ended": false,
+          "name": "Intermezzo No. 1 in A minor, Op. 118: Allegro non assai, ma molto appassionato",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null
+        },
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "Klavierstücke, Intermezzo in A minor, Op. 118 No. 1: Allegro non assai",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Klavierstücke, Intermezzo in A minor, Op. 118 No. 1: Allegro non assai"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "A minor",
+          "type": "Key",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "title": "6 Klavierstücke, op. 118: Nr. 1. Intermezzo in a-Moll: Allegro non assai, ma molto appassionato",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "iswcs": [],
+      "id": "84f43409-966e-33ee-8acc-7779da5110e9",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "id": "85e6f6cf-bca0-4d35-813f-017b17717312",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "5 Lieder, op. 107: Nr. 2. Salamander",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "be00fdcc-51a9-4730-93dc-b436bc923d59",
+            "name": "Carl von Lemcke",
+            "sort-name": "Lemcke, Carl von",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [],
+      "type": null,
+      "title": "6 Chorale Preludes (after Brahms, op. 122), BV B 50: I. Herzlich thut mich erfreuen, op. 122, no. 4",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "artist": {
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Busoni, Ferruccio",
+            "country": "IT",
+            "name": "Ferruccio Busoni",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b"
+          },
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "direction": "backward",
+          "begin": null,
+          "attribute-credits": {},
+          "ended": false,
+          "type": "instrument arranger",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "id": "8862be03-194c-4045-92bb-e5feb399b354",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "id": "8a23137c-eabf-38f5-bd69-30fde17355db",
+      "iswcs": [],
+      "disambiguation": "O versenk', o versenk' dein Leid…",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1853",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1853",
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Reinick, Robert",
+            "name": "Robert Reinick",
+            "id": "3378ecc1-f83d-43ab-89d2-3dfe3ceacabd"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "title": "6 Gesänge, op. 3: Nr. 1. Liebestreu",
+      "type": "Song",
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": []
+    },
+    {
+      "type": null,
+      "title": "6 Lieder, op. 85: Nr. 1. Sommerabend",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "id": "8d679345-4ae0-401e-bac8-d817ba8e4457",
+      "iswcs": [],
+      "languages": [],
+      "aliases": [],
+      "type-id": null,
+      "language": null,
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "id": "97d62965-7189-43ac-a959-a7c2eabfeff0",
+      "iswcs": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "end": null,
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-values": {},
+          "artist": {
+            "country": "IT",
+            "sort-name": "Busoni, Ferruccio",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b",
+            "name": "Ferruccio Busoni",
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "target-type": "artist",
+          "type": "instrument arranger",
+          "source-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "attribute-credits": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "title": "6 Chorale Preludes (after Brahms, op. 122), BV B 50",
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "disambiguation": "Henry Woods arrangement",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Sir Henry Wood",
+            "id": "9c1a1171-1c95-472e-bb1f-9da89d19ea4a",
+            "sort-name": "Wood, Henry, Sir",
+            "country": "GB",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English conductor"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "arranger",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Hermann Allmers",
+            "id": "4271bf8a-c951-462b-82d1-d2a9f5463f60",
+            "country": "DE",
+            "sort-name": "Allmers, Hermann",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "title": "6 Lieder, op. 86: Nr. 2. Feldeinsamkeit",
+      "type": null,
+      "languages": [],
+      "iswcs": [],
+      "id": "9bf276f1-9cd5-4ef7-bf62-0fb2a5bfa8cf",
+      "language": null,
+      "type-id": null,
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "id": "9ca989e4-164a-48fd-a8b4-9c8f272e535a",
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "title": "6 Lieder, op. 86: Nr. 2. Feldeinsamkeit",
+      "type": "Song",
+      "attributes": [],
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null,
+          "ended": false,
+          "name": "Vergebliches Ständchen, Op. 84, No. 4",
+          "sort-name": "Vergebliches Ständchen, Op. 84, No. 4",
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "title": "5 Romanzen und Lieder, op. 84: Nr. 4. Vergebliches Ständchen",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "attributes": [],
+          "artist": {
+            "sort-name": "[traditional]",
+            "country": "XW",
+            "name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "disambiguation": "special purpose artist",
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "iswcs": [],
+      "id": "9ff05be7-ab6d-38f1-99f0-c171c362191c",
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German writer",
+            "id": "ac10a73b-cef3-4c59-8515-b3cc9e2c6778",
+            "name": "Paul Johann Ludwig von Heyse",
+            "country": "DE",
+            "sort-name": "Heyse, Paul Johann Ludwig von"
+          },
+          "attributes": [],
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "5 Lieder, op. 107: Nr. 5. Mädchenlied",
+      "languages": [
+        "deu"
+      ],
+      "id": "a0254321-c8cc-38b3-bde3-cc63d6dab037",
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "Fantasien, Intermezzo in A minor, Op. 116 No. 2: Andante",
+          "begin": null,
+          "sort-name": "Fantasien, Intermezzo in A minor, Op. 116 No. 2: Andante"
+        },
+        {
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "sort-name": "Intermezzo in A minor, Op. 116 No. 2: Andante",
+          "begin": null,
+          "ended": false,
+          "name": "Intermezzo in A minor, Op. 116 No. 2: Andante"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "A minor",
+          "type": "Key",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": "1892",
+          "direction": "backward",
+          "ended": true,
+          "end": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist"
+        }
+      ],
+      "title": "7 Fantasias, op. 116: No. 2 in A minor. Intermezzo. Andante",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a58fdffe-bebc-3fc9-aead-1615716b9db6"
+    },
+    {
+      "iswcs": [],
+      "id": "a9249217-5fc8-485f-8c4b-db22bf2b7ebe",
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "title": "6 Lieder, op. 86: Nr. 4. Über die Heide",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Storm, Theodor",
+            "country": "DE",
+            "name": "Theodor Storm",
+            "id": "c811a125-8d60-41dd-9643-cf903c1aa3a5",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu"
+    },
+    {
+      "iswcs": [],
+      "id": "ab3fe4ab-3e59-45ff-838c-7e4dbf56f94d",
+      "languages": [
+        "deu"
+      ],
+      "title": "6 Quartette, op. 112: Nr. 6. Liebe Schwalbe, kleine Schwalbe",
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "72cf1993-8f79-484b-9b70-e2b4f1f2502e",
+            "name": "Hugo Conrat",
+            "sort-name": "Conrat, Hugo",
+            "country": "DE"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "language": "deu",
+      "type-id": null,
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "language": "deu",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "id": "acad3114-89c3-4006-9c6d-192256415374",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1852",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1853",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "6 Gesänge, op. 6",
+      "type": "Song-cycle"
+    },
+    {
+      "attributes": [
+        {
+          "value": "F minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "iswcs": [],
+      "id": "b4c06c57-269a-41b8-961b-36abc3bf423a",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "6 Quartette, op. 112: Nr. 1. Sehnsucht",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": true,
+          "direction": "backward",
+          "begin": "1888",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1888",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Franz Theodor Kugler",
+            "id": "8e370a57-5e16-4154-9808-8e38cceb7457",
+            "country": "DE",
+            "sort-name": "Kugler, Franz Theodor",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "id": "b84970d8-4e7a-3f5f-8935-ceff44e98ce5",
+      "languages": [
+        "deu"
+      ],
+      "title": "6 Gesänge, op. 3: Nr. 2. Liebe und Frühling I \"Wie sich Rebenranken schwingen\"",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "begin": "1853",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1853"
+        },
+        {
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Fallersleben, August Heinrich Hoffmann von",
+            "country": "DE",
+            "id": "011ec36a-3e10-4070-8bc6-8c4582a6806d",
+            "name": "August Heinrich Hoffmann von Fallersleben",
+            "disambiguation": "poet and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "type-id": null,
+      "languages": [],
+      "id": "b91c54c4-4087-42c4-a216-fe0508a5f7aa",
+      "iswcs": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "title": "6 Lieder, op. 97: Nr. 1. Nachtigall"
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "bbbffc58-42f0-3dfe-891e-a228251945f7",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1852",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": "1852",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Eichendorff, Joseph von",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "name": "Joseph von Eichendorff",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "title": "6 Gesänge, op. 3: Nr. 5. In der Fremde",
+      "type": "Song",
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "id": "bc636b71-8e5b-3328-8f58-b7dcb73e4478",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "6 Gesänge, op. 7: Nr. 6. Heimkehr",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1851",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1851"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German poet",
+            "id": "3a79244c-2a04-4599-9d90-040dc5afd5aa",
+            "name": "Ludwig Uhland",
+            "country": "DE",
+            "sort-name": "Uhland, Ludwig"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "iswcs": [],
+      "id": "be5cbefd-22b5-4b9e-99a8-be80d0f1d98e",
+      "languages": [
+        "deu"
+      ],
+      "title": "6 Lieder, op. 97: Nr. 5. Komm bald",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {}
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "41e00313-472a-4268-93f8-17252186a6ea",
+            "name": "Klaus Groth",
+            "sort-name": "Groth, Klaus",
+            "country": "DE"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ]
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1852",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1852",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "sort-name": "Heyse, Paul Johann Ludwig von",
+            "id": "ac10a73b-cef3-4c59-8515-b3cc9e2c6778",
+            "name": "Paul Johann Ludwig von Heyse",
+            "disambiguation": "German writer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "6 Gesänge, op. 6: Nr. 1. Spanisches Lied",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "id": "be799717-e4b5-391a-9cb0-345c9fe1ad45",
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "title": "6 Quartette, op. 112: Nr. 3. Himmel strahlt so helle",
+      "relations": [
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "country": "DE",
+            "sort-name": "Conrat, Hugo",
+            "name": "Hugo Conrat",
+            "id": "72cf1993-8f79-484b-9b70-e2b4f1f2502e",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "id": "c1d29e8d-9ded-4f48-8f7c-cf0f9b768a06",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "attributes": [
+        {
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D major"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "c98219da-17d2-4b43-aa1a-6463bc7cebae",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Max von Schenkendorf",
+            "id": "d120de82-a486-4ec0-ab64-0c2c3a5b46f8",
+            "country": "DE",
+            "sort-name": "Schenkendorf, Max von"
+          },
+          "attribute-values": {},
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Lieder, op. 86: Nr. 6. Todessehnen",
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "aliases": [
+        {
+          "name": "6 Piano Pieces, op. 118: No. 6. Intermezzo in E-flat minor. Andante, largo e mesto",
+          "ended": false,
+          "sort-name": "6 Piano Pieces, op. 118: No. 6. Intermezzo in E-flat minor. Andante, largo e mesto",
+          "begin": null,
+          "type": null,
+          "locale": "en",
+          "type-id": null,
+          "primary": true,
+          "end": null
+        },
+        {
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "name": "Intermezzo No. 6 in E-flat minor, Op. 118: Andante, largo e mesto",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Intermezzo No. 6 in E-flat minor, Op. 118: Andante, largo e mesto"
+        },
+        {
+          "name": "Klavierstücke, Intermezzo in E-flat minor, Op. 118 No. 6: Andante, largo e mesto",
+          "ended": false,
+          "begin": null,
+          "sort-name": "Klavierstücke, Intermezzo in E-flat minor, Op. 118 No. 6: Andante, largo e mesto",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "E-flat minor",
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "type": null,
+      "title": "6 Klavierstücke, op. 118: Nr. 6. Intermezzo in es-Moll. Andante, largo e mesto",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "cb881824-3f1b-3396-8a28-33ba996ff40c",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1853",
+          "ended": true,
+          "direction": "backward",
+          "begin": "1853",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Reinick, Robert",
+            "country": "DE",
+            "id": "3378ecc1-f83d-43ab-89d2-3dfe3ceacabd",
+            "name": "Robert Reinick",
+            "disambiguation": "German poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "title": "6 Gesänge, op. 3: Nr. 1. Liebestreu",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "cbbbaefa-4fa1-4d94-8f68-1fadf39da940",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [
+        {
+          "end": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Trennung: Da unten im Tale läuft' Wasser so trüb",
+          "begin": null,
+          "name": "Trennung: Da unten im Tale läuft' Wasser so trüb",
+          "ended": false
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "country": "XW",
+            "sort-name": "[traditional]",
+            "name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "disambiguation": "special purpose artist",
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Lieder, op. 97: Nr. 6. Trennung",
+      "languages": [
+        "deu"
+      ],
+      "id": "d2b4da9e-061b-4226-bd43-d0159bafb30c",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "language": "deu",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "id": "d3734ef6-073c-4996-84ed-15d0872a2366",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "6 Lieder, op. 86",
+      "type": "Song-cycle"
+    },
+    {
+      "language": null,
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": [],
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-type": "artist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "title": "5 Romanzen und Lieder, op. 84: Nr. 4. Vergebliches Ständchen",
+      "type": "Song",
+      "languages": [],
+      "iswcs": [],
+      "id": "d6984aba-a65d-4cab-9b5e-8388375e8d71"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "d6b9b51b-18d6-36a8-9eae-8dad8e33a7b0",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "end": "1853",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1853",
+          "direction": "backward",
+          "ended": true,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "poet and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "sort-name": "Fallersleben, August Heinrich Hoffmann von",
+            "name": "August Heinrich Hoffmann von Fallersleben",
+            "id": "011ec36a-3e10-4070-8bc6-8c4582a6806d"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Gesänge, op. 3: Nr. 3. Liebe und Fruhling II \"Ich muß hinaus, ich muß zu dir\""
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Allmers, Hermann",
+            "country": "DE",
+            "id": "4271bf8a-c951-462b-82d1-d2a9f5463f60",
+            "name": "Hermann Allmers",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist"
+        }
+      ],
+      "title": "6 Lieder, op. 86: Nr. 2. Feldeinsamkeit",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "d6ddf9ee-9890-4ee9-a8ef-0867ff2a9098",
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "d78793a8-a590-4be4-8c5c-bc9060c30218",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "title": "5 Lieder, op. 107: Nr. 4. Maienkätzchen",
+      "relations": [
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "8a0a750f-308a-4474-980c-eb2c0974921d",
+            "name": "Detlev von Liliencron",
+            "sort-name": "Liliencron, Detlev von",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "attributes": [],
+      "type": "Song",
+      "title": "6 Lieder, op. 85: Nr. 2. Mondenschein",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "name": "Heinrich Heine",
+            "country": "DE",
+            "sort-name": "Heine, Heinrich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German poet"
+          },
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "d7f612b8-e140-4496-b1cd-af8a28db0f2c",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value": "A major",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "db300cd1-28cd-4e36-b5c7-4bf0f12a24d0",
+      "relations": [
+        {
+          "direction": "backward",
+          "begin": "1885-05",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1885-05",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Köstlin, Christian Reinhold",
+            "country": "DE",
+            "name": "Christian Reinhold Köstlin",
+            "id": "5e5d8e7a-fe47-43da-8fcd-417a8d48ad8d"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Lieder, op. 97: Nr. 2. Auf dem Schiffe"
+    },
+    {
+      "attributes": [],
+      "language": "deu",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "id": "dbb0bd4a-a488-4d43-8232-d50eca62eb68",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "6 Lieder, op. 97",
+      "type": "Song-cycle"
+    },
+    {
+      "title": "6 Lieder, op. 86: Nr. 1. Therese",
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Swiss writer, † 1890",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Keller, Gottfried",
+            "country": "CH",
+            "name": "Gottfried Keller",
+            "id": "b5970b3e-a411-4378-b536-c616de308242"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "iswcs": [],
+      "id": "e13fe8ff-81b6-4fe6-8768-732f87123622",
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {}
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "7623c1e6-4b61-4a4a-b8e8-e593894a20f5",
+            "name": "Felix Schumann",
+            "sort-name": "Schumann, Felix",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Lieder, op. 86: Nr. 5. Versunken",
+      "languages": [
+        "deu"
+      ],
+      "id": "e58c9318-541a-44c9-b02c-69cb05c94275",
+      "iswcs": []
+    },
+    {
+      "aliases": [
+        {
+          "ended": false,
+          "name": "6 Piano Pieces, Op. 118 No. 2: Intermezzo in A",
+          "sort-name": "6 Piano Pieces, Op. 118 No. 2: Intermezzo in A",
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "locale": null,
+          "end": null
+        },
+        {
+          "primary": true,
+          "type-id": null,
+          "locale": "en",
+          "type": null,
+          "end": null,
+          "ended": false,
+          "name": "6 Piano Pieces, op. 118: No. 2. Intermezzo in A major. Andante teneramente",
+          "begin": null,
+          "sort-name": "6 Piano Pieces, op. 118: No. 2. Intermezzo in A major. Andante teneramente"
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "6つの子品 Op.118 間奏曲 イ長調",
+          "ended": false,
+          "name": "6つの子品 Op.118 間奏曲 イ長調"
+        },
+        {
+          "name": "Intermezzo \"To Thérèse\" in A minor, op. 118/2",
+          "ended": false,
+          "sort-name": "Intermezzo \"To Thérèse\" in A minor, op. 118/2",
+          "begin": null,
+          "type": null,
+          "locale": null,
+          "type-id": null,
+          "primary": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Intermezzo in A major, Op. 118 No. 2: Andante teneramente",
+          "name": "Intermezzo in A major, Op. 118 No. 2: Andante teneramente",
+          "ended": false
+        },
+        {
+          "end": null,
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Klavierstücke, Intermezzo in A major, Op. 118 No. 2: Andante teneramente",
+          "name": "Klavierstücke, Intermezzo in A major, Op. 118 No. 2: Andante teneramente",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key"
+        }
+      ],
+      "type": null,
+      "title": "6 Klavierstücke, op. 118: Nr. 2. Intermezzo in A-Dur. Andante teneramente",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "id": "ebb107a6-6e6f-3bbc-aad2-0f83173ec347",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "id": "ec679d47-752e-4d49-b91a-10d31d097ffa",
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "direction": "backward"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "sort-name": "Fleming, Paul",
+            "country": "DE",
+            "id": "a16ab1e6-7d71-4833-bad5-4ab64229c08c",
+            "name": "Paul Fleming",
+            "disambiguation": "poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "title": "5 Lieder, op. 107: Nr. 1. An die Stolze",
+      "type": "Song",
+      "attributes": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "type": "Song",
+      "title": "6 Lieder, op. 97: Nr. 4. Dort in den Weiden steht ein Haus",
+      "relations": [
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes"
+          },
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer"
+        },
+        {
+          "target-credit": "",
+          "artist": {
+            "type": "Other",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "disambiguation": "special purpose artist",
+            "name": "[traditional]",
+            "id": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+            "sort-name": "[traditional]",
+            "country": "XW"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "ed9a8a27-11e0-38fe-938e-7a872d4ce4a9",
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "type": "Song",
+      "title": "5 Romanzen und Lieder, op. 84: Nr. 2. Der Kranz",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "composer"
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Baltic-German composer and poet",
+            "id": "ae0960c7-f467-434a-8b8c-f5c5a668f471",
+            "name": "Hans Schmidt",
+            "sort-name": "Schmidt, Hans",
+            "country": null
+          }
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "f129fced-328e-46b2-a93a-cb89ef23f52d",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "attributes": []
+    },
+    {
+      "id": "f8bb7908-3089-3fc1-a11b-abd70097bce8",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "7 Fantasias, op. 116: No. 1 in D minor. Capriccio. Presto energico",
+      "relations": [
+        {
+          "ended": true,
+          "direction": "backward",
+          "begin": "1892",
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1892"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Capriccio in D minor, Op. 116 No. 1: Presto energico",
+          "ended": false,
+          "name": "Capriccio in D minor, Op. 116 No. 1: Presto energico"
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "locale": null,
+          "type": null,
+          "begin": null,
+          "sort-name": "Fantasien, Capriccio in D minor, Op. 116 No. 1: Presto energico",
+          "ended": false,
+          "name": "Fantasien, Capriccio in D minor, Op. 116 No. 1: Presto energico"
+        }
+      ],
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "id": "f93d3dda-4dc3-4211-ba87-03646a15ac82",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "title": "6 Lieder, op. 86: Nr. 3. Nachtwandler",
+      "relations": [
+        {
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
+          },
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Max Kalbeck",
+            "id": "b201c60e-fbc4-4e1b-a050-6e7cd01df5f5",
+            "country": "DE",
+            "sort-name": "Kalbeck, Max"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu"
+    },
+    {
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "deu"
+      ],
+      "id": "faf0dc50-f708-4fb9-b320-44c2bb2a7bfb",
+      "iswcs": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "attribute-values": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Geibel, Franz Emanuel August",
+            "id": "1abbd26b-dd39-4314-b2da-028fbb7271e1",
+            "name": "Franz Emanuel August Geibel",
+            "disambiguation": "poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "direction": "backward",
+          "ended": false,
+          "attribute-ids": {},
+          "source-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Song",
+      "title": "6 Lieder, op. 85: Nr. 5. Frühlingslied"
+    },
+    {
+      "type": "Song",
+      "title": "6 Lieder und Romanzen, op. 93a: Nr. 4. Fahr wohl!",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "sort-name": "Brahms, Johannes",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-type": "artist",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "ended": false
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "German poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "sort-name": "Rückert, Friedrich",
+            "id": "90d94017-f0fa-4434-bb2e-427d739e7b0b",
+            "name": "Friedrich Rückert"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type": "lyricist",
+          "source-credit": "",
+          "attribute-ids": {},
+          "ended": false,
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "fb7b6a2b-1faa-41c9-a592-d5918d45a486",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "language": "deu",
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "type": null,
+      "title": "6 Chorale Preludes (after Brahms, op. 122), BV B 50: II. Schmücke dich, o liebe Seele, op. 122, no. 5",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "name": "Johannes Brahms",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "type": "instrument arranger",
+          "ended": false,
+          "attribute-credits": {},
+          "begin": null,
+          "direction": "backward",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "attributes": [
+            "piano"
+          ],
+          "artist": {
+            "id": "cab67e98-340d-424e-baf1-b127902c200b",
+            "name": "Ferruccio Busoni",
+            "sort-name": "Busoni, Ferruccio",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher"
+          },
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "id": "fbb94fbd-25a6-4e1e-8ed1-7f5b711bfa6e",
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "id": "fbc2e8dc-4ed5-4629-bb52-7a393d4f6a79",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "title": "6 Lieder und Romanzen, op. 93a: Nr. 3. O süsser Mai",
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Brahms, Johannes",
+            "id": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+            "name": "Johannes Brahms",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person"
+          },
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "source-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "ended": false,
+          "direction": "backward",
+          "begin": null,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-type": "artist",
+          "artist": {
+            "country": "DE",
+            "sort-name": "Arnim, Achim von",
+            "name": "Achim von Arnim",
+            "id": "9762d448-25d3-4c13-8fad-78a3d4045c47",
+            "disambiguation": "German poet",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "aliases": [],
+      "language": "deu",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    }
+  ]
+}

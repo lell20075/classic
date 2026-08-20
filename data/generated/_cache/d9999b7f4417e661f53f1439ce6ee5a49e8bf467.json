@@ -1,0 +1,407 @@
+{
+  "created": "2026-08-20T08:16:14.715Z",
+  "count": 6,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "f1bedf1f-4445-4651-9c35-f4a3f3860a13",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Giuseppe Verdi",
+      "sort-name": "Verdi, Giuseppe",
+      "gender": "male",
+      "country": "IT",
+      "area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "53ef3e36-f288-4ef5-b4cf-1725f7fc77d4",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Le Roncole",
+        "sort-name": "Le Roncole",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "d793f202-faf0-4de8-83e2-9ddfca54a35f",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Milano",
+        "sort-name": "Milano",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "Italian opera composer",
+      "ipis": [
+        "00031827792"
+      ],
+      "isnis": [
+        "0000000120957510"
+      ],
+      "life-span": {
+        "begin": "1813-10-10",
+        "end": "1901-01-27",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Giseppe Verdi",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Giseppe Verdi",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Giusseppe Verdi",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Giusseppe Verdi",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Guiseppe Verdi",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Guiseppe Verdi",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ジュゼッペ・ヴェルディ",
+          "name": "ジュゼッペ・ヴェルディ",
+          "locale": "ja",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ヴェルディ",
+          "name": "ヴェルディ",
+          "locale": "ja",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Verdi, Giuseppe Fortunino Francesco",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Giuseppe Fortunino Francesco Verdi",
+          "locale": null,
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Džuzepe Verdi",
+          "name": "Džuzepe Verdi",
+          "locale": "lv",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Verdi, Giuseppe",
+          "name": "Verdi, Giuseppe",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Giuseppi Verdi",
+          "name": "Giuseppi Verdi",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Verdi",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Verdi",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Verdi Va",
+          "name": "Verdi Va",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "G. Verdi",
+          "name": "G. Verdi",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "La Traviata",
+          "name": "La Traviata",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Verdi, Giuseppe",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Giuseppe Verdi",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 4,
+          "name": "classical"
+        },
+        {
+          "count": 4,
+          "name": "italian"
+        },
+        {
+          "count": 0,
+          "name": "production music"
+        },
+        {
+          "count": 6,
+          "name": "opera"
+        },
+        {
+          "count": 3,
+          "name": "composer"
+        },
+        {
+          "count": 2,
+          "name": "european"
+        }
+      ]
+    },
+    {
+      "id": "da6cb3d5-c5f6-404d-a3d4-ada5ef8f64ab",
+      "type": "Orchestra",
+      "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+      "score": 55,
+      "name": "Orchestra Sinfonica di Milano Giuseppe Verdi",
+      "sort-name": "Orchestra Sinfonica di Milano Giuseppe Verdi",
+      "country": "IT",
+      "area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "d793f202-faf0-4de8-83e2-9ddfca54a35f",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Milano",
+        "sort-name": "Milano",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "isnis": [
+        "0000000120347827"
+      ],
+      "life-span": {
+        "begin": "1993",
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Orchestra LaVerdi",
+          "name": "Orchestra LaVerdi",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Giuseppe Verdi Symphony Orchestra of Milan",
+          "name": "Giuseppe Verdi Symphony Orchestra of Milan",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "La Verdi",
+          "name": "La Verdi",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Symphony Orchestra of Milan Giuseppe Verdi",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Symphony Orchestra of Milan Giuseppe Verdi",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    },
+    {
+      "id": "18b20010-aa46-42e6-af03-1d4d49186c00",
+      "type": "Orchestra",
+      "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+      "score": 51,
+      "name": "Orchestra Filarmonica Salernitana Giuseppe Verdi",
+      "sort-name": "Orchestra Filarmonica Salernitana Giuseppe Verdi",
+      "country": "IT",
+      "area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "6027fe73-0395-413b-a8ed-51dfdfbea968",
+      "type": "Choir",
+      "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+      "score": 50,
+      "name": "Coro Sinfonico di Milano Giuseppe Verdi",
+      "sort-name": "Coro Sinfonico di Milano Giuseppe Verdi",
+      "country": "IT",
+      "area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "isnis": [
+        "0000000106652008"
+      ],
+      "life-span": {
+        "begin": "1998",
+        "ended": null
+      }
+    },
+    {
+      "id": "a6aedc21-e7ba-4de8-8d28-cff252996f9f",
+      "type": "Orchestra",
+      "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+      "score": 49,
+      "name": "Orchestra del Teatro Giuseppe Verdi di Trieste",
+      "sort-name": "Orchestra del Teatro Giuseppe Verdi di Trieste",
+      "country": "IT",
+      "area": {
+        "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Italy",
+        "sort-name": "Italy",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Filarmonica Triestina",
+          "name": "Filarmonica Triestina",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": "1944",
+          "end-date": "1963"
+        }
+      ]
+    },
+    {
+      "id": "131816e2-20cf-4e52-82b4-8573eed71528",
+      "type": "Choir",
+      "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+      "score": 47,
+      "name": "Coro del Teatro Giuseppe Verdi di Trieste",
+      "sort-name": "Coro del Teatro Giuseppe Verdi di Trieste",
+      "area": {
+        "id": "2146c032-d901-490c-9cb2-1b8d772fea7c",
+        "type": "Municipality",
+        "type-id": "17246454-5ac4-36a1-b81a-4753eb2dab20",
+        "name": "Trieste",
+        "sort-name": "Trieste",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    }
+  ]
+}

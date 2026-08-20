@@ -1,0 +1,5149 @@
+{
+  "works": [
+    {
+      "title": "Capriccio, op. 85 - 1. Szene: Bei sanfter Musik schläft sich's am besten",
+      "language": null,
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "country": "DE",
+            "name": "Richard Strauss"
+          }
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "077f6cc8-4a19-4afc-989c-e8d7d2093770",
+      "iswcs": []
+    },
+    {
+      "title": "Ariadne auf Naxos",
+      "language": "deu",
+      "iswcs": [
+        "T-901.124.514-0"
+      ],
+      "type": "Opera",
+      "id": "086272af-a8e0-4e13-a908-39c931ec47f9",
+      "aliases": [],
+      "disambiguation": "op. 60-II; TrV 228a; 2nd version, with prologue",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": "1912",
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1912",
+          "target-credit": ""
+        },
+        {
+          "begin": "1916",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "type": "revised by",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1916",
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "title": "Befreit, op. 39 no. 4",
+      "language": "deu",
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "for voice and piano",
+      "aliases": [],
+      "type": "Song",
+      "id": "0965f193-6d79-354d-99c5-f295aa223860",
+      "relations": [
+        {
+          "attributes": [],
+          "end": "1898",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1897"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Dehmel, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "f454e2cc-02e0-4e71-baaa-3c38d576d513",
+            "type": "Person",
+            "country": "DE",
+            "name": "Richard Dehmel"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1912",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1912",
+          "attribute-ids": {}
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Hofmannsthal, Hugo von",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "name": "Hugo von Hofmannsthal"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "disambiguation": "op 60; TrV 228; first version",
+      "aliases": [],
+      "type": "Opera",
+      "id": "0b485fd1-f1cd-48c8-b702-8579ec9247a4",
+      "title": "Ariadne auf Naxos",
+      "language": "deu"
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "name": "Adolf Friedrich von Schack",
+            "country": "DE",
+            "type": "Person",
+            "id": "556e924d-9e9f-47ae-9c8c-c2e6ffbcd304",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Schack, Adolf Friedrich von"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "id": "0e54a09c-366b-4403-bca5-a2dec3cce053",
+      "type": "Song",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "iswcs": [],
+      "title": "Barcarole, op. 17 no. 6",
+      "language": "deu"
+    },
+    {
+      "language": "zxx",
+      "title": "Ariadne auf Naxos, Symphony-Suite: 4. Overture: The Opera Overture - Ein Schönes War",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "0e678232-a239-4597-b026-39cd25ef9b4c",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Ochoa, D. Wilson",
+            "id": "7e82116c-d51e-45c3-94ce-acbf7e01eb51",
+            "type": "Person",
+            "disambiguation": "BSO librarian, arranger",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US",
+            "name": "D. Wilson Ochoa"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "for solo piano, Max Reger",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "0fde0d43-d16e-4d22-8fa5-da22bd27d2de",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Max Reger",
+            "sort-name": "Reger, Max",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef",
+            "type": "Person"
+          },
+          "begin": null
+        },
+        {
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1894",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1894",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Cäcilie, op. 27 no. 2",
+      "language": "zxx"
+    },
+    {
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [12] „Kindskopf! Merkt auf: wir spielen mit in dem Stück 'Ariadne auf Naxos'” … „Ein Augenblick ist wenig - ein Blick ist viel” (Zerbinetta, Komponist)",
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "158cf782-afc6-3dd2-91a3-1ea59eb7e5b2",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "deu",
+      "title": "Breit' über mein Haupt dein schwarzes Haar, op. 19 no. 2",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Adolf Friedrich von Schack",
+            "country": "DE",
+            "type": "Person",
+            "id": "556e924d-9e9f-47ae-9c8c-c2e6ffbcd304",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Schack, Adolf Friedrich von"
+          },
+          "begin": null
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": "Song",
+      "id": "16cb93be-fcf7-4928-878f-dfe61764a932",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "disambiguation": ""
+    },
+    {
+      "type": null,
+      "id": "1de83944-be61-40bc-87f4-691852e54e88",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1932",
+          "attributes": [],
+          "begin": "1932",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "deu",
+      "title": "Arabella, op. 79: Act III. \"Papa, so schau mir ins Gesicht!\" (Arabella, Waldner, Mandryka, Adelaide, Matteo)"
+    },
+    {
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Oper. [9] „Ein schönes Wunder!” (Dryade, Najade, Echo)",
+      "id": "2139b65f-604e-38d6-b412-6314e1e49a0d",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "language": "eng",
+      "title": "Arabella: Arabella and Mandryka’s Duet “I’m very glad, Mandryka”",
+      "type": null,
+      "id": "22afb15b-c10a-4147-9e26-f0290826294d",
+      "aliases": [],
+      "disambiguation": "Arabella, Mandryka",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "eng"
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": "1932",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1932",
+          "ended": true,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Oper. [10] „Circe, Circe, kannst du mich hören?” (Bacchus, Ariadne, Najade, Echo, Dryade)",
+      "language": "deu",
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "2312a856-4a45-3ac3-a7c6-a198365fa101",
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Hofmannsthal, Hugo von"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "232ff8e3-86cb-4126-b95c-63c67d031ebf",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1932",
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": "1932",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "title": "Arabella, op. 79: Act III. \"Mandryka! - Ich bin nicht wert\" (Mandryka, Arabella"
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "27f4d4da-f5ce-46a1-8711-7a37636cc691",
+      "type": null,
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "language": null,
+      "title": "Capriccio, op. 85 - 2. Szene: Der Strom der Töne trug mich fort"
+    },
+    {
+      "title": "Arabella, op. 79: Act III. \"Welch ein erregtes Tête-à-tête\" (Adelaide, Arabella, Mandryka, Welko, Waldner)",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": "1932",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1932",
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "type": null,
+      "id": "2b19cb37-8354-450d-8c41-499890b3f111",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": "Overture",
+      "id": "32d844c6-f30a-3c32-8e29-b2089a170967",
+      "disambiguation": "Orchestral Introduction",
+      "aliases": [],
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01",
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [1] Orchestereinleitung",
+      "language": "zxx"
+    },
+    {
+      "language": "deu",
+      "title": "Auf ein Kind, op. 47 no. 1",
+      "iswcs": [],
+      "id": "3dc83bb2-5a94-40db-8373-4baf82a2a7ee",
+      "type": "Song",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1900",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1900",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Uhland, Ludwig",
+            "id": "3a79244c-2a04-4599-9d90-040dc5afd5aa",
+            "type": "Person",
+            "disambiguation": "German poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Ludwig Uhland"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "language": "deu",
+      "title": "Blindenklage, op. 56 no. 2",
+      "id": "3e259503-9f59-4100-861b-81cfe511cc82",
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "name": "Karl Friedrich Henckell",
+            "sort-name": "Henckell, Karl Friedrich",
+            "type": "Person",
+            "id": "ef30428b-3c11-486d-be22-18f2c195e81a",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "BSO librarian, arranger",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "7e82116c-d51e-45c3-94ce-acbf7e01eb51",
+            "type": "Person",
+            "sort-name": "Ochoa, D. Wilson",
+            "name": "D. Wilson Ochoa",
+            "country": "US"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": "Suite",
+      "id": "3e82d9d2-b2f8-4458-b5a2-dad6fe1ffaca",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "title": "Ariadne auf Naxos, Symphony-Suite",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "408799c1-d2de-4020-bf22-3c5488002e03",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1932",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": "1932",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "title": "Arabella, op. 79: Act III. \"Mit diesem Herrn da trete ich vor Ihnen\" (Mandryka, Zdenka, Arabella, Waldner, Adelaide, Gäste)"
+    },
+    {
+      "title": "Ariadne auf Naxos, Symphony-Suite: 6. Interlude",
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "US",
+            "name": "D. Wilson Ochoa",
+            "sort-name": "Ochoa, D. Wilson",
+            "type": "Person",
+            "id": "7e82116c-d51e-45c3-94ce-acbf7e01eb51",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "BSO librarian, arranger"
+          },
+          "begin": null
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "40ad705e-c3f3-485a-92a0-4296cdf80506",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "4287555d-e03f-48de-b587-77195e724cf9",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1932",
+          "attributes": [],
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1932",
+          "artist": {
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Hofmannsthal, Hugo von"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "title": "Arabella, op. 79: Akt III",
+      "language": "deu"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1899",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1899",
+          "attribute-ids": {}
+        },
+        {
+          "artist": {
+            "name": "Detlev von Liliencron",
+            "country": "DE",
+            "type": "Person",
+            "id": "8a0a750f-308a-4474-980c-eb2c0974921d",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liliencron, Detlev von"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "43f2f5d4-05e2-43c4-bee3-ec5603a1ef71",
+      "language": null,
+      "title": "Bruder Liederlich, op. 41 no. 4"
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Oper. [12] „Bin ich ein Gott, schuf mich ein Gott” … „Das waren Zauberworte” (Bacchus, Ariadne)",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "487bb7f9-12f9-3990-8f30-476cca6a9053",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1880",
+          "end": "1880",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Otto Friedrich Gruppe",
+            "country": "DE",
+            "id": "7c4f6894-5575-469c-95a6-c413bca5e03c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Gruppe, Otto Friedrich"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "id": "4ff94039-24f2-4879-a469-fbe039909f03",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "title": "Begegnung, AV 72",
+      "language": "deu"
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Oper. [4] „Ach, so versuchet doch ein kleines Lied!” … „Lieben, Hassen, Hoffen, Zagen” (Zerbinetta, Harlekin)",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "id": "5429433c-3c63-3b08-aaa6-9a711c4ec899",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "55b5860c-2ef2-32e1-96f6-e72cea8ca3b5",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "artist": {
+            "sort-name": "Hofmannsthal, Hugo von",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "country": "AT",
+            "name": "Hugo von Hofmannsthal"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Oper. [6] „Die Dame gibt mit trübem Sinn” (Brighella, Scaramuccio, Harlekin, Truffaldin, Zerbinetta)"
+    },
+    {
+      "language": "zxx",
+      "title": "Burleske in D minor, TrV 145",
+      "id": "589eea6b-9de6-30fd-af43-79717e493092",
+      "type": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "Burleske in D minor for Piano",
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Burleske in D minor for Piano",
+          "begin": null,
+          "type-id": null,
+          "type": null
+        },
+        {
+          "name": "Burlesque in D minor for Piano and Orchestra, TrV 145, AV 85",
+          "end": null,
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "locale": "en",
+          "sort-name": "Burlesque in D minor for Piano and Orchestra, TrV 145, AV 85",
+          "primary": false
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1886",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1885",
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "type": "dedication",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Eugen d’Albert",
+            "country": "DE",
+            "disambiguation": "Scottish-German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "8ffe6384-503b-42c3-bd1e-88aba0918fe2",
+            "sort-name": "Albert, Eugen d’"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "value": "D minor"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "title": "Arabella, op. 79: Act II. \"Sie wollen mich heiraten, sagt mein Vater\" (Arabella, Mandryka)",
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1932",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1932",
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "id": "5ae3f8de-e0f8-4af4-9712-7563cb4da8f5",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "end": "1886",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1885",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "ended": true,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "type": null,
+      "id": "5cdc9205-9e81-4130-b3a4-f438315647b9",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "title": "Burleske in D minor, TrV 145: III. A tempo. Sostenuto",
+      "language": null
+    },
+    {
+      "title": "Arabella, op. 79: Act III. \"Dann aber, wie ich Sie gespürt hab\" (Arabella, Mandryka)",
+      "language": "deu",
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1932",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1932",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "6ded7024-a89d-4568-9304-4f0bcf74220e",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "728bdde7-6425-4a2d-939e-4e31c7c150ef",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1886",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1885",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          }
+        }
+      ],
+      "languages": [],
+      "title": "Burleske in D minor, TrV 145: I. Allegro vivace",
+      "language": null
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "739950b3-da0f-499b-b6a6-5c7b1ce7235d",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "end": "1932",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1932",
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "attributes": [],
+      "title": "Arabella, op. 79: Act III. \"Sie gibt mir keinen Blick\" (Mandryka)",
+      "language": "deu"
+    },
+    {
+      "iswcs": [],
+      "type": "Song",
+      "id": "76a51d6e-8e57-4e89-a2cd-f3f3a61cd997",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": null
+        },
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Carl Hermann Busse",
+            "sort-name": "Busse, Carl Hermann",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "491c7b96-5f26-4474-b0a5-b59d19b3ac94"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "Blauer Sommer, op. 31 no. 1",
+      "language": "deu"
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "7ab8f6dc-59a8-34e9-b1a5-b41ff173d6fb",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "begin": null,
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type": "Person",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "title": "Ariadne auf Naxos, op. 60: Oper. [2] ”Ach! Wo war ich?” (Ariadne, Echo, Harlekin, Zerbinetta, Truffaldin)",
+      "language": "deu"
+    },
+    {
+      "title": "Befreit, op. 39 no. 4",
+      "language": "deu",
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "for voice and orchestra",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "7f27b470-f7f7-4072-ae35-7f9a6142c963",
+      "type": "Song",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": "1933",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1933",
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1897",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1898",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Richard Dehmel",
+            "country": "DE",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "f454e2cc-02e0-4e71-baaa-3c38d576d513",
+            "sort-name": "Dehmel, Richard"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [11] „Nein, Herr, so kommt es nicht! (Komponist, Zerbinetta, Musiklehrer)",
+      "language": "deu",
+      "iswcs": [],
+      "id": "7ffd8c97-e7cc-3950-b831-f6c719152e0c",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "801e60aa-2c2b-3d0b-b2fc-4d5acb60f55f",
+      "type": null,
+      "iswcs": [],
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [10] „Ariadne auf Naxos, Herr” … „Ich weiss nicht, wo mir der Kopf steht” (Komponist, Tanzmeister, Haushofmeister, Musiklehrer, Tenor, Primadonna, Zerbinetta)",
+      "language": "deu"
+    },
+    {
+      "language": "zxx",
+      "title": "Ariadne auf Naxos, Symphony-Suite: 5. Aria: Es gibt ein Reich",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "id": "7e82116c-d51e-45c3-94ce-acbf7e01eb51",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "BSO librarian, arranger",
+            "sort-name": "Ochoa, D. Wilson",
+            "name": "D. Wilson Ochoa",
+            "country": "US"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": null,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "8361ea19-7487-488a-8ff3-75a72190a45e",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "deu",
+      "title": "Arabella, op. 79: Act III. \"Zdenkerl, du bist die Bessre\" (Arabella, Zdenka, Mandryka, Adelaide, Waldner, Matteo)",
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1932",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1932",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          }
+        }
+      ],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "863f75b3-f720-4e33-9852-ab1b361a6078",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": null,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "87e5fc73-1733-3d0c-9f62-a2d61d855c5c",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [13] „An Ihre Plätze, meine Damen und Herrn!” (Musiklehrer, Primadonna, Komponist)",
+      "language": "deu"
+    },
+    {
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Oper. [3] „Ein Schönes war: hieß Theseus–Ariadne” (Ariadne, Najade, Echo, Dryade, Harlekin, Zerbinetta, Scaramuccio, Truffaldin)",
+      "iswcs": [],
+      "id": "8d6badb7-0c98-3e89-aca6-20db59fb0f38",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Hofmannsthal, Hugo von",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "country": "AT",
+            "name": "Hugo von Hofmannsthal"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "919a524d-f17e-41b8-9930-83781fc51911",
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "Capriccio, op. 85 - 1. Szene: Bezaubernd ist sie heute wieder!"
+    },
+    {
+      "iswcs": [],
+      "type": "Song",
+      "id": "91d40533-b508-4ed4-ba8f-6b12a500001a",
+      "disambiguation": "op. 88/2; TrV 281; AV 130",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1942",
+          "end": "1942",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "country": "AT",
+            "name": "Josef Weinheber",
+            "sort-name": "Weinheber, Josef",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "019fe04a-647a-42d6-8238-0071a61cf757"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "title": "Blick vom oberen Belvedere (\"Fülle du! Gezier und schöner\")",
+      "language": "deu"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "9224a0a0-3ece-414e-a3bf-2d56e4a51c7e",
+      "title": "Capriccio, op. 85 - 4. Szene: Ihr geht. Entließ Euch schon die Macht",
+      "language": null
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Oper. [8] „Hübsch gepredigt! Aber tauben Ohren!” (Harlekin, Zerbinetta, Brighella, Scaramuccio, Truffaldin)",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "target-type": "artist",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Hofmannsthal, Hugo von",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "country": "AT",
+            "name": "Hugo von Hofmannsthal"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "id": "95f3870f-f9fc-325e-be5a-110250884b50",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "language": "deu",
+      "title": "Arabella, op. 79: Act III. \"Das war sehr gut, Mandryka\" (Arabella)",
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": "1932",
+          "end": "1932",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "country": "AT",
+            "name": "Hugo von Hofmannsthal",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "attributes": [],
+      "id": "96a6acc5-48c3-400a-a0ef-7ee3f2e5938c",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "Arabella: Akt III. \"Das war sehr gut\"",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Arabella: Akt III. \"Das war sehr gut\""
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1932",
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": "1932",
+          "artist": {
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "96cd7eb5-5dbc-49f8-b494-9ee236f96bf7",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "title": "Arabella, op. 79: Act II. \"Sie sind allein?\" (Adelaide, Mandryka, Matteo, Zdenka, Waldner)",
+      "language": "deu"
+    },
+    {
+      "language": "zxx",
+      "title": "Ariadne auf Naxos, Symphony-Suite: 2. Duet: Ein Augenblick ist wenig, ein Blick is viel",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "97286933-ea18-4d10-8548-f0e1a46ee58c",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "7e82116c-d51e-45c3-94ce-acbf7e01eb51",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "BSO librarian, arranger",
+            "sort-name": "Ochoa, D. Wilson",
+            "name": "D. Wilson Ochoa",
+            "country": "US"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "title": "Ariadne auf Naxos, Symphony-Suite: 3. Waltz: Eine Störrische zu trösten",
+      "language": "zxx",
+      "id": "97c6b291-6651-42a9-8117-164fec3d209d",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Ochoa, D. Wilson",
+            "disambiguation": "BSO librarian, arranger",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "7e82116c-d51e-45c3-94ce-acbf7e01eb51",
+            "type": "Person",
+            "country": "US",
+            "name": "D. Wilson Ochoa"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [3] „Lieber Freund! Verschaffen Sie mir die Geigen” … „Hier finden Euer Gnaden die Mamsell Zerbinetta” (Komponist, Lakai)",
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "9acf45a7-13da-35f3-ba14-9edb2132103e",
+      "iswcs": []
+    },
+    {
+      "title": "Arabella, op. 79: Act III. \"Papa, Mama!\" (Zdenka, Adelaide, Arabella, Waldner, Spieler, Mandryka, Matteo)",
+      "language": "deu",
+      "iswcs": [],
+      "id": "a22afa41-c722-4f06-8036-dd3fe1d0301d",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": "1932",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1932",
+          "ended": true,
+          "attribute-values": {}
+        }
+      ],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "title": "Arabella, op. 79: Akt II",
+      "language": "deu",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "a2d96182-f172-478e-b83d-a5d4059f8e19",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1932",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1932",
+          "attribute-ids": {}
+        },
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Hofmannsthal, Hugo von"
+          },
+          "begin": null
+        }
+      ]
+    },
+    {
+      "title": "Aus den Liedern der Trauer, op. 17 no. 4",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Adolf Friedrich von Schack",
+            "sort-name": "Schack, Adolf Friedrich von",
+            "type": "Person",
+            "id": "556e924d-9e9f-47ae-9c8c-c2e6ffbcd304",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "a3a0e88d-5732-4ca6-97a0-61bf91843fd0",
+      "type": "Song",
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "id": "a3dedf8c-a894-44e2-b3d9-1770ad0f1149",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1932",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1932",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "title": "Arabella, op. 79: Akt I",
+      "language": "deu"
+    },
+    {
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [7] „Nach meiner Oper?” (Komponist, Musiklehrer)",
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "a5632a1a-52e0-32b0-9ad0-26f9d64341ca",
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": "1932",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1932",
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "languages": [
+        "eng"
+      ],
+      "iswcs": [],
+      "id": "a72c0813-6f68-494e-abac-729cf68009fc",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "title": "Arabella: Arabella and Zdenka's Duet \"He's not the one who is right for me\"",
+      "language": "eng"
+    },
+    {
+      "language": "zxx",
+      "title": "Capriccio",
+      "id": "a7aed6a9-1ed4-4909-ab08-ec11bd63b1f1",
+      "type": null,
+      "disambiguation": "dances from the Opera; op. 85; TrV 279b",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1943",
+          "attributes": [],
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1943",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "type": "dedication",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Krauss, Clemens",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "conductor",
+            "type": "Person",
+            "id": "465f522e-7c3f-4078-a259-62ec78afdd7a",
+            "country": "AT",
+            "name": "Clemens Krauss"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "id": "a7ee4046-2784-3a44-a967-20f2914e5be1",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [9] „Die Herrschaften stehen von Tisch auf!” – „Meine Damen und Herren, an Ihre Plätze” … „Ist schon geschehen. Wir sind bereit” (Lakai, Musiklehrer, Haushofmeister, Primadonna, Tanzmeister, Tenor, Zerbinetta, Komponist)",
+      "language": "deu"
+    },
+    {
+      "language": "deu",
+      "title": "Cantate, WoO 104",
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "begin": "1914",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1914",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "AT",
+            "name": "Hugo von Hofmannsthal",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "a9a170db-77d4-4e70-be47-51bd182b8b0d",
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "id": "aa1de6bd-ad05-42c8-b386-1e7794b3fb69",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1932",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1932",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          }
+        }
+      ],
+      "title": "Arabella, op. 79: Act II. \"Und jetzt sag ich Adieu\" (Arabella, Dominik, Elemer)",
+      "language": "deu"
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "ab0b266d-bfcd-3313-934f-26fbad72866c",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "primary": null,
+          "locale": null,
+          "sort-name": "Ariadne auf Naxos: \"Es gibt ein Reich, wo alles rein ist\"",
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "Ariadne auf Naxos: \"Es gibt ein Reich, wo alles rein ist\""
+        },
+        {
+          "name": "Ariadne auf Naxos: Es gibt ein Reich",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "sort-name": "Ariadne auf Naxos: Es gibt ein Reich",
+          "locale": null
+        }
+      ],
+      "iswcs": [],
+      "title": "Ariadne auf Naxos, op. 60: Oper. [5] “Es gibt ein Reich, wo alles rein ist” (Ariadne)",
+      "language": "deu"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1906",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": "1906",
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "id": "a266834c-d800-481e-a0ab-ecf55df8dde0",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Klopstock, Friedrich Gottlieb",
+            "name": "Friedrich Gottlieb Klopstock",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "ab264060-9ceb-4909-9a5b-8c5e04df3412",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "op. 55; TrV 219",
+      "title": "Bardengesang, 3 Songs for male chorus and orchestra",
+      "language": "deu"
+    },
+    {
+      "id": "aef6e78c-1838-440d-a26d-d6acefb489a3",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Hofmannsthal, Hugo von"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel"
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1885",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1886",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "b04d34d4-681d-4776-99af-a408952d67b8",
+      "type": null,
+      "iswcs": [],
+      "language": null,
+      "title": "Burleske in D minor, TrV 145: IV. Un poco animato. Quasi cadenza"
+    },
+    {
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "b1031d27-e437-4c1e-b90a-c90c9ead6380",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1886",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "end": "1886",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "title": "Aus Italien, op. 16: IV. Finale: Allegro molto. Neapolitanisches Volksleben",
+      "language": "zxx"
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [5] „Das! Für einen Bacchus!” (Komponist, Zerbinetta, Musiklehrer, Primadonna, Tanzmeister, Lakai, Haushofmeister)",
+      "language": "deu",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "b1aae8d0-4562-3aa0-91f4-90b972b17d41"
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Oper. Ouvertüre",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "b666b6bb-5a7c-3afd-9257-74473cdc316a",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "id": "b97a97c5-3548-31a4-8453-7dd587fdb18c",
+      "type": null,
+      "aliases": [
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Ariadne auf Naxos, Zerbinetta: Großmächtige Prinzessin...",
+          "locale": null,
+          "ended": false,
+          "name": "Ariadne auf Naxos, Zerbinetta: Großmächtige Prinzessin...",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Oper. [7] „Großmächtige Prinzessin” … „Noch glaub ich dem einen” (Zerbinetta)"
+    },
+    {
+      "disambiguation": "op. 85; TrV 279",
+      "aliases": [],
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "type": "Opera",
+      "id": "bbf9e9f9-8ca4-4f80-89b5-5c72b4da497d",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1940",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "end": "1941",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "AT",
+            "name": "Clemens Krauss",
+            "sort-name": "Krauss, Clemens",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "conductor",
+            "type": "Person",
+            "id": "465f522e-7c3f-4078-a259-62ec78afdd7a"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "deu",
+      "title": "Capriccio"
+    },
+    {
+      "title": "Aus Italien, op. 16: I. Andante. Auf der Campagna",
+      "language": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "bc3c26a3-339d-4394-bc60-8252ccc09a13",
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": "1886",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1886",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard"
+          }
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "bc49a9f6-22ab-4720-9968-cef14ba8aeb1",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [14] „Seien wir wieder gut” (Musiklehrer, Komponist)",
+      "language": "deu"
+    },
+    {
+      "title": "Arabella, op. 79: Act III. \"Sie hier? So muß ich fragen, Arabella!\" (Matteo, Arabella)",
+      "language": "deu",
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1932",
+          "artist": {
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "end": "1932",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "bcc7bd67-a4ae-41a3-bd39-920792032185"
+    },
+    {
+      "type": null,
+      "id": "bf487b7c-87f5-3c02-8973-8521d88bf6d1",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "title": "Ariadne auf Naxos, op. 60: Oper. [13] „Gibt es kein Hinüber?” (Ariadne, Bacchus, Najade, Echo, Dryade, Zerbinetta)",
+      "language": "deu"
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "bf58a793-00a9-39d0-9062-ea82791c9365",
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [6] „Erst nach der Oper kommen wir daran” (Zerbinetta, Primadonna, Musiklehrer, Komponist, Tanzmeister)",
+      "language": "deu"
+    },
+    {
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [4] „O, ich möcht' vieles ändern noch in zwölfter Stund'” … „Eselsgesicht…” … „Du allmächtiger Gott! O du mein zitterndes Herz!” (Komponist, Tenor, Perückenmacher, Zerbinetta, Primadonna, Musiklehrer, Tanzmeister)",
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "id": "c06f06f5-f7b2-33d6-9153-1be7774cd6b9",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "id": "c434ab10-770a-4363-a875-7805fbc535e6",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1886",
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": "1886",
+          "attribute-values": {},
+          "ended": true,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "language": null,
+      "title": "Aus Italien, op. 16: III. Andantino. Am Strande von Sorrent"
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1932",
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1932",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "id": "c51f58e8-055f-4e88-96d2-bb503044bafb",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "language": "deu",
+      "title": "Arabella, op. 79: Act II. \"Und wenn hier viele Arabella heissen\" (Mandryka, Fiakermilli, Elemer, Piccolo)"
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [2] “Mein Herr Haushofmeister!” (Musiklehrer, Haushofmeister, Lakai, Offizier)",
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "sort-name": "Hofmannsthal, Hugo von",
+            "name": "Hugo von Hofmannsthal",
+            "country": "AT"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "c60991db-a697-3116-b63c-2aed3578fe68",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "type": "Symphony",
+      "id": "cf9e5b4c-0ae9-469e-af1c-480eec38b526",
+      "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+      "disambiguation": "op. 16; TrV 147",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1886",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1886",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major"
+        }
+      ],
+      "languages": [],
+      "title": "Aus Italien",
+      "language": null
+    },
+    {
+      "language": null,
+      "title": "Burleske in D minor, TrV 145: II. Tranquillo",
+      "type": null,
+      "id": "d0accf78-e053-4c0a-b9c0-b9bed074d092",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "begin": "1885",
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1886",
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Austria",
+      "language": null,
+      "attributes": [],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1929",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1929"
+        },
+        {
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "sort-name": "Wildgans, Anton",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "08cf2f3f-614f-4c61-bb4e-ddf89efdf229",
+            "type": "Person",
+            "country": "AT",
+            "name": "Anton Wildgans"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "type": null,
+      "id": "d29acb62-6f5a-4962-97be-6c801a5b4062",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "op. 78; TrV 259"
+    },
+    {
+      "iswcs": [],
+      "id": "d3675fd2-cd54-32c1-af33-8c00decc418f",
+      "type": "Song",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "primary": null,
+          "sort-name": "Cäcilie",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "Cäcilie"
+        },
+        {
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "sort-name": "Cäcilie \"Wenn du es wüsstest\", Op. 27 No. 2, song for voice & piano (or orchestra)",
+          "locale": null,
+          "name": "Cäcilie \"Wenn du es wüsstest\", Op. 27 No. 2, song for voice & piano (or orchestra)",
+          "end": null
+        },
+        {
+          "end": null,
+          "name": "Cäcilie, Op. 27, No. 2",
+          "ended": false,
+          "sort-name": "Cäcilie, Op. 27, No. 2",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        },
+        {
+          "ended": false,
+          "sort-name": "Cäcilien, Op. 27 No. 2",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "end": null,
+          "name": "Cäcilien, Op. 27 No. 2"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1894",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1894",
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "ended": true,
+          "attribute-values": {}
+        },
+        {
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Heinrich Hart",
+            "sort-name": "Hart, Heinrich",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "c81beb7f-67a0-49a6-a4b2-7a10ebfaeb68"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "language": "deu",
+      "title": "Cäcilie, op. 27 no. 2"
+    },
+    {
+      "title": "Ariadne auf Naxos, op. 60: Oper. [1] „Schläft sie?” (Najade, Dryade, Echo)",
+      "language": "deu",
+      "id": "d414132b-628e-33fb-b42b-b866362684d5",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        },
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "librettist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Hofmannsthal, Hugo von",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "country": "AT",
+            "name": "Hugo von Hofmannsthal"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "language": null,
+      "title": "Cäcilie, op. 27 no. 2",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "id": "d98cc092-795b-48db-a242-6180db887fca",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": "1894",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1894",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "da05333d-1695-42d0-933f-b9d84fdd1f58",
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "attributes": [],
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. »Ihnen allen habe ich eine plötzlich Anordnung meines gnädigen Herrn auszurichten« (Haushofmeister, Musiklehrer, Primadonna, Tanzmeister, Tenor, Zerbinetta, Komponist)",
+      "language": null
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "id": "dc035835-cc54-3687-8c57-eee880af653f",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "title": "Ariadne auf Naxos, op. 60: Oper. [11] „Theseus! Nein, nein” … „Du schönes Wesen!” … „Wie? Kennst du mich denn?” (Bacchus, Ariadne)",
+      "language": "deu"
+    },
+    {
+      "title": "Capriccio, op. 85 - 3. Szene: Die Bühne ist fertig",
+      "language": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "de97cf57-5541-4a04-9a27-3c65f2b1cf26",
+      "type": null,
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Strauss, Richard",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Richard Strauss"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "e5e15570-1baa-3ae5-852a-295d2b89eeb5",
+      "type": null,
+      "iswcs": [],
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Vorspiel. [8] „Hast' ein Stückerl Notenpapier?” … „Meine Partner! Meine erprobten Freunde!” … „Die ungetreue Zerbinetta und ihre vier Liebhaber” (Zerbinetta, Komponist, Musiklehrer, Primadonna, Tanzmeister)"
+    },
+    {
+      "language": null,
+      "title": "Arabella, op. 79: Act II. \"Und du wirst mein Gebieter sein\" (Arabella, Mandryka, Dominik)",
+      "relations": [
+        {
+          "attributes": [],
+          "end": "1932",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "begin": "1932"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "e5fbfae6-9c09-4056-abe4-a5eaeac99b88",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": []
+    },
+    {
+      "language": "deu",
+      "title": "Arabella, op. 79: Act III. \"Über seine Felder wird der Wagen fahren\" (Arabella, Matteo)",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "e64e4434-2fc1-4e13-a3bd-a9c1f944e02a",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": "1932",
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1932"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "Aus alter Zeit",
+      "attributes": [],
+      "relations": [
+        {
+          "end": "1879",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1879"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "TrV 72; AV 57",
+      "type": null,
+      "id": "eb52909b-9c2f-4da3-9f91-3735e195b9b5"
+    },
+    {
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "ef743449-a510-4188-9ad2-c8277059dc68",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": "1886",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1886",
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "title": "Aus Italien, op. 16: II. Allegro molto con brio. In Roms Ruinen",
+      "language": null
+    },
+    {
+      "language": "zxx",
+      "title": "Ariadne auf Naxos, Symphony-Suite: 7. Finale: Gibt es kein Hinüber?",
+      "type": null,
+      "id": "f0f5daff-afa1-444d-a269-e8b2979c79fa",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Ochoa, D. Wilson",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "BSO librarian, arranger",
+            "id": "7e82116c-d51e-45c3-94ce-acbf7e01eb51",
+            "type": "Person",
+            "country": "US",
+            "name": "D. Wilson Ochoa"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Arabella, op. 79: Act III. \"Sehr gut. Jetzt habe ich\" (Waldner, Spieler, Mandryka)",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "end": "1932",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "name": "Richard Strauss",
+            "sort-name": "Strauss, Richard",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16"
+          },
+          "begin": "1932",
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "f2de8a04-0718-4189-8144-23a11750a1ea",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "Ariadne auf Naxos, Symphony-Suite: 1. Prologue",
+      "iswcs": [],
+      "type": null,
+      "id": "f64cb6df-306b-4303-9b32-c47e6ddcdd26",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Ochoa, D. Wilson",
+            "disambiguation": "BSO librarian, arranger",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "7e82116c-d51e-45c3-94ce-acbf7e01eb51",
+            "type": "Person",
+            "country": "US",
+            "name": "D. Wilson Ochoa"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Strauss, Richard",
+            "name": "Richard Strauss",
+            "country": "DE"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "sort-name": "Strauss, Richard"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Hofmannsthal, Hugo von",
+            "id": "4ead7d4a-3996-44a4-bd27-93222d4ac93a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "country": "AT",
+            "name": "Hugo von Hofmannsthal"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist"
+        }
+      ],
+      "attributes": [],
+      "type": "Opera",
+      "id": "fc3f4b29-514f-4326-9cf9-c9ac5347281a",
+      "disambiguation": "",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "aliases": [],
+      "iswcs": [],
+      "language": "deu",
+      "title": "Ariadne auf Naxos, op. 60: Oper"
+    },
+    {
+      "language": "deu",
+      "title": "Aus den Liedern der Trauer, op. 15 no. 4",
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Adolf Friedrich von Schack",
+            "country": "DE",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "556e924d-9e9f-47ae-9c8c-c2e6ffbcd304",
+            "sort-name": "Schack, Adolf Friedrich von"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "id": "fe86c38a-6f48-4b85-b042-a88855bdc584",
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": "1932",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Richard Strauss",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "id": "4cb43d82-824e-4034-b03d-1a98f36f6e16",
+            "type": "Person",
+            "sort-name": "Strauss, Richard"
+          },
+          "begin": "1932"
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "ff1ed9d5-407b-4806-9cc0-6112a48a8636",
+      "type": null,
+      "language": "deu",
+      "title": "Arabella, op. 79: Act III. \"Ich gratuliere Ihnen, Herr Leutnant\" (Mandryka, Arabella, Waldner, Hotelgäste, Adelaide, Spieler, Matteo)"
+    }
+  ],
+  "work-count": 1209,
+  "work-offset": 100
+}

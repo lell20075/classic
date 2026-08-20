@@ -1,0 +1,6028 @@
+{
+  "works": [
+    {
+      "iswcs": [],
+      "id": "00c00028-48e1-35c7-803d-eb50c5df46c6",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "language": null,
+      "title": "3 Part Investigation"
+    },
+    {
+      "title": "10 Choral Preludes, BV B 27",
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "begin": null,
+          "artist": {
+            "country": "IT",
+            "name": "Ferruccio Busoni",
+            "sort-name": "Busoni, Ferruccio",
+            "disambiguation": "Italian composer, pianist, conductor, editor, writer, and teacher",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "cab67e98-340d-424e-baf1-b127902c200b",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [
+        {
+          "primary": null,
+          "locale": null,
+          "sort-name": "10 Choral Preludes, KiV B27",
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "10 Choral Preludes, KiV B27"
+        }
+      ],
+      "id": "049c7f6c-f16f-4f4f-ba8a-e626aebb6971",
+      "type": null
+    },
+    {
+      "language": "zxx",
+      "title": "Allein Gott in der Höh sei Ehr, BWV 711",
+      "id": "0e38ebfc-aa6b-4482-9cc8-73c98f9ec89f",
+      "type": null,
+      "disambiguation": "for piano solo, Kit Armstrong",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "US",
+            "name": "Kit Armstrong",
+            "sort-name": "Armstrong, Kit",
+            "type": "Person",
+            "id": "436d148a-6298-46e7-9960-cf459f8b6145",
+            "disambiguation": "classical pianist, composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null,
+          "attributes": [
+            "piano"
+          ],
+          "target-credit": "",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "title": "Advent Responsory",
+      "id": "0fc053ad-693a-40d1-b825-945abda7c720",
+      "type": "Song",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "id": "bea2ffa0-0aac-42d0-9934-0abba52cb316",
+            "type": "Person",
+            "disambiguation": "English choral conductor and organist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Marlow, Richard",
+            "name": "Richard Marlow",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "0ff01b4a-081e-4840-a98a-ab0e3818d83d",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Homilius, Gottfried August",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "faeb51c0-04e0-4d54-b8cd-5f7fc3e604c3",
+            "country": "DE",
+            "name": "Gottfried August Homilius"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "type": "previous attribution",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "\"Schmücke dich, o liebe Seele\", BWV Anh. 74"
+    },
+    {
+      "language": "zxx",
+      "title": "Adagio vom Bach, S. 661",
+      "type": null,
+      "id": "1061df4c-624d-4d11-bdbd-6c1f75085a77",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "9 kleine Präludien: Präludium C-Dur, BWV 924a",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "18c30d27-8d62-4329-a60a-91b2445798e5",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "9 kleine Präludien: Präludium e-Moll, BWV 932",
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "1c471f5c-5571-4c74-9c4a-ecf341776bf4",
+      "type": null,
+      "attributes": [
+        {
+          "value": "E minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "id": "1e58d6fa-05f7-481f-9552-397640fc1256",
+      "type": "Song",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "title": "Allegro from Concerto No. 3 in D",
+      "language": null
+    },
+    {
+      "language": "zxx",
+      "title": "9 kleine Präludien: Präludium F-Dur, BWV 927",
+      "iswcs": [],
+      "id": "1f1b3f87-0923-3d3d-b6c7-3ca09fb8a179",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "sort-name": "9 Little Preludes: Praeambulum in F major, BWV 927",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "9 Little Preludes: Praeambulum in F major, BWV 927"
+        },
+        {
+          "ended": false,
+          "primary": null,
+          "sort-name": "Preambule, BWV 927",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "Preambule, BWV 927"
+        }
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "F major",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "22e6c3a2-e0c7-40e5-a272-d8e3b58a3272",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": "1713",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1714",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "16 Konzerte nach verschiedenen Meistern, BWV 972–987",
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "Alle Menschen müssen sterben (BWV 1117)",
+          "ended": false,
+          "sort-name": "Alle Menschen müssen sterben (BWV 1117)",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        },
+        {
+          "sort-name": "Von Sterben, Tod und Ewigkeit: Choralvorspiel, BWV 1117 \"Alle Menschen müssen sterben\"",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "Von Sterben, Tod und Ewigkeit: Choralvorspiel, BWV 1117 \"Alle Menschen müssen sterben\""
+        }
+      ],
+      "type": null,
+      "id": "28328832-3d78-3f22-8185-c59e8c407cca",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "title": "Alle Menschen müssen sterben, BWV 1117",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "28b576b2-0746-4df6-8517-367cf66ab032",
+      "aliases": [],
+      "disambiguation": "for organ, Sjöblom",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "SE",
+            "name": "Heimer Sjöblom",
+            "sort-name": "Sjöblom, Heimer",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4b6e1200-1ecb-4fb1-86e8-ad096ccba85e"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        },
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1730",
+          "attribute-ids": {},
+          "begin": "1730",
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Air in D, BWV 1068"
+    },
+    {
+      "title": "11 Movements from the Sonatas and Partitas: Allemande, BWV 1004",
+      "language": "zxx",
+      "iswcs": [],
+      "type": null,
+      "id": "2f5142c5-c772-475c-8c65-df327eea742e",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "target-credit": "",
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "end": null,
+          "attributes": [
+            "recorder"
+          ],
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "begin": null,
+          "artist": {
+            "country": "NL",
+            "name": "Frans Brüggen",
+            "sort-name": "Brüggen, Frans",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "type": "Person",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "Allein Gott in der Höh sei Ehr, BWV 711",
+      "language": "zxx",
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Allein gott in der Höh sei Ehr, BWV 711",
+          "ended": false,
+          "sort-name": "Allein gott in der Höh sei Ehr, BWV 711",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        },
+        {
+          "ended": false,
+          "sort-name": "Choralvorspiel, BWV 715 / Choralsatz, BWV 260 \"Allein Gott in der Höh sei Ehr\" / Choralvorspiel, BWV 711 / Choralsatz, BWV 260 \"Allein Gott in der Höh sei Ehr\"",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "end": null,
+          "name": "Choralvorspiel, BWV 715 / Choralsatz, BWV 260 \"Allein Gott in der Höh sei Ehr\" / Choralvorspiel, BWV 711 / Choralsatz, BWV 260 \"Allein Gott in der Höh sei Ehr\""
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "id": "320d6eea-7b08-37a2-95fe-04adde47831e",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-credits": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Feinberg, Samuil Evgenyevich",
+            "id": "d45c172a-05ae-4994-8f3b-211206b8bc35",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Самуил Евгеньевич Фейнберг"
+          },
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano, Feinberg",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "33d0ba9f-5667-4582-865d-3cec39678575",
+      "title": "Ach bleib’ bei uns, Herr Jesu Christ, BWV 649",
+      "language": "zxx"
+    },
+    {
+      "title": "3 Corali, P. 167: Meine Seele erhebet den Herren, BWV 648",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Respighi, Ottorino",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "788c380d-247b-42f0-b7a9-64881e1f0fd9",
+            "type": "Person",
+            "country": "IT",
+            "name": "Ottorino Respighi"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "type": "orchestrator",
+          "target-type": "artist"
+        }
+      ],
+      "type": null,
+      "id": "3642fe74-dc2e-4d0d-a84a-b2742fbc9514",
+      "disambiguation": "orch. Respighi",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "catch all for arrangements",
+      "id": "378ebd6e-d15b-4fa8-9634-1a90f2d65067",
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Allein Gott in der Höh sei Ehr, BWV 711"
+    },
+    {
+      "title": "Air from Cantata, BWV 36",
+      "language": "zxx",
+      "iswcs": [],
+      "disambiguation": "for piano, Saint-Säens",
+      "type-id": null,
+      "aliases": [],
+      "id": "3966b95b-7db8-4869-a5a5-1b0dc93608a4",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Camille Saint‐Saëns",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "type": "Person",
+            "sort-name": "Saint‐Saëns, Camille"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "for piano, Feinberg",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "39ed5934-7d26-4a0b-ba45-612a8fc95c9a",
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "RU",
+            "name": "Самуил Евгеньевич Фейнберг",
+            "sort-name": "Feinberg, Samuil Evgenyevich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "d45c172a-05ae-4994-8f3b-211206b8bc35",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [
+            "piano"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-credit": "",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Allein Gott in der Höh sei Ehr, BWV 711",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "id": "3aeaeb76-495f-40eb-a6fc-8e1178271a4c",
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "title": "6 kleine Präludien: Präludium D-Dur, BWV 936",
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "disambiguation": "Klavierübung I. Teil",
+      "type-id": null,
+      "type": null,
+      "id": "3c1d42c1-0cdc-402e-8a0b-771b79c60742",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "6 Partitas, BWV 825-830",
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "GB",
+            "name": "David Cullen",
+            "sort-name": "Cullen, David",
+            "id": "ae452cc3-20ca-4343-b189-af390fc629b3",
+            "type": "Person",
+            "disambiguation": "composer, arranger, orchestrator",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": "1730",
+          "end": "1730",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for cello and orchestra, Cullen",
+      "aliases": [],
+      "type-id": null,
+      "id": "3d9bb4e7-fe75-4c66-b0c9-3d71eab2beab",
+      "type": null,
+      "title": "Air on the G String",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "name": "Johann Pachelbel",
+            "sort-name": "Pachelbel, Johann",
+            "type": "Person",
+            "id": "2251b277-2dfb-4cf1-83f3-27e29f902440",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "type": "previous attribution",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "E minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type": "Key"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [
+        {
+          "ended": false,
+          "sort-name": "Ach Herr, mich armen Sünder, P. 4",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null,
+          "name": "Ach Herr, mich armen Sünder, P. 4"
+        },
+        {
+          "begin": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "ended": false,
+          "primary": null,
+          "sort-name": "Ach Herr, mich armen Sünder, POP 23",
+          "locale": null,
+          "name": "Ach Herr, mich armen Sünder, POP 23",
+          "end": null
+        },
+        {
+          "end": null,
+          "name": "Ach Herr, mich armen Sünder, T. 12",
+          "ended": false,
+          "sort-name": "Ach Herr, mich armen Sünder, T. 12",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec"
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Chorale Prelude \"Ach Herr, mich armen Sünder\" (II), for organ, T. 12",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "name": "Chorale Prelude \"Ach Herr, mich armen Sünder\" (II), for organ, T. 12",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "Emans 16",
+      "type": null,
+      "id": "3f34bf5f-32c9-4c1b-9e94-48cc181629cc",
+      "language": "zxx",
+      "title": "Ach Herr, mich armen Sünder (no. 2), P. 4, T. 12"
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "catch-all for arrangements",
+      "aliases": [],
+      "type-id": null,
+      "id": "3f886559-1365-480b-8093-f18de7885096",
+      "type": null,
+      "iswcs": [],
+      "title": "9 kleine Präludien: Präludium d-Moll, BWV 926",
+      "language": null
+    },
+    {
+      "language": "zxx",
+      "title": "Ach Herr, mich armen Sünder, BWV 742",
+      "id": "42fc5947-2928-363e-a3bc-839bd666d6f6",
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Ach Herr, mich armen Sünder (Herzlich tut mich verlangen) (BWV 742)",
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "Ach Herr, mich armen Sünder (Herzlich tut mich verlangen) (BWV 742)"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "B minor",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ]
+    },
+    {
+      "title": "6 kleine Präludien: Präludium e-Moll, BWV 938",
+      "language": "zxx",
+      "iswcs": [],
+      "aliases": [
+        {
+          "name": "6 Little Preludes: Praeludium in E minor, BWV 938",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "6 Little Preludes: Praeludium in E minor, BWV 938",
+          "locale": null,
+          "primary": null,
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "481decb3-7c35-3534-85ae-2a723ab35365",
+      "type": null,
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type": "Key",
+          "value": "E minor"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "0179bb0c-704a-4844-b7f3-35cee9c8b954",
+            "type": "Person",
+            "sort-name": "Myers, Stanley",
+            "name": "Stanley Myers",
+            "country": "GB"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist"
+        },
+        {
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "type": "Song",
+      "id": "4ea6b581-b7a0-46ea-a305-a0ce581f38ea",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "All at C minor",
+          "end": null,
+          "begin": null,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "ended": false,
+          "locale": null,
+          "sort-name": "All at C minor",
+          "primary": null
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [
+        "T-900.017.295-2"
+      ],
+      "title": "All at Sea Minor",
+      "language": "zxx"
+    },
+    {
+      "title": "11 Movements from the Sonatas and Partitas",
+      "language": "zxx",
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "target-type": "artist",
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "end": null,
+          "attributes": [
+            "recorder"
+          ],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Brüggen, Frans",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "country": "NL",
+            "name": "Frans Brüggen"
+          },
+          "begin": null,
+          "attribute-credits": {},
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "514cd6fc-14b0-4c87-adb3-235b60db30eb",
+      "type": null
+    },
+    {
+      "language": "zxx",
+      "title": "Ach wie nichtig, ach wie flüchtig, BWV 644",
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "sort-name": "Reger, Max",
+            "type": "Person",
+            "id": "51f5d4c3-c69a-4203-9281-d585e32aa7ef",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Max Reger"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "5498a5a5-9a26-4b60-925d-1f688c03eda3",
+      "type": null,
+      "disambiguation": "for piano, Reger",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "id": "5e4b5a9b-58e4-4780-802e-b27753c42d4a",
+      "iswcs": [],
+      "language": null,
+      "title": "6 kleine Präludien: Präludium c-Moll, BWV 934"
+    },
+    {
+      "language": "zxx",
+      "title": "Ach Gott, tu dich erbarmen, BWV 1109",
+      "iswcs": [],
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "sort-name": "Ach Gott, tu dich erbarmen (BWV 1109)",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "Ach Gott, tu dich erbarmen (BWV 1109)"
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "615b82ef-1f04-30bd-97e9-54bd53a20be0",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "id": "fdfda05f-567a-4135-b2e0-8463f92f73d2",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Voxman, Himie",
+            "name": "Himie Voxman",
+            "country": "US"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "aliases": [],
+      "type": "Étude",
+      "id": "652508fd-92d2-4d08-8bf1-adc3ec51e0d5",
+      "language": "zxx",
+      "title": "78 Duets for Flute and Clarinet: XIX. Marsch (Bach)"
+    },
+    {
+      "type": null,
+      "id": "65902eb6-348b-3d68-8583-1cb5bf676fb6",
+      "aliases": [
+        {
+          "name": "9 Little Preludes: Praeludium in D minor, BWV 926",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "9 Little Preludes: Praeludium in D minor, BWV 926"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "value": "D minor"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "title": "9 kleine Präludien: Präludium d-Moll, BWV 926"
+    },
+    {
+      "language": "zxx",
+      "title": "6 kleine Präludien: Präludium E-Dur, BWV 937",
+      "iswcs": [],
+      "aliases": [
+        {
+          "locale": null,
+          "sort-name": "6 Little Preludes: Praeludium in E major, BWV 937",
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "6 Little Preludes: Praeludium in E major, BWV 937"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "671aeca6-05b4-3a40-823b-0d12b2a2a308",
+      "type": null,
+      "attributes": [
+        {
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E major"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "9 kleine Präludien: Präludium g-Moll, BWV 929",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor"
+        }
+      ],
+      "type": null,
+      "id": "67cb4182-1462-381f-a235-0d60b72e6504",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "67cf82d3-b86d-4974-bcca-015e822feec4",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "for cello and piano, Rose",
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "begin": null,
+          "artist": {
+            "name": "Leonard Rose",
+            "country": "US",
+            "type": "Person",
+            "id": "b667c392-5b61-4cf1-bbe5-8f3324a2155f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "cellist",
+            "sort-name": "Rose, Leonard"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "cello"
+          ],
+          "attribute-ids": {
+            "cello": "0db03a60-1142-4b25-ab1b-72027d0dc357"
+          },
+          "end": null
+        },
+        {
+          "begin": null,
+          "artist": {
+            "country": "US",
+            "name": "Leonard Rose",
+            "sort-name": "Rose, Leonard",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "cellist",
+            "type": "Person",
+            "id": "b667c392-5b61-4cf1-bbe5-8f3324a2155f"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "target-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null,
+          "attributes": [
+            "piano"
+          ]
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Air from the Suite no. 3 in D major, S. 1068",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "6 kleine Präludien: Präludium C-Dur, BWV 933",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Little Prelude in C major, BWV 933",
+          "begin": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "end": null,
+          "name": "Little Prelude in C major, BWV 933"
+        },
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Präludium C-Dur, BWV 933",
+          "ended": false,
+          "name": "Präludium C-Dur, BWV 933",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "6811b12f-e37f-31a1-81b3-5698cf5464ab"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Ralph Vaughan Williams",
+            "country": "GB",
+            "type": "Person",
+            "id": "4f3b96ed-f1f1-4a68-be73-0e0657837096",
+            "disambiguation": "English composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Vaughan Williams, Ralph"
+          },
+          "begin": null
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "id": "6a573671-551b-490a-93a6-cb7d3a7eb1db",
+      "type": null,
+      "disambiguation": "for piano, Vaughan Williams",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [
+        "T-903.039.784-3"
+      ],
+      "title": "Ach bleib’ bei uns, Herr Jesu Christ, BWV 649",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type": "Key",
+          "value": "A minor"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "6af2b00e-ac22-3093-bf4e-f4275c91905a",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "title": "9 kleine Präludien: Präludium A-Moll, BWV 931",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "value": "B minor"
+        }
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "aliases": [
+        {
+          "name": "Ach Gott und Herr, BWV 714 addendum",
+          "end": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Ach Gott und Herr, BWV 714 addendum",
+          "primary": null
+        },
+        {
+          "end": null,
+          "name": "Ach, Gott und Herr (BWV 714)",
+          "ended": false,
+          "locale": null,
+          "sort-name": "Ach, Gott und Herr (BWV 714)",
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "6d830628-b998-3b7d-93ce-1f592e901b54",
+      "type": null,
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Ach Gott und Herr, BWV 714"
+    },
+    {
+      "title": "Again We Keep This Solemn Fast",
+      "language": "eng",
+      "languages": [
+        "eng"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "name": "John Mason Neale",
+            "sort-name": "Neale, John Mason",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "c1fa2852-5dd1-43d9-8ee8-d5ad28b36cbd",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "type": "translator"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type": "Person",
+            "id": "1fc08f6a-0678-4049-a743-0b9e27547553",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Scagnelli, Peter J.",
+            "name": "Peter J. Scagnelli",
+            "country": null
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "type": "translator",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "6f57094d-2468-4d89-9804-129bcba6f13f",
+      "type": "Song",
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "id": "71f51727-0a9f-4a70-bb8e-dbb8dd8b439a",
+      "type": null,
+      "disambiguation": "attribution doubtful",
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "5 Choraletrios from Hahn Collection"
+    },
+    {
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "end": null,
+          "attributes": [
+            "recorder"
+          ],
+          "target-credit": "",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "sort-name": "Brüggen, Frans",
+            "name": "Frans Brüggen",
+            "country": "NL"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "72412b4c-f7e0-4cef-a945-9cf304837201",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "title": "11 Movements from the Sonatas and Partitas: Allegro, BWV 1003",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "3 Corali, P. 167: Nun komm, der Heiden Heiland, BWV 659",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        },
+        {
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "type": "orchestrator",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Respighi, Ottorino",
+            "id": "788c380d-247b-42f0-b7a9-64881e1f0fd9",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Ottorino Respighi"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "72420450-07b1-494c-ba75-ec4047d2c156",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "orch. Respighi"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "attributes": [
+            "recorder"
+          ],
+          "target-type": "artist",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "begin": null,
+          "artist": {
+            "name": "Frans Brüggen",
+            "country": "NL",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "type": "Person",
+            "sort-name": "Brüggen, Frans"
+          }
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "73e7a1c0-c027-4a89-b5a2-f29243e1870b",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "11 Movements from the Sonatas and Partitas: Corrente, BWV 1004"
+    },
+    {
+      "language": "zxx",
+      "title": "3 Corali, P. 167",
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "artist": {
+            "country": "IT",
+            "name": "Ottorino Respighi",
+            "sort-name": "Respighi, Ottorino",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "788c380d-247b-42f0-b7a9-64881e1f0fd9",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "type": "orchestrator",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "7618da96-601d-405f-aafd-46e295f6539a",
+      "type": null
+    },
+    {
+      "title": "„O Lamm Gottes, unschuldig“ (Weimarer Fassung), BWV 656a",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "id": "7a1e78f3-0648-4550-9586-df7574bbff86",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "country": "NL",
+            "name": "Frans Brüggen",
+            "sort-name": "Brüggen, Frans",
+            "type": "Person",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "recorder player, baroque flautist, conductor"
+          },
+          "begin": null,
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "attributes": [
+            "recorder"
+          ],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "7c75a4f3-4729-48f5-8d72-2b5a4928c074",
+      "title": "11 Movements from the Sonatas and Partitas: Preludio, BWV 1006",
+      "language": "zxx"
+    },
+    {
+      "title": "Ach Gott und Herr, BWV 693",
+      "language": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "7f87465a-4dcd-39b9-95f4-7e6842bb832f",
+      "type": null,
+      "iswcs": [],
+      "languages": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Walther, Johann Gottfried",
+            "type": "Person",
+            "id": "afbf0e97-e8c5-4d4a-a1fd-0655f5667e73",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "country": "DE",
+            "name": "Johann Gottfried Walther"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "target-type": "artist",
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "type": "previous attribution",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "title": "11 Movements from the Sonatas and Partitas: Sarabanda, BWV 1004",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Frans Brüggen",
+            "country": "NL",
+            "type": "Person",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Brüggen, Frans"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "attribute-credits": {},
+          "target-credit": "",
+          "attributes": [
+            "recorder"
+          ],
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "end": null,
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger"
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "85faa31e-8331-412e-bf35-d25f39d9dc67",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "Alle Menschen müssen sterben, BWV 643",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "György Kurtág",
+            "country": "HU",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "52c73400-0546-45ac-b1ec-81b630fa72fd",
+            "sort-name": "Kurtág, György"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "id": "86a6b5c4-9986-4c41-a796-588a9da9b71c",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "for piano four hands, Kurtág",
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Lopez, Amadeo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "production music",
+            "type": "Person",
+            "id": "6a498a19-3a18-4ba3-bdeb-c05958e3a29c",
+            "country": "AR",
+            "name": "Amadeo Lopez"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "id": "8809aa5c-fd16-4ee5-8cc4-08326f32445a",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "Lopez version",
+      "iswcs": [],
+      "language": null,
+      "title": "Air on the G String"
+    },
+    {
+      "title": "Ach, was ist doch unser Leben, BWV 743",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "value": "A minor"
+        }
+      ],
+      "aliases": [
+        {
+          "end": null,
+          "name": "Ach was ist doch unser Leben, BWV 743",
+          "primary": null,
+          "locale": null,
+          "sort-name": "Ach was ist doch unser Leben, BWV 743",
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "8a1809bf-df7a-39b7-9c08-2ded1d44ff6f",
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "arr. Henry Wood",
+      "id": "8c485a87-e8fd-4a37-a261-f45086254088",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "English conductor",
+            "type": "Person",
+            "id": "9c1a1171-1c95-472e-bb1f-9da89d19ea4a",
+            "sort-name": "Wood, Henry, Sir",
+            "name": "Sir Henry Wood",
+            "country": "GB"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "language": "lat",
+      "title": "Agnus Dei from Mass in B minor, BWV 232"
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "id": "912096fc-59a1-4339-a44f-f85ec6bfdcb9",
+      "type": null,
+      "iswcs": [],
+      "language": null,
+      "title": "Ach wie nichtig, ach wie flüchtig, BWV 644"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "9 Little Preludes: Praeambulum in C major, BWV 924",
+          "locale": null,
+          "primary": null,
+          "name": "9 Little Preludes: Praeambulum in C major, BWV 924",
+          "end": null
+        },
+        {
+          "primary": false,
+          "locale": "fr",
+          "sort-name": "Petit prélude en ut majeur, BWV 924",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null,
+          "end": null,
+          "name": "Petit prélude en ut majeur, BWV 924"
+        },
+        {
+          "name": "Preambule, BWV 924",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Preambule, BWV 924"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "id": "9309e7da-a919-3b15-be58-7939a6bde82e",
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "9 kleine Präludien: Präludium C-Dur, BWV 924",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "C minor",
+          "type": "Key",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null
+        }
+      ],
+      "type": null,
+      "id": "98c0d2c2-c077-4ce4-87f8-70df7059ed77",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Air with Variations in C minor, BWV 991"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "9d60b703-d70e-38da-892c-09f99850e1a7",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Ach Gott, vom Himmel sieh darein, BWV 741",
+          "locale": null,
+          "ended": false,
+          "name": "Ach Gott, vom Himmel sieh darein, BWV 741",
+          "end": null
+        }
+      ],
+      "attributes": [
+        {
+          "value": "D minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Ach Gott, vom Himmel sieh' darein, BWV 741"
+    },
+    {
+      "aliases": [
+        {
+          "name": "9 Little Preludes: Praeludium in D major, BWV 925",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "9 Little Preludes: Praeludium in D major, BWV 925"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "9deecf21-8d3f-3bbd-8f36-6331c9fd6d35",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ],
+      "title": "9 kleine Präludien: Präludium D-Dur, BWV 925",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "9ece1b18-2c90-43d6-aa80-2f7fcc79139e",
+      "disambiguation": "Stokowski orchestration",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "GB",
+            "name": "Leopold Stokowski",
+            "sort-name": "Stokowski, Leopold",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "conductor",
+            "type": "Person",
+            "id": "cf446851-7c71-4822-a3b9-333b87ff2b60"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Adagio from the Toccata, Adagio, and Fugue in C major, BWV 564",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "id": "a086a8ee-0d20-4db2-a501-b5ed9847f708",
+      "type": null,
+      "disambiguation": "catch-all for unknown works and arrangements",
+      "aliases": [
+        {
+          "name": "March",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "March",
+          "locale": null,
+          "primary": null,
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "[unknown work by Bach]",
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "a3fe3b8b-aa6d-46a2-90e0-2b4c5e6b956b",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "attributes": [
+            "recorder"
+          ],
+          "begin": null,
+          "artist": {
+            "sort-name": "Brüggen, Frans",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "type": "Person",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NL",
+            "name": "Frans Brüggen"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "11 Movements from the Sonatas and Partitas: Adagio, BWV 1001",
+      "language": "zxx"
+    },
+    {
+      "type": null,
+      "id": "a42a9b22-805d-33b8-99ca-a5e2945a0f8a",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "9 Little Preludes: Praeludium in F major, BWV 928",
+          "locale": null,
+          "sort-name": "9 Little Preludes: Praeludium in F major, BWV 928",
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F major"
+        }
+      ],
+      "language": "zxx",
+      "title": "9 kleine Präludien: Präludium F-Dur, BWV 928"
+    },
+    {
+      "language": "zxx",
+      "title": "6 Französische Suiten",
+      "type": null,
+      "id": "a7722307-39d3-47f6-8631-fa793dff9519",
+      "aliases": [
+        {
+          "name": "6 French Suites",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "6 French Suites",
+          "locale": "en",
+          "primary": false,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": "1722",
+          "attribute-values": {},
+          "ended": true,
+          "attributes": [],
+          "end": "1725",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Reinhard Febel",
+            "sort-name": "Febel, Reinhard",
+            "id": "fd539d3e-a35e-46c3-a329-e0c43f5378ce",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "a7a6f6c3-e6b4-4bf0-abad-cfd4a5a171c8",
+      "type": null,
+      "iswcs": [],
+      "title": "7 Choralbearbeitungen nach Johann Sebastian Bach für Klavier zu vier Händen",
+      "language": "zxx"
+    },
+    {
+      "title": "Air on the G string",
+      "language": "zxx",
+      "id": "ac13c4d7-6d66-48fb-bcbf-438001bffbc4",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "arr. Wilhelmj",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Wilhelmj, August",
+            "type": "Person",
+            "id": "33e7d47a-df61-4cf3-b813-527950dc28b4",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "country": "DE",
+            "name": "August Wilhelmj"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "title": "8 kleine Präludien und Fugen, BWV 553-560",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "id": "acef3882-7525-4d38-ad85-43b235c6f5c7",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "title": "“Jesus bleibet meine Freude” from Cantata, BWV 147",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "attributes": [
+            "piano"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-credit": "",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": null,
+            "name": "Juan José Chuquisengo",
+            "sort-name": "Chuquisengo, Juan José",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "f9795b30-fa3f-49ab-bee7-5decabb7968a"
+          },
+          "begin": null,
+          "attribute-credits": {},
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "b32602a9-b122-4188-9321-1098106e49ce",
+      "aliases": [],
+      "disambiguation": "for piano, Chuquisengo",
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "title": "11 Movements from the Sonatas and Partitas: Allegro assai, BWV 1005",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "recorder"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "begin": null,
+          "artist": {
+            "name": "Frans Brüggen",
+            "country": "NL",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "type": "Person",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "sort-name": "Brüggen, Frans"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "attribute-credits": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "id": "b572d095-f8ea-4709-b823-cb8dc9fe844e",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "title": "Allegro",
+      "language": null,
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "GB",
+            "name": "Nigel Kennedy",
+            "sort-name": "Kennedy, Nigel",
+            "id": "2171e02c-e6c5-4109-85b7-ce4f13576a36",
+            "type": "Person",
+            "disambiguation": "violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "b7074610-c812-47a4-85c9-6b65b3888892",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "b78c13ca-bf3e-3726-897c-f0cc73db010a",
+      "type": null,
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "title": "3. Brandenburgisches Konzert, 1. und 3. Satz",
+      "language": null
+    },
+    {
+      "title": "Allein Gott in der Höh sei Ehr, BWV 662",
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          }
+        },
+        {
+          "target-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null,
+          "attributes": [
+            "piano"
+          ],
+          "target-type": "artist",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-credits": {},
+          "begin": null,
+          "artist": {
+            "name": "Самуил Евгеньевич Фейнберг",
+            "country": "RU",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "d45c172a-05ae-4994-8f3b-211206b8bc35",
+            "sort-name": "Feinberg, Samuil Evgenyevich"
+          }
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "for piano, Feinberg",
+      "aliases": [],
+      "type": null,
+      "id": "b9b0b143-9fd0-4803-ba3f-a9b094760ccc"
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "sort-name": "Forcioli, Philippe",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "c7d7a501-eabf-4d99-a3e1-bccb1d98d7e5",
+            "country": "FR",
+            "name": "Philippe Forcioli"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "id": "bab93dd5-6411-4997-b016-e656b840ccc2",
+      "type": "Song",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "title": "Aimant",
+      "language": "fra"
+    },
+    {
+      "language": "zxx",
+      "title": "Adagio from Cantata, BWV 3",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "FR",
+            "name": "Camille Saint‐Saëns",
+            "sort-name": "Saint‐Saëns, Camille",
+            "id": "4137c070-15b2-4d00-a9f0-3517d02a9ba8",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "bb364f97-82de-4208-adb5-72c4743e7aad",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "for piano, Saint-Säens",
+      "aliases": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Stanley Myers",
+            "country": "GB",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "0179bb0c-704a-4844-b7f3-35cee9c8b954",
+            "sort-name": "Myers, Stanley"
+          }
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "Guitar + modern ensemble arr. Myers",
+      "type-id": null,
+      "id": "c1a987de-186e-42b8-b914-03ca0c11abae",
+      "type": null,
+      "language": null,
+      "title": "Air on a G String"
+    },
+    {
+      "title": "Ach wie nichtig ach wie flüchtig, BWV 644: I. Allegro non troppo",
+      "language": "zxx",
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1902",
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "75f28b04-4e5f-4463-9299-25ef0212749b",
+            "sort-name": "Richter, Bernhard Friedrich",
+            "name": "Bernhard Friedrich Richter",
+            "country": null
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1902",
+          "attributes": []
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "for piano 4 hands, B.F. Richter",
+      "id": "c2e66364-e12a-4eae-8a15-40adc3253548",
+      "type": null
+    },
+    {
+      "language": "zxx",
+      "title": "9 kleine Präludien: Präludium g-Moll, BWV 930",
+      "aliases": [
+        {
+          "name": "9 Little Preludes: Praeambulum in G major, BWV 930",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "9 Little Preludes: Praeambulum in G major, BWV 930",
+          "locale": null,
+          "primary": null,
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "c4aba8de-7332-355c-bd75-ebb8b67fe75b",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "G minor",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "title": "78 Duets for Flute and Clarinet: XX. Bourrée (Bach)",
+      "language": "zxx",
+      "id": "ca44f6e6-74dc-4afc-9547-d167dc319bd9",
+      "type": "Étude",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "name": "Himie Voxman",
+            "country": "US",
+            "type": "Person",
+            "id": "fdfda05f-567a-4135-b2e0-8463f92f73d2",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Voxman, Himie"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Again",
+      "language": null,
+      "iswcs": [
+        "T-902.276.136-0"
+      ],
+      "type": null,
+      "id": "ca99e7ff-96b8-3580-a494-2d21699625f3",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "id": "3c3bee27-ed26-4944-ba00-ca91e6f9cefd",
+            "type": "Person",
+            "sort-name": "Broek, Rein van den",
+            "name": "Rein van den Broek",
+            "country": "NL"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "languages": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "attributes": [
+            "recorder"
+          ],
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "end": null,
+          "target-credit": "",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "sort-name": "Brüggen, Frans",
+            "name": "Frans Brüggen",
+            "country": "NL"
+          },
+          "begin": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "ce51b049-907f-4729-b621-dd0309055b0d",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "language": "zxx",
+      "title": "11 Movements from the Sonatas and Partitas: Gavotte, BWV 1006"
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "for two pianos, Anderson & Roe",
+      "type-id": null,
+      "id": "d2f4ada3-7e75-41be-930d-c2da04c01d8a",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Anderson, Greg",
+            "id": "3bccede4-9f78-479f-9f53-74615955a585",
+            "type": "Person",
+            "disambiguation": "US pianist c. 2000's-2010's",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US",
+            "name": "Greg Anderson"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "86755aff-567f-4efd-965c-eaf66d221f4a",
+            "sort-name": "Roe, Elizabeth Joy",
+            "name": "Elizabeth Joy Roe",
+            "country": "US"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "\"Erbarme Dich\" from the Saint Matthew Passion",
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "arr. Perry",
+      "type-id": null,
+      "aliases": [],
+      "id": "dc9fb996-5ace-4ca0-86c3-4c6975cbb1b1",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "US",
+            "name": "Roy Perry",
+            "sort-name": "Perry, Roy",
+            "type": "Person",
+            "id": "0cebbf56-6c4b-4d56-9dd7-14fa4f36aacd",
+            "disambiguation": "arranger and organist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "Adagio cantabile"
+    },
+    {
+      "languages": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Walther, Johann Gottfried",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "afbf0e97-e8c5-4d4a-a1fd-0655f5667e73",
+            "country": "DE",
+            "name": "Johann Gottfried Walther"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "type": "previous attribution",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "ddcfea7e-30ec-38f2-9ed2-7431614b83b9",
+      "type": null,
+      "iswcs": [],
+      "title": "Ach Gott und Herr, BWV 692",
+      "language": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Wilhelmj, August",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "33e7d47a-df61-4cf3-b813-527950dc28b4",
+            "country": "DE",
+            "name": "August Wilhelmj"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "disambiguation": "for violin & piano, Wilhelmj",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "Ayre on a G-String",
+          "sort-name": "Ayre on a G-String",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null
+        }
+      ],
+      "id": "dfd27e08-37d2-4f04-8f3b-38c3874eb108",
+      "type": null,
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Air on the G String"
+    },
+    {
+      "language": "zxx",
+      "title": "Allabreve in D major, BWV 589",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "Allabreve, BWV 589",
+          "locale": null,
+          "primary": null,
+          "name": "Allabreve, BWV 589",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "id": "dfe22015-cd8a-3f79-9849-69d2da43d2b7"
+    },
+    {
+      "title": "Ach wie nichtig, ach wie flüchtig, BWV 644",
+      "language": "zxx",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type": "Key",
+          "value": "G minor"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "Ach wie nichtig, ach wie flüchtig (BWV 644)",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Ach wie nichtig, ach wie flüchtig (BWV 644)",
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "id": "e1ad5545-283c-3a53-9eee-74ab988387ec",
+      "type": null
+    },
+    {
+      "title": "Alle Menschen müssen sterben, BWV 643: I. Andante serioso",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "end": "1902",
+          "attribute-ids": {},
+          "attributes": [],
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1902",
+          "artist": {
+            "sort-name": "Richter, Bernhard Friedrich",
+            "type": "Person",
+            "id": "75f28b04-4e5f-4463-9299-25ef0212749b",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": null,
+            "name": "Bernhard Friedrich Richter"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "for piano 4 hands, B.F. Richter",
+      "type-id": null,
+      "aliases": [],
+      "id": "e3949d34-ee38-41b9-a929-94eff5cd927d",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "Ach wie nichtig, ach wie flüchtig, BWV 644",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "52c73400-0546-45ac-b1ec-81b630fa72fd",
+            "type": "Person",
+            "sort-name": "Kurtág, György",
+            "name": "György Kurtág",
+            "country": "HU"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "id": "e5e6dbc0-cb9e-42d3-9099-45929054370a",
+      "type": null,
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "for two pianos, Kurtág",
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "HU",
+            "name": "György Kurtág",
+            "sort-name": "Kurtág, György",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "52c73400-0546-45ac-b1ec-81b630fa72fd",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "for piano four hands, Kurtág",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "e8833fcc-e2c7-4461-9093-5014fa862107",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Allein Gott in der Höh sei Ehr, BWV 711"
+    },
+    {
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "type": "Person",
+            "sort-name": "Brüggen, Frans",
+            "name": "Frans Brüggen",
+            "country": "NL"
+          },
+          "begin": null,
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "end": null,
+          "attributes": [
+            "recorder"
+          ],
+          "target-credit": "",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "e8ff00eb-6d46-4009-b183-4275d5ea5808",
+      "type": null,
+      "title": "11 Movements from the Sonatas and Partitas: Giga, BWV 1004",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "6 Little Preludes: Praeludium in C minor, BWV 934",
+          "ended": false,
+          "name": "6 Little Preludes: Praeludium in C minor, BWV 934",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "id": "e9fb0b29-e911-355a-b338-b72ac758f9ea",
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "value": "C minor"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "6 kleine Präludien: Präludium c-Moll, BWV 934",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "788c380d-247b-42f0-b7a9-64881e1f0fd9",
+            "sort-name": "Respighi, Ottorino",
+            "name": "Ottorino Respighi",
+            "country": "IT"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "orch. Respighi",
+      "type-id": null,
+      "type": null,
+      "id": "ea3ad70b-f18f-4909-86a8-5de680e7adba",
+      "iswcs": [],
+      "title": "3 Corali, P. 167: Wachet auf, ruft uns die Stimme, BWV 645",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Brüggen, Frans",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "type": "Person",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "NL",
+            "name": "Frans Brüggen"
+          },
+          "begin": null,
+          "attribute-credits": {},
+          "attribute-values": {},
+          "ended": false,
+          "attributes": [
+            "recorder"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "target-credit": "",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "ec6cae59-98cb-442b-bdb3-bfbb5b355f0f",
+      "type": null,
+      "iswcs": [],
+      "title": "11 Movements from the Sonatas and Partitas: Bourrée, BWV 1006",
+      "language": "zxx"
+    },
+    {
+      "id": "efa95dca-e138-3fc4-b0fe-2c5551ee60ff",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "sort-name": "6 Little Preludes: Praeludium in D minor, BWV 935",
+          "locale": null,
+          "name": "6 Little Preludes: Praeludium in D minor, BWV 935",
+          "end": null
+        }
+      ],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "value": "D minor",
+          "type": "Key",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "title": "6 kleine Präludien: Präludium d-Moll, BWV 935"
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "D major",
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "f2704054-287f-3402-bc80-812667d9b012",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "6 Little Preludes: Praeludium in D major, BWV 936",
+          "locale": null,
+          "primary": null,
+          "name": "6 Little Preludes: Praeludium in D major, BWV 936",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "title": "6 kleine Präludien: Präludium D-Dur, BWV 936"
+    },
+    {
+      "title": "Ach, was soll ich Sünder machen, Emans 19",
+      "language": "zxx",
+      "type": null,
+      "id": "f6f47e4b-f880-45e4-85e1-0b81669aaa3c",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bach, Johann Sebastian"
+          }
+        }
+      ]
+    },
+    {
+      "title": "\"So oft ich meine TobacksPfeife\" BWV 515b",
+      "language": "deu",
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Gottfried Heinrich Bach",
+            "country": "DE",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "b76e5eb5-2cfd-4e09-990c-1a9dd58ee124",
+            "type": "Person",
+            "sort-name": "Bach, Gottfried Heinrich"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "7231dcac-d2dc-4b4a-b218-ecea4123a4cd",
+          "type": "previous attribution",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Bach, Johann Sebastian",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "country": "DE",
+            "name": "Johann Sebastian Bach"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "type": "Song",
+      "id": "f981c5c2-62ae-4c67-a539-f633996963b6",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Mozart, Wolfgang Amadeus",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "classical composer",
+            "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+            "type": "Person",
+            "country": "AT",
+            "name": "Wolfgang Amadeus Mozart"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian",
+            "name": "Johann Sebastian Bach",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Bach, Wilhelm Friedemann",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "4af324c6-0a7c-4c84-b7ce-c60ffe4a8f33",
+            "country": "DE",
+            "name": "Wilhelm Friedemann Bach"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "fa7ad12a-7896-4d82-8d31-815287c47011",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "title": "6 Preludes and Fugues, K. 404a"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Johann Sebastian Bach",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German Baroque period composer & musician",
+            "type": "Person",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "sort-name": "Bach, Johann Sebastian"
+          },
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "recorder"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "recorder": "3cf4c0c9-160a-4d73-9243-7d0e0df17050"
+          },
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "2ef36a7b-c93c-4e05-9d23-2dd9f85c653a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "recorder player, baroque flautist, conductor",
+            "sort-name": "Brüggen, Frans",
+            "name": "Frans Brüggen",
+            "country": "NL"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "fed16526-312a-4f3e-8807-2017453810e9",
+      "type": null,
+      "iswcs": [],
+      "title": "11 Movements from the Sonatas and Partitas: Gigue, BWV 1006",
+      "language": "zxx"
+    }
+  ],
+  "work-count": 8422,
+  "work-offset": 0
+}

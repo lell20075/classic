@@ -1,0 +1,4746 @@
+{
+  "works": [
+    {
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "0437672c-c6ad-3e56-83de-9cd719c2bccc",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXV. Nachklänge aus dem Theater"
+    },
+    {
+      "title": "An die Königin Elisabeth, op. 135 no. 3",
+      "language": "deu",
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "artist": {
+            "disambiguation": "Queen of Scotland, 1542-1567",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "33094d15-0153-4a39-a52b-1a633a39f036",
+            "type": "Person",
+            "sort-name": "Stuart, Mary, Queen of Scots",
+            "name": "Mary Stuart, Queen of Scots",
+            "country": "GB"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Gisbert von Vincke",
+            "country": "DE",
+            "type": "Person",
+            "id": "69944f4b-bd88-4266-ac88-171bb2c0ce4a",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Vincke, Gisbert von"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "translator",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "id": "043d70c7-037c-4280-8650-b8d548497306"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "059dc488-6e4a-4e17-8480-edd39ed1b028",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Albumblätter op. 124: 16. Schlummerlied",
+      "language": "zxx"
+    },
+    {
+      "language": null,
+      "title": "Ballszenen: Neun charakteristische Tonstücke für Klavier zu vier Händen, op. 109",
+      "languages": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "id": "064286e9-a7b1-44da-a16c-0861d814e352",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "title": "An die Sterne, op. 141 nr. 1",
+      "language": "deu",
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Rückert, Friedrich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German poet",
+            "id": "90d94017-f0fa-4434-bb2e-427d739e7b0b",
+            "type": "Person",
+            "country": "DE",
+            "name": "Friedrich Rückert"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "iswcs": [],
+      "type": "Song",
+      "id": "093f0258-2af2-4b69-8226-722444d2ee29",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "0a7d2cb9-5a42-3e72-ba67-e4be8b6bf50f",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXXIV. Thema"
+    },
+    {
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "begin": "1843",
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": "1843",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "for horn, 2 cellos and 2 pianos",
+      "type-id": null,
+      "id": "0fb2ec69-9fa4-4d83-b138-55faf21e485f",
+      "type": null,
+      "title": "Andante und Variationen, WoO 10",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "aliases": [
+        {
+          "name": "Belsatzar, Op. 57",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Belsatzar, Op. 57"
+        },
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Belsazar, op. 57",
+          "primary": null,
+          "name": "Belsazar, op. 57",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "id": "16f65159-c4b1-3fdb-b44d-6f1f4ecca446",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1840",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "begin": "1840",
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          }
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "DE",
+            "name": "Heinrich Heine",
+            "sort-name": "Heine, Heinrich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German poet",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "type": "Person"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "deu"
+      ],
+      "title": "Belsatzar, op. 57",
+      "language": "deu"
+    },
+    {
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "183a1fd3-d94b-32b5-9701-d1a5d7a5d5e8",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXIV. Ernteliedchen"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type": null,
+      "id": "1a170438-0956-3f44-ad1d-e7271f974e86",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Album für die Jugend, Op. 68: Volksliedchen",
+          "sort-name": "Album für die Jugend, Op. 68: Volksliedchen",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Extracts from Album For the Young, Op. 68 - Little Folksong",
+          "primary": null,
+          "ended": false,
+          "name": "Extracts from Album For the Young, Op. 68 - Little Folksong",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: IX. Volksliedchen"
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "1b1f8e1c-ca3b-4f7b-9c5b-de47b477568c",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "language": null,
+      "title": "Albumblätter op. 124: 7. Ländler. Sehr mäßig"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "1c60b30a-1c96-3ef0-951b-a3ba752db44e",
+      "type": null,
+      "iswcs": [],
+      "title": "Album für die Jugend, op. 68: XIX. Kleine Romanze",
+      "language": "zxx"
+    },
+    {
+      "type": null,
+      "id": "1c8fe400-dcbb-400c-8ea9-dbf2a766a317",
+      "type-id": null,
+      "disambiguation": "for string quartet, arr. Paul Cassidy",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "e3087571-8243-4fba-b0a3-554ba62303f5",
+            "sort-name": "Cassidy, Paul",
+            "name": "Paul Cassidy",
+            "country": "GB"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert"
+          }
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXX. Sehr langsam"
+    },
+    {
+      "type": null,
+      "id": "1d305e44-9660-4427-bb6f-cffc15f8744c",
+      "aliases": [],
+      "disambiguation": "Rediscovered in 2007",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1838",
+          "begin": "1838",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "title": "Albumblatt für Klavier: Ahnung",
+      "language": null
+    },
+    {
+      "title": "Albumblätter op. 124: 16. Schlummerlied",
+      "language": "zxx",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "for violin and piano, Sitt",
+      "type": null,
+      "id": "2290b3a3-fb29-4740-a8be-98af7a618608",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "92b10b24-0ba8-454c-9aee-7758f6c0c100",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "sort-name": "Sitt, Hans",
+            "name": "Hans Sitt",
+            "country": "CZ"
+          },
+          "begin": null
+        },
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Albumblätter op. 124: 17. Elfe. So schnell als möglich",
+      "language": null,
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "begin": null
+        }
+      ],
+      "type": null,
+      "id": "2634ca5b-3e81-410a-918e-c19d42ab2d0f",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "264ad8f4-2c86-4c0c-a79c-08f5caf01f55",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [],
+      "title": "Albumblätter op. 124: 11. Romanze. Nicht schnell",
+      "language": null
+    },
+    {
+      "title": "Album für die Jugend, op. 68: XL. Kleine Fuge",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "Album für die Jugend: XL. Kleine Fugue",
+          "ended": false,
+          "locale": null,
+          "sort-name": "Album für die Jugend: XL. Kleine Fugue",
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        }
+      ],
+      "disambiguation": "",
+      "id": "2941105b-a9c8-4b9f-a71c-97d9aee63fd7",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "begin": "1848",
+          "end": "1848",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "2a40ffbe-8748-36aa-9bca-4af4e5eb1632",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Album für die Jugend, op. 68: XXXII. Sheherazade",
+      "language": "zxx"
+    },
+    {
+      "title": "Album für die Jugend, op. 68: XXX. (Lento assai)",
+      "language": "zxx",
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "2dcb6641-d87b-332e-9fa2-8235dd953259",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "Album für die Jugend: XL. Kleine Fuge: I. Vorspiel",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "id": "2df5344e-bbc1-3fa7-9df4-89fdcceaa03f",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1839",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1836",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "sort-name": "Chopin, Fryderyk",
+            "name": "Fryderyk Chopin",
+            "country": "PL"
+          }
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "type": "dedication",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [
+        {
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [
+        {
+          "locale": null,
+          "sort-name": "Ballad No. 2",
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "Ballad No. 2"
+        },
+        {
+          "name": "Ballada nr 38 (F. Chopin)",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Ballada nr 38 (F. Chopin)",
+          "primary": null,
+          "ended": false
+        },
+        {
+          "name": "Ballade F-Dur/F major, Op. 38",
+          "end": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "Ballade F-Dur/F major, Op. 38",
+          "locale": null,
+          "primary": null
+        },
+        {
+          "end": null,
+          "name": "Ballade No. 2 in A minor, Op. 38",
+          "primary": null,
+          "sort-name": "Ballade No. 2 in A minor, Op. 38",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null
+        },
+        {
+          "name": "Ballade No. 2 in A minor, Op. 38: Andantino / Presto con fuoco / Agitato / Tempo I",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Ballade No. 2 in A minor, Op. 38: Andantino / Presto con fuoco / Agitato / Tempo I",
+          "locale": null,
+          "primary": null,
+          "ended": false
+        },
+        {
+          "primary": null,
+          "sort-name": "Ballade No. 2 in F major Op. 38",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "Ballade No. 2 in F major Op. 38"
+        },
+        {
+          "ended": false,
+          "primary": null,
+          "sort-name": "Ballade No. 2 in F, Op. 38",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "Ballade No. 2 in F, Op. 38"
+        }
+      ],
+      "type": null,
+      "id": "30775d65-4977-3836-ad29-c5f2acab2c39",
+      "iswcs": [],
+      "title": "Ballade no. 2 in F major, op. 38",
+      "language": "zxx"
+    },
+    {
+      "id": "33f9c95b-938f-3cea-9515-01526de2b034",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "title": "Album für die Jugend, op. 68: XXXIII. Weinlesezeit",
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "3654a84b-eb9f-47ec-be9c-eb92f7765af3",
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "attributes": [],
+      "title": "Albumblätter op. 124: 14. Vision. Sehr rasch",
+      "language": null
+    },
+    {
+      "title": "An die Nachtigall, op. 103 no. 3",
+      "language": "deu",
+      "type": "Song",
+      "id": "36e3bfc4-e300-428c-82ac-ea982099eb31",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Elisaveta Kulman",
+            "country": "RU",
+            "id": "d0f5800e-7eaf-404c-b2e9-653a82b5d312",
+            "type": "Person",
+            "disambiguation": "poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Kulman, Elisaveta"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "language": null,
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: III. Walzer. Mäßiges Tempo",
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "38b6f664-e61c-47d9-b4a2-f1d97879bff7",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "title": "Albumblätter op. 124: 12. Burla. Presto",
+      "language": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "3b986087-2d41-4aa2-b9a3-ae2d61165bc7",
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "Albumblätter op. 124: 3. Scherzino. Rasch",
+      "language": null,
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "3f0a1bfa-f713-4808-a16a-721a269c35c1",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "title": "Bilder aus Osten, op. 66: II. Nicht schnell und sehr gesangvoll zu spielen",
+      "language": null,
+      "iswcs": [],
+      "id": "41c0b1dd-6df9-4f0c-8d44-f0093f702dee",
+      "type": "Suite",
+      "disambiguation": "",
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "language": null,
+      "title": "Albumblätter op. 124: 15. Walzer",
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "44330bef-d710-4f1d-b22e-ba11303769c0",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "languages": []
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "450ccce5-608a-39f0-bb80-b8a71e0a0fa8",
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXI. (Andante espressivo)"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "45e49625-2c25-36bd-8b21-c758a3a83ab5",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "title": "Album für die Jugend, op. 68: XXVII. Canonisches Liedchen",
+      "language": "zxx"
+    },
+    {
+      "language": null,
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: II. Polonaise. Nicht zu schnell",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "4be45283-ece3-4a6f-ada1-fb107163bb97",
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "528b9ad4-e976-309e-9c83-bf9f9ca7de3c",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XLII. Figurierter Choral"
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "548907ce-a24e-3d57-84c0-73a8e9cbf43c",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXXI. Kriegslied"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "56a3316e-80a7-38f9-94df-b597f21310df",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "title": "Album für die Jugend, op. 68: XVIII. Schnitterliedchen",
+      "language": "zxx"
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "id": "5718eb6e-0017-4cfb-8130-2869b25fc780",
+      "type": "Suite",
+      "iswcs": [],
+      "language": null,
+      "title": "Bilder aus Osten, op. 66: I. Lebhaft"
+    },
+    {
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XLI. Nordisches Lied",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "5b92db30-71d3-3ee7-bef2-a5b0eedff1f3",
+      "iswcs": []
+    },
+    {
+      "title": "Album für die Jugend, op. 68: VII. Jägerliedchen",
+      "language": "zxx",
+      "type": null,
+      "id": "5bbec8c1-2076-3f9c-baea-48fbf1a2e54a",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "Album für die Jugend, Op. 68: Jägerliedchen",
+          "locale": null,
+          "primary": null,
+          "name": "Album für die Jugend, Op. 68: Jägerliedchen",
+          "end": null
+        },
+        {
+          "end": null,
+          "name": "Extracts from Album For the Young, Op. 68 - Hunter's Song",
+          "sort-name": "Extracts from Album For the Young, Op. 68 - Hunter's Song",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "aliases": [
+        {
+          "end": null,
+          "name": "Album für die Jugend, Op. 68: Wilder Reiter",
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Album für die Jugend, Op. 68: Wilder Reiter",
+          "begin": null,
+          "type-id": null,
+          "type": null
+        },
+        {
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Extracts from Album For the Young, Op. 68 - Wild Horsemen",
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "Extracts from Album For the Young, Op. 68 - Wild Horsemen"
+        },
+        {
+          "primary": false,
+          "sort-name": "Le petit cavalier",
+          "locale": "fr",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null,
+          "end": null,
+          "name": "Le petit cavalier"
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "5eb5e2dd-501a-3b5c-addd-52485c17eb1b",
+      "type": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: VIII. Wilder Reiter"
+    },
+    {
+      "title": "Bilder aus Osten, op. 66: III. Im Volkston",
+      "language": null,
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "type": "Suite",
+      "id": "5f9f6dfc-4372-4b6a-b10e-9b209af03f14",
+      "iswcs": []
+    },
+    {
+      "title": "Beim Abschied zu singen, op. 84",
+      "language": "deu",
+      "iswcs": [],
+      "id": "6147ceb9-ec7f-43b0-8c52-a0fbb904ef6c",
+      "type": "Song",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1847",
+          "begin": "1847",
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "88ba1739-adfd-4515-8248-d7df2580de8c",
+            "sort-name": "Feuchtersleben, Ernst von",
+            "name": "Ernst von Feuchtersleben",
+            "country": "AT"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "begin": null
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "631c7c77-3567-4e50-99d0-4ecb82bb846f",
+      "type": null,
+      "language": null,
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: VII. Ecossaise. Lebhaft, doch nicht zu schnell"
+    },
+    {
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XV. Frühlingsgesang",
+      "iswcs": [],
+      "id": "640ee495-7759-3618-ad1b-eaaae06d5017",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "id": "64bd4537-4bfe-4d55-a701-3f67361af203",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "title": "Albumblätter op. 124: 2. Leides Ahnung. Langsam",
+      "language": null
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          }
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "65653267-f853-32d0-93c8-7a886e19faf7",
+      "type": null,
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XIV. Kleine Studie"
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "68a4eece-454b-4ab2-94da-02f882322aab",
+      "iswcs": [],
+      "language": null,
+      "title": "Albumblätter op. 124: 5. Phantasietanz. Sehr rasch"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "6b08c88d-2e89-307c-83d4-fa7be73d0e38",
+      "type": null,
+      "iswcs": [],
+      "title": "Album für die Jugend, op. 68: XI. Sicilianisch",
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "6d0d857a-c888-4480-93bd-ffb98d196025",
+      "type": null,
+      "title": "Alte Laute",
+      "language": null
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "6d22b25d-8211-4244-8453-8e3473473885",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "language": null,
+      "title": "Arabesque op. 18"
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "70d13b8e-d8aa-4b9a-8915-fa523538698b",
+      "type": null,
+      "iswcs": [],
+      "title": "Albumblätter op. 124: 6. Wiegenliedchen. Nicht schnell",
+      "language": null
+    },
+    {
+      "language": "deu",
+      "title": "An Anna, WoO 10 Nr. 2",
+      "iswcs": [],
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "different to WoO 21 Nr. 6",
+      "type": "Song",
+      "id": "73b1ddfe-20c3-4c98-8e6e-702ae927d454",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "begin": "1828",
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": "1828",
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "423db63e-9641-4ff9-a57c-04f38602d1d6",
+            "sort-name": "Kerner, Justinus",
+            "name": "Justinus Kerner",
+            "country": "DE"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type": "Key",
+          "value": "F major"
+        }
+      ],
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "78842333-0f39-3a6f-a44f-91566e382a97",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXIII. Reiterstück"
+    },
+    {
+      "title": "Albumblätter op. 124: 19. Phantasiestück",
+      "language": null,
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "7fec68c7-cf4a-4bcd-90c3-55b276bf20d7",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XLIII. Sylvesterlied",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Album für die Jugend: XLIII. Silvesterlied",
+          "primary": null,
+          "name": "Album für die Jugend: XLIII. Silvesterlied",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "id": "80e18ad0-08a1-36d7-b179-b9974c2865dc"
+    },
+    {
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "83862b98-9a4d-3cbf-9745-adf4e4d1b8bd",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "title": "Album für die Jugend, op. 68: XXII. Rundgesang",
+      "language": "zxx"
+    },
+    {
+      "id": "84e7c35d-9006-3104-8265-0189665b62da",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "Album für die Jugend, op. 68: XX. Ländliches Lied",
+      "language": "zxx"
+    },
+    {
+      "title": "Bärentanz, op. 68 Anh. Nr. 3 (WoO 30.15)",
+      "language": null,
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "8a685e9b-b840-4468-bbdb-28be28b848ee",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "end": "1848",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": "1848"
+        }
+      ],
+      "languages": []
+    },
+    {
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXIX. Fremder Mann",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "8aea909e-7ce7-32eb-b5f3-e146fdcef168"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "8b73a962-cee0-4519-b664-eb453bcc672d",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [],
+      "language": null,
+      "title": "Albumblätter op. 124: 9. Impromptu. Mit zartem Vortrag"
+    },
+    {
+      "type": null,
+      "id": "92bd653a-1fa9-4f6f-b49e-74405b10f487",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "language": null,
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: IX. Promenade. Nicht schnell, feierlich"
+    },
+    {
+      "title": "Albumblätter op. 124: 8. Leid ohne Ende. Langsam",
+      "language": null,
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "980bb827-3167-4efd-9610-57317e91d654",
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "title": "Album für die Jugend, op. 68: VI. Armes Waisenkind",
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "988ee6f7-6ddf-3c33-9e65-792c1cefbaf5",
+      "type": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "Album für die Jugend, Op. 68: Armes Waisenkind",
+          "primary": null,
+          "sort-name": "Album für die Jugend, Op. 68: Armes Waisenkind",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null
+        },
+        {
+          "sort-name": "Extracts from Album For the Young, Op. 68 - Poor Orphan",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "Extracts from Album For the Young, Op. 68 - Poor Orphan"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "id": "996777d0-ad3e-4575-a8ad-694b5795659d",
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [],
+      "title": "Albumblätter op. 124: 20. Canon. Langsam",
+      "language": null
+    },
+    {
+      "title": "Album für die Jugend, op. 68: XVII. Kleiner Morgenwanderer",
+      "language": "zxx",
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "99f7b355-78bd-3f2d-bc40-9c4c7ab6e5dd",
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "9d6a2c31-817a-3e74-9072-79129ba5a9e6",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XVI. Erster Verlust"
+    },
+    {
+      "title": "Allegro, op. 8",
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1831",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1831",
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "a08755a1-c470-3756-911c-1e07a8667625",
+      "type": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "Allegro in B minor, op. 8",
+          "primary": null,
+          "sort-name": "Allegro in B minor, op. 8",
+          "locale": null,
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null
+        },
+        {
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "sort-name": "Allegro, op. 8",
+          "locale": null,
+          "primary": null,
+          "name": "Allegro, op. 8",
+          "end": null
+        },
+        {
+          "name": "Allegro, op. 8: Prestissimo",
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Allegro, op. 8: Prestissimo",
+          "ended": false
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "title": "Albumblätter op. 124: 18. Botschaft. Mit zartem Vortrag",
+      "language": null,
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "a2a2f0d8-b7d6-47c9-a194-e56575015250",
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "3 Pieces from \"Album für die Jugend\", Op. 68: XXXVII. Matrosenlied",
+          "end": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "3 Pieces from \"Album für die Jugend\", Op. 68: XXXVII. Matrosenlied",
+          "locale": null,
+          "primary": null
+        }
+      ],
+      "type-id": null,
+      "id": "ae73bacd-6eb4-3706-97af-6ced934d2862",
+      "type": null,
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXXVII. Matrosenlied"
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "b31a1519-bfa7-4ffa-a433-63f32f738137",
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          }
+        }
+      ],
+      "languages": [],
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: I. Préambule. Festlich",
+      "language": null
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "ba8c8126-fe52-4b2a-b3ac-ef6e8658e2a9",
+      "language": null,
+      "title": "Albumblätter op. 124: 13. Larghetto"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "bab01566-3fa3-4bc7-b959-4d18bb7a03d3",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "title": "Albumblätter op. 124: 10. Walzer. Mit Lebhaftigkeit",
+      "language": null
+    },
+    {
+      "language": null,
+      "title": "Auf der Gondel, op. 68 Anh. Nr. 1 (WoO 30.5)",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "id": "c1ce06e4-0941-40be-897c-9f792b839690",
+      "type": null,
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1848",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "begin": "1848",
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": "1844",
+          "attribute-ids": {},
+          "end": "1844",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "dedication",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "fa6fc91d-c798-4519-897e-94475915781d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Danish composer",
+            "sort-name": "Gade, Niels Wilhelm",
+            "name": "Niels Wilhelm Gade",
+            "country": "DK"
+          }
+        }
+      ],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "c2a8fd84-3c76-44bf-ad86-5a31eac52f20",
+      "iswcs": [],
+      "title": "Albumblatt für Niels W. Gade „Auf Wiedersehen“, H/K WoO 8",
+      "language": null
+    },
+    {
+      "title": "Am Bodensee, op. 59 no. 2",
+      "language": "deu",
+      "id": "c37a96c4-dc66-4039-9745-6f00eb207e23",
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "type": "librettist",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "August von Platen",
+          "artist": {
+            "country": "DE",
+            "name": "August von Platen-Hallermünde",
+            "sort-name": "Platen-Hallermünde, August von",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German poet",
+            "id": "4f9ded69-2b8c-425f-a703-d87ae1e06073",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": "c42953ad-9a51-40a6-98d9-fd58af81b45f",
+      "type": "Song",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "target-type": "artist",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Elisaveta Kulman",
+            "country": "RU",
+            "id": "d0f5800e-7eaf-404c-b2e9-653a82b5d312",
+            "type": "Person",
+            "disambiguation": "poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Kulman, Elisaveta"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "An den Abendstern, op. 103 no. 4"
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "c6ab7e18-e7ca-34f9-bd50-a3f126cbf283",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "title": "Album für die Jugend: XL. Kleine Fuge: II. Fuge",
+      "language": "zxx"
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "c8d1ec79-d613-4e1d-bafc-1bbeb3b32451",
+      "iswcs": [],
+      "title": "Albumblätter op. 124: 4. Walzer. Lebhaft",
+      "language": null
+    },
+    {
+      "title": "Album für die Jugend, op. 68: XXXIX. Winterszeit II",
+      "language": "zxx",
+      "iswcs": [],
+      "id": "d0994586-e5aa-3e7c-a9f2-3f540c90d351",
+      "type": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "sort-name": "3 Pieces from \"Album für die Jugend\", Op. 68: XXXIX. Winterzeit II",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "3 Pieces from \"Album für die Jugend\", Op. 68: XXXIX. Winterzeit II"
+        }
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "Album für die Jugend, op. 68: XII. Knecht Ruprecht",
+      "language": "zxx",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "d13abcce-c0f4-3556-8dac-bb360e6a5bd6",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer"
+          }
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "d151b4ea-9537-417d-b0cd-f86dead9bd4b",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "language": null,
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: VIII. Walzer. Lebhaft"
+    },
+    {
+      "iswcs": [],
+      "id": "d1c8fb88-dc37-4068-89b0-c40c24728a3f",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "for piano, 4 hands",
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1848",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": "1848",
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Bilder aus Osten, op. 66",
+      "language": "zxx"
+    },
+    {
+      "language": "deu",
+      "title": "Bei Schenkung eines Flügels, WoO 26.4",
+      "languages": [
+        "deu"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1853",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1853",
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "type": "Song",
+      "id": "d467827f-6941-4609-94d2-55c2918c6e6f",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXXVI. Lied italienischer Marinari",
+      "id": "d70f899a-ee29-3dbc-9b55-0224affce5b1",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "begin": "1843",
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": "1843",
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer"
+          },
+          "begin": "1843",
+          "attribute-credits": {},
+          "ended": true,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": "1843",
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type": "Key",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "for two pianos",
+      "type-id": null,
+      "id": "d7de4744-446d-4029-a999-9ac6622f0342",
+      "type": null,
+      "title": "Andante und Variationen, op. 46",
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "d7fe8499-9243-30b7-b212-cf2478b5c426",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "3 Pieces from \"Album für die Jugend\", Op. 68: XXXVIII. Winterzeit I",
+          "name": "3 Pieces from \"Album für die Jugend\", Op. 68: XXXVIII. Winterzeit I",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Album für die Jugend, op. 68: XXXVIII. Winterszeit I",
+      "language": "zxx"
+    },
+    {
+      "languages": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "db019e8c-d11f-4ae2-a6f1-88f440f4b474",
+      "iswcs": [],
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: VI. Mazurka",
+      "language": null
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "id": "dd5fe073-9640-4e0a-b8c3-6881bd2adad4",
+      "title": "Albumblätter op. 124: 6. Wiegenliedchen. Nicht schnell",
+      "language": null
+    },
+    {
+      "title": "Albumblätter, op. 124",
+      "language": "zxx",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "dfc78d2d-98cc-4162-aaee-d29af127c613",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1832",
+          "artist": {
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1845",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: V. Stückchen",
+      "type-id": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "Album für die Jugend, Op. 68: Stückchen",
+          "primary": null,
+          "sort-name": "Album für die Jugend, Op. 68: Stückchen",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null
+        },
+        {
+          "name": "Extracts from Album For the Young, Op. 68 - Little Piece",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Extracts from Album For the Young, Op. 68 - Little Piece",
+          "locale": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "id": "e0093979-3ed0-3de1-bc86-d078751eb242",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "title": "Album für die Jugend, op. 68: XXVI. (Moderato e espressivo)",
+      "language": "zxx",
+      "type": null,
+      "id": "ea8483bc-7563-399c-9f0c-55eefbe9666d",
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "ea9e7f4b-1b86-3bda-9c41-c7ead19bd013",
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "Album für die Jugend, op. 68: XXXV. Mignon",
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "eae3147c-ff4b-4dc1-8bf8-5b8ce01d9191",
+      "type": null,
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: IV. Ungarisch. Lebhaft",
+      "language": null
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "eb2ba18f-49fb-486a-86b0-031bac21bde1",
+      "iswcs": [],
+      "languages": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Robert Schumann",
+            "sort-name": "Schumann, Robert",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "title": "Albumblätter op. 124: 1. Impromptu. Sehr schnell",
+      "language": null
+    },
+    {
+      "title": "Album für die Jugend, op. 68: X. Fröhlicher Landmann",
+      "language": "zxx",
+      "type": null,
+      "id": "f2d19525-5067-350b-8476-2e8718786ded",
+      "aliases": [
+        {
+          "locale": null,
+          "sort-name": "Album für die Jugend, Op. 68: Fröhlicher Landmann",
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "Album für die Jugend, Op. 68: Fröhlicher Landmann"
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Extracts from Album For the Young, Op. 68 - The Merry Peasant",
+          "primary": null,
+          "ended": false,
+          "name": "Extracts from Album For the Young, Op. 68 - The Merry Peasant",
+          "end": null
+        },
+        {
+          "ended": false,
+          "primary": false,
+          "sort-name": "The happy farmer, returning from work",
+          "locale": "en",
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "The happy farmer, returning from work"
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "sort-name": "Schumann, Robert"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "type": null,
+      "id": "f446dea9-abd8-3e6b-9d9e-d14b9e47fb09",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Album für die Jugend, op. 68: XIII. Mai, lieber Mai",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "Album für die Jugend, op. 68: XXVIII. Erinnerung (an Mendelssohn, 4.XI.1847)",
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "sort-name": "Schumann, Robert"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "f51914de-f87a-357b-8c78-bdb81e2f2f39"
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German classical composer",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert",
+            "name": "Robert Schumann",
+            "country": "DE"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "type": null,
+      "id": "f74ddbce-7fe1-404d-9130-91223a409f80",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "language": null,
+      "title": "Ballscenen: Neun charakteristische Tonstücke, op. 109: V. Française. Ziemlich schnell"
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1839",
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": "1839",
+          "artist": {
+            "sort-name": "Schumann, Robert",
+            "type": "Person",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "name": "Robert Schumann"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "f90c60d1-11b5-32e1-b633-bcfd088c0e15",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "Aarbasque, op. 18",
+          "locale": null,
+          "primary": null,
+          "name": "Aarbasque, op. 18",
+          "end": null
+        },
+        {
+          "ended": false,
+          "locale": null,
+          "sort-name": "Arabeske (Op. 18), I. Leicht Und Zart",
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "end": null,
+          "name": "Arabeske (Op. 18), I. Leicht Und Zart"
+        },
+        {
+          "sort-name": "Arabeske (Op. 18), II. Minore I. Etwas Langsamer",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "Arabeske (Op. 18), II. Minore I. Etwas Langsamer"
+        },
+        {
+          "end": null,
+          "name": "Arabeske (Op. 18), III. Minore II. Etwas Langsamer",
+          "ended": false,
+          "primary": null,
+          "sort-name": "Arabeske (Op. 18), III. Minore II. Etwas Langsamer",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null
+        },
+        {
+          "primary": null,
+          "locale": null,
+          "sort-name": "Arabeske (Op. 18), IV. Zum Schluss (Coda). Langsam",
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "Arabeske (Op. 18), IV. Zum Schluss (Coda). Langsam"
+        },
+        {
+          "ended": false,
+          "locale": null,
+          "sort-name": "Arabeske for Piano in C Major, Op. 18 (1838-9)",
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "end": null,
+          "name": "Arabeske for Piano in C Major, Op. 18 (1838-9)"
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Arabeske in C major, Op. 18: Leicht Und Zart",
+          "primary": null,
+          "ended": false,
+          "name": "Arabeske in C major, Op. 18: Leicht Und Zart",
+          "end": null
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Arabeske in C, Op. 18",
+          "primary": null,
+          "ended": false,
+          "name": "Arabeske in C, Op. 18",
+          "end": null
+        },
+        {
+          "name": "Arabesque, Op. 18",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Arabesque, Op. 18",
+          "primary": null,
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "Arabeske in C major, op. 18"
+    },
+    {
+      "language": "fra",
+      "title": "Armé d’amour",
+      "type": "Song",
+      "id": "faf6f20d-f53f-4cce-af0d-42279b3c6737",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [
+        "T-003.018.943-5"
+      ],
+      "languages": [
+        "fra"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "name": "Jean-Claude Vannier",
+            "country": "FR",
+            "type": "Person",
+            "id": "489cf278-99eb-460b-b272-9fe36f41c729",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Vannier, Jean-Claude"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist"
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Nougaro, Claude",
+            "id": "729d5d04-a4d7-4540-905e-0afec8e9f004",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "country": "FR",
+            "name": "Claude Nougaro"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Robert Schumann",
+            "country": "DE",
+            "disambiguation": "German classical composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+            "type": "Person",
+            "sort-name": "Schumann, Robert"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "729d5d04-a4d7-4540-905e-0afec8e9f004",
+            "sort-name": "Nougaro, Claude",
+            "name": "Claude Nougaro",
+            "country": "FR"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ]
+    }
+  ],
+  "work-count": 1898,
+  "work-offset": 200
+}

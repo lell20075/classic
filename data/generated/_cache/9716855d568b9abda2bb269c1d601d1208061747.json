@@ -1,0 +1,5635 @@
+{
+  "works": [
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "source-credit": "",
+          "begin": null,
+          "end": "1709",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "librettist",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto I, Scena IX. Recitativo \"Narciso Il tuo figlio\" (Pallante)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "0083d85f-e8aa-48ce-b70f-bc28c24b83eb",
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "title": "Agrippina, HWV 6: Atto I, Scena I. Recitativo \"Nerone, amato figlio\" (Agrippina, Nerone)",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer"
+        },
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "librettist"
+        }
+      ],
+      "language": "ita",
+      "aliases": [],
+      "id": "0297139e-454f-441a-ab94-c3c627bea7b3",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "id": "06547028-9217-4534-ba89-cff488ec710b",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type": "librettist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Recitativo \"E tu Poppea, mio bene?\" (Ottone)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "0825681f-fcab-4148-8d6c-72c81488fdd8",
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1708",
+          "begin": "1707",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: Va. Recitativo \"Ecco a morte gia corro\""
+    },
+    {
+      "id": "1307bc94-8e54-4396-a947-1ad7cfff4016",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "title": "Agrippina, HWV 6",
+      "type": "Opera",
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f"
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "1470eaba-a4e0-4e97-a166-b705bc85443e",
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena VII. Recitativo \"Amici, al sen vi stringo\" (Nerone)",
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "id": "1774c6ac-e3c4-4453-b6eb-cb94dc3ab5c1",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "librettist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena V. Aria \"Volo pronto e lieto il core\" (Narciso)",
+      "type-id": null
+    },
+    {
+      "id": "188bfd69-2795-40e6-9fdb-d3aec8f7027e",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1707",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1708",
+          "target-type": "artist"
+        }
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: IVa. Recitativo \"Trema l'ingrao figlio\"",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "type-id": null
+    },
+    {
+      "title": "Agrippina condotta a morire, HWV 110: I. Aria \"Orrida, oscura, l'etra si renda\"",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1708",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB"
+          },
+          "begin": "1707",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "ita",
+      "aliases": [],
+      "id": "1d018711-712d-44f4-82b6-02870221d4ad",
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "id": "242d666f-55c9-4b62-a9ee-9ea3dc7a02e9",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F major",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "source-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "begin": "1707",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1708",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: V. Aria \"Su lacerate il seno\"",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "disambiguation": "",
+      "title": "Admeto: Atto II, Sinfonia: Largo",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "243da1f8-232d-30a5-81c0-bcb95726b5a5"
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "27dcbdc2-5bf3-444f-a40d-48d0cba90814",
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XVIII. Aria \"Ho un non so che nel cor\" (Agrippina)",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "librettist",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ]
+    },
+    {
+      "id": "2a6d5c71-dfa8-48cf-91e1-b5b0fb786f9d",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XX. Recitativo \"Non veggo alcun\" (Lesbo)",
+      "type-id": null
+    },
+    {
+      "id": "2a9de776-f2c3-47e9-b5a3-71818612dea0",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist"
+        }
+      ],
+      "disambiguation": "",
+      "type": "Aria",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XIX. Aria \"Fa quanto vuoi\" (Poppea)",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9"
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "2ab1765a-6b93-4ad2-b8d1-a34567b8eb7a",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "languages": [
+        "ita"
+      ],
+      "type": "Aria",
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena XIII. Aria \"Lusinghiera mia speranza\" (Ottone)",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward"
+        },
+        {
+          "attribute-ids": {},
+          "type": "librettist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani"
+          },
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto II, Scena III. Preludio",
+      "type-id": null,
+      "id": "2b9fc98a-16f6-4bc3-a9fd-e2b52f3b1b4a",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "title": "Admetus: Spera si mio Caro",
+      "disambiguation": "for flute and strings",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "2e47db26-b015-409c-a49c-7f6af64b053b"
+    },
+    {
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709"
+        },
+        {
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena VI. Cavatina \"Vaghe fonti\" (Ottone)",
+      "type-id": null,
+      "id": "2f80e762-f281-4c06-85ac-f0d6fc454077",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "342d879a-a1ab-41b7-8cc4-1ad33d3be88b",
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        }
+      ],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "type": "Aria",
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena V. Aria \"Voi che udite il mio lamento\" (Ottone)"
+    },
+    {
+      "id": "3a190fac-6261-4144-8b6e-07e8a590add6",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1708",
+          "begin": "1707",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: IIIf. Recitativo \"Sparga quel sangue istesso\"",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "3cbfcb66-b3f9-4108-90c5-5f009b735c8d",
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena VI. Recitativo \"Ma qui che veggo, oh ciel?\" (Ottone)",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "artist": {
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1708",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1707",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina condotta a morire, HWV 110: IIIg. Arioso \"Come, o Dio! bramo la morte\"",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "id": "403ceecb-0769-4f2e-b45e-1db2b6476641",
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XI. Recitativo \"Alle tue piante\" (Ottone, Agrippina, Narciso, Pallante, Nerone)",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "44df27e1-09db-4c96-bc87-77b38afbb699",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "language": "ita",
+      "aliases": [],
+      "id": "44f59843-64b3-458c-ac52-2adcdb050f6f",
+      "attributes": [],
+      "iswcs": [],
+      "title": "Agrippina, HWV 6: Atto I, Scena XIV. Recitativo \"Otton, Claudio, Nerone\" (Poppea)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "id": "45b76e83-6387-47a9-b19b-e36aebca71a0",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "relations": [],
+      "type": "Aria",
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto 2, Scena XII. Aria \"Quando invita la donna l'amante\" (Nerone)",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "482141de-9603-4619-b83a-e6de6ee19d8e",
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "librettist"
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Aria \"Cade il mondo soggiogato\" (Claudio)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "id": "486477cd-f28e-476c-b8c8-5808123b93fc",
+      "iswcs": [],
+      "attributes": [],
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto II, Scena II. Aria \"Coronato il crin d'alloro\" (Ottone)",
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "librettist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XVI. Recitativo \"Di lieta nuova\" (Lesbo, Agrippina, Poppea)",
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "type-id": null,
+      "id": "4aaaebf3-170b-4ca6-bb37-cb38b75be003",
+      "attributes": [],
+      "iswcs": [],
+      "language": null,
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XXI. Aria \"Pur ritorno a rimirarvi\" (Claudio)",
+      "type": "Aria",
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "id": "4e40cb25-24cd-43f1-9b52-b0cace6b21a3",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "id": "4fc34c49-b3ff-497d-b8ff-72307d70343e",
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1707",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1708",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina condotta a morire, HWV 110: III. Arioso e recitativo \"Come, o Dio! bramo la morte\"",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XXII. Terzetto \"E quando mai\" (Claudio, Poppea, Lesbo)",
+      "iswcs": [],
+      "attributes": [],
+      "id": "521ce468-465f-4ef6-bd39-10b21b13995f",
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "id": "524e3aaa-c496-4e47-a0b1-470330064d7c",
+      "iswcs": [],
+      "attributes": [],
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Recitativo \"Soccorri almen Nerone!\" (Ottone)",
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "begin": null,
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Recitativo \"Deh tu, Agrippina, assisti!\" (Ottone)",
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "attributes": []
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "id": "53bc0cb9-09b2-460a-adfd-f163a1b10adc",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena II. Recitativo \"Per cosi grande impresa\" (Agrippina)",
+      "type-id": null,
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709"
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "id": "54f684c4-cd27-4200-bcc2-086237b605f1",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "id": "57025e74-bcf8-46b3-91e9-d68180c282af",
+      "iswcs": [],
+      "attributes": [],
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto II, Scena II. Recitativo \"Roma, più ch'il trionfo\" (Pallante, Narciso, Ottone)",
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "librettist",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ]
+    },
+    {
+      "title": "Agrippina, HWV 6: Atto I, Scena XIII. Recitativo \"l'ultima del gioir meta gradita\" (Ottone)",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "language": "ita",
+      "aliases": [],
+      "id": "58bb7e34-387a-4b5b-8bdf-4ea285c7ff1e",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1707",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1708",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: IIa. Recitativo \"Si, si, del gran tiranno\"",
+      "iswcs": [],
+      "attributes": [],
+      "id": "5a87e4e9-0464-4701-8695-d884a015dafe",
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1707",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1708",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: IIIa. Recitativo \"Forsennata che parli?\"",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "type-id": null,
+      "id": "60f6810a-cb6e-4e57-8317-576a87aa0ed7",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "64a7ee8e-2e2e-4888-b9b6-1993bc0eebb8",
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: 0a. Recitativo \"Dunque sara pur vero\"",
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1707",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1708"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena III. Aria \"La mia sorte fortunata\" (Pallante)",
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709"
+        },
+        {
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "id": "6addc225-0900-4705-aa24-5f328808c0e2",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto I, Scena XIX. Recitativo \"Cieli, quai strani casi\" (Poppea)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": "1709",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "language": "ita",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "6b8df996-e9a7-4e7d-896d-845642b99e4b"
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT"
+          },
+          "source-credit": ""
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena I. Recitativo \"Dunque noi siam traditi?\" (Pallante, Narciso)",
+      "iswcs": [],
+      "attributes": [],
+      "id": "6cb26830-c902-4cc9-b2cf-687783c9a449",
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "language": "ita",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "6e9beb69-3ec7-44b6-aef5-70d5967ec126",
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto I, Scena IV. Recitativo \"Umile alle tue piante\" (Narciso, Agrippina)",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Aria \"Nulla sperar da me\" (Agrippina)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward"
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "librettist"
+        }
+      ],
+      "language": "ita",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "700fd875-bdad-4743-8845-9e76592e7a31"
+    },
+    {
+      "language": "ita",
+      "aliases": [],
+      "id": "71d982d7-7f17-49dd-bce0-84b5d7f1cc31",
+      "attributes": [],
+      "iswcs": [],
+      "title": "Agrippina, HWV 6: Atto I",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ]
+    },
+    {
+      "id": "72ffae24-1db2-4733-a5ca-dc8d638b80f2",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Recitativo \"Scherzo son del destin\" (Ottone, Narciso, Pallante, Lesbo)",
+      "type-id": null
+    },
+    {
+      "id": "79224437-99e2-457e-be99-cb8bedade666",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Chorus \"Di timpani e trombe\"",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type": "Aria",
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto III, Scena VI. Aria \"Là dove gli occhi io giro\" (Alceste)",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "relations": [
+        {
+          "source-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "id": "793227a4-ea0f-37f4-8bf7-97b5d391aeee",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT"
+          }
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena X. Recitativo \"Allegrezza, allegrezza!\" (Lesbo, Pallante, Narciso, Nerone, Agrippina)",
+      "iswcs": [],
+      "attributes": [],
+      "id": "7cd3de9d-a574-4071-9c39-67c9b16d98d1",
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "7d642335-f587-4e00-b5fc-3972f25ce51b",
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto II",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": ""
+    },
+    {
+      "id": "83377b52-7e70-4729-9af4-1f1aaac2e9f4",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XXII. Recitativo \"Pur al fin se ne andò\" (Poppea)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "end": "1709",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena VI. Recitativo \"Fantasmi della mente\" (Poppea, Ottone)",
+      "iswcs": [],
+      "attributes": [],
+      "id": "83e65a8c-937d-4c46-9222-90ba16e701bf",
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "relations": [
+        {
+          "end": "1709",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "librettist"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena III. Recitativo \"Ecco il superbo!\" (Agrippina, Nerone, Poppea, Ottone, Narciso)",
+      "iswcs": [],
+      "attributes": [],
+      "id": "84ea5895-12b5-4b4c-bdcb-071f0e057264",
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "attributes": []
+        },
+        {
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto II, Scena VI. Recitativo \"Voi dormite, oh luci care\" (Ottone, Poppea)",
+      "type-id": null,
+      "id": "896c5c0c-80da-4c4f-9c46-22545b30c5cb",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "language": "ita",
+      "aliases": [],
+      "id": "8a1dfa5e-7ae5-4848-9310-9a38bf760d90",
+      "attributes": [],
+      "iswcs": [],
+      "title": "Agrippina, HWV 6: Atto I, Scena XII. Recitativo \"Augusta, amo Poppea\" (Ottone, Agrippina)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": []
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "language": "ita",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "8cd489bd-e43c-476b-a298-5a00023780a6",
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto II, Scena V. Recitativo \"Otton, qual portentoso\" (Ottone)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist"
+        },
+        {
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "iswcs": [],
+      "id": "8e7df97d-eed5-4433-83ae-dce336f6532f",
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1708",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1707"
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina condotta a morire, HWV 110: II. Aria \"Renda cenere il tiranno un tuo fulmine crudel\"",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": ""
+    },
+    {
+      "id": "8fe83c29-9253-4dcb-ad1a-52ea371455fb",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": ""
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XXI. Recitativo \"Ma, oh ciel, mesta e confusa\" (Claudio, Poppea)",
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": "1708",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "begin": "1707",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": ""
+        }
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: IIIe. Arioso \"Cada lacero e svenato\"",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "type-id": null,
+      "id": "90bcf0d0-76c9-4e5d-9f9d-a1745f322a9e",
+      "attributes": [
+        {
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E-flat major"
+        }
+      ],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "id": "90cb6b89-4787-4e79-bc5c-4c8c99b1a8d2",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Recitativo \"Signor, quanto il mio cuore\" (Agrippina, Claudio, Poppea, Nerone, Narciso, Pallante, Ottone)",
+      "type-id": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {}
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "9273dd8a-2db7-4030-b1b1-ecab636591c2",
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "end": "1708",
+          "target-type": "artist",
+          "direction": "backward",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "begin": "1707",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina condotta a morire, HWV 110: IIId. Recitativo \"In canta e che mai dissi?\"",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "title": "Agrippina, HWV 6: Atto I, Scena XXIV. Recitativo \"Se Ottone m'ingannò\" (Poppea) / Aria \"Se giunge un dispetto\" (Poppea)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "language": "ita",
+      "aliases": [],
+      "id": "97f20bd9-a90a-4c79-b921-26ad5845a18f",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "9b4b77db-3639-4692-93dc-5405fcce2a71",
+      "type-id": null,
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto III",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1726-11-10",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "artist": {
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "librettist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XVII. Recitativo \"Perché in vece di Claudio\" (Poppea)",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "type-id": null,
+      "id": "9c71b87a-f5d6-4f2e-bd57-d57d48b791d5",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto I, Scena IV. Recitativo \"Or che Pallante è vinto\" (Agrippana)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "ita",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "9ca5271a-69a4-4066-ac88-04850f22ee6a"
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {}
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto II, Scena IX. Recitativo \"Pur alfin ti ritrovo\" (Lesbo, Poppea)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "id": "9ef15be8-0c0e-48a2-a2ff-5a672b540900",
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "disambiguation": "",
+      "title": "Admeto: Atto II, Sinfonia: Allegro",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "9f08119b-27d4-356a-9e99-eac150e1c1a8"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "a3f2b616-c3b9-453f-ac35-1cd3e62e2ed0",
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": []
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "title": "Agrippina, HWV 6: Atto II, Scena VI. Aria \"Bella pur nel mio diletto\" (Poppea)",
+      "languages": [
+        "ita"
+      ],
+      "type": "Aria",
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "end": "1709",
+          "target-type": "artist",
+          "direction": "backward",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena XXIII. Recitativo \"O mia liberatrice\" (Poppea, Agrippina)",
+      "type-id": null,
+      "id": "a716947b-aa8e-4e21-b019-47f4d3235209",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Aria \"Tuo ben è 'l trono\" (Poppea)",
+      "type": "Aria",
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "id": "a775c9b8-44f3-4c9f-8b14-877b36863e22",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena XXIII. Aria \"Non ho cor che per amarti\" (Agrippina)",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "a82d5e80-da8e-4fec-9983-b42ac804ce05"
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "id": "aafb0986-6212-4105-aea6-f66212c7ac93",
+      "iswcs": [],
+      "attributes": [],
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena VI. Recitativo \"\"Quanto fa, quanto puote\" (Agrippina)",
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709"
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "language": "ita",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "ad39ec39-0f4b-39de-b6ac-49b805f031e2",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto II, Scena VII. Aria \"Gelosia spietata Aletto\" (Alceste)",
+      "languages": [
+        "ita"
+      ],
+      "type": "Aria",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "end": "1709",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null
+        },
+        {
+          "type": "librettist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena VII. Arioso \"Qual piacere a un cor pietoso\" (Nerone)",
+      "iswcs": [],
+      "attributes": [],
+      "id": "ad482486-419e-4588-9013-4ed6d63f33bd",
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "id": "adfb148c-85a3-457d-8d8d-cd10ca88c33c",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani"
+          },
+          "source-credit": "",
+          "begin": null
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena VI. Recitativo \"Il tormento d'Ottone\" (Poppea)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "type-id": null
+    },
+    {
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena III. Recitativo \"A’ cenni tuoi sovrani\" (Pallante, Agrippina)",
+      "type-id": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist"
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "id": "b45e408f-b62d-4bcc-aa70-856b3b5c2fa6",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "b6d4c42d-78ef-4645-973a-2dffd0ebf632",
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward"
+        },
+        {
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XII. Aria \"Tu ben degno\" (Agrippina)"
+    },
+    {
+      "id": "bf19e7dc-5f8d-45c1-8895-3e7caffe420f",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena IX. Recitativo \"Voi che dell'alta Roma\" (Agrippina)",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "c6dc8629-5fac-4318-ba46-75c6c7b8c7ec",
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist"
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "disambiguation": "",
+      "type": "Aria",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena VI. Aria \"L'alma mia fra le tempeste\" (Agrippina)"
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "begin": null
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Recitativo \"Nella britannia vinta\" (Claudio)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "id": "c79a0d63-2a80-4378-a708-2ac74a0ec3c2",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "id": "c9060205-5f5c-4f76-9035-16081e1b50ea",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "D minor",
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1707",
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "direction": "backward",
+          "end": "1708",
+          "target-type": "artist",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "Agrippina condotta a morire, HWV 110: IV. Aria \"Se infelice al mondo vissi\"",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "cd035df7-a029-4106-843a-a617e6115327",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "languages": [
+        "ita"
+      ],
+      "type": "Aria",
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena XXIV. Aria \"Se giunge un dispetto\" (Poppea)",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "type": "librettist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "cd0dfb7c-77e7-4143-8532-4799d0581b15",
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto I, Scena I. Aria \"Con saggio tuo consiglio\" (Nerone)",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "cd3dc6cf-a58e-4c3b-873a-072246e1cddc",
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena XXI. Arietta \"Vieni, oh cara\" (Claudio)",
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto I, Scena IX. Recitativo \"Ma qual di liete trombe\" (Agrippina)",
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        },
+        {
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani",
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": ""
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "d8c7bae3-701d-48ce-a77d-46bd12e1730c"
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "name": "Vincenzo Grimani"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XIV. Aria \"Vaghe perle, eletti fiori\" (Poppea)",
+      "iswcs": [],
+      "attributes": [],
+      "id": "d9ee27b9-ba3e-418c-8291-0d07c5876df6",
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1708",
+          "direction": "backward",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": "1707",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: Ia. Recitativo \"Ma pria che d'empia morte\"",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "db77b316-327f-4271-b4a2-477daa2ea6dc",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "language": "ita",
+      "aliases": [],
+      "id": "dfc1f5e6-595b-4042-b414-ac89abc0edbd",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F minor",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "title": "Agrippina condotta a morire, HWV 110: IIIc. Arioso \"Ame sol giunga la morte\"",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "end": "1708",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": "1707",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "C minor",
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "e6036def-ff00-427f-be78-3836b3659df6",
+      "aliases": [
+        {
+          "locale": "en",
+          "end": null,
+          "name": "Dunque sarà pur vero, HWV 110",
+          "sort-name": "Dunque sarà pur vero, HWV 110",
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "language": "ita",
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1708",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1707",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "type": "Cantata",
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina condotta a morire, HWV 110"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "e6b18f44-46fe-47d6-8c80-5453516a1c0c",
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "attributes": []
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto I, Scena XXII. Recitativo \"Signor, Signor, presto fuggiamo!\" (Lesbo, Claudio, Poppea)",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto I, Scena XVIII. Recitativo \"\"Ma qui Agrippina viene\" (Poppea, Agrippina)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "e76492aa-0e70-4d1d-ab68-2c8f5dc019e9",
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person"
+          },
+          "begin": "1707",
+          "end": "1708",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "title": "Agrippina condotta a morire, HWV 110: IIIb. Arioso \"Si, s'uccida, la sdegno grida\"",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "id": "e87e78f3-2e2b-414a-9ad7-ac54cca006b5",
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "B-flat major"
+        }
+      ],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": []
+    },
+    {
+      "language": "ita",
+      "aliases": [],
+      "id": "ea2b9ac4-37d1-4c69-97f1-bdad51f79dc7",
+      "attributes": [],
+      "iswcs": [],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto III. Aria \"Alma mia, dolce ristoro\"",
+      "type": "Aria",
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "id": "ea3bf917-825d-3daa-9451-0a345124b9ed",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel",
+            "country": "GB",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        }
+      ],
+      "title": "Admeto, re di Tessaglia, HWV 22: Atto II, Scena VII. Recitativo \"A qual fine, o Regina\" (Alceste, Ercole)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "ita"
+      ],
+      "type-id": null
+    },
+    {
+      "id": "eaae9e35-4fe3-4aa3-acf5-c0307b9fd254",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "name": "George Frideric Handel",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": ""
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "librettist"
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XVII. Aria \"E un foco quel d'amore\" (Poppea)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena XXI. Recitativo \"Che mai farò?\" (Poppea, Claudio)",
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1709",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "iswcs": [],
+      "attributes": [],
+      "id": "ebb1da43-760f-49e5-8f10-75660d85bdf3"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German‐British baroque composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "direction": "backward",
+          "end": "1709",
+          "target-type": "artist",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "IT"
+          },
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "Agrippina, HWV 6: Atto II, Scena IV. Aria \"Sotto il lauro ch'hai sul crine\" (Nerone)",
+      "type-id": null,
+      "id": "f017804e-8345-421d-9bd2-4e279d380f05",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "ita"
+    },
+    {
+      "type": "Aria",
+      "disambiguation": "",
+      "languages": [
+        "ita"
+      ],
+      "title": "Agrippina, HWV 6: Atto II, Scena VI: Aria: “Spera, alma mia”",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {}
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IT",
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "language": "ita",
+      "id": "f4ffb9f8-a005-4914-ac29-9bf7440bcfdd",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "id": "f717d916-423a-4cab-9f55-acb276cf8406",
+      "attributes": [],
+      "iswcs": [],
+      "language": "ita",
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+            "sort-name": "Handel, George Frideric",
+            "name": "George Frideric Handel"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "source-credit": "",
+          "artist": {
+            "country": "IT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "sort-name": "Grimani, Vincenzo",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "name": "Vincenzo Grimani"
+          },
+          "begin": null,
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "librettist",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Agrippina, HWV 6: Atto I, Scena VIII. Recitativo \"Ecco qui presto fia\" (Pallante, Narciso, Nerone)",
+      "languages": [
+        "ita"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "f8c63d2e-01d5-4ec9-9245-e94d4fcff731",
+      "language": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "German‐British baroque composer",
+            "country": "GB",
+            "name": "George Frideric Handel",
+            "sort-name": "Handel, George Frideric",
+            "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": "1709",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "name": "Vincenzo Grimani",
+            "id": "86ec749a-0bbf-4d36-a536-615bb5bf508d",
+            "sort-name": "Grimani, Vincenzo",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "IT"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "librettist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "title": "Agrippina, HWV 6: Atto I, Scena XV. Recitativo \"Signora, o mia Signora!\" (Lesbo, Poppea) / Scena XVI. Recitativo \"Di lieta nuova\" (Lesbo, Agrippina, Poppea)",
+      "type": null,
+      "languages": [],
+      "disambiguation": ""
+    }
+  ],
+  "work-offset": 100,
+  "work-count": 5458
+}

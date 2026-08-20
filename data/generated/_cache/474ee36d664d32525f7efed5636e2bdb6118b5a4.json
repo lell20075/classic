@@ -1,0 +1,407 @@
+{
+  "created": "2026-08-20T08:14:09.285Z",
+  "count": 3,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Felix Mendelssohn",
+      "sort-name": "Mendelssohn, Felix",
+      "gender": "male",
+      "country": "DE",
+      "area": {
+        "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Germany",
+        "sort-name": "Germany",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "11a44e18-a2e5-43a9-bee9-aa4f7c83f967",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Hamburg",
+        "sort-name": "Hamburg",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "20619e36-fca8-4499-bcc8-be01a3ea3e41",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Leipzig",
+        "sort-name": "Leipzig",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "composer",
+      "ipis": [
+        "00020453038"
+      ],
+      "isnis": [
+        "0000000121181195"
+      ],
+      "life-span": {
+        "begin": "1809-02-03",
+        "end": "1847-11-04",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Mendelssohn",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Mendelssohn",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelssohn-Bartholdy, Felix",
+          "name": "Felix Mendelssohn-Bartholdy",
+          "locale": "en",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelsshohn-Bartholdy",
+          "name": "Mendelsshohn-Bartholdy",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Felix Mendelssohn-Barthology",
+          "name": "Felix Mendelssohn-Barthology",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelsohn",
+          "name": "Mendelsohn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelssohn Bartholdy, Jakob Ludwig Felix",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Jakob Ludwig Felix Mendelssohn Bartholdy",
+          "locale": "de",
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendlessohn",
+          "name": "Mendlessohn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "(F. Mendelssohn-Bartholdy)",
+          "name": "(F. Mendelssohn-Bartholdy)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelssohn Bartholdy",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Mendelssohn Bartholdy",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Felix Mendelsohn",
+          "name": "Felix Mendelsohn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelssohm",
+          "name": "Mendelssohm",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Felix Mendelson",
+          "name": "Felix Mendelson",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelsohn, Felix",
+          "name": "Mendelsohn, Felix",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelssohn-Bartholdy, Jakob Ludwig Felix",
+          "name": "Mendelssohn-Bartholdy, Jakob Ludwig Felix",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Félix Mendelssohn",
+          "name": "Félix Mendelssohn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Felix Mendellsohn-Bartholdy",
+          "name": "Felix Mendellsohn-Bartholdy",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelssohn-Bartholdy",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Mendelssohn-Bartholdy",
+          "locale": null,
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelssohn Bartholdy, Felix",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Felix Mendelssohn Bartholdy",
+          "locale": "de",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "フェリックス・メンデルスゾーン",
+          "name": "フェリックス・メンデルスゾーン",
+          "locale": "ja",
+          "type": null,
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Мендельсон, Феликс",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Феликс Мендельсон",
+          "locale": "ru",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelsohhn",
+          "name": "Mendelsohhn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "F. Mendelssohn-Bartholdy",
+          "name": "F. Mendelssohn-Bartholdy",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Filix Mendelssohn",
+          "name": "Filix Mendelssohn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Felix Bartholdy Mendelssohn",
+          "name": "Felix Bartholdy Mendelssohn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "メンデルスゾーン",
+          "name": "メンデルスゾーン",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "F. Mendelssohn",
+          "name": "F. Mendelssohn",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Felix Mendelssohn (1809-1847)",
+          "name": "Felix Mendelssohn (1809-1847)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mendelssohn, Felix",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Felix Mendelssohn",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 6,
+          "name": "classical"
+        },
+        {
+          "count": 2,
+          "name": "german"
+        },
+        {
+          "count": 1,
+          "name": "german composer"
+        },
+        {
+          "count": -1,
+          "name": "conductor"
+        },
+        {
+          "count": -1,
+          "name": "pianist"
+        },
+        {
+          "count": 2,
+          "name": "composer"
+        },
+        {
+          "count": -1,
+          "name": "organist"
+        },
+        {
+          "count": 1,
+          "name": "romantic"
+        },
+        {
+          "count": 1,
+          "name": "european"
+        },
+        {
+          "count": 0,
+          "name": "naxos piano trios"
+        },
+        {
+          "count": 1,
+          "name": "romantic classical"
+        }
+      ]
+    },
+    {
+      "id": "306af71f-8826-4922-9fd5-2a90f9b62391",
+      "score": 52,
+      "name": "Felix Mendelssohn / Charles Wesley",
+      "sort-name": "Felix Mendelssohn / Charles Wesley",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "cf534aff-d774-487a-be8a-1ad503c2ff40",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 51,
+      "name": "Felix Mendelssohn & His Hawaiian Serenaders",
+      "sort-name": "Mendelssohn, Felix & His Hawaiian Serenaders",
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Felix Mendelsohns's Hawaiian Serenaders",
+          "name": "Felix Mendelsohns's Hawaiian Serenaders",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Felix Mendelssohn & His Hawaiian Serenader",
+          "name": "Felix Mendelssohn & His Hawaiian Serenader",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ]
+    }
+  ]
+}

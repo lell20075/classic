@@ -1,0 +1,4027 @@
+{
+  "works": [
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "0091516c-2fc9-40ae-b35a-07544f377099",
+      "disambiguation": "",
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "10 Minuets, Hob. IX:22",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "id": "00e359c0-579b-4e8c-825d-ca606022b5ff",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "title": "12 German Dances, Hob. IX:12: 7. German Dance in G major",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 4. Minuet and Trio in F major",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "02281407-b255-48b4-b896-e3ae6f7921bf",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 5 in B‐flat major",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B-flat major",
+          "type": "Key",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "iswcs": [],
+      "id": "054cb997-e70e-4d7f-87a0-894e0d8d7cfa",
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "12 German Dances, Hob. IX:12: 2. German Dance in B-flat major",
+      "type": null,
+      "languages": [],
+      "id": "067fb94f-05d9-4771-ae7b-9a86b55b8af4",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward"
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets, Hob. IX:8: 11. Minuet in G major",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "0b03a9da-4b22-4a6c-89a0-d6312e1cd82a",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "10f12592-23e2-4cc3-9bd8-12ce6ffb8594",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          }
+        }
+      ],
+      "language": "zxx",
+      "title": "\"London\" Trio no. 3 for Flute, Violin and Cello in G major, Hob. IV:3: I. Spiritoso",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "110d3ed4-b152-46ec-a5e1-e4d92a4ee690",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "12 Minuets, Hob. IX:8",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "12 German Dances, Hob. IX:12: 11. German Dance in F major",
+      "disambiguation": "",
+      "id": "1265afb4-6bde-495f-a126-db9677b485d8",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "156b22cd-5569-45a5-9f09-90834e93cec7",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1792",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1792",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Minuets, Hob. IX:11",
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Katharinentänze",
+          "locale": null,
+          "name": "Katharinentänze",
+          "ended": false,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null
+        }
+      ],
+      "type-id": null
+    },
+    {
+      "id": "17becb9b-258d-42ad-ac92-6eef503be4f7",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 3. Minuet in B-flat major",
+      "type": null,
+      "languages": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "1aea2d74-b650-4b67-8298-4a946738e57d",
+      "disambiguation": "",
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "12 Minuets and 4 Trios, Hob. IX:3",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "id": "1f3301db-8674-4c98-9f26-bc1006f4602a",
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 7 in G major",
+      "type": null,
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "21c650f3-a570-449b-832a-8e172d3be9ff",
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "ita",
+      "title": "\"Solo e pensoso\", Hob. XXIVb:20",
+      "aliases": [],
+      "languages": [
+        "ita"
+      ],
+      "type": "Aria",
+      "type-id": "ae801f48-7a7f-3af6-91c7-456f82dae8a9"
+    },
+    {
+      "id": "22abc7cc-62ed-490c-a8ab-3e8420c5112f",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "10 Minuets, Hob. IX:22: No. 7 in D major",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1790",
+          "begin": "1790"
+        }
+      ],
+      "language": null,
+      "title": "6 Leichte Variationen in C-dur, Hob. XVII:5 \"Thema con variazioni\": Variation IV",
+      "disambiguation": "",
+      "id": "23376fa9-7570-319a-90be-9b7c3449e628",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "26145df7-3855-4fbf-91f4-571c17badce3",
+      "languages": [],
+      "type": null,
+      "title": "12 German Dances, Hob. IX:12: 6. German Dance in D major",
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "id": "2895a087-a7f7-44be-9e52-c372d318a5bc",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets, Hob. IX:8: 10. Minuet in C major",
+      "type": null,
+      "languages": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A major",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "",
+      "id": "2e9104b3-7749-45b7-add5-e7c098bb1c49",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "10 Minuets, Hob. IX:22: No. 8 in A major",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "languages": [],
+      "type": null,
+      "title": "12 German Dances, Hob. IX:12: 8. German Dance in D major",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "3077cbba-82b3-40c8-8ea7-2de1a0337beb"
+    },
+    {
+      "disambiguation": "",
+      "id": "33a13822-4ac1-332a-be36-53fc63586189",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1790",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1790",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          }
+        }
+      ],
+      "title": "6 Leichte Variationen in C-dur, Hob. XVII:5 \"Thema con variazioni\": Andante",
+      "language": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "35164bd6-fce5-4c46-b787-603fad0615ef",
+      "disambiguation": "",
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "James Merrick",
+            "id": "0b569fd9-f41e-4bb4-b127-f12b15ee5e69",
+            "sort-name": "Merrick, James"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "language": "eng",
+      "title": "6 Psalms, Hob. XXIII:suppl.",
+      "type": null,
+      "languages": [
+        "eng"
+      ],
+      "type-id": null
+    },
+    {
+      "id": "35b04ee6-ba14-3b56-8907-dcaaf4642e1b",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "title": "6 Leichte Variationen in C-dur, Hob. XVII:5 \"Thema con variazioni\": Variation II",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1790",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": "1790"
+        }
+      ],
+      "language": null,
+      "type": null,
+      "languages": []
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "12 Minuets, Hob. IX:11: No. 3. Minuet in G major with Trio",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "38869dad-a089-4720-bad7-d117e1ffbc70",
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major"
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "10 Minuets, Hob. IX:22: No. 2 in D major",
+      "disambiguation": "",
+      "id": "3ddcf9f9-8a5c-42fe-a731-50467c16c170",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key"
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "3eda2293-d970-45cb-8721-b89cab2952a0",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type": "Key",
+          "value": "E-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "10 Minuets, Hob. IX:22: No. 4 in E‐flat major",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets, Hob. IX:8: 04. Minuet in F major",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "3fe73c8c-c9f0-40f8-b0bb-59f81376085c",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1790",
+          "begin": "1790"
+        }
+      ],
+      "language": null,
+      "title": "6 Leichte Variationen in C-dur, Hob. XVII:5 \"Thema con variazioni\": Variation III",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "4178bde4-c235-3a26-bb0a-363d102d089a",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "id": "4301ac66-7ce0-3adc-8225-7dc395556b83",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "\"Il meglio mio carattere\", Hob. XXIVb:17",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "10 Minuets, Hob. IX:22: No. 10 in A major",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "4c0319ca-b1ee-423a-8dea-0c5cc0800da1",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A major"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "title": "12 Minuets, Hob. IX:8: 06. Minuet in E major",
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "4d87cdbe-a14a-4679-9c2d-10ac91b073e3",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "4ec79751-0ea0-4ab7-8a9b-b5075321e01e",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null
+        }
+      ],
+      "title": "6 Feldparthien, Hob. II:41–46",
+      "language": "zxx",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "12 German Dances, Hob. IX:12: 12. German Dance in D major",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "4ec9030d-e056-4613-b6e8-3d786b717133",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "512c52a6-d555-3d46-9ce3-279464d6b05e",
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1790",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1790",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "6 Leichte Variationen in C-dur, Hob. XVII:5 \"Thema con variazioni\": Variation VI",
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "id": "58036daf-5d8c-4088-aaf8-131c3d1f15d2",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Minuets, Hob. IX:11: No. 1. Minuet in D major with Trio",
+      "aliases": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "580e23c7-af2f-3334-bed1-581dbc62c2f3",
+      "disambiguation": "",
+      "language": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "begin": null
+        }
+      ],
+      "title": "\"Son pietosa, son bonina\", Hob. XXXII:1b",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "59078350-53cf-4455-9768-dcbaa04dd901",
+      "disambiguation": "",
+      "aliases": [],
+      "title": "12 Minuets, Hob. IX:8: 08. Minuet in G major",
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null
+        }
+      ],
+      "language": null,
+      "type": null,
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "id": "5bcf92f9-c9c1-43ba-b604-7b989be56625",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "title": "10 Minuets, Hob. IX:22: No. 6 in G major"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "5d823100-2a18-433c-8091-d4277ae80132",
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward"
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 12. Minuet in D major",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "6263b222-e58d-3080-aa58-e97522b1cb4f",
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "\"Quando la rosa\", Hob. XXIVb:3",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "627c4694-403f-48ee-a04a-3cd8b769a491",
+      "disambiguation": "",
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "\"London\" Trio no. 3 for Flute, Violin and Cello in G major, Hob. IV:3: II. Andante",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "\"La mia pace, oh Dio\", Hob. XXIVb:19",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "630b2d0b-83e7-35ab-81f7-a28bbe669f7c",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "id": "657ce059-f9c6-4e93-a01a-5bc5b516040a",
+      "disambiguation": "",
+      "attributes": [
+        {
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type": "Key",
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 9 in A major",
+      "type": null,
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "\"Via siate bonino\", Hob. XXIVb:23",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "6cdab736-6500-3979-bdb1-42b1ba245e46"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "75edac58-4b8d-47ef-9938-bbbfbbf289df",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "12 Deutsche Tänze, Hob. IX:10",
+      "language": "zxx",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets, Hob. IX:8: 02. Minuet in G major",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "7bcce454-c2fd-4e58-99a9-3af5c32c6300",
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "7f81d220-4f4d-4e49-abcc-b7aaa1fb018d",
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 7. Minuet and Trio in E-flat major",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "language": null,
+      "title": "\"Sono Alcina, e sono ancora\", Hob. XXIVb:9",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "838373e5-b79c-3e06-a899-a6d2538624cd",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "12 Minuets, Hob. IX:8: 03. Minuet in B♭ major",
+      "language": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "84db3248-2219-451d-b6bd-013d117e4dc5",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "title": "12 Minuets, Hob. IX:8: 05. Minuet in D major",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "851cccbd-b145-4729-9166-fbf9677a0083",
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "title": "12 Minuets, Hob. IX:8: 09. Minuet in E major",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "85cdf801-97e3-4557-bb05-28e9d3438cc3",
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "12 Minuets, Hob. IX:8: 07. Minuet in D major",
+      "disambiguation": "",
+      "id": "888ce695-dd02-469b-9af5-699c0956924e",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "8e36e06c-bb65-4441-b99d-58a6a500b585",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "\"London\" Trio no. 4 for Flute, Violin and Cello in G major, Hob. IV:4"
+    },
+    {
+      "disambiguation": "",
+      "id": "937b5b69-0a76-4509-8602-fe81894d636d",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "\"London\" Trio no. 3 for Flute, Violin and Cello in G major, Hob. IV:3: III. Allegro"
+    },
+    {
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "12 Minuets, Hob. IX:8: 01. Minuet in C major",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "96151886-5e38-409d-865d-f1b4cd58a226"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 12 in D major",
+      "disambiguation": "",
+      "id": "96ab64e9-9dab-451f-9bb3-62d2cc555926",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "9d5cb9b5-def8-4db3-a1a8-5bdca2bc6ece",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major",
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 1 in D major",
+      "aliases": []
+    },
+    {
+      "id": "9ff2b911-a12b-4533-952a-fbc43584a65e",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "\"London\" Trio no. 2 for Flute, Violin and Cello in G major, Hob. IV:2",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "title": "10 Minuets, Hob. IX:22: No. 5 in F major",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "a10e934a-17cf-4b48-9f35-a44050419892",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "12 German Dances, Hob. IX:12: 1. German Dance in G major",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "a1871ff5-6bff-4671-a8cb-b27c2ce18beb",
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "12 Minuets, Hob. IX:11: No. 2. Minuet in B-flat major with Trio",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "id": "a4c5d267-3386-4db6-87a6-a1cd2da46ec3",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 11. Minuet in C major",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "a596dd16-7090-42a6-bb92-dacbf61dd138"
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "12 Minuets, Hob. IX:8: 12. Minuet in F major",
+      "language": null,
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "a8ba1ead-540b-4d67-a306-54f86525dd0c"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "aa603ef0-0a3c-47dc-87c3-180ca3137f3e",
+      "disambiguation": "",
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 10. Minuet in F major",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 3 in C major",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "id": "ad93e476-fb06-43dc-9aba-4f6c6f3d2a9a",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "C major",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 8 in E major",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E major"
+        }
+      ],
+      "iswcs": [],
+      "id": "ae48a0c6-2f6a-4ee3-ab89-433f4593959f",
+      "disambiguation": ""
+    },
+    {
+      "id": "ae72fa97-6eed-4ac5-8686-a6b3e1b371d1",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "begin": "1790",
+          "end": "1790",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "title": "6 Leichte Variationen in C-dur, Hob. XVII:5 \"Thema con variazioni\"",
+      "language": "zxx",
+      "type": null,
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 2. Minuet in G major",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "id": "b3ad1719-088e-4d8d-b3e1-2b9e5a69cd5f",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "title": "12 German Dances, Hob. IX:12: 4. German Dance and Trio in C major",
+      "disambiguation": "",
+      "id": "b7022788-d789-47e9-8658-15d80bd3f36b",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "\"D'una sposa meschinella\", Hob. XXIVb:2",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "baf01eb5-6e96-379a-8d9b-13d8008baea7"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 6 in E‐flat major",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [
+        {
+          "value": "E-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type": "Key"
+        }
+      ],
+      "disambiguation": "",
+      "id": "bbbb3654-ffbe-4d75-9b87-cd1f4d40bcf8"
+    },
+    {
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "disambiguation": "",
+      "id": "bfdef78c-1170-4d65-9e18-18dfa6410e36",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 10 in D major",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "attributes": [
+        {
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c"
+        }
+      ],
+      "iswcs": [],
+      "id": "c55a4ebb-0c4f-4664-9c69-f57096be409f",
+      "disambiguation": "",
+      "aliases": [],
+      "title": "10 Minuets, Hob. IX:22: No. 9 in E major",
+      "relations": [
+        {
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "id": "c69101bd-91a1-3755-b235-a66086217e20",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": "1790",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": "1790"
+        }
+      ],
+      "title": "6 Leichte Variationen in C-dur, Hob. XVII:5 \"Thema con variazioni\": Variation V"
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "title": "12 German Dances, Hob. IX:12: 9. German Dance in B-flat major",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "cac33ce7-b297-4c36-aaf3-c7dd7469fe93"
+    },
+    {
+      "id": "cb93236b-1525-493d-9733-8b6bdd280302",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "title": "12 German Dances, Hob. IX:12: 5. German Dance in A major",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "type": null,
+      "languages": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "cc5d4ff6-516a-30bd-817e-bc131e3227be",
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "\"Chi vive amante, so che delira\", Hob. XXIVb:13",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "id": "d06a078b-d5fc-469b-805b-b502e5216904",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 6. Minuet in B-flat major",
+      "type": null,
+      "languages": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G major",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key"
+        }
+      ],
+      "id": "d165844b-94cc-4e1e-ba69-d11dfcb0a2e5",
+      "disambiguation": "",
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "10 Minuets, Hob. IX:22: No. 3 in G major",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "\"London\" Trio no. 2 for Flute, Violin and Cello in G major, Hob. IV:2: I. Andante",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "d776036b-002d-411e-8556-ad5a5ae7708f",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 8. Minuet in G major",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "d78fd28a-39b0-48d6-a563-6d60f621f814",
+      "disambiguation": ""
+    },
+    {
+      "id": "dc3771ba-143f-4b6d-b4b6-b75248a0576f",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "title": "12 German Dances, Hob. IX:12: 10. German Dance in C major",
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": null,
+      "type": null,
+      "languages": []
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 5. Minuet and Trio in D major",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "ddfbb609-5390-4d7e-a4a7-9adc9e63e647",
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1790",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1790"
+        }
+      ],
+      "language": null,
+      "title": "6 Leichte Variationen in C-dur, Hob. XVII:5 \"Thema con variazioni\": Variation I",
+      "type": null,
+      "languages": [],
+      "id": "de8a75f2-ddc4-30c3-bbf1-1bbc097ca3d6",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist"
+        }
+      ],
+      "title": "\"London\" Trio no. 3 for Flute, Violin and Cello in G major, Hob. IV:3",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "e03a46a0-4485-44b9-83b3-ca055f30abb7",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key",
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "language": null,
+      "title": "\"Dica pure chi vuol dire\", Hob. XXIVb:8",
+      "type": null,
+      "languages": [],
+      "id": "e0b1f276-993b-38cb-9db2-64640e1927f3",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "e1599462-4fb9-343e-9b7c-fa93e9616180",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "\"Infelice sventurata\", Hob. XXIVb:15",
+      "language": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "e2ac7761-4bb8-3ece-9544-069064005c61",
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "begin": null
+        }
+      ],
+      "title": "\"La moglie quando è buona\", Hob. XXIVb:18",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "e4d1961c-3dab-4f6c-857d-76ab88473d3c",
+      "disambiguation": "",
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": null,
+      "title": "12 German Dances, Hob. IX:12: 3. German Dance in G major",
+      "type": null,
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "\"London\" Trio no. 2 for Flute, Violin and Cello in G major, Hob. IV:2: II. Allegro",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "e6d1fb91-696d-4ab8-b19e-d4f0be2a4f3f",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 1. Minuet and Trio in D major",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "e7cd5ef0-9eb9-4445-9428-fc5260ba709e"
+    },
+    {
+      "type-id": null,
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "\"Signor voi sapete\", Hob. XXIVb:7",
+      "aliases": [],
+      "languages": [],
+      "type": null,
+      "id": "eb1e97eb-0fad-3dee-8431-a8477d897734",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "id": "eb5f2553-fb40-48a9-91db-c916d5d6e52e",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type-id": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 4 in F major",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "ee180e90-0b20-43fb-a0cc-eb25bf54e5b4",
+      "disambiguation": "",
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Joseph Haydn",
+            "disambiguation": "composer",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null
+        }
+      ],
+      "title": "5 Contra Dances and a Quadrille, Hob. IX:29: No. 6. Quadrille",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "id": "eeeb08b0-aa91-4c4d-851e-960451ff5ab2",
+      "attributes": [
+        {
+          "value": "D major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575"
+        }
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "AT"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 11 in D major"
+    },
+    {
+      "type-id": null,
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "country": "AT",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "5 Contra Dances and a Quadrille, Hob. IX:29",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "id": "ef1388e2-a7e5-43af-802e-15e937dc7b77",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "languages": [],
+      "type": null,
+      "title": "\"Vada adagio, signorina\", Hob. XXIVb:12",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "type": "Person",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "f78dd8fb-837b-3cbf-a39e-e09c17466cc1"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "f84c6913-c387-48e7-8a38-2137572f7d12",
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "begin": null
+        }
+      ],
+      "title": "12 Minuets and 4 Trios, Hob. IX:3: 9. Minuet in C major",
+      "language": null,
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "sort-name": "Haydn, Joseph",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "title": "12 Deutsche Tänze, Hob. IX:10: no. 2 in G major",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "G major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "id": "fc183552-a47c-4849-bea1-8fcd7166fc96",
+      "disambiguation": ""
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "fde7bef1-5a0d-40ad-8abc-a2f28750597b",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Haydn, Joseph",
+            "id": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+            "disambiguation": "composer",
+            "name": "Joseph Haydn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "AT",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "10 Minuets, Hob. IX:22: No. 1 in D major",
+      "type-id": null
+    }
+  ],
+  "work-offset": 0,
+  "work-count": 3970
+}

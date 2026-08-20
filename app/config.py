@@ -10,8 +10,10 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 
 # 테이블이 저장될 DB파일명과 위치를 변수에 등록
-# cosmetic.db란 이름으로 db파일을 루트 경로안쪽에 생성하고 문자열로 변환해서 변수에 등록
-DB_PATH = str(ROOT / "cosmetic.db")
+
+# classical.db란 이름으로 db파일을 루트 경로안쪽에 생성하고 문자열로 변환해서 변수에 등록
+DB_PATH = str(ROOT / "classical.db")
+
 
 # python -m pip install langchain-text-splitters==1.1.2 transformers==5.14.1
 # python -m pip install langchain-huggingface==1.2.2
@@ -52,4 +54,7 @@ vec = emb.embed_query("수분크림")   # 아래가 뭐든 호출 방법은 동�
 EMBED_TOKENIZER = "intfloat/multilingual-e5-small"
 
 # 해당 모델의 최대토큰수가 512인데 전달의 문자정보의 토큰갯수가 넘어설때 512넘어서는 정보값은 짤려서 누락됨
-EMBED_MAX_TOKENS = 200
+
+EMBED_MAX_TOKENS = 512
+
+EMBED_MODEL = "intfloat/multilingual-e5-small"

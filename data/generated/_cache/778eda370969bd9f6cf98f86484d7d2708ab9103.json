@@ -1,0 +1,608 @@
+{
+  "created": "2026-08-20T08:29:35.949Z",
+  "count": 1,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "27870d47-bb98-42d1-bf2b-c7e972e6befc",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "George Frideric Handel",
+      "sort-name": "Handel, George Frideric",
+      "gender": "male",
+      "country": "GB",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "1c432aeb-3b75-4442-ad6b-deaf555ad07e",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Halle (Saale)",
+        "sort-name": "Halle (Saale)",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "London",
+        "sort-name": "London",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "German‐British baroque composer",
+      "ipis": [
+        "00013146331",
+        "00239948320"
+      ],
+      "isnis": [
+        "0000000122759702"
+      ],
+      "life-span": {
+        "begin": "1685-02-23",
+        "end": "1759-04-14",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Händel, Georg Friedrich",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Georg Friedrich Händel",
+          "locale": "de",
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": "1685-02-23",
+          "end-date": "1727-01-22"
+        },
+        {
+          "sort-name": "Hendelis, G. F.",
+          "name": "G. F. Hendelis",
+          "locale": "lv",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Handel",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Handel",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Frederich Handel",
+          "name": "George Frederich Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "G. F. Haendel",
+          "name": "G. F. Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "hendel",
+          "name": "hendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Georg Friedrich Haendel",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Georg Friedrich Haendel",
+          "locale": "fr",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Handel and Messiah",
+          "name": "Handel and Messiah",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Georg F. Händel",
+          "name": "Georg F. Händel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Friederich Handel",
+          "name": "George Friederich Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Handel, George Friedrich (1685 - 1759)",
+          "name": "Handel, George Friedrich (1685 - 1759)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haendel, George Friedrich",
+          "name": "George Friedrich Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "G.F. Handel",
+          "name": "G.F. Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "GF Haendel",
+          "name": "GF Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Friederic Haendel",
+          "name": "George Friederic Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Friedrich Handel",
+          "name": "George Friedrich Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ヘンデル",
+          "name": "ヘンデル",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "G. F. Händel",
+          "name": "G. F. Händel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Frederic Handel",
+          "name": "George Frederic Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Georg Friedrich Haendel",
+          "name": "Georg Friedrich Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Handel, George Frideric",
+          "name": "Handel, George Frideric",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Georg Fredrich Handel",
+          "name": "Georg Fredrich Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haendel",
+          "name": "Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Handel, George Frideric (1685-1759)",
+          "name": "Handel, George Frideric (1685-1759)",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Handel, G. F.",
+          "name": "Handel, G. F.",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Frideric Haendel",
+          "name": "George Frideric Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "G.F. Haendel",
+          "name": "G.F. Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Friedric Handel",
+          "name": "George Friedric Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Frederich Haendel",
+          "name": "George Frederich Haendel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George F. Handel",
+          "name": "George F. Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Händel, Georg Friederich",
+          "name": "Georg Friederich Händel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Händel",
+          "name": "Händel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Händel, Georg Friedrich",
+          "name": "Georg Friedrich Händel",
+          "locale": "en",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Frideric Händel",
+          "name": "George Frideric Händel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Georg Friedrich Handel",
+          "name": "Georg Friedrich Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Hændel",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Hændel",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Hendelis, Georgs Frīdrihs",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Georgs Frīdrihs Hendelis",
+          "locale": "lv",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Frederick Handel",
+          "name": "George Frederick Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Friedrich Händel",
+          "name": "George Friedrich Händel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "G. F. Handel",
+          "name": "G. F. Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Händel, Georg Friedrich",
+          "name": "Händel, Georg Friedrich",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Fredrick Handel",
+          "name": "George Fredrick Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ゲオルク・フリードリヒ・ヘンデル",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "ゲオルク・フリードリヒ・ヘンデル",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Haendel, Georg",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Georg Haendel",
+          "locale": "fr",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Georg-Friedrich Händel",
+          "name": "Georg-Friedrich Händel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "헨델",
+          "name": "헨델",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "George Handel",
+          "name": "George Handel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Handel, Georg Friedrich",
+          "name": "Handel, Georg Friedrich",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Handel, George Frideric",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "George Frideric Handel",
+          "locale": "en",
+          "type": "Legal name",
+          "primary": true,
+          "begin-date": "1727-01-22",
+          "end-date": null
+        },
+        {
+          "sort-name": "Händel, Georg Friedrich",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Georg Friedrich Händel",
+          "locale": "da_DK",
+          "type": "Legal name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 6,
+          "name": "classical"
+        },
+        {
+          "count": 5,
+          "name": "german"
+        },
+        {
+          "count": 0,
+          "name": "orchestral"
+        },
+        {
+          "count": 2,
+          "name": "british"
+        },
+        {
+          "count": 0,
+          "name": "opera"
+        },
+        {
+          "count": 3,
+          "name": "composer"
+        },
+        {
+          "count": 0,
+          "name": "keyboard"
+        },
+        {
+          "count": 3,
+          "name": "baroque"
+        },
+        {
+          "count": 1,
+          "name": "english"
+        },
+        {
+          "count": 2,
+          "name": "oratorio"
+        },
+        {
+          "count": 1,
+          "name": "european"
+        },
+        {
+          "count": 0,
+          "name": "choral"
+        },
+        {
+          "count": 0,
+          "name": "aria"
+        },
+        {
+          "count": -1,
+          "name": "utrecht"
+        },
+        {
+          "count": 0,
+          "name": "1976"
+        },
+        {
+          "count": 0,
+          "name": "baroque music"
+        },
+        {
+          "count": 0,
+          "name": "king's college"
+        },
+        {
+          "count": 0,
+          "name": "menuhin"
+        },
+        {
+          "count": 2,
+          "name": "british composer"
+        },
+        {
+          "count": 0,
+          "name": "cantata"
+        },
+        {
+          "count": 0,
+          "name": "opera seria"
+        }
+      ]
+    }
+  ]
+}

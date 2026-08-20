@@ -1,0 +1,409 @@
+{
+  "created": "2026-08-20T08:30:54.035Z",
+  "count": 1,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "b972f589-fb0e-474e-b64a-803b0364fa75",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Wolfgang Amadeus Mozart",
+      "sort-name": "Mozart, Wolfgang Amadeus",
+      "gender": "male",
+      "country": "AT",
+      "area": {
+        "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Austria",
+        "sort-name": "Austria",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "f0590317-8b42-4498-a2e4-34cc5562fcf8",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Salzburg",
+        "sort-name": "Salzburg",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "afff1a94-a98b-4322-8874-3148139ab6da",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Wien",
+        "sort-name": "Wien",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "classical composer",
+      "ipis": [
+        "00021693006"
+      ],
+      "isnis": [
+        "0000000121269154"
+      ],
+      "life-span": {
+        "begin": "1756-01-27",
+        "end": "1791-12-05",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Mozart",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Mozart",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "モーツァルト",
+          "name": "モーツァルト",
+          "locale": "ja",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ヴォルフガンク・アマデウス・モーツァルト",
+          "name": "ヴォルフガンク・アマデウス・モーツァルト",
+          "locale": "ja",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mozart, W.A.",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "W.A.Mozart",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfgang Amade Mozart",
+          "name": "Wolfgang Amade Mozart",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfgang Anadeus Mozart",
+          "name": "Wolfgang Anadeus Mozart",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mocarts, Volfgangs Amadejs",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Volfgangs Amadejs Mocarts",
+          "locale": "lv",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "W.A. Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "W.A. Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "W A Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "W A Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfgang Amedeus Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Wolfgang Amedeus Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mozart, Wolfgang Amadeus",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Wolfgang Amadeus Mozart",
+          "locale": "de",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfgang Amadeaus Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Wolfgang Amadeaus Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mozart, Wolfgang Amadeus",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Wolfgang Amadeus Mozart",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mozart, Wolfgang Amadeus",
+          "name": "Wolfang Amadeus Mozart",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfang A. Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Wolfang A. Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfgan Amadeus Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Wolfgan Amadeus Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Моцарт, Вольфганг Амадей",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Вольфганг Амадей Моцарт",
+          "locale": "ru",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "W. A. Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "W. A. Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfgang A. Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Wolfgang A. Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "WA Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "WA Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfgang Armadeus Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Wolfgang Armadeus Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mosart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Mosart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Wolfgang Amadues Mozart",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Wolfgang Amadues Mozart",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "모짜르트",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "볼프강 아마데우스 모짜르트",
+          "locale": "ko",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Mozart, Johannes Chrysostomus Wolfgangus Theophilus",
+          "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+          "name": "Johannes Chrysostomus Wolfgangus Theophilus Mozart",
+          "locale": null,
+          "type": "Legal name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 22,
+          "name": "classical"
+        },
+        {
+          "count": 2,
+          "name": "german"
+        },
+        {
+          "count": 2,
+          "name": "opera"
+        },
+        {
+          "count": 7,
+          "name": "austrian"
+        },
+        {
+          "count": 8,
+          "name": "composer"
+        },
+        {
+          "count": 3,
+          "name": "european"
+        },
+        {
+          "count": 1,
+          "name": "series-mozart-complete works-philips"
+        },
+        {
+          "count": 1,
+          "name": "symphony"
+        },
+        {
+          "count": 2,
+          "name": "composers"
+        },
+        {
+          "count": 1,
+          "name": "1991"
+        },
+        {
+          "count": 1,
+          "name": "complete mozart edition"
+        },
+        {
+          "count": 1,
+          "name": "concerto"
+        },
+        {
+          "count": 0,
+          "name": "requiem"
+        },
+        {
+          "count": 2,
+          "name": "composition"
+        },
+        {
+          "count": 1,
+          "name": "complete"
+        },
+        {
+          "count": 6,
+          "name": "classical period"
+        },
+        {
+          "count": 1,
+          "name": "sonata"
+        },
+        {
+          "count": 0,
+          "name": "late symphonies"
+        },
+        {
+          "count": 1,
+          "name": "volume 15"
+        },
+        {
+          "count": 1,
+          "name": "gould"
+        },
+        {
+          "count": 2,
+          "name": "austrian composer"
+        },
+        {
+          "count": 1,
+          "name": "karl ristenpart"
+        },
+        {
+          "count": 1,
+          "name": "rothenberger"
+        },
+        {
+          "count": 1,
+          "name": "ascanio in alba"
+        },
+        {
+          "count": 2,
+          "name": "complete violin wind"
+        }
+      ]
+    }
+  ]
+}

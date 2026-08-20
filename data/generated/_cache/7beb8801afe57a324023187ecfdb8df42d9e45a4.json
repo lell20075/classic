@@ -1,0 +1,4828 @@
+{
+  "works": [
+    {
+      "language": "fra",
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        },
+        {
+          "artist": {
+            "name": "Alphonse Daudet",
+            "type": "Person",
+            "country": "FR",
+            "id": "587f63de-8afe-422f-9d47-2c632f36125e",
+            "sort-name": "Daudet, Alphonse",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "attributes": [],
+      "title": "Aux petits enfants",
+      "id": "0015b9d2-633b-429f-abc7-de075daac8d6",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "for two voices and piano",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ]
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "title": "Hulda, FWV 49, Acte II : Chanson de l’hermine « Hermines qui glissez lentement »",
+      "id": "06386885-d974-4312-b475-2c8983c6678f",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "0a987622-340f-4be8-9481-c53f9e891331",
+      "title": "3 Pièces pour grand orgue",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": "1878",
+          "attribute-ids": {},
+          "begin": "1878",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "aliases": [
+        {
+          "primary": false,
+          "end": null,
+          "sort-name": "Trois pièces pour grand orgue",
+          "locale": "fr",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "type": "Work name",
+          "name": "Trois pièces pour grand orgue",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "Ballade in B major, op. 9",
+      "id": "0aede24e-6fd9-4caf-8dfd-704cfa9c0a56",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "0d7b50b5-2454-43a6-bee9-d692eddb3364",
+      "title": "Fantaisie pour grand orgue",
+      "language": "zxx",
+      "relations": [
+        {
+          "artist": {
+            "id": "98109ae7-c867-4894-bc00-13d9266682d5",
+            "country": "IT",
+            "name": "Marco Enrico Bossi",
+            "type": "Person",
+            "disambiguation": "Italian organist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Bossi, Marco Enrico"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "dedication",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "id": "0fe8913c-9005-4ce9-bb19-476f416762a7",
+      "title": "13 prières, op. 64: No. 5. Adagio",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Charles‐Valentin Alkan",
+            "type": "Person",
+            "country": "FR",
+            "id": "62000bf9-9919-4dfb-9929-15f013fca57b",
+            "sort-name": "Alkan, Charles‐Valentin",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French pianist and composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1866",
+          "attribute-ids": {},
+          "begin": "1866"
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "arranged by Franck",
+      "type-id": null
+    },
+    {
+      "title": "Fantaisie (C major, version II)",
+      "id": "10116d68-7c1d-40a6-8878-5fcea4cae1ee",
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type": "Key",
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "128de326-f75d-45a0-ac62-989618c9f1df",
+      "title": "Andantino quietoso, op. 6, CFF 115",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "dedication",
+          "artist": {
+            "sort-name": "Lefébure‐Wély, Louis James Alfred",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "organist and composer",
+            "name": "Louis James Alfred Lefébure‐Wély",
+            "type": "Person",
+            "country": "FR",
+            "id": "82c18d6f-1767-44d3-8df6-26c566aff796"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [
+        {
+          "primary": null,
+          "end": null,
+          "locale": null,
+          "sort-name": "Six Pièces pour Grand Orgue: Finale, op. 21",
+          "type-id": null,
+          "begin": null,
+          "type": null,
+          "name": "Six Pièces pour Grand Orgue: Finale, op. 21",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "title": "Final, op. 21",
+      "id": "19adb541-6bf0-4fa6-9a2a-18b689e0a4eb",
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "19bfd331-22ad-4564-87e3-9ea30c03ed14",
+      "title": "Ave verum corpus",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "lat"
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "Grande fantaisie no. 1, FWV 16, op. 11: I. Andantino",
+      "id": "1b10a10a-e601-4ec8-9318-7eba533d0cf6",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "artist": {
+            "name": "Zsigmond Szathmáry",
+            "type": "Person",
+            "country": "HU",
+            "id": "f28bde36-59fd-4162-952e-0d2b6016927e",
+            "sort-name": "Szathmáry, Zsigmond",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian organist and composer"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          }
+        }
+      ],
+      "language": null,
+      "title": "Grande pièce symphonique, op. 17, FWV 29 (arr. for organ and orch.): II. Andante – Allegro – Andante",
+      "id": "22372bc2-3d72-44b6-9d5b-2425dbf6a7b4",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": "1843",
+          "attribute-ids": {},
+          "begin": "1843",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        }
+      ],
+      "attributes": [],
+      "title": "Grand Caprice no.1, op. 5, M. 13",
+      "id": "29f29551-ba08-430b-93f3-f5e912ea9d75"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "id": "2a56d1f8-dfeb-442d-947c-7c98cae5611b",
+      "title": "Fantaisie sur 2 airs polonais, op. 15: II. Allegretto",
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          }
+        }
+      ],
+      "language": null,
+      "id": "2abb7f83-d39e-4f27-96a1-6b52a1658f65",
+      "title": "Cinq Pièces pour Harmonium transcrites pour Grand Orgue par Louis Vierne: Andante",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for piano",
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "2c43ae0f-4d80-4961-9d0f-371baa282582",
+      "title": "4 Schubert Songs op. 8",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": "1842",
+          "end": "1842",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "2e02a0d4-fd62-4454-baf5-332cd539113f",
+      "title": "Églogue, op. 3, M. 11",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "32141343-a860-48d7-bae3-d2f3935b3c81",
+      "title": "Fantaisie no. 2 in D major: II. Tema. Polacca",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "title": "Cinq Pièces pour harmonium : No. 4 Verset II",
+      "id": "32229a9f-f692-41bd-9706-79f5ddd4cee9",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4"
+        }
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "32cbf02f-ac1f-4ce5-906d-123c7181b37b",
+      "title": "Danse lente, M. 22",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "end": "1885",
+          "begin": "1885",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          }
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "title": "Hulda, FWV 49, Acte I : Finale « Nous sommes vainqueurs »",
+      "id": "33c294b0-4964-4527-9fbb-459a7a7db1ba",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "id": "3425a8a5-dcc1-4636-a090-9af23d30a978",
+      "title": "Entrée in E major, CFF 37",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "aliases": [
+        {
+          "type": null,
+          "name": "Andantino (G minor)",
+          "ended": false,
+          "primary": null,
+          "end": null,
+          "type-id": null,
+          "locale": null,
+          "sort-name": "Andantino (G minor)",
+          "begin": null
+        },
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Andantino pour orgue",
+          "locale": null,
+          "ended": false,
+          "type": null,
+          "name": "Andantino pour orgue"
+        }
+      ],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "type": "Person",
+            "name": "César Franck",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1856",
+          "end": "1856",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer"
+        },
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1858",
+          "attribute-ids": {},
+          "end": "1858"
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "G minor"
+        }
+      ],
+      "title": "Andantino en sol mineur, FWV 25",
+      "id": "347c4c33-1b85-4e2d-9136-b5b3af6af314"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "Grand choeur en ré majeur, CCF 59",
+      "id": "3600f7a8-1b70-4193-bf94-ccd7ceb108b8",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "title": "Cantique de Jean Racine, op. 11",
+      "id": "38025091-ecfa-4015-b062-4a86b0f07364",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "end": "1865",
+          "attribute-ids": {},
+          "begin": "1865",
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "Gabriel Fauré",
+            "country": "FR",
+            "id": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+            "sort-name": "Fauré, Gabriel",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "dedication",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "591d7cdd-736b-45fd-9957-74570aeccde5",
+            "name": "Jean Racine",
+            "type": "Person",
+            "disambiguation": "French dramatist",
+            "sort-name": "Racine, Jean",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "for choir and piano or organ",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1834",
+          "end": "1834",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "language": "zxx",
+      "id": "39f7b4d8-51c8-4cad-88fa-1640a02fad0e",
+      "title": "Grand trio pour violon, violoncelle et piano in C Minor, CFF 108",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "Choral n° 1 en mi majeur, FWV 38",
+      "id": "3d5ad61c-a720-43d6-80a4-72c9931fc294",
+      "attributes": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1890",
+          "end": "1890"
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Gigout, Eugène",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "5956b33d-f946-4312-ac2e-a548db21ba7d",
+            "type": "Person",
+            "name": "Eugène Gigout"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "dedication",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "Chorale no. 1 in E major",
+          "locale": "en",
+          "end": null,
+          "primary": true,
+          "begin": null,
+          "name": "Chorale no. 1 in E major",
+          "type": "Work name",
+          "ended": false
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "41ae8ff0-ccf0-44d3-8edd-486c7996c869",
+      "title": "Hulda, FWV 49, Acte II : Scène « Ah ! Maudite soit la journée »",
+      "language": "fra",
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "id": "472a41de-9fbb-4eaa-88ad-6e3cade36545",
+      "title": "Grande Pièce symphonique, op. 17: I. Andantino serioso – Allegro non troppo e maestoso",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "title": "Grande fantaisie no. 1, FWV 16, op. 11",
+      "id": "493339cb-9f30-450c-9904-9b342636ad67",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "type": "Person",
+            "name": "César Franck",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano",
+      "type-id": null
+    },
+    {
+      "id": "4e37ddac-a066-476a-b6bd-adf3b7400197",
+      "title": "Fantaisie sur 2 airs polonais, op. 15: I. Andantino",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "4e553592-95b2-4365-a098-8c06dc5c0663",
+      "title": "Hulda, FWV 49, Acte II : Arioso et scène « Mes enfants »",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "fra"
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "begin": "1878",
+          "attribute-ids": {},
+          "end": "1878"
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "name": "Piece Heroique für Orgel",
+          "type": null,
+          "ended": false,
+          "type-id": null,
+          "sort-name": "Piece Heroique für Orgel",
+          "locale": null,
+          "primary": null,
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "title": "3 Pièces pour grand orgue: Pièce héroïque, FWV 37",
+      "id": "4f7b866d-adb9-3ecc-8e44-bc542e36b1f2",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for piano and harmonium, Albert Renaud",
+      "type-id": null,
+      "id": "50483c9d-f616-4b9c-a560-e99dac1f8cd4",
+      "title": "Andantino pour orgue",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "organist/composer",
+            "sort-name": "Renaud, Albert",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "f4256fe9-8839-4ec9-8555-fb329eac21b2",
+            "type": "Person",
+            "name": "Albert Renaud"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1856",
+          "end": "1856",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano",
+      "type-id": null,
+      "id": "51d93508-e85b-4571-be57-0b1eeaf42398",
+      "title": "Fantaisie no. 2 in D major",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "id": "540c29d9-2094-4cf5-bab5-bca928cd3bd7",
+      "title": "Grande Fantaisie no. 2, FWV 17, op. 12: I. Maestoso – Allegretto grazioso",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          }
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "5e6ef5ff-7077-49b0-87a9-88b5b0d1a7f7",
+      "title": "Ave Maria, FWV 62 CFF 217",
+      "language": "lat",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1863",
+          "end": "1863",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "dedication",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "083d2013-1ffb-4e33-939f-b36c4a370e18",
+            "type": "Person",
+            "name": "Léon Husson",
+            "disambiguation": "",
+            "sort-name": "Husson, Léon",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "lat"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "5e9c60db-6eae-409e-9c01-37cf3a163784",
+      "title": "4 Schubert Songs op. 8: III. Des Mädchens Klage",
+      "language": "zxx",
+      "type": "Song",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "id": "5fb69954-5cf7-4e47-b098-dcf09c6a5345",
+      "title": "Cinq Pièces pour harmonium : No. 1. Offertoire",
+      "attributes": [
+        {
+          "value-id": "32ea711e-9df6-328c-a495-1e6e32e7253b",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B major"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "id": "60276660-fb95-434b-a7f3-f1826e152fd5",
+      "title": "4 Schubert Songs op. 8: II. Die Forelle",
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": "Song",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "fra",
+      "id": "613e58dc-82fc-4275-ab6b-b8773374eb0c",
+      "title": "Hulda, FWV 49, Acte I : Prélude et scène « Voici que le soleil décline »",
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F-sharp minor",
+          "type": "Key"
+        }
+      ],
+      "title": "Grande Pièce symphonique, op. 17",
+      "id": "62a2ac9f-f87d-482c-a0fe-b8cf290720a6",
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "artist": {
+            "disambiguation": "French pianist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Alkan, Charles‐Valentin",
+            "id": "62000bf9-9919-4dfb-9929-15f013fca57b",
+            "country": "FR",
+            "type": "Person",
+            "name": "Charles‐Valentin Alkan"
+          },
+          "type": "dedication",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Six Pièces pour Grand Orgue: Grande Pièce Symphonique, op. 17",
+          "type-id": null,
+          "ended": false,
+          "type": null,
+          "name": "Six Pièces pour Grand Orgue: Grande Pièce Symphonique, op. 17"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "id": "64c21b02-3b2f-497a-bc11-77ed0ad6fecf",
+      "title": "4 Schubert Songs op. 8: IV. Das Zügenglöcklein",
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "7260cd98-532b-42b3-9a23-eace92fc4181",
+      "title": "3 Pièces pour grand orgue: Cantabile, FWV 36",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "type": "Person",
+            "name": "César Franck",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": "1878",
+          "end": "1878",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "French organist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Vierne, Louis",
+            "id": "5e9177ed-7d3b-4344-b29f-ee4f63775ad1",
+            "country": "FR",
+            "type": "Person",
+            "name": "Louis Vierne"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "763826b7-382b-42f9-a828-a3d59614000a",
+      "title": "Cinq pièces pour harmonium",
+      "type-id": null,
+      "disambiguation": "for organ, Louis Vierne",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "name": "Louis Vierne",
+            "country": "FR",
+            "id": "5e9177ed-7d3b-4344-b29f-ee4f63775ad1",
+            "sort-name": "Vierne, Louis",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French organist and composer"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "7874d2cc-d68c-4ac8-881a-d5c5793d432b",
+      "title": "Cinq pièces pour harmonium : III. Andantino poco mosso",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for organ, Louis Vierne"
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "title": "Grande Pièce symphonique, op. 17: III. Allegro non troppo e maestoso – Beaucoup plus largement que précédemment",
+      "id": "7a10b959-364f-409f-b88e-e8e39435dd3c",
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "for piano",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          }
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "7d3fbbfb-1acf-4f04-a3b0-727213e8df8a",
+      "title": "Fantaisie sur 2 airs polonais op. 15"
+    },
+    {
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "name": "Chorale no. 2 in B minor",
+          "type": "Work name",
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "Chorale no. 2 in B minor",
+          "locale": "en",
+          "primary": true,
+          "end": null
+        }
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1890",
+          "begin": "1890",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "artist": {
+            "disambiguation": "organist/composer/publisher",
+            "sort-name": "Durand, Auguste",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "52fd61a6-7f67-4f68-91d6-7cdaf8495f53",
+            "name": "Auguste Durand",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "dedication",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "id": "7ee62b86-8977-3b98-9f75-290ac236e57b",
+      "title": "Choral n° 2 en si mineur, FWV 39",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "id": "81f0d4f7-602d-4434-90d7-64d9dd4964af",
+      "title": "Grande fantaisie no. 1, FWV 16, op. 11: II. Siciliana: Non troppo vivo e grazioso – Moderato: Poco più mosso – Allegro risoluto",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "86f6d49a-32d1-4e0f-b9fc-96b3aa3ae613",
+      "title": "Cinq Pièces pour harmonium : No. 5. Communion",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "id": "893bf35b-0616-4c2c-a963-c9fce7154c17",
+      "title": "Andantino in A-flat major, CFF 86",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "title": "Choral n° 2 en si mineur, FWV 39",
+      "id": "8b0475a3-3bdc-4ec5-b348-f9b1dca7081f",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "8b0bc5b1-e2bc-4c68-95c1-d0fa557ca1ce",
+      "title": "Cinq Pièces pour harmonium",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "for wind, Grainger",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "8d3792cd-874a-4e2e-b392-cc90317da6ca",
+      "title": "Choral n° 2 en si mineur, FWV 39",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "artist": {
+            "disambiguation": "Australian composer 1882–1961",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Grainger, Percy",
+            "id": "9d5a875f-9815-4384-9e4f-cd4ea4f2bc16",
+            "country": "US",
+            "type": "Person",
+            "name": "Percy Grainger"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "language": "fra",
+      "title": "Hulda, FWV 49, Acte II : Combat « Dans nos forêts et sur les eaux »",
+      "id": "931f9f9a-44c5-43c1-b061-57d1a986afc7",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "935adac9-6ef7-437e-8ce6-ffb7dc9c4cb6",
+      "title": "4 Schubert Songs op. 8: I. Die junge Nonne",
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": "Song",
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "E major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c"
+        }
+      ],
+      "title": "Cinq Pièces pour harmonium : No. 2. Petit offertoire",
+      "id": "9b2cdd48-cea0-416c-bea6-61c0a552b9ed",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type": "Symphonic poem",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "id": "9bf144d4-ca56-4e7e-a3b8-38e07340d523",
+      "title": "Ce qu’on entend à la montagne, CFF 126",
+      "attributes": [],
+      "type-id": "01ef2ab4-d58d-3ef9-b309-eef98b58435f",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "9c0e49b2-7a5a-4b63-9af0-acd2a0b5cd31",
+      "title": "Hulda, FWV 49, Acte II : Chœur « C’est un double hyménée ! »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "id": "9c5a669a-33a9-489f-aaa5-111c00187fde",
+      "title": "Fantaisie no. 2 in D major: V. Finale. Allegro",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "fra",
+      "id": "9cc3102f-6ea1-430d-a5d2-ce1e0226994b",
+      "title": "Hulda, FWV 49, Acte I : Scène avec chœur « Écoute !… »",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "title": "Fantaisie no. 2 in D major: I. Andante",
+      "id": "9d51a2cb-823e-42e7-bac4-53375bffb8e0",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "type": "Person",
+            "name": "César Franck",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          }
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "9eaf1e5b-d58f-451c-959e-b03b9e4febf8",
+      "title": "Choral n° 3 en la mineur, FWV 40",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1890",
+          "begin": "1890",
+          "attribute-ids": {}
+        },
+        {
+          "type": "dedication",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Holmès, Augusta",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Augusta Holmès",
+            "id": "3effc12d-b7b6-4772-a14a-23f6e5f73d2c",
+            "country": "FR"
+          }
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "locale": "en",
+          "sort-name": "Chorale no. 3 in A minor",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null,
+          "ended": false,
+          "name": "Chorale no. 3 in A minor",
+          "type": "Work name"
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "id": "a02ce034-cd31-4b17-bcbd-2839708eb864",
+      "title": "Deuxième Duo à quatre mains sur Lucile de Gréty, op. 17",
+      "attributes": [],
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1846",
+          "end": "1846",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "for piano",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "a0ce4b05-6bf7-4974-9f30-4359c3f13f70",
+      "title": "Grande Fantaisie no. 3",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "title": "Grande pièce symphonique, op. 17: II. Andante – Allegro – Andante",
+      "id": "a104d113-0b7d-48cc-88c8-a36c1df0472c",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "fra",
+      "id": "a3a23f62-55d1-4c26-a0a3-9a44864b16aa",
+      "title": "Hulda, FWV 49, Acte I : Scène et prière « Hulda ! Ma fille bien‐aimée ! »",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "Hungarian organist and composer",
+            "sort-name": "Szathmáry, Zsigmond",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "id": "f28bde36-59fd-4162-952e-0d2b6016927e",
+            "type": "Person",
+            "name": "Zsigmond Szathmáry"
+          },
+          "type": "arranger",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        },
+        {
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": null,
+      "id": "ac1f2c1a-a1ca-449b-932c-c182ea2e8e9f",
+      "title": "Grande pièce symphonique, op. 17, FWV 29 (arr. for organ and orch.): I. Andantino serioso — Allegro non troppo e maestoso",
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "type": null,
+          "name": "Six Pièces pour Grand Orgue: Fantaisie, op. 16",
+          "begin": null,
+          "end": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Six Pièces pour Grand Orgue: Fantaisie, op. 16",
+          "type-id": null
+        }
+      ],
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1860",
+          "attribute-ids": {},
+          "begin": "1860"
+        },
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "dedication",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Chauvet, Alexis",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "0f1a91e9-f8d0-4387-aa3e-7fa1df80f0ad",
+            "type": "Person",
+            "name": "Alexis Chauvet"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key"
+        }
+      ],
+      "id": "acf68e70-4e6f-446d-8310-00f043027805",
+      "title": "Fantaisie en ut majeur, op. 16",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "id": "adaa90de-3a60-49eb-a5f9-a38314c4f0da",
+      "title": "Domine non secundum",
+      "attributes": [
+        {
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B minor",
+          "type": "Key"
+        }
+      ],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": "1871",
+          "attribute-ids": {},
+          "begin": "1871",
+          "type": "composer",
+          "target-type": "artist",
+          "ended": true,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "lat",
+      "languages": [
+        "lat"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "b56cfbd8-2884-47ed-ae95-d92116d84ae7",
+      "title": "Ancien morceau symphonique",
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": "1872",
+          "begin": "1872",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "artist": {
+            "disambiguation": "French organist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Vierne, Louis",
+            "id": "5e9177ed-7d3b-4344-b29f-ee4f63775ad1",
+            "country": "FR",
+            "type": "Person",
+            "name": "Louis Vierne"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "id": "b75b008e-fffd-4e8a-9f08-20997173d5d9",
+      "title": "Cinq pièces pour harmonium : I. Andante",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for organ, Louis Vierne"
+    },
+    {
+      "title": "En toi, mon Dieu, notre âme se confie",
+      "id": "baf5abae-d648-4c06-b12f-49350b899cfe",
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "type": "lyricist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "country": "FR",
+            "id": "11b43ff8-cf74-49f8-95c9-c6944f4dfcd5",
+            "name": "Paul Collin",
+            "type": "Person",
+            "disambiguation": "French poet",
+            "sort-name": "Collin, Paul",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1878",
+          "end": "1878",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "type": "Person",
+            "name": "César Franck",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [
+        {
+          "locale": null,
+          "sort-name": "Fantaisie in A major, M. 35",
+          "type-id": null,
+          "primary": null,
+          "end": null,
+          "begin": null,
+          "name": "Fantaisie in A major, M. 35",
+          "type": null,
+          "ended": false
+        }
+      ],
+      "language": "zxx",
+      "id": "bd9de959-acf5-4097-8a36-b3d2270040b5",
+      "title": "3 Pièces pour grand orgue: Fantaisie en la majeur, FWV 35",
+      "attributes": []
+    },
+    {
+      "attributes": [
+        {
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "F minor"
+        }
+      ],
+      "id": "bfbb7d85-75fc-45b7-bea0-12a928e2693a",
+      "title": "Cinq Pièces pour harmonium : No. 3. Verset I",
+      "language": "zxx",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "title": "Grande pièce symphonique, op. 17, FWV 29 (arr. for organ and orch.): III. Allegro non troppo e maestoso – Beaucoup plus largement que précédemment",
+      "id": "c174875b-9467-4aee-b99d-eaaf4e8c630e",
+      "language": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "Hungarian organist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Szathmáry, Zsigmond",
+            "id": "f28bde36-59fd-4162-952e-0d2b6016927e",
+            "country": "HU",
+            "name": "Zsigmond Szathmáry",
+            "type": "Person"
+          },
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "c3760093-314f-4b3a-950d-c7ec74aa6b66",
+      "title": "Alleluia from Chœur de Pâques",
+      "language": null,
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer",
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "c3acae8a-35a3-4d5e-9587-a47484d3a39f",
+      "title": "Hulda, FWV 49, Acte II : Finale – Chœur funèbre « Grands Dieux ! Ah ! Mon fils ! »",
+      "language": "fra",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "Grande Fantaisie no. 3: II. Tema. Andante – Prima variazione – Seconda variazone – Finale",
+      "id": "c4ad2997-1831-4783-9493-754066e85472",
+      "language": "zxx",
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type": "Person",
+            "name": "Louis Vierne",
+            "country": "FR",
+            "id": "5e9177ed-7d3b-4344-b29f-ee4f63775ad1",
+            "sort-name": "Vierne, Louis",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French organist and composer"
+          }
+        },
+        {
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "zxx",
+      "title": "Cinq pièces pour harmonium : II. Andantino",
+      "id": "c5f1b645-660e-489b-b256-27864ede108c",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for organ, Louis Vierne"
+    },
+    {
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward"
+        }
+      ],
+      "aliases": [],
+      "language": "lat",
+      "title": "Dextera Domini, FWV 65",
+      "id": "c992b005-9fe2-4ffe-9c8e-203f20207a81",
+      "attributes": [
+        {
+          "value": "B-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc"
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [
+        "fra"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": "d8059ee8-cb37-3351-9ca4-23978567339f",
+      "id": "ca764b9e-ba10-4ff2-8042-c8d6966d09b7",
+      "title": "Hulda, FWV 49",
+      "attributes": [],
+      "type": "Opera",
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        },
+        {
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "artist": {
+            "type": "Person",
+            "name": "Charles Grandmougin",
+            "country": "FR",
+            "id": "01c0433d-b86f-4f6b-b93d-f0cc4af5fd2a",
+            "sort-name": "Grandmougin, Charles",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "librettist",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "fra"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "id": "cac712bb-8aa2-4dee-adab-51f41a02e9fa",
+      "title": "Hulda, FWV 49, Acte II",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for organ, Louis Vierne",
+      "type-id": null,
+      "id": "cc6b7f2a-9d5f-4e7b-ab70-777ab960294d",
+      "title": "Cinq pièces pour harmonium : V. Andantino quasi Allegretto",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "French organist and composer",
+            "sort-name": "Vierne, Louis",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "5e9177ed-7d3b-4344-b29f-ee4f63775ad1",
+            "name": "Louis Vierne",
+            "type": "Person"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "type": "arranger"
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "for two voices and piano",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "cd7a4160-71a1-4ac9-9540-fa51bbebbb8b",
+      "title": "6 Duos, FWV 89",
+      "language": "fra",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "begin": "1888",
+          "attribute-ids": {},
+          "end": "1888"
+        }
+      ]
+    },
+    {
+      "title": "Grande Fantaisie no. 3: I. Presto – Adagio – Presto",
+      "id": "d788b7e2-2ac3-481a-948f-d46cd25655ef",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "language": "fra",
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "César Franck",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "end": null,
+          "begin": null,
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "attributes": [],
+      "title": "Hulda, FWV 49, Acte I : Finale (suite) « Victoire ! Hurrah ! Tout est soumis ! »",
+      "id": "d94407a7-2f52-41d3-b867-0b8be1055951"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [
+        {
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ],
+      "id": "db45cccf-fece-451b-994e-59771c25feab",
+      "title": "Aimer, FWV 76",
+      "language": "fra",
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true,
+          "end": "1849",
+          "begin": "1849",
+          "attribute-ids": {}
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Méry, Joseph",
+            "disambiguation": "",
+            "type": "Person",
+            "name": "Joseph Méry",
+            "id": "a1c3c4cd-3cd9-4937-9469-c55300e34813",
+            "country": "FR"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "lyricist"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "fra",
+      "id": "db53579c-c586-4109-b28a-c22c7e339ed7",
+      "title": "Hulda, FWV 49, Acte II : Air « Deux ans sont écoulés »",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "lat"
+      ],
+      "language": "lat",
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "name": "César Franck",
+            "type": "Person",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "A major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7"
+        }
+      ],
+      "title": "Domine Deus in simplicitate",
+      "id": "e0501065-c8fa-456c-8225-53007bf49b41"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "language": "fra",
+      "aliases": [],
+      "type": "Song",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1847",
+          "end": "1847",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": true,
+          "type": "composer",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer",
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        },
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "French poet and novelist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Hugo, Victor",
+            "id": "c0c99c8f-4779-4c35-9497-67d60a73310a",
+            "country": "FR",
+            "type": "Person",
+            "name": "Victor Hugo"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "id": "e178e5ec-16b0-41db-8894-c86ef4a0ad93",
+      "title": "À cette terre où l’on ploie sa tente"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "e471378f-02a8-4d05-8630-a7708617df4c",
+      "title": "Fantaisie no. 2 in D major: III. Variazione. Meno vivo",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "Fantaisie no. 2 in D major: IV. Andante",
+      "id": "eac0644f-3a27-4db3-99b4-a1dd38c5b3e0",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "for organ, Louis Vierne",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "French organist and composer",
+            "sort-name": "Vierne, Louis",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "5e9177ed-7d3b-4344-b29f-ee4f63775ad1",
+            "type": "Person",
+            "name": "Louis Vierne"
+          },
+          "type": "arranger",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer",
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "id": "eb2def55-a0df-42e6-8268-984ef14abf12",
+      "title": "Cinq pièces pour harmonium : IV. Andante"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "title": "Fantaisie sur 2 airs polonais, op. 15: III. Allegretto non troppo ma giocoso",
+      "id": "efd37dbb-d167-4b8b-9642-952b5f174e9e",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "fra"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "César Franck",
+            "type": "Person",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false
+        },
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "disambiguation": "",
+            "sort-name": "Daudet, Alphonse",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "587f63de-8afe-422f-9d47-2c632f36125e",
+            "name": "Alphonse Daudet",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "aliases": [],
+      "language": "fra",
+      "id": "efebefeb-b673-439d-b189-ddea41db2520",
+      "title": "Aux petits enfants",
+      "attributes": []
+    },
+    {
+      "id": "f56c9888-0ffb-411e-b6ad-695f2a5db5e1",
+      "title": "Grande pièce symphonique, op. 17, FWV 29 (arr. for organ and orch.)",
+      "attributes": [],
+      "type": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "artist": {
+            "id": "f28bde36-59fd-4162-952e-0d2b6016927e",
+            "country": "HU",
+            "type": "Person",
+            "name": "Zsigmond Szathmáry",
+            "disambiguation": "Hungarian organist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Szathmáry, Zsigmond"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist",
+          "ended": false,
+          "direction": "backward",
+          "type": "arranger",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "artist": {
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "target-type": "artist",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "FR",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "type": "Person",
+            "name": "César Franck",
+            "disambiguation": "Belgian‐born French composer",
+            "sort-name": "Franck, César",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type": "composer",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "id": "f6c06618-3a43-4ef0-b306-135a5cf38d0c",
+      "title": "Fantaisie (C major, version I)",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "C major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ]
+    },
+    {
+      "id": "ffa8f66e-d873-49fa-8e3b-8c1a541ce610",
+      "title": "Choral n° 3 en la mineur, FWV 40",
+      "attributes": [],
+      "aliases": [],
+      "type": null,
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "name": "Blanche Selva",
+            "type": "Person",
+            "country": "FR",
+            "id": "7e4c4470-8d96-4684-a40e-1332be5999f7",
+            "sort-name": "Selva, Blanche",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "end": "1910",
+          "attribute-ids": {},
+          "begin": "1910",
+          "type": "arranger",
+          "target-type": "artist",
+          "direction": "backward",
+          "ended": true
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type": "Person",
+            "name": "César Franck",
+            "id": "69802473-e361-4e15-bbd8-53fe83cd1587",
+            "country": "FR",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Franck, César",
+            "disambiguation": "Belgian‐born French composer"
+          },
+          "type": "composer",
+          "ended": false,
+          "target-type": "artist",
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for piano, Blanche Selva",
+      "type-id": null
+    }
+  ],
+  "work-offset": 0,
+  "work-count": 553
+}

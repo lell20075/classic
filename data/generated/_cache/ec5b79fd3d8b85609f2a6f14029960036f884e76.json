@@ -1,0 +1,6087 @@
+{
+  "works": [
+    {
+      "language": "zxx",
+      "aliases": [
+        {
+          "ended": false,
+          "begin": null,
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "sort-name": "Prelude No. 8 in A minor, Op. 32",
+          "end": null,
+          "name": "Prelude No. 8 in A minor, Op. 32",
+          "locale": null
+        },
+        {
+          "locale": null,
+          "end": null,
+          "name": "Prelude in A minor Op. 32 No. 8: Vivo",
+          "sort-name": "Prelude in A minor Op. 32 No. 8: Vivo",
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "sort-name": "Prelude in A minor, Op. 32, No. 8",
+          "end": null,
+          "name": "Prelude in A minor, Op. 32, No. 8",
+          "locale": null,
+          "ended": false,
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null
+        }
+      ],
+      "id": "02d89048-6e39-35cd-aba3-0ada82f9996a",
+      "attributes": [],
+      "iswcs": [],
+      "title": "13 Preludes, op. 32: No. 8 in A minor: Vivo",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1910",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1910",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "title": "12 Romances, op. 21: no. 5 Lilacs",
+      "languages": [],
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "attributes": [],
+      "iswcs": [],
+      "id": "048863be-f0cd-4a11-8b46-1b52adb3b690",
+      "language": null,
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": "1896",
+          "target-type": "artist",
+          "end": "1896",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "type": "lyricist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "disambiguation": "Russian 19th century writer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Алексей К. Толстой",
+            "sort-name": "Tolstoy, Aleksey K.",
+            "id": "1823f80c-295e-4a72-b3e3-83ea3578f70d"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": []
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "12 Romances, op. 14: no. 6 \"How Everyone Loves Thee\"",
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "value": "G minor",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "id": "09c09afa-a369-4e73-9a1c-41c94a765508",
+      "language": "rus",
+      "aliases": [
+        {
+          "ended": false,
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "sort-name": "Everyone Loves You So, op. 14 no. 6",
+          "name": "Everyone Loves You So, op. 14 no. 6",
+          "end": null,
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "09d29687-e8c2-4b1a-8efd-68d26de0ed5d",
+      "type-id": null,
+      "title": "6 Romances, op. 38: no. 4 \"The Rat-Catcher\"",
+      "languages": [],
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1896",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1896",
+          "attributes": []
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "lyricist",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian 19th century writer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Алексей К. Толстой",
+            "sort-name": "Tolstoy, Aleksey K.",
+            "id": "1823f80c-295e-4a72-b3e3-83ea3578f70d"
+          },
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "title": "12 Romances, op. 14: no. 7 \"Believe Me Not, Friend!\"",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "0ee421eb-6df6-4c32-b161-c044a4b1c141",
+      "iswcs": [
+        "T-900.758.021-4"
+      ],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "sort-name": "Do Not Believe Me, My Friend, op. 14 no. 7",
+          "locale": "en",
+          "end": null,
+          "name": "Do Not Believe Me, My Friend, op. 14 no. 7"
+        },
+        {
+          "begin": null,
+          "ended": false,
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "Не верь мне, друг",
+          "locale": "ru",
+          "end": null,
+          "name": "Не верь мне, друг"
+        }
+      ],
+      "language": "rus"
+    },
+    {
+      "aliases": [],
+      "language": "rus",
+      "id": "101b12df-7f8f-4cfe-873e-06ded13bba68",
+      "iswcs": [],
+      "attributes": [],
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "catch‐all for arrangements",
+      "title": "6 Romances, op. 8: no. 5 “The Dream”",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "title": "14 Romances, op. 34 no. 2: In the Soul of Each of Us",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1912",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "direction": "backward",
+          "end": "1912",
+          "target-type": "artist",
+          "attributes": []
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Аполлон Аполлонович Коринфский",
+            "sort-name": "Korinfski, Apollon Apollonovich",
+            "id": "4bd541cd-9b79-4699-81bd-ce5aa01cbca8",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "RU"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist"
+        }
+      ],
+      "aliases": [],
+      "language": "rus",
+      "id": "102d9b67-a587-438f-ab99-f9b2b5409af0",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value": "C major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755"
+        }
+      ]
+    },
+    {
+      "language": "rus",
+      "aliases": [
+        {
+          "locale": "en",
+          "end": null,
+          "name": "Oh Do Not Grieve for Me, op. 14 no. 8",
+          "sort-name": "Oh Do Not Grieve for Me, op. 14 no. 8",
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "end": null,
+          "name": "Oh, Do Not Grieve!, op. 14 no. 8",
+          "locale": "en",
+          "sort-name": "Oh, Do Not Grieve!, op. 14 no. 8",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "ended": false,
+          "begin": null
+        }
+      ],
+      "id": "1061cba7-ca2c-4ed9-b7c6-83d705d6611a",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F minor",
+          "value-id": "cc1d0897-b8bf-3dac-b8df-f27ca0e760a4",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "title": "12 Romances, op. 14: no. 8 \"Oh, Do Not Grieve!\"",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1896",
+          "begin": "1896",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "lyricist",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "XIX c. poet, prose writer, official",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Apukhtin, Aleksey",
+            "id": "4690d6e8-6cd1-4498-af6b-c52787c02681",
+            "name": "Алексей Апухтин"
+          },
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "disambiguation": "for piano, Wild",
+      "languages": [
+        "zxx"
+      ],
+      "title": "14 Romances, op. 34 no. 1: The Muse",
+      "type-id": null,
+      "relations": [
+        {
+          "type": "arranger",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "name": "Earl Wild",
+            "sort-name": "Wild, Earl",
+            "id": "30e360cb-01ca-48da-90f6-0d0a00b7c263",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "pianist, composer and conductor",
+            "country": "US"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1912",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1912",
+          "target-type": "artist"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "12753c1d-8b63-4158-8d0e-f00b9c510ff0",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "instrument arranger",
+          "attributes": [
+            "piano"
+          ],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "name": "Arcadi Volodos",
+            "id": "9512b75b-0715-40c8-bee0-e8d142058a82",
+            "sort-name": "Volodos, Arcadi",
+            "type": "Person",
+            "disambiguation": "pianist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {}
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "arr. Volodos for piano solo",
+      "title": "12 Romances, op. 21: No. 7 “How Fair This Spot”",
+      "iswcs": [],
+      "attributes": [],
+      "id": "13fa86f6-3e97-4fbc-84a4-171219bde703",
+      "aliases": [],
+      "language": "rus"
+    },
+    {
+      "language": "zxx",
+      "aliases": [
+        {
+          "begin": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "sort-name": "Prelude No. 9 in E-flat minor, Op. 23",
+          "end": null,
+          "name": "Prelude No. 9 in E-flat minor, Op. 23",
+          "locale": null
+        }
+      ],
+      "id": "1496b5ab-fc6f-3a6f-b0b5-8b5b022e03b5",
+      "attributes": [],
+      "iswcs": [],
+      "title": "10 Preludes, op. 23: No. 9 in E-flat minor: Presto",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1903",
+          "begin": "1903",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1916",
+          "begin": "1916",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "for voice+piano, original version",
+      "title": "6 Romances, op. 38: no. 1 \"In My Garden at Night\"",
+      "iswcs": [],
+      "attributes": [],
+      "id": "181ccbe4-4bfb-47a0-a9fc-1caa03b5771b",
+      "aliases": [],
+      "language": "rus"
+    },
+    {
+      "language": "zxx",
+      "aliases": [
+        {
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "ended": false,
+          "locale": null,
+          "end": null,
+          "name": "Prelude No. 3 in E major, Op. 32",
+          "sort-name": "Prelude No. 3 in E major, Op. 32"
+        },
+        {
+          "begin": null,
+          "ended": false,
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "sort-name": "Prelude in E major, Op. 32 No. 3: Allegro vivace",
+          "name": "Prelude in E major, Op. 32 No. 3: Allegro vivace",
+          "end": null,
+          "locale": null
+        }
+      ],
+      "id": "18af6383-802c-3721-92b9-29b4ee11a771",
+      "attributes": [],
+      "iswcs": [],
+      "title": "13 Preludes, op. 32: No. 3 in E major: Allegro vivace",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "Sergei Rachmaninoff",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1910",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1910",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "id": "19f7879c-b890-44e6-aae6-1216f957ec3b",
+      "attributes": [
+        {
+          "value-id": "dec45343-092b-387c-9816-11f6f8fb8d2b",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E-flat minor"
+        }
+      ],
+      "iswcs": [],
+      "language": "rus",
+      "aliases": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "source-credit": "",
+          "begin": "1896",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1896",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Nadson, Semyon",
+            "id": "26804777-fccc-49d3-8a2d-88ff87056ecb",
+            "name": "Семён Надсон",
+            "country": "RU",
+            "disambiguation": "XIX century Russian poet and essayist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "title": "12 Romances, op. 14: no. 12 \"Tis Time!\"",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "1a707ccd-1138-3df8-b2a3-30e23746824a",
+      "language": "zxx",
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "begin": null,
+          "name": "Lilacs",
+          "end": null,
+          "locale": null,
+          "sort-name": "Lilacs"
+        },
+        {
+          "begin": null,
+          "ended": false,
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "sort-name": "Lilacs (Siren), op. 21 no. 5",
+          "end": null,
+          "name": "Lilacs (Siren), op. 21 no. 5",
+          "locale": null
+        }
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "Sergei Rachmaninoff",
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": null
+        },
+        {
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-credit": "Sergei Rachmaninoff",
+          "attribute-values": {},
+          "ended": true,
+          "type": "instrument arranger",
+          "attributes": [
+            "piano"
+          ],
+          "target-type": "artist",
+          "end": "1914",
+          "direction": "backward",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": "1913",
+          "attribute-credits": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae"
+        }
+      ],
+      "type-id": null,
+      "title": "12 Romances, op. 21: no. 5 Lilacs",
+      "disambiguation": "for solo piano, by composer",
+      "type": null,
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "id": "1c4dee46-adab-4954-8803-d42f6dc464c0",
+      "attributes": [
+        {
+          "value": "G minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "iswcs": [],
+      "language": "rus",
+      "aliases": [
+        {
+          "sort-name": "How I Languish, op. 21 no. 12",
+          "name": "How I Languish, op. 21 no. 12",
+          "end": null,
+          "locale": "en",
+          "ended": false,
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name"
+        }
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1902",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "begin": "1902",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "12 Romances, op. 21: No. 12 \"How painful for me\" in G minor",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "id": "209a42d8-e793-49a8-9178-d39ebc4312bb",
+      "attributes": [],
+      "iswcs": [],
+      "title": "12 Romances, op. 21: no. 12 \"How painful for me\" in G minor",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for piano, Wild",
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "arranger",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Wild, Earl",
+            "id": "30e360cb-01ca-48da-90f6-0d0a00b7c263",
+            "name": "Earl Wild",
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist, composer and conductor",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "source-credit": "",
+          "begin": "1902",
+          "target-type": "artist",
+          "end": "1902",
+          "direction": "backward",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "6 Romances, op. 38: no. 3 \"Daisies\" (Marguerite)",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "for voice+piano, original version",
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "end": "1916",
+          "target-type": "artist",
+          "begin": "1916",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer"
+        }
+      ],
+      "language": "rus",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "2120391f-60cc-466e-9491-d7a98a10bd3b"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "title": "12 Romances, op. 14: no. 11 \"Spring Waters\"",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1896",
+          "begin": "1896",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "lyricist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "artist": {
+            "name": "Фёдор Тютчев",
+            "sort-name": "Tyutchev, Fyodor",
+            "id": "1da384be-e92f-40c3-9ce9-bde0b1c421a7",
+            "type": "Person",
+            "disambiguation": "XIX c. poet, lyricist, translator, diplomat and official",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "aliases": [
+        {
+          "sort-name": "Весенние воды",
+          "locale": "ru",
+          "name": "Весенние воды",
+          "end": null,
+          "ended": false,
+          "begin": null,
+          "type": null,
+          "primary": false,
+          "type-id": null
+        }
+      ],
+      "language": "rus",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E-flat major"
+        }
+      ],
+      "id": "2f2648bd-c5f9-45ec-b00b-873eed2b23b2"
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "Sergei Rachmaninoff"
+        },
+        {
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "Sergei Rachmaninoff",
+          "type": "instrument arranger",
+          "attributes": [
+            "piano"
+          ],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1922",
+          "begin": "1922",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {}
+        }
+      ],
+      "type-id": null,
+      "title": "6 Romances, op. 38: no. 3 \"Daisies\" (Marguerite)",
+      "type": null,
+      "disambiguation": "for solo piano, transcr. by composer",
+      "languages": [],
+      "attributes": [],
+      "iswcs": [
+        "T-902.891.143-5"
+      ],
+      "id": "36918f17-c55b-35a1-947c-07bf28e17a54",
+      "language": null,
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "ended": false,
+          "name": "Daisies",
+          "end": null,
+          "locale": null,
+          "sort-name": "Daisies"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "sort-name": "Daisies, Op. 38 No. 3",
+          "name": "Daisies, Op. 38 No. 3",
+          "end": null,
+          "locale": null
+        },
+        {
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "ended": false,
+          "begin": null,
+          "name": "Marguerite, op. 38 no. 3",
+          "end": null,
+          "locale": "en",
+          "sort-name": "Marguerite, op. 38 no. 3"
+        }
+      ]
+    },
+    {
+      "language": "rus",
+      "aliases": [],
+      "id": "3857e0de-5373-44d7-a351-71b47fc62b93",
+      "attributes": [
+        {
+          "value": "E minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124"
+        }
+      ],
+      "iswcs": [
+        "T-902.446.975-8"
+      ],
+      "title": "12 Romances, op. 21: No. 2 \"By the Fresh Grave\"",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": "1902",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "source-credit": "",
+          "begin": "1902",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "artist": {
+            "name": "Семён Надсон",
+            "id": "26804777-fccc-49d3-8a2d-88ff87056ecb",
+            "sort-name": "Nadson, Semyon",
+            "type": "Person",
+            "disambiguation": "XIX century Russian poet and essayist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "lyricist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "id": "3893295a-5f92-40ce-bb4e-40cbb80729fd",
+      "attributes": [
+        {
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "B-flat major"
+        }
+      ],
+      "iswcs": [],
+      "language": "rus",
+      "aliases": [
+        {
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "ended": false,
+          "begin": null,
+          "locale": "en",
+          "name": "Melody, op. 21 no. 9",
+          "end": null,
+          "sort-name": "Melody, op. 21 no. 9"
+        }
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1902",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "XIX century Russian poet and essayist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Семён Надсон",
+            "sort-name": "Nadson, Semyon",
+            "id": "26804777-fccc-49d3-8a2d-88ff87056ecb"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist"
+        }
+      ],
+      "title": "12 Romances, op. 21: No. 9 \"Melody\"",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "E minor",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "39797244-a3c9-4311-b6e0-832d6bbf07c5",
+      "aliases": [
+        {
+          "ended": false,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Sumerki (Twilight), op. 21, no. 3",
+          "locale": null,
+          "name": "Sumerki (Twilight), op. 21, no. 3",
+          "end": null
+        }
+      ],
+      "language": "rus",
+      "relations": [
+        {
+          "begin": "1902",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "title": "12 Romances, op. 21: No. 3 \"Twilight\" in E minor"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for piano, Kursanov",
+      "title": "12 Romances, op. 14: no. 12 \"Tis Time!\"",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "arranger",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "RU",
+            "name": "Сергей Курсанов",
+            "id": "a8fe4e6b-d3fa-48fd-af63-24fca9f19963",
+            "sort-name": "Kursanov, Sergei"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward"
+        },
+        {
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1896",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "end": "1896",
+          "target-type": "artist",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "42266983-da43-46ca-b25a-0983bee7fd5e"
+    },
+    {
+      "type": null,
+      "disambiguation": "for piano, Schaefer",
+      "languages": [
+        "zxx"
+      ],
+      "title": "12 Romances, op. 21: no. 11 \"I am not a Prophet\" in E-flat major",
+      "type-id": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "name": "Александр Шефер",
+            "id": "6b5b9082-135e-4422-9f71-27ba78b33e4e",
+            "sort-name": "Schaefer, Alexander",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer, pianist, and conductor",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "arranger"
+        },
+        {
+          "begin": "1902",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1902",
+          "target-type": "artist",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "42709b40-11c2-41d2-956b-f02c0984cb4c",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "end": "1910",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "begin": "1910",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "title": "13 Preludes, op. 32: No. 12 in G-sharp minor. Allegro",
+      "iswcs": [],
+      "attributes": [],
+      "id": "42b978ed-d32c-31d4-89ee-6d18b78a81ef",
+      "aliases": [
+        {
+          "name": "Prelude No. 12 in G-sharp minor, Op. 32",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude No. 12 in G-sharp minor, Op. 32",
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "locale": null,
+          "name": "Prelude No. 23 in G-sharp minor, Op. 32 No. 12",
+          "end": null,
+          "sort-name": "Prelude No. 23 in G-sharp minor, Op. 32 No. 12",
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "ended": false,
+          "name": "Prelude in G sharp minor, Op. 32 No. 12",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude in G sharp minor, Op. 32 No. 12"
+        },
+        {
+          "sort-name": "Prelude in G-sharp minor, Op. 32 No. 12: Allegro",
+          "locale": null,
+          "name": "Prelude in G-sharp minor, Op. 32 No. 12: Allegro",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Prelude in G-sharp minor, Op. 32, No. 12",
+          "locale": null,
+          "name": "Prelude in G-sharp minor, Op. 32, No. 12",
+          "end": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "disambiguation": "catch‐all for arrangements",
+      "languages": [
+        "rus"
+      ],
+      "title": "6 Romances, op. 8: no. 6 “A Prayer”",
+      "iswcs": [],
+      "attributes": [],
+      "id": "48812d24-e898-407a-b9b6-49f31118f226",
+      "aliases": [],
+      "language": "rus"
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "arranger",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Jascha Heifetz",
+            "sort-name": "Heifetz, Jascha",
+            "id": "eb7fb527-e324-441c-a0e9-63b5f899d990",
+            "type": "Person",
+            "disambiguation": "violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1901",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1901",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for violin and piano, Heifetz",
+      "title": "10 Preludes, op. 23: No. 5 in G minor: Alla marcia",
+      "type-id": null,
+      "id": "48c48c99-9715-4be4-a44f-3218201ca441",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "begin": "1902",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1902",
+          "direction": "backward"
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "lyricist",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "sort-name": "Galina Galina",
+            "id": "c1627675-37ba-4ab7-b590-ff8b64b3f34e",
+            "name": "Галина Галина"
+          },
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "title": "12 Romances, op. 21: No. 7 “How Fair This Spot”",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "4e908cfa-4961-34c7-8a85-149c2dd6d86e",
+      "attributes": [],
+      "iswcs": [],
+      "language": "rus",
+      "aliases": [
+        {
+          "sort-name": "12 Romances, op. 21: no. 7 “How Fair This Spot”",
+          "end": null,
+          "name": "12 Romances, op. 21: no. 7 “How Fair This Spot”",
+          "locale": "en",
+          "begin": null,
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name"
+        },
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "name": "How Beautiful It Is Here, op. 21 no. 7",
+          "locale": "en",
+          "sort-name": "How Beautiful It Is Here, op. 21 no. 7"
+        },
+        {
+          "sort-name": "How Peaceful",
+          "name": "How Peaceful",
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "type": "Search hint"
+        },
+        {
+          "name": "Melodie, op. 21, #7",
+          "end": null,
+          "locale": null,
+          "sort-name": "Melodie, op. 21, #7",
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "sort-name": "Zdes′ khorosho",
+          "end": null,
+          "name": "Zdes′ khorosho",
+          "locale": "ru"
+        },
+        {
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "name": "Здесь хорошо, op. 21 no. 7",
+          "locale": "ru",
+          "sort-name": "Здесь хорошо, op. 21 no. 7"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "title": "12 pieces, op. 40 no. 8: Valse",
+      "languages": [],
+      "type": null,
+      "disambiguation": "for piano",
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": "1878",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian romantic composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Пётр Ильич Чайковский",
+            "sort-name": "Tchaikovsky, Pyotr Ilyich",
+            "id": "9ddd7abc-9e1b-471d-8031-583bc6bc8be9"
+          },
+          "source-credit": "",
+          "begin": "1878",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true
+        }
+      ],
+      "language": null,
+      "aliases": [
+        {
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "ended": false,
+          "locale": null,
+          "end": null,
+          "name": "Valse in A-flat major, op. 40 no. 8",
+          "sort-name": "Valse in A-flat major, op. 40 no. 8"
+        }
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "549cd5d1-4a53-4b3a-9365-010d084019e8"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "552832a5-8caa-3418-bec2-595306102572",
+      "language": "zxx",
+      "aliases": [
+        {
+          "begin": null,
+          "ended": false,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "sort-name": "Prelude No. 11 in B major, Op. 32",
+          "end": null,
+          "name": "Prelude No. 11 in B major, Op. 32",
+          "locale": null
+        },
+        {
+          "name": "Prelude in B major, Op. 32 No. 11: Allegretto",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude in B major, Op. 32 No. 11: Allegretto",
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "begin": "1910",
+          "target-type": "artist",
+          "end": "1910",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "title": "13 Preludes, op. 32: No. 11 in B major: Allegretto",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "orch. Timothy Jackson",
+      "title": "12 Romances, op. 21: no. 7 “How Fair This Spot”",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "target-type": "artist",
+          "end": "1902",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": "1902"
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "hornist",
+            "sort-name": "Jackson, Timothy",
+            "id": "1094ccb5-a0c1-4e75-934a-85775dee0805",
+            "name": "Timothy Jackson"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "orchestrator",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "55b98d10-4837-4165-b5b7-f6923356519b"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "6 Romances, op. 38: no. 6 \"A-oo\"",
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "relations": [
+        {
+          "begin": "1916",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1916",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "rus",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "563ef776-31f8-401e-b695-dd8b09441998"
+    },
+    {
+      "iswcs": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "value": "F-sharp minor",
+          "type": "Key"
+        }
+      ],
+      "id": "577fdece-1f56-491d-8883-698d9266ebf9",
+      "aliases": [],
+      "language": "rus",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1902",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "source-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "lyricist",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "XIX c. poet, prose writer, official",
+            "country": "RU",
+            "name": "Алексей Апухтин",
+            "id": "4690d6e8-6cd1-4498-af6b-c52787c02681",
+            "sort-name": "Apukhtin, Aleksey"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "title": "12 Romances, op. 21: No. 6 \"Fragment from A. Musset\" in F-sharp minor"
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        },
+        {
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [
+            "piano",
+            "violin"
+          ],
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "eb7fb527-e324-441c-a0e9-63b5f899d990",
+            "sort-name": "Heifetz, Jascha",
+            "name": "Jascha Heifetz",
+            "country": "US",
+            "disambiguation": "violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+            "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+          },
+          "type": "instrument arranger",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "6 Romances, op. 38: no. 3 \"Daisies\"",
+      "type": "Song",
+      "disambiguation": "for violin+piano, Heifetz transcr.",
+      "languages": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "5a4e807c-1e30-4703-af4b-27bb7cf20136",
+      "language": null,
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "title": "10 Preludes, op. 23: No. 4 in D major: Andante cantabile",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1903",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1903",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx",
+      "aliases": [
+        {
+          "locale": null,
+          "end": null,
+          "name": "Prelude in D major, Op. 23 No. 4: Andante cantabile",
+          "sort-name": "Prelude in D major, Op. 23 No. 4: Andante cantabile",
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Prélude in D, Op. 23, No. 4",
+          "locale": null,
+          "end": null,
+          "name": "Prélude in D, Op. 23, No. 4"
+        }
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "5db89d7b-d1d1-3a25-ad6c-2c01551e8519"
+    },
+    {
+      "type-id": null,
+      "title": "10 Preludes, op. 23, no. 10 in G-flat major: Largo",
+      "disambiguation": "for cello and piano, arr. Anatoly Brandukov",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "artist": {
+            "id": "542796a9-6339-4a8b-a2cb-7f50fc3c2118",
+            "sort-name": "Brandukov, Anatoliy",
+            "name": "Анатолий Андреевич Брандуков",
+            "country": "RU",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "arranger"
+        },
+        {
+          "begin": "1903",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1903",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "5fcc903c-f437-48d5-b04d-0daa865231e4"
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "end": "1910",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1910",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          }
+        }
+      ],
+      "title": "13 Preludes, op. 32: No. 10 in B minor: Lento",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "id": "62985701-14f0-3fde-aa1e-108bcc2b6e20",
+      "attributes": [],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [
+        {
+          "name": "Prelude No. 10 in B minor, Op. 32",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude No. 10 in B minor, Op. 32",
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "name": "Prelude in B Minor, Op. 32, No. 10",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude in B Minor, Op. 32, No. 10",
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "begin": null,
+          "ended": false
+        },
+        {
+          "sort-name": "Prelude in B minor, Op. 32 No. 10: Lento",
+          "locale": null,
+          "end": null,
+          "name": "Prelude in B minor, Op. 32 No. 10: Lento",
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1910",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1910",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type-id": null,
+      "title": "13 Preludes, op. 32: No. 13 in D-flat major: Grave-Allegro",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "id": "633e9273-3cbe-31cc-b5ce-42492d0614db",
+      "language": "zxx",
+      "aliases": [
+        {
+          "ended": false,
+          "begin": null,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Prelude No. 13 in D-flat major, Op. 32",
+          "locale": null,
+          "name": "Prelude No. 13 in D-flat major, Op. 32",
+          "end": null
+        },
+        {
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "begin": null,
+          "ended": false,
+          "locale": null,
+          "end": null,
+          "name": "Prelude in D-flat major, Op. 32 No. 13: Grave",
+          "sort-name": "Prelude in D-flat major, Op. 32 No. 13: Grave"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "title": "10 Preludes, op. 23: No. 1 in F-sharp minor: Largo",
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1903",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1903",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [
+        {
+          "sort-name": "Prelude No. 1 in F-sharp minor, Op. 23",
+          "end": null,
+          "name": "Prelude No. 1 in F-sharp minor, Op. 23",
+          "locale": null,
+          "ended": false,
+          "begin": null,
+          "primary": null,
+          "type-id": null,
+          "type": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "63ec2ef8-5c31-3d97-8fc2-2692500e19d7"
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "644ce5f5-a0cf-410f-a8d7-f2710797967a",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for piano, Schaefer",
+      "title": "12 Romances, op. 21: no. 12 \"How painful for me\" in G minor",
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer, pianist, and conductor",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Александр Шефер",
+            "sort-name": "Schaefer, Alexander",
+            "id": "6b5b9082-135e-4422-9f71-27ba78b33e4e"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "arranger",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "begin": "1902",
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "languages": [],
+      "title": "13 Preludes, op. 32: No. 10 in B minor: Lento",
+      "type-id": null,
+      "id": "6a605ae8-3f21-4145-90c5-2677317b5d2d",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "title": "13 Preludes, op. 32: No. 1 in C major: Allegro vivace",
+      "relations": [
+        {
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": "1910",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "end": "1910",
+          "target-type": "artist",
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "begin": null,
+          "name": "Prelude No. 1 in C major, Op. 32",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude No. 1 in C major, Op. 32"
+        },
+        {
+          "locale": null,
+          "end": null,
+          "name": "Prelude in C major, Op. 32 No. 1: Allegro vivace",
+          "sort-name": "Prelude in C major, Op. 32 No. 1: Allegro vivace",
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Prélude in C, Op. 32, No.1",
+          "locale": null,
+          "name": "Prélude in C, Op. 32, No.1",
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "6b87a2e8-c58a-3328-bb19-f39eaecd4604"
+    },
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for violin and piano, Heifetz",
+      "title": "12 Romances, op. 21: no. 7 “How Fair This Spot”",
+      "type-id": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "disambiguation": "violinist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Heifetz, Jascha",
+            "id": "eb7fb527-e324-441c-a0e9-63b5f899d990",
+            "name": "Jascha Heifetz"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "arranger",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "end": "1902",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "begin": "1902",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": ""
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "6d95e186-ae5c-4100-84e4-965c8255d463",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1902",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {}
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "title": "12 Romances, op. 21: No. 11 \"I am not a Prophet\" in E-flat major",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value": "E-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd"
+        }
+      ],
+      "id": "6ed7e5e3-7d8d-410d-ac67-b45a10456142",
+      "aliases": [],
+      "language": "rus"
+    },
+    {
+      "aliases": [
+        {
+          "sort-name": "12 Romances, op. 21",
+          "locale": "en",
+          "end": null,
+          "name": "12 Romances, op. 21",
+          "begin": null,
+          "ended": false,
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25"
+        },
+        {
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "begin": null,
+          "locale": "ru",
+          "name": "12 romansov",
+          "end": null,
+          "sort-name": "12 romansov"
+        },
+        {
+          "name": "12 романсов",
+          "end": null,
+          "locale": "ru",
+          "sort-name": "12 романсов",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "ended": false,
+          "begin": null
+        }
+      ],
+      "language": "rus",
+      "iswcs": [],
+      "attributes": [],
+      "id": "6ef09dd6-2b30-428c-89e0-000b4350d7b6",
+      "type-id": "0f24ce27-96cc-3746-a16c-e6617d7a80f3",
+      "type": "Song-cycle",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "title": "12 Romances, op. 21",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "end": "1902",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "begin": "1900",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "id": "71a204ca-c20c-471d-b3a0-7bfbae0fbdbf",
+      "attributes": [
+        {
+          "value-id": "f1498ca9-1989-3efd-a2a5-27194f22ce73",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D-flat major"
+        }
+      ],
+      "iswcs": [
+        "T-902.894.762-8"
+      ],
+      "language": "rus",
+      "aliases": [
+        {
+          "sort-name": "The Answer, op. 21 no. 4",
+          "locale": "en",
+          "name": "The Answer, op. 21 no. 4",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false
+        }
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1902",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "attributes": []
+        }
+      ],
+      "title": "12 Romances, op. 21: No. 4 \"They Answered\"",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": "1896",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "end": "1896",
+          "target-type": "artist",
+          "direction": "backward"
+        },
+        {
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian poet",
+            "sort-name": "Minsky, Nikolai",
+            "id": "a1065566-3c21-47d0-9bc0-d99e4929a61d",
+            "name": "Николай Минский"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "title": "12 Romances, op. 14: no. 10 \"In My Soul\"",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "value": "D major",
+          "type": "Key"
+        }
+      ],
+      "id": "775fac4b-a27e-4451-bbf9-1f86f2dde287",
+      "aliases": [
+        {
+          "name": "Within My Heart, op. 14 no. 10",
+          "end": null,
+          "locale": "en",
+          "sort-name": "Within My Heart, op. 14 no. 10",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "ended": false,
+          "begin": null
+        }
+      ],
+      "language": "rus"
+    },
+    {
+      "id": "7b27b692-6457-45b2-9a4d-27f79c52b851",
+      "attributes": [],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "arranger",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "sort-name": "Kursanov, Sergei",
+            "id": "a8fe4e6b-d3fa-48fd-af63-24fca9f19963",
+            "name": "Сергей Курсанов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08"
+        },
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "end": "1894",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1894",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          }
+        }
+      ],
+      "title": "12 Romances, op. 14: no. 1 \"I Wait for Thee\"",
+      "disambiguation": "for piano, Kursanov",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": "1910",
+          "end": "1910",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "title": "13 Preludes, op. 32: No. 5 in G major: Moderato",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "7efe5b56-6b4b-3afe-a6d1-f34f63fa0091",
+      "attributes": [],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [
+        {
+          "sort-name": "Prelude No. 5 in G major, Op. 32",
+          "locale": null,
+          "end": null,
+          "name": "Prelude No. 5 in G major, Op. 32",
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        },
+        {
+          "end": null,
+          "name": "Prelude in G major, Op. 32 No. 5: Moderato",
+          "locale": null,
+          "sort-name": "Prelude in G major, Op. 32 No. 5: Moderato",
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "ended": false,
+          "begin": null,
+          "locale": null,
+          "end": null,
+          "name": "Prélude in G-Dur, Op. 32 No. 5",
+          "sort-name": "Prélude in G-Dur, Op. 32 No. 5"
+        }
+      ]
+    },
+    {
+      "id": "820e42e0-a3ea-4d23-981b-16e20ccd87e9",
+      "attributes": [],
+      "iswcs": [
+        "T-003.014.571-1"
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1901",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1903",
+          "target-type": "artist"
+        }
+      ],
+      "title": "10 Preludes, op. 23",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "disambiguation": "for piano, Earl Wild",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "title": "12 Romances, op. 14: no. 5 \"These Summer Nights\"",
+      "type-id": null,
+      "relations": [
+        {
+          "artist": {
+            "name": "Earl Wild",
+            "sort-name": "Wild, Earl",
+            "id": "30e360cb-01ca-48da-90f6-0d0a00b7c263",
+            "disambiguation": "pianist, composer and conductor",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "arranger",
+          "attribute-ids": {}
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "826f04c8-573d-419f-8c8c-797b0c54e83e",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "8299a3ed-4bc2-4e45-831f-12b6110e0c95",
+      "language": "zxx",
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Исаак Иосифович Михновкий",
+            "sort-name": "Mikhnovsky, Isaac",
+            "id": "b3fec12f-3aff-4a61-9d05-da4b76cf2cf0",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "arranger",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "target-type": "artist",
+          "end": "1902",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "source-credit": "",
+          "begin": "1902"
+        }
+      ],
+      "type-id": null,
+      "title": "12 Romances, op. 21: no. 7 “How Fair This Spot”",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for piano, Mikhnovsky"
+    },
+    {
+      "aliases": [
+        {
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "sort-name": "Prelude in D minor, Op. 23 No. 3: Tempo di minuetto",
+          "locale": null,
+          "name": "Prelude in D minor, Op. 23 No. 3: Tempo di minuetto",
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "83060f3d-63fb-3b0e-b1d7-ddb91089f35d",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "10 Preludes, op. 23: No. 3 in D minor: Tempo di minuetto",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1903",
+          "direction": "backward",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "source-credit": "",
+          "begin": "1903",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "87a1a915-a057-4c65-9f85-67083c249d10",
+      "language": "rus",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Krysolov, op. 38 no. 4",
+          "end": null,
+          "sort-name": "Krysolov, op. 38 no. 4",
+          "type": "Work name",
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "begin": null
+        }
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1916",
+          "begin": "1916",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "6 Romances, op. 38: no. 4 \"The Rat-Catcher\"",
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "disambiguation": ""
+    },
+    {
+      "title": "10 Preludes, op. 23: No. 8 in A-flat major: Allegro vivace",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1903",
+          "begin": "1903",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "begin": null,
+          "name": "Prelude No. 8 in A-flat major, Op. 23",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude No. 8 in A-flat major, Op. 23"
+        }
+      ],
+      "id": "8b3b9147-de55-3e5d-b082-0c7ad3c3b7cf",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "8c8aa390-4a03-413c-b736-ae11feb87be7",
+      "type-id": null,
+      "title": "10 Preludes, op. 23: No. 6 in E-flat major: Andante",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1900",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "begin": "1900",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "type": "lyricist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "XIX c. poet, prose writer, official",
+            "country": "RU",
+            "name": "Алексей Апухтин",
+            "sort-name": "Apukhtin, Aleksey",
+            "id": "4690d6e8-6cd1-4498-af6b-c52787c02681"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "title": "12 Romances, op. 21: No. 1 \"Fate\" in C minor",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "8e51593b-643e-4f30-a615-e683b504218a",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "C minor"
+        }
+      ],
+      "aliases": [],
+      "language": "rus"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1896",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1896",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "id": "8e5424e9-ba90-4cdc-8f7a-2565c1f192b2",
+            "sort-name": "Koltsov, Aleksey",
+            "name": "Алексей Кольцов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "XIX century Russian poet"
+          },
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "title": "12 Romances, op. 14: no. 4 \"I Was With Her\"",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "8e7bc582-d0f8-48b2-bde6-2e96ba8232d2",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "E-flat major",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "language": "rus",
+      "aliases": [
+        {
+          "sort-name": "Я был у ней",
+          "name": "Я был у ней",
+          "end": null,
+          "locale": "ru",
+          "begin": null,
+          "ended": false,
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "begin": "1910",
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1910",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "title": "13 Preludes, op. 32: No. 4 in E minor: Allegro con brio",
+      "type-id": null,
+      "id": "8f3f3f9a-a549-3909-8023-979a78c7b228",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [
+        {
+          "ended": false,
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "sort-name": "Prelude No. 4 in E minor, Op. 32",
+          "name": "Prelude No. 4 in E minor, Op. 32",
+          "end": null,
+          "locale": null
+        },
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "begin": null,
+          "ended": false,
+          "end": null,
+          "name": "Prelude in E minor, Op. 32 No. 4: Allegro con brio",
+          "locale": null,
+          "sort-name": "Prelude in E minor, Op. 32 No. 4: Allegro con brio"
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "begin": "1902",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "end": "1902",
+          "target-type": "artist",
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "lyricist",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian potess, writer and translator",
+            "type": "Person",
+            "sort-name": "Beketova, Ekaterina",
+            "id": "988717b3-228e-45f7-96a0-8c595f56cf0e",
+            "name": "Екатерина Бекетова"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        }
+      ],
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "for voice+piano, original version",
+      "title": "12 Romances, op. 21: No. 5 Lilacs",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "95e6cd62-11db-3a40-86b9-b0c5edb5cd0b",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value": "A-flat major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223"
+        }
+      ],
+      "aliases": [],
+      "language": "rus"
+    },
+    {
+      "id": "995acac3-99fa-4c76-9f31-e7a7bff4d1cc",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "E major"
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "ended": false,
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "sort-name": "These Summer Nights, op. 14 no. 5",
+          "end": null,
+          "name": "These Summer Nights, op. 14 no. 5",
+          "locale": "en"
+        }
+      ],
+      "language": "rus",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1896",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1896",
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person"
+          }
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "artist": {
+            "name": "Даниил Ратгауз",
+            "id": "5dde6f15-e040-410b-8b3b-c5daa9a77aa8",
+            "sort-name": "Ratgauz, Daniil",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "poet, author of the words of several well-known romances",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "title": "12 Romances, op. 14: no. 5 \"These Summer Nights\"",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "title": "12 Romances, op. 14: no. 3 \"For Long there has been Little Consolation in Love\"",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": "1896",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1896",
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true
+        },
+        {
+          "artist": {
+            "name": "Афанасий Фет",
+            "sort-name": "Fet, Afanasy",
+            "id": "4c0eb348-c21b-48f4-be4c-0fdbaa465cc8",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "lyricist",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "sort-name": "How Few The Joys, op. 14 no. 3",
+          "name": "How Few The Joys, op. 14 no. 3",
+          "end": null,
+          "locale": "en"
+        }
+      ],
+      "language": "rus",
+      "id": "9d1e030a-1b4b-4f3b-b4ed-25afea5eb6d3",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "5661f83d-8049-3caa-abfc-4bd06ed21304",
+          "value": "F-sharp minor",
+          "type": "Key"
+        }
+      ]
+    },
+    {
+      "id": "9d47d544-340f-4438-a70e-dad7a465ce2d",
+      "attributes": [],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "id": "6b5b9082-135e-4422-9f71-27ba78b33e4e",
+            "sort-name": "Schaefer, Alexander",
+            "name": "Александр Шефер",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer, pianist, and conductor"
+          },
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "arranger"
+        },
+        {
+          "target-type": "artist",
+          "end": "1896",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "begin": "1896",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": ""
+        }
+      ],
+      "title": "12 Romances, op. 14: no. 5 \"These Summer Nights\"",
+      "disambiguation": "for piano, Schaefer",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "a003e3a8-552f-460c-8c37-3a7ff72d7c03",
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Kursanov, Sergei",
+            "id": "a8fe4e6b-d3fa-48fd-af63-24fca9f19963",
+            "name": "Сергей Курсанов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person"
+          },
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "arranger"
+        },
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "begin": "1896",
+          "end": "1896",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "for piano, Kursanov",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "title": "12 Romances, op. 14: no. 9 \"She is as Lovely as the Noon\""
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "a5ab72d4-7703-3f36-a58d-db44e729e33d",
+      "language": "zxx",
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "name": "Prelude No. 6 in F minor, Op. 32",
+          "locale": null,
+          "sort-name": "Prelude No. 6 in F minor, Op. 32"
+        },
+        {
+          "sort-name": "Prelude in F minor, Op. 32 No. 6: Allegro appassionato",
+          "name": "Prelude in F minor, Op. 32 No. 6: Allegro appassionato",
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": null,
+          "primary": null,
+          "type-id": null,
+          "type": null
+        }
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "Sergei Rachmaninoff",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "begin": "1910",
+          "target-type": "artist",
+          "end": "1910",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "type-id": null,
+      "title": "13 Preludes, op. 32: No. 6 in F minor: Allegro appasionato",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "language": "rus",
+      "iswcs": [],
+      "attributes": [],
+      "id": "adc3e233-2cc5-4b1e-83d3-c745922c9186",
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "rus"
+      ],
+      "title": "14 Romances, op. 34",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1912",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1912",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Prelude No. 5 in G minor, Op. 23",
+          "locale": null,
+          "sort-name": "Prelude No. 5 in G minor, Op. 23",
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "ended": false
+        },
+        {
+          "locale": null,
+          "name": "Prelude in G minor, Op. 23 No. 5",
+          "end": null,
+          "sort-name": "Prelude in G minor, Op. 23 No. 5",
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "name": "Prelude in G minor, Op. 23, No. 5",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude in G minor, Op. 23, No. 5",
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Prelude in G minor, Op. 23/5",
+          "locale": null,
+          "name": "Prelude in G minor, Op. 23/5",
+          "end": null
+        }
+      ],
+      "id": "aecd9670-5296-3ac9-9eef-a808bb8d29a3",
+      "attributes": [
+        {
+          "value": "G minor",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f"
+        }
+      ],
+      "iswcs": [],
+      "title": "10 Preludes, op. 23: No. 5 in G minor: Alla marcia",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1901",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1901",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "aff15cd0-086e-425c-8589-155371fa402d",
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "languages": [],
+      "title": "6 Romances, op. 38: no. 3 \"Daisies\" (Marguerite)",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "arranger",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "name": "Earl Wild",
+            "sort-name": "Wild, Earl",
+            "id": "30e360cb-01ca-48da-90f6-0d0a00b7c263",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist, composer and conductor",
+            "type": "Person",
+            "country": "US"
+          },
+          "source-credit": "",
+          "begin": null
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1902",
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "title": "12 Romances, op. 21: no. 8 \"On the Death of a Linnet\"",
+      "disambiguation": "for piano, Wild",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "b047094f-f48e-4e61-8cb5-7499855a0beb",
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "title": "13 Preludes, op. 32",
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "begin": "1910",
+          "target-type": "artist",
+          "end": "1910",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "b1fc68bd-e444-40d7-b019-5623cce498dd"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "12 Romances, op. 21: No. 8 \"On the Death of a Linnet\"",
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1902",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "attributes": []
+        }
+      ],
+      "language": "rus",
+      "aliases": [
+        {
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "type": "Work name",
+          "begin": null,
+          "ended": false,
+          "name": "On the Death of a Linnet, op. 21 no. 8",
+          "end": null,
+          "locale": "en",
+          "sort-name": "On the Death of a Linnet, op. 21 no. 8"
+        }
+      ],
+      "attributes": [
+        {
+          "value-id": "d3d0b554-d3f4-3995-b995-5113f3771295",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "C minor"
+        }
+      ],
+      "iswcs": [],
+      "id": "b4937541-56b0-416a-9cfd-e53c60868881"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "bd0206d4-a96e-4278-aa7c-6fe3d2fec4f8",
+      "language": "zxx",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": null,
+      "title": "10 Preludes, op. 23: No. 10 in G-flat major: Largo",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "catch-all for arrangements"
+    },
+    {
+      "id": "bfd23d87-3cbf-42e3-af18-8f619d55864c",
+      "attributes": [],
+      "iswcs": [],
+      "language": "rus",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1893",
+          "begin": "1893",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "f66b7fa3-1731-40ec-a2d9-710aa9e07c5d",
+            "sort-name": "Goethe, Johann Wolfgang von",
+            "name": "Johann Wolfgang von Goethe",
+            "country": "DE",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "title": "6 Romances, op. 8: no. 6 “A Prayer”",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person"
+          },
+          "begin": "1902",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1902",
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "languages": [],
+      "title": "12 Romances, op. 21: no. 6 \"Fragment from A. Musset\" in F-sharp minor",
+      "type-id": null,
+      "id": "c13296a1-1f6e-46c1-ac63-e88bbaf56e4c",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": null
+    },
+    {
+      "id": "cd67c82c-5de4-4889-bff9-d689115d1b4e",
+      "attributes": [],
+      "iswcs": [],
+      "language": "rus",
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": "1916",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": "1916",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": ""
+        }
+      ],
+      "title": "6 Romances, op. 38",
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "rus"
+      ],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "d0b0e8e6-6d2f-3e67-83f4-1a283af88d78",
+      "language": "zxx",
+      "aliases": [
+        {
+          "sort-name": "Prelude No. 6 in E-flat major, Op. 23",
+          "locale": null,
+          "end": null,
+          "name": "Prelude No. 6 in E-flat major, Op. 23",
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "primary": null,
+          "type-id": null
+        }
+      ],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1903",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1903"
+        }
+      ],
+      "type-id": null,
+      "title": "10 Preludes, op. 23: No. 6 in E-flat major: Andante",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "d5c281dd-6aca-4b84-bf01-1d9355994584",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "E minor",
+          "value-id": "6107f24b-ed48-31ce-a62e-2eaf58dd6124",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "language": "rus",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1912",
+          "target-type": "artist",
+          "begin": "1912",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "Russian writer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Александр Пушкин",
+            "sort-name": "Pushkin, Alexander",
+            "id": "1e71c53c-d327-4fe9-8324-eafda9af855c"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "title": "14 Romances, op. 34 no. 1: The Muse",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "d6e35e13-0b02-328b-9eda-3ed4428a6df3",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "8ad8d2bd-fb05-380d-8e8c-7c650e2282bc",
+          "value": "B-flat major",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [
+        {
+          "name": "Prelude No. 2 in B-flat major, Op. 23",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude No. 2 in B-flat major, Op. 23",
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "ended": false
+        },
+        {
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "begin": null,
+          "name": "Prélude in B flat, Op. 23, No. 2",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prélude in B flat, Op. 23, No. 2"
+        }
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1903",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1903"
+        }
+      ],
+      "title": "10 Preludes, op. 23: No. 2 in B-flat major: Maestoso",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "d826c14e-a3a9-491e-b808-3ad24a9e6440",
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "title": "13 Preludes, op. 32: No. 11 in B major: Allegretto",
+      "relations": [
+        {
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "d9a471fd-f96a-4f89-86de-0d4fd0453ab9",
+      "type-id": null,
+      "title": "12 Romances, op. 21: no. 7 “How Fair This Spot”",
+      "disambiguation": "catch-all for arrangements",
+      "type": null,
+      "languages": [],
+      "relations": [
+        {
+          "begin": "1902",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "d9f569b9-7600-4a4a-b272-98c8c085561f",
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "disambiguation": "catch-all arrangement",
+      "title": "14 Romances, op. 34 no. 1: The Muse",
+      "relations": [
+        {
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1916",
+          "direction": "backward",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "begin": "1916",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "title": "6 Romances, op. 38: no. 2 \"To Her\"",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "db7ddcb1-4388-4db0-b3f6-8cd4d7ff92ec",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "rus"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1903",
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1903",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ],
+      "title": "10 Preludes, op. 23: No. 7 in C minor: Allegro",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "id": "ded94a27-cb28-328f-8f86-8d872f868b12",
+      "attributes": [],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Prelude in C minor, Op. 23 No. 7: Allegro",
+          "locale": null,
+          "sort-name": "Prelude in C minor, Op. 23 No. 7: Allegro",
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "begin": null
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "ended": false,
+          "begin": null,
+          "locale": null,
+          "name": "Prélude in C minor, Op. 23, No. 7",
+          "end": null,
+          "sort-name": "Prélude in C minor, Op. 23, No. 7"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1896",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1896"
+        },
+        {
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Percy Bysshe Shelley",
+            "id": "ab01fe99-bff7-4bf9-ad46-71eb65a3c298",
+            "sort-name": "Shelley, Percy Bysshe"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "12 Romances, op. 14: no. 2 \"The Isle\"",
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "attributes": [
+        {
+          "value": "G major",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "de4a0e0c-7af9-3476-8f62-1f5c0e05f191"
+        }
+      ],
+      "iswcs": [
+        "T-902.512.965-1"
+      ],
+      "id": "e028496e-046f-4d8f-bea8-d81d8ed736c1",
+      "language": "rus",
+      "aliases": [
+        {
+          "sort-name": "Isle, op. 14 no. 2, The",
+          "locale": "en",
+          "end": null,
+          "name": "The Isle, op. 14 no. 2",
+          "ended": false,
+          "begin": null,
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "id": "e5389ef8-6437-4f08-8264-d9471cf89e71",
+      "attributes": [],
+      "iswcs": [
+        "T-902.755.931-5"
+      ],
+      "language": "rus",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Dream, op. 38 no. 5",
+          "end": null,
+          "sort-name": "Dream, op. 38 no. 5",
+          "type": "Work name",
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1916",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1916"
+        }
+      ],
+      "title": "6 Romances, op. 38: no. 5 \"The Dream\"",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": null,
+      "title": "10 Preludes, op. 23: No. 10 in G-flat major: Largo",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "Sergei Rachmaninoff",
+          "type": "composer",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1903",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "begin": "1903",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": "zxx",
+      "aliases": [
+        {
+          "sort-name": "Prelude No. 10 in G-flat major, Op. 23",
+          "locale": null,
+          "name": "Prelude No. 10 in G-flat major, Op. 23",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "primary": null
+        },
+        {
+          "name": "Prelude in G-flat major, Op. 23 No. 10: Largo",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude in G-flat major, Op. 23 No. 10: Largo",
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "begin": null,
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "e6351aa9-21ea-36c9-9ce0-c7a612618da4"
+    },
+    {
+      "aliases": [],
+      "language": "rus",
+      "id": "e6906e2a-2ad9-4a8f-b95c-96f33a6a8b12",
+      "iswcs": [],
+      "attributes": [],
+      "type": null,
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "title": "12 Romances, op. 14: no. 11 \"Spring Waters\"",
+      "type-id": null,
+      "relations": [
+        {
+          "begin": "1896",
+          "artist": {
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": "1896",
+          "target-type": "artist",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Фёдор Тютчев",
+            "sort-name": "Tyutchev, Fyodor",
+            "id": "1da384be-e92f-40c3-9ce9-bde0b1c421a7",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "XIX c. poet, lyricist, translator, diplomat and official",
+            "country": "RU"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "id": "ea0909a4-41ec-4ee3-9195-a0fefad17fa2",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "G minor"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "title": "10 Preludes, op. 23: No. 5 in G minor: Alla marcia",
+      "type-id": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "RU",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "ea5424ba-228a-45d8-8a83-3290f9816c20",
+      "type-id": null,
+      "disambiguation": "for piano, Kursanov",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "title": "12 Romances, op. 14: no. 7 \"Believe Me Not, Friend!\"",
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "id": "a8fe4e6b-d3fa-48fd-af63-24fca9f19963",
+            "sort-name": "Kursanov, Sergei",
+            "name": "Сергей Курсанов",
+            "country": "RU",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "arranger",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        },
+        {
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "begin": "1896",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "end": "1896",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1896",
+          "begin": "1894",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "rus"
+      ],
+      "title": "12 Romances, op. 14",
+      "iswcs": [],
+      "attributes": [],
+      "id": "eb0aa33c-b3d6-443b-8bc8-c83a49fef6dd",
+      "aliases": [],
+      "language": "rus"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1910",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1910",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "13 Preludes, op. 32: No. 9 in A major: Allegro moderato",
+      "iswcs": [],
+      "attributes": [],
+      "id": "edf7c18a-6204-3841-bce5-8be28ba07401",
+      "aliases": [
+        {
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "ended": false,
+          "begin": null,
+          "locale": null,
+          "name": "Prelude No. 9 in A major, Op. 32",
+          "end": null,
+          "sort-name": "Prelude No. 9 in A major, Op. 32"
+        },
+        {
+          "sort-name": "Prelude in A major, Op. 32 No. 9: Allegro moderato",
+          "name": "Prelude in A major, Op. 32 No. 9: Allegro moderato",
+          "end": null,
+          "locale": null,
+          "ended": false,
+          "begin": null,
+          "type-id": null,
+          "primary": null,
+          "type": null
+        }
+      ],
+      "language": "zxx"
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "",
+      "title": "12 Romances, op. 14: no. 1 \"I Wait for Thee\"",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1894",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1894",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU",
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "language": "rus",
+      "id": "ef148cc3-e73d-4dce-bd05-b28247dd3f6c",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "F major"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        {
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "begin": null,
+          "ended": false,
+          "locale": "en",
+          "name": "She Is as Fair as Day, op. 14 no. 9",
+          "end": null,
+          "sort-name": "She Is as Fair as Day, op. 14 no. 9"
+        },
+        {
+          "begin": null,
+          "ended": false,
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "She is as Lovely as the Noon, op. 14 no. 9",
+          "locale": "en",
+          "name": "She is as Lovely as the Noon, op. 14 no. 9",
+          "end": null
+        }
+      ],
+      "language": "rus",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "E-flat major",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "efb99d6d-524c-4129-b4ff-3ed32f13c9e4",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "title": "12 Romances, op. 14: no. 9 \"She is as Lovely as the Noon\"",
+      "relations": [
+        {
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": "1896",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1896"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Gottfried Federlein",
+            "id": "96b3510d-6565-4188-89dc-9c3026d6e442",
+            "sort-name": "Federlein, Gottfried",
+            "type": "Person",
+            "disambiguation": "American organist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "arranger",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          }
+        }
+      ],
+      "title": "10 Preludes, op. 23: No. 5 in G minor: Alla marcia",
+      "type": null,
+      "disambiguation": "for organ, Federlein",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "id": "f0c6aa55-dfb8-4a27-9222-d86e5d34ea7c",
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "G minor",
+          "value-id": "88fb14a3-69ee-3dd1-aa2c-d9142d871d3f",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "title": "13 Preludes, op. 32: No. 7 in F major: Moderato",
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "Sergei Rachmaninoff",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian composer",
+            "country": "RU"
+          },
+          "begin": "1910",
+          "end": "1910",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "aliases": [
+        {
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "sort-name": "Prelude No. 7 in F major, Op. 32",
+          "locale": null,
+          "end": null,
+          "name": "Prelude No. 7 in F major, Op. 32"
+        },
+        {
+          "locale": null,
+          "name": "Prelude in F major, Op. 32 No. 7: Moderato",
+          "end": null,
+          "sort-name": "Prelude in F major, Op. 32 No. 7: Moderato",
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "ended": false,
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "id": "f4086a9c-f93f-3dbb-ab4b-f7ba41f559c6",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "country": "RU"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "12 Romances, op. 14: no. 9 \"She is as Lovely as the Noon\"",
+      "type": "Song",
+      "languages": [
+        "rus"
+      ],
+      "disambiguation": "catch-all for arrangements",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "value": "E-flat major",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "id": "f48ce92e-f641-400f-bc46-d1b1c9ba0a7e",
+      "language": "rus",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "pianist, composer and conductor",
+            "type": "Person",
+            "country": "US",
+            "name": "Earl Wild",
+            "sort-name": "Wild, Earl",
+            "id": "30e360cb-01ca-48da-90f6-0d0a00b7c263"
+          },
+          "source-credit": "",
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type": "arranger",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "name": "Сергей Васильевич Рахманинов",
+            "country": "RU",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1896",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1896",
+          "direction": "backward"
+        }
+      ],
+      "title": "12 Romances, op. 14: no. 8 \"Oh, Do Not Grieve!\"",
+      "type": null,
+      "disambiguation": "for piano, Wild",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "id": "f8457089-c97c-46e3-ba5a-5eeb2fe9bf0c",
+      "attributes": [],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "id": "f9f0252c-0eac-4214-81bd-23d9f4694dd5",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "value": "E-flat major",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "language": "rus",
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1902",
+          "source-credit": "",
+          "artist": {
+            "name": "Сергей Васильевич Рахманинов",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {}
+        }
+      ],
+      "title": "12 Romances, op. 21: No. 10 \"Before the Icon\"",
+      "languages": [
+        "rus"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "aliases": [
+        {
+          "type-id": null,
+          "primary": null,
+          "type": null,
+          "ended": false,
+          "begin": null,
+          "name": "Prelude No. 2 in B-flat minor, Op. 32",
+          "end": null,
+          "locale": null,
+          "sort-name": "Prelude No. 2 in B-flat minor, Op. 32"
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "primary": null,
+          "begin": null,
+          "ended": false,
+          "locale": null,
+          "name": "Prelude in B-flat minor, Op. 32 No. 2: Allegretto",
+          "end": null,
+          "sort-name": "Prelude in B-flat minor, Op. 32 No. 2: Allegretto"
+        },
+        {
+          "type": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "begin": null,
+          "locale": null,
+          "name": "Prélude in B flat minor, Op. 32, No. 2",
+          "end": null,
+          "sort-name": "Prélude in B flat minor, Op. 32, No. 2"
+        }
+      ],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "faaac863-7896-3b7b-90bd-8d912c9c85c2",
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "title": "13 Preludes, op. 32: No. 2 in B-flat minor: Allegretto",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "target-type": "artist",
+          "end": "1910",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Russian composer",
+            "type": "Person",
+            "sort-name": "Rachmaninoff, Sergei Vasilievich",
+            "id": "44b16e44-da77-4580-b851-0d765904573e",
+            "name": "Сергей Васильевич Рахманинов"
+          },
+          "begin": "1910"
+        }
+      ]
+    }
+  ],
+  "work-offset": 100,
+  "work-count": 1053
+}

@@ -1,0 +1,188 @@
+{
+  "created": "2026-08-20T08:15:18.631Z",
+  "count": 1,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Maurice Ravel",
+      "sort-name": "Ravel, Maurice",
+      "gender": "male",
+      "country": "FR",
+      "area": {
+        "id": "08310658-51eb-3801-80de-5a0739207115",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "France",
+        "sort-name": "France",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "0d56f01c-5771-4331-b858-c395105e8a8f",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Ciboure",
+        "sort-name": "Ciboure",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "dc10c22b-e510-4006-8b7f-fecb4f36436e",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Paris",
+        "sort-name": "Paris",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "French composer",
+      "ipis": [
+        "00025474294"
+      ],
+      "isnis": [
+        "0000000121181144"
+      ],
+      "life-span": {
+        "begin": "1875-03-07",
+        "end": "1937-12-28",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Ravel",
+          "name": "Ravel",
+          "locale": "en",
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "M. Ravel",
+          "name": "M. Ravel",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Marice Ravel",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Marice Ravel",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Ravel, Maurice",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Maurice Ravel",
+          "locale": "fr",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Ravel, Maurice",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Maurice Ravel",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ラヴェル モーリス",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "モーリス・ラヴェル",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "ラヴェル",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "ラヴェル",
+          "locale": "ja",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 7,
+          "name": "classical"
+        },
+        {
+          "count": 7,
+          "name": "french"
+        },
+        {
+          "count": 1,
+          "name": "france"
+        },
+        {
+          "count": 1,
+          "name": "francophone"
+        },
+        {
+          "count": 1,
+          "name": "français"
+        },
+        {
+          "count": -1,
+          "name": "production music"
+        },
+        {
+          "count": 1,
+          "name": "opera"
+        },
+        {
+          "count": 6,
+          "name": "composer"
+        },
+        {
+          "count": 1,
+          "name": "european"
+        },
+        {
+          "count": 1,
+          "name": "compositeur"
+        },
+        {
+          "count": 2,
+          "name": "modern classical"
+        },
+        {
+          "count": 1,
+          "name": "impressionist"
+        },
+        {
+          "count": 1,
+          "name": "french composer"
+        },
+        {
+          "count": 1,
+          "name": "western classical"
+        }
+      ]
+    }
+  ]
+}

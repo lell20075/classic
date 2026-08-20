@@ -1,0 +1,5568 @@
+{
+  "work-count": 795,
+  "works": [
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "018e1f5f-1f7e-4257-887b-4547413afead",
+      "language": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1887",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1887",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "title": "Laura Valse",
+      "type": null,
+      "languages": [],
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "title": "O Salutaris hostia",
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "disambiguation": "unaccompanied, reconstructed by Hooke",
+      "type-id": null,
+      "id": "026cb5e2-2a3e-47d5-a7db-c5b9255e48fc",
+      "attributes": [],
+      "iswcs": [],
+      "language": "lat",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "Shapcott Wensley",
+            "sort-name": "Wensley, Shapcott",
+            "id": "f9dd9bfa-c6a2-425c-8fd4-c322805b7cfc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "title": "Lo! Christ the Lord is born",
+      "type-id": null,
+      "id": "03cbd176-64c4-4119-aab9-91651519dcad",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": null
+    },
+    {
+      "type-id": null,
+      "title": "Organ Sonata in G major, op. 28: II. Allegretto",
+      "disambiguation": "orchestrated by Jacob",
+      "type": null,
+      "languages": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": "1895",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": "1895",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "type": "orchestrator",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "source-credit": "",
+          "artist": {
+            "name": "Gordon Jacob",
+            "id": "c5556dd0-acb5-4b55-914d-2ac1d0767e9c",
+            "sort-name": "Jacob, Gordon",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "begin": null
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "06424abd-8ed4-4d72-955b-e70881b5595c"
+    },
+    {
+      "type": null,
+      "disambiguation": "for small orchestra",
+      "languages": [
+        "zxx"
+      ],
+      "title": "May Song",
+      "type-id": null,
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1901",
+          "begin": "1901",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "arranger"
+        },
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1901",
+          "target-type": "artist",
+          "end": "1901",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "068637e0-7b50-4a30-b0f9-dce3ece390b0",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "title": "Le drapeau belge, op. 79",
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "id": "0711439d-0143-4db7-b799-5dd889b95500",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "id": "08ae465a-b45f-4f3a-8bb4-672895b33ea7",
+      "attributes": [],
+      "iswcs": [
+        "T-010.475.197-4"
+      ],
+      "title": "Nursery Suite: I. Aubade",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "Like to the Damask Rose",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist"
+        },
+        {
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Simon Wastell",
+            "sort-name": "Wastell, Simon",
+            "id": "6d28cf18-9584-47a0-bd5a-9b64a87cee42",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": null
+          },
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "language": "eng",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "0be5b7dc-9aa4-48f3-9817-03ea4f354590"
+    },
+    {
+      "language": "zxx",
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "name": "Imperial March, Op.32",
+          "locale": null,
+          "sort-name": "Imperial March, Op.32"
+        }
+      ],
+      "id": "0da1d8c8-4ae6-3761-8bce-78f22b27e71a",
+      "attributes": [],
+      "iswcs": [
+        "T-010.164.216-3",
+        "T-010.198.040-8"
+      ],
+      "title": "Imperial March, op. 32",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1896",
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1897",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "dedication",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "sort-name": "Victoria, Queen H.M.",
+            "id": "7db5c493-38e5-41c7-9518-f3b8332a5ff7",
+            "name": "H.M. Queen Victoria"
+          },
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "title": "Home",
+      "type": null,
+      "languages": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "begin": null
+        },
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "English score composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Wallfisch, Benjamin",
+            "id": "9cba57da-0a50-48d0-8a7b-232e31e196a0",
+            "name": "Benjamin Wallfisch"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "e6de1f3b-6484-491c-88dd-6d619f142abc",
+            "sort-name": "Zimmer, Hans",
+            "name": "Hans Zimmer",
+            "country": "US",
+            "type": "Person",
+            "disambiguation": "German score composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "1005a797-5689-4c28-b40c-d0c2c9e69be9"
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Minuet, op. 21",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "id": "1244c236-3aef-401c-88de-8d07e854a95a",
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "value": "A minor",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "id": "1315beff-87c7-4fe9-8782-3a588cfb33a8",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "for organ, Redhead",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "title": "Idylle, op. 4 no. 1",
+      "type-id": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "artist": {
+            "name": "Alfred Redhead",
+            "sort-name": "Redhead, Alfred",
+            "id": "8f4dc389-c670-4816-81e5-b4632390471d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "country": "GB"
+          },
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "arranger",
+          "attribute-ids": {}
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": "",
+          "begin": "1884",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1884",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "184d489c-8302-40f9-a936-cfbf1b8b0a50",
+      "type-id": null,
+      "title": "La Capricieuse, op. 17",
+      "type": null,
+      "disambiguation": "for cello and orchestra, arr. Julian Milone",
+      "languages": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "arranger",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "artist": {
+            "disambiguation": "violinist and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": null,
+            "name": "Julian Milone",
+            "id": "fc7e8bc8-ad17-4b56-a353-2dd75d5c22ec",
+            "sort-name": "Milone, Julian"
+          },
+          "source-credit": ""
+        },
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "begin": "1902",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1902",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        },
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "sort-name": "Benson, Arthur Christopher",
+            "id": "495ebffc-773f-4345-b6e3-770a7ee2a067",
+            "name": "Arthur Christopher Benson"
+          },
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "Land of Hope and Glory",
+      "languages": [
+        "eng"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "id": "1c73736e-da05-4e49-80a9-d31a931c469b",
+      "language": "eng",
+      "aliases": []
+    },
+    {
+      "id": "20c3f71e-9ef9-4388-9459-77f61f260e67",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "end": "1933",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person"
+          },
+          "begin": "1933",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "8c22b145-b2f0-48ec-a151-dab518ffc9ff",
+            "sort-name": "Gaisberg, Fred",
+            "name": "Fred Gaisberg"
+          },
+          "attribute-ids": {},
+          "type": "dedication",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "title": "Mina",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for violin and piano",
+      "title": "Mot d'amour, op. 13 no. 1",
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "21110446-8e8d-4566-aa6c-aa4f6b51e2ba"
+    },
+    {
+      "type-id": null,
+      "title": "Introduction and Allegro for Strings and Orchestra, op. 47: Allegro",
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1905",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1905",
+          "source-credit": "",
+          "artist": {
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "aliases": [
+        {
+          "sort-name": "Introduction & Allegro, Op. 47: Allegro (Tempo I) - Più animato - Come prima",
+          "locale": null,
+          "end": null,
+          "name": "Introduction & Allegro, Op. 47: Allegro (Tempo I) - Più animato - Come prima",
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "2254fc69-0efd-4574-9476-595752c553ad"
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "disambiguation": "orchestrated by Jacob",
+      "languages": [],
+      "title": "Organ Sonata in G major, op. 28",
+      "relations": [
+        {
+          "direction": "backward",
+          "end": "1895",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1895",
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        },
+        {
+          "begin": null,
+          "artist": {
+            "name": "Gordon Jacob",
+            "sort-name": "Jacob, Gordon",
+            "id": "c5556dd0-acb5-4b55-914d-2ac1d0767e9c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "orchestrator",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "293d38c1-8387-4e67-a9de-e64418b60e64"
+    },
+    {
+      "title": "May Song",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for piano",
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1901",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1901",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          }
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "id": "297a9743-4ffa-40fb-bbc2-d61ed4121b5e",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "title": "Nursery Suite: VII. Dreaming",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "297e3b97-10a1-4621-ac71-6bff97cd1490"
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "begin": "1891",
+          "target-type": "artist",
+          "end": "1891",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "title": "La Capricieuse, op. 17",
+      "iswcs": [],
+      "attributes": [],
+      "id": "2d9bdc38-36c9-48dd-a2b2-73c556e36094",
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "2e40b05d-7722-4cae-af1b-fc87f494501f",
+      "language": null,
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "end": "1902",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1902",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "O mightiest of the mighty",
+      "type": "Song",
+      "languages": [],
+      "disambiguation": ""
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "id": "2f801c98-625a-4c68-b987-1479c9348325",
+      "attributes": [],
+      "iswcs": [],
+      "title": "Mot d'amour, op. 13 no. 1",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "type-id": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "end": "1889",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1889",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1897",
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": "",
+          "begin": "1896",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "title": "Imperial March, op. 32",
+      "iswcs": [],
+      "attributes": [],
+      "id": "3812fc13-7bd9-4061-a224-c368844fe761",
+      "aliases": [],
+      "language": null
+    },
+    {
+      "id": "3aab31e9-4229-4c62-a380-eeff8d37d56d",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "languages": [],
+      "type": null,
+      "disambiguation": "",
+      "title": "King Arthur: 6. Arthur's Passage to Avalon",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "3d4c8405-4cec-489a-b2be-7906f5090a3f",
+      "language": "eng",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "target-type": "artist",
+          "end": "1904",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "begin": "1904"
+        },
+        {
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "",
+            "id": "ab01fe99-bff7-4bf9-ad46-71eb65a3c298",
+            "sort-name": "Shelley, Percy Bysshe",
+            "name": "Percy Bysshe Shelley"
+          },
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "lyricist",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "In Moonlight",
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "eng"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": "",
+          "begin": "1891",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1891",
+          "direction": "backward"
+        },
+        {
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "Edward Elgar's pupil",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Fred Ward",
+            "id": "f392fd5b-d75e-4d77-b73c-fa69e4b5ed22",
+            "sort-name": "Ward, Fred"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "dedication",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "title": "La Capricieuse, op. 17",
+      "type-id": null,
+      "id": "3e4dae0d-a278-4787-860b-0ef8d10fd758",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "3e721c39-9d40-4560-a4a8-1998c5f29955",
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "disambiguation": "",
+      "title": "Introduction and Allegro for Strings and Orchestra, op. 47: Introduction",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1905",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1905",
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "4103a4c6-0cb3-445f-b632-3993ff5adefb",
+      "type-id": null,
+      "title": "I sing the birth",
+      "type": null,
+      "languages": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "id": "48b5b3b8-9261-4d9d-8b3c-21f6589ee5df",
+      "attributes": [],
+      "iswcs": [],
+      "title": "Introduction to Anonymous Anthem",
+      "type": null,
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1874",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1874",
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "disambiguation": "arr. Elgar",
+      "type": null,
+      "languages": [],
+      "title": "O God, our help in ages past",
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "arranger",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB"
+          }
+        },
+        {
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "name": "William Croft",
+            "sort-name": "Croft, William",
+            "id": "4d250730-5e0c-4368-b3e6-df158a501ae3",
+            "type": "Person",
+            "disambiguation": "English composer & organist",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "hymn writer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Isaac Watts",
+            "sort-name": "Watts, Isaac",
+            "id": "3a8a190c-24ef-45df-abe8-735ceeb38855"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "id": "4944734e-44a5-449a-85b5-715edbcb74fe",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "51432155-16a0-4120-b621-d3cc822a1f15",
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "title": "In the Dawn, op. 41 no. 1",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1901",
+          "begin": "1901",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "violinist and composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": null,
+            "name": "Julian Milone",
+            "sort-name": "Milone, Julian",
+            "id": "fc7e8bc8-ad17-4b56-a353-2dd75d5c22ec"
+          },
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "arranger"
+        },
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for cello and orchestra, arr. Julian Milone",
+      "title": "In Moonlight",
+      "iswcs": [],
+      "attributes": [],
+      "id": "52addc4f-f66b-4a29-ab31-43f5d622d312",
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "id": "560dce51-a6a9-43b5-a3cc-2843628808c0",
+      "attributes": [],
+      "iswcs": [],
+      "language": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        }
+      ],
+      "title": "King Arthur: 4. The Queen's Tower at Night",
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "type": "arranger",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "sort-name": "Martin, George Clement, Sir",
+            "id": "8d01643a-f1c4-4736-a23d-ed1b0db1cd27",
+            "name": "Sir George Clement Martin",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1896",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1897",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for organ, Martin",
+      "title": "Imperial March, op. 32",
+      "type-id": null,
+      "id": "5a500cf7-5973-4751-b521-950e6f5661c5",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "title": "O Wild West Wind!, op. 53 no. 3",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Percy Bysshe Shelley",
+            "id": "ab01fe99-bff7-4bf9-ad46-71eb65a3c298",
+            "sort-name": "Shelley, Percy Bysshe"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "language": "eng",
+      "aliases": [],
+      "id": "5b0b481f-cc9c-4797-b4be-67c7669e9653",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "title": "Introduction and Allegro for Strings, op. 47: II. Allegro -",
+      "languages": [],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "Sir Edward Elgar",
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "begin": null
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "id": "5df85048-04dc-4cb0-bedd-ab7a10cb38b6",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "Love's Tempest, op. 73 no. 1",
+      "languages": [
+        "eng"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Maikov, Apollon",
+            "id": "94700de7-3801-4e9b-9e26-df4fad7d8bfb",
+            "name": "Аполлон Майков",
+            "country": "RU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Russian poet"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        },
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "translator",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "English poet",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Newmarch, Rosa",
+            "id": "f2808944-8307-472e-902b-88dd6d9cb1b5",
+            "name": "Rosa Newmarch"
+          },
+          "source-credit": "",
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        }
+      ],
+      "language": "eng",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "5dfa9aa2-153d-4ba1-8585-6f63532f3fb9"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Australian poet",
+            "country": "AU",
+            "name": "Arthur Maquarie",
+            "sort-name": "Maquarie, Arthur",
+            "id": "a140da5a-d760-4efb-ab6c-ea04527d5b74"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        }
+      ],
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "disambiguation": "",
+      "title": "Love, op. 18 no. 2",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "620563cf-9744-427c-8716-e43508c75de6",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "eng"
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "end": "1867",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1867",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "title": "Humoreske",
+      "iswcs": [],
+      "attributes": [],
+      "id": "626ab02f-5f1f-451b-a6b6-06f30ab1b8d3",
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "id": "634acf93-956b-45db-9b43-331ddae60b6b",
+      "iswcs": [],
+      "attributes": [],
+      "type": null,
+      "languages": [],
+      "disambiguation": "",
+      "title": "Greystoke",
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "writer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "begin": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        },
+        {
+          "type": "writer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "source-credit": "",
+          "artist": {
+            "id": "b23deddf-047c-4c55-a69c-194b5899a34a",
+            "sort-name": "Scott, John",
+            "name": "John Scott",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "film composer",
+            "type": "Person"
+          },
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": "1895",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "begin": "1895",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": ""
+        }
+      ],
+      "title": "Organ Sonata in G major, op. 28",
+      "languages": [],
+      "type": "Sonata",
+      "disambiguation": "",
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "id": "63d3591d-5e58-4143-8111-3852b420ec72",
+      "attributes": [],
+      "iswcs": [],
+      "language": null,
+      "aliases": []
+    },
+    {
+      "title": "Introduction and Allegro for Strings, op. 47: I. Moderato -",
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "Sir Edward Elgar",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist"
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "id": "66bd74fc-b87f-4c91-b49c-41d23d3f87cc",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1889",
+          "begin": "1889",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "type-id": null,
+      "title": "Mot d'amour, op. 13 no. 1",
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "languages": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "69abb466-96f6-4053-b1d9-356359d6fa33",
+      "language": null,
+      "aliases": []
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "6a290f96-ebe4-445e-ac85-65449cc82aae",
+      "type-id": null,
+      "title": "Grania and Diarmid, op. 42: II. Funeral March",
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1901",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1901",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer"
+        }
+      ]
+    },
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "title": "Nursery Suite: VI. The Merry Doll",
+      "type-id": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {}
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "6d7b6189-ef28-4db7-b746-f448a4a8c6ec",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "id": "6e3f0b6c-3dbf-4211-99a6-4b8483fb35b3",
+      "iswcs": [],
+      "attributes": [],
+      "languages": [],
+      "type": null,
+      "disambiguation": "orchestrated by Elgar",
+      "title": "Jerusalem",
+      "type-id": null,
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "disambiguation": "English composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Parry, Hubert",
+            "id": "e58a0544-2b32-47b2-955c-fa51887ec6c7",
+            "name": "Hubert Parry"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer"
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "sort-name": "Blake, William",
+            "id": "f095ce11-8664-4489-a55a-8ecdb94d3031",
+            "name": "William Blake",
+            "country": "GB",
+            "disambiguation": "English poet, painter, and printmaker",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        },
+        {
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "orchestrator",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "6e6faa11-1e18-4e64-9cbe-7359f05aabc4",
+      "aliases": [],
+      "language": "lat",
+      "relations": [
+        {
+          "end": "1880",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": "1880",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": ""
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "disambiguation": "1880 setting",
+      "title": "O Salutaris hostia"
+    },
+    {
+      "id": "75010c5e-ac34-4b4a-ae09-8ef5960fbc03",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "A major",
+          "value-id": "14e86ed3-7440-3d28-a095-405fc01692b7",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1869",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1868",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "title": "Kyrie in A",
+      "type-id": null
+    },
+    {
+      "aliases": [],
+      "language": "nld",
+      "iswcs": [],
+      "attributes": [],
+      "id": "750c4ef6-4810-42e2-afaa-9591530d64bf",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "nld"
+      ],
+      "title": "Land van hoop en glorie",
+      "relations": [
+        {
+          "type": "translator",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": null,
+            "name": "G. Bosch",
+            "id": "9790b4f6-41ae-4ee5-9882-099eb9540a30",
+            "sort-name": "Bosch, G."
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "attribute-ids": {},
+          "type": "writer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "artist": {
+            "name": "Arthur Christopher Benson",
+            "id": "495ebffc-773f-4345-b6e3-770a7ee2a067",
+            "sort-name": "Benson, Arthur Christopher",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "writer",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "begin": null,
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+        }
+      ]
+    },
+    {
+      "id": "77ba566b-6b62-4268-b9b0-f6732e6ce841",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [
+        {
+          "locale": "en",
+          "name": "Grania and Diarmid, op. 42: I. Incidental Music",
+          "end": null,
+          "sort-name": "Grania and Diarmid, op. 42: I. Incidental Music",
+          "type": null,
+          "primary": false,
+          "type-id": null,
+          "begin": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "primary": false,
+          "sort-name": "Grania and Diarmid, op. 42: I. Moderato",
+          "locale": "en",
+          "end": null,
+          "name": "Grania and Diarmid, op. 42: I. Moderato"
+        }
+      ],
+      "language": null,
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1901",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "direction": "backward",
+          "end": "1901",
+          "target-type": "artist",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "attribute-ids": {}
+        }
+      ],
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "title": "Grania and Diarmid, op. 42: I. Incidental Music",
+      "type-id": null
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "7aa0db3a-d8cb-38d2-8033-5d0087dd4db3",
+      "type-id": null,
+      "title": "Organ Sonata in G major, op. 28: I. Allegro maestoso",
+      "type": null,
+      "languages": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1895",
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "end": "1895",
+          "target-type": "artist",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "id": "7c8b9025-094f-4ae9-a053-bdb6ebeda04e",
+      "iswcs": [],
+      "attributes": [],
+      "type": null,
+      "disambiguation": "catch-all for arrangements",
+      "languages": [],
+      "title": "Idylle, op. 4 no. 1",
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1884",
+          "direction": "backward",
+          "artist": {
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": "1884",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "title": "Nursery Suite: V. The Wagon (Passes)",
+      "type-id": null,
+      "id": "7caabb73-bf01-4cf4-bef0-f6597ade9862",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "7db1ed05-e3cf-4da9-a2b2-cc6474137e56",
+      "type-id": null,
+      "type": null,
+      "disambiguation": "for violin and piano",
+      "languages": [
+        "zxx"
+      ],
+      "title": "Mazurka, op. 10 no. 1",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": "",
+          "begin": "1899",
+          "target-type": "artist",
+          "end": "1899",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-credits": {},
+          "begin": null,
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [
+            "piano",
+            "violin"
+          ],
+          "type": "instrument arranger",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+            "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+          }
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type": "arranger",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Henry Purcell",
+            "sort-name": "Purcell, Henry",
+            "id": "ddea5540-2c7d-4266-8507-b367c2635d35",
+            "type": "Person",
+            "disambiguation": "Baroque composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "title": "Jehova, quam multi sunt hostes mei",
+      "type": null,
+      "disambiguation": "arr. Elgar",
+      "languages": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "81a415f0-a8e3-410e-8f21-7d231607a018",
+      "language": null,
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "823e874a-0d15-40f0-936e-17677054ab9e",
+      "type-id": null,
+      "type": null,
+      "disambiguation": "orchestrated by Jacob",
+      "languages": [],
+      "title": "Organ Sonata in G major, op. 28: I. Allegro maestoso",
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": "1895",
+          "target-type": "artist",
+          "end": "1895",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "id": "c5556dd0-acb5-4b55-914d-2ac1d0767e9c",
+            "sort-name": "Jacob, Gordon",
+            "name": "Gordon Jacob"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "orchestrator",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "title": "King Arthur: 1. The King and Sir Bedivere",
+      "type": null,
+      "languages": [],
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "8318a997-8992-41c7-9358-b00f27aeeaaf"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "848327cf-7ab6-337a-9bca-943d4dfb7e2f",
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1895",
+          "begin": "1895",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "title": "Organ Sonata in G major, op. 28: III. Andante espressivo"
+    },
+    {
+      "id": "8b055dea-f480-48e7-9640-d1580c93fbfb",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "Sir Edward Elgar",
+          "type": "composer"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "title": "Introduction and Allegro for Strings, op. 47: III. Fugue: Allegro",
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "aliases": [],
+      "id": "8cca4435-d489-450a-ba3d-ac4cfa9c8e73",
+      "attributes": [],
+      "iswcs": [],
+      "title": "May Song",
+      "disambiguation": "for violin and piano",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "end": "1901",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "begin": "1901"
+        },
+        {
+          "attributes": [
+            "piano",
+            "violin"
+          ],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-credits": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+            "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+          },
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "instrument arranger"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        },
+        {
+          "attribute-ids": {},
+          "type": "dedication",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "begin": null,
+          "artist": {
+            "id": "911ffa04-7051-4172-a370-02f1102120ef",
+            "sort-name": "Elizabeth II, Queen",
+            "name": "Queen Elizabeth II",
+            "country": "GB",
+            "disambiguation": "monarch",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Queen Elizabeth",
+            "id": "5a3baa65-13ae-4cb8-ab12-3a766c7b5923",
+            "sort-name": "Elizabeth, Queen",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "The Queen Mother",
+            "country": "GB"
+          },
+          "attribute-ids": {},
+          "type": "dedication",
+          "target-credit": "Elizabeth Bowes-Lyon",
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "type": "dedication",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "GB",
+            "name": "Princess Margaret",
+            "id": "49009cf4-aa48-4523-af7d-9196ee81889e",
+            "sort-name": "Princess Margaret"
+          },
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "title": "Nursery Suite",
+      "type": "Suite",
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": "212bf9fb-ce4f-396e-87ca-3db671c085fb",
+      "id": "9353a317-81ad-42a5-abba-129d75050a5e",
+      "attributes": [],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1911-03",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "begin": "1911",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "dedication",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "King of the United Kingdom",
+            "sort-name": "King George V",
+            "id": "61fa34e7-b983-4592-bac4-dafd05da1a0e",
+            "name": "King George V"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d"
+        }
+      ],
+      "type-id": null,
+      "title": "O hearken thou, op. 64",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "eng"
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "93b68cd9-5ef7-4054-82c1-c7597a2cc633",
+      "language": "eng",
+      "aliases": []
+    },
+    {
+      "id": "9b8e8d09-0689-446b-975c-b9f8ddf95fd5",
+      "attributes": [],
+      "iswcs": [
+        "T-010.066.301-1"
+      ],
+      "language": "zxx",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Variations on an Original Theme (‘Enigma’), op. 36: IX. Nimrod (Adagio)",
+          "end": null,
+          "sort-name": "Variations on an Original Theme (‘Enigma’), op. 36: IX. Nimrod (Adagio)",
+          "type": "Work name",
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "begin": null
+        }
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "arranger",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Wright, Denis",
+            "id": "640026e2-25c1-4eb1-bacd-d6bd078ae04b",
+            "name": "Denis Wright",
+            "country": "GB",
+            "disambiguation": "English composer and conductor of brass band music",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null
+        },
+        {
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "title": "Nimrod",
+      "disambiguation": "for brass band, Denis Wright",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "title": "La Capricieuse, op. 17",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for violin and piano, ed. Heifetz",
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1891",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1891",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "name": "Jascha Heifetz",
+            "sort-name": "Heifetz, Jascha",
+            "id": "eb7fb527-e324-441c-a0e9-63b5f899d990",
+            "disambiguation": "violinist",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "source-credit": "",
+          "attribute-credits": {},
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "attributes": [
+            "piano",
+            "violin"
+          ],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "instrument arranger",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+            "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+          }
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "9ba98d6d-b167-48d4-92a8-3536faee06e9"
+    },
+    {
+      "language": "zxx",
+      "aliases": [
+        {
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "ended": false,
+          "begin": null,
+          "locale": null,
+          "end": null,
+          "name": "Offertoire (Andante Religioso)",
+          "sort-name": "Offertoire (Andante Religioso)"
+        },
+        {
+          "ended": false,
+          "begin": null,
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "Offertoire, op. 11",
+          "locale": "en",
+          "end": null,
+          "name": "Offertoire, op. 11"
+        }
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "9bd71111-8dc8-4fb3-87f5-8b67657673be",
+      "type-id": null,
+      "title": "Offertoire, op. 11",
+      "disambiguation": "for violin and piano",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "end": "1903",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1903",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          }
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": null,
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "sort-name": "Derval, Serge",
+            "id": "44c517ba-b20a-4ffb-bac4-81a0b1821ba5",
+            "name": "Serge Derval"
+          },
+          "attribute-ids": {},
+          "type": "dedication",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "a12ce671-4810-410b-88e4-3ef0b9ebbb4a",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [],
+      "disambiguation": "",
+      "title": "It's oh! to be a Wild Wind, op. 45 no. 4",
+      "relations": [
+        {
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    },
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for organ, Trevor",
+      "title": "Larghetto from Serenade for Strings, op. 20",
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "id": "8879df70-92a1-4152-ae14-70345d00dddf",
+            "sort-name": "Trevor, Caleb Henry",
+            "name": "Caleb Henry Trevor",
+            "country": "GB",
+            "disambiguation": "English organist and composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "arranger",
+          "attribute-ids": {}
+        },
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1892",
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "source-credit": "",
+          "begin": "1892",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "id": "a4d0c17b-98cd-4d49-bc74-cdc924d9e60a",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "id": "ac275f0f-ded2-4b52-9d84-97f4c486d352",
+      "iswcs": [],
+      "attributes": [],
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "title": "King Arthur: 5. Battle Scene",
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "title": "Grania and Diarmid, op. 42: III. “There Are Seven That Pull the Thread”",
+      "type": "Song",
+      "disambiguation": "Song in Act I",
+      "languages": [
+        "eng"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1901",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1901",
+          "direction": "backward"
+        }
+      ],
+      "language": "eng",
+      "aliases": [],
+      "id": "ae815fdb-b03a-4871-9ae8-d943aa1268b2",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "English author, married to Edward Elgar",
+            "id": "c3862b0f-0aef-4e38-8173-4a86ad03294d",
+            "sort-name": "Elgar, Alice",
+            "name": "Alice Elgar"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "lyricist"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "disambiguation": "",
+      "title": "O Happy Eyes, op. 18 no. 1",
+      "iswcs": [
+        "T-900.019.227-8"
+      ],
+      "attributes": [],
+      "id": "b13edb27-e53b-4951-a7d4-e8ad0b05f067",
+      "aliases": [],
+      "language": "eng"
+    },
+    {
+      "language": "eng",
+      "aliases": [],
+      "id": "b1e2bf0a-3970-443c-bffb-13539a692502",
+      "attributes": [],
+      "iswcs": [],
+      "title": "MUNYUN",
+      "languages": [
+        "eng"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "Jordan Carter",
+          "type": "composer",
+          "attribute-ids": {},
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "2baf3276-ed6a-4349-8d2e-f4601e7b2167",
+            "sort-name": "Playboi Carti",
+            "name": "Playboi Carti"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        },
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Beats, Keanu",
+            "id": "749a2c41-0829-45ad-ba25-1a45f8578d03",
+            "name": "Keanu Beats",
+            "country": "AU",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "target-credit": "Keanu Torres",
+          "attribute-values": {},
+          "ended": false,
+          "type": "lyricist"
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "name": "Bruce Carter",
+            "id": "f79c053d-b6d2-41df-8c6a-e580db148c56",
+            "sort-name": "Carter, Bruce",
+            "disambiguation": "member of The Whip",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": null
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type": "lyricist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {}
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Cubina, Raul",
+            "id": "4d347472-05cd-469f-8b03-864b344d007a",
+            "name": "Raul Cubina",
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Producer and songwriter, member of Ojivolta",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist"
+        },
+        {
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "producer, songwriter Richard Ortiz",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US",
+            "name": "F1LTHY",
+            "id": "394d497b-e36d-4203-8c7c-1015cf9891dd",
+            "sort-name": "Filthy"
+          },
+          "attribute-ids": {},
+          "type": "lyricist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "Richard Ortiz"
+        },
+        {
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "artist": {
+            "id": "90581cad-eb06-45b5-8483-407311a80c0c",
+            "sort-name": "Mueller, Philip Andre",
+            "name": "Philip Andre Mueller",
+            "country": null,
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "type": "lyricist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "PHILIP ANDRE MUELLER"
+        },
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "lyricist",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "name": "Mark Williams",
+            "id": "c890f46c-7e63-4c53-900f-65ab74878806",
+            "sort-name": "Williams, Mark",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "Producer and songwriter, member of Ojivolta",
+            "country": "US"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c"
+        },
+        {
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "begin": null,
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Playboi Carti",
+            "id": "2baf3276-ed6a-4349-8d2e-f4601e7b2167",
+            "name": "Playboi Carti"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "writer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "Jordan Carter",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "end": "1884",
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "begin": "1884"
+        },
+        {
+          "source-credit": "",
+          "artist": {
+            "name": "Miss E. E.",
+            "sort-name": "E., Miss E.",
+            "id": "870960f0-07a4-4a95-96ad-4cb407023287",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "begin": null,
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "dedication",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "title": "Idylle, op. 4 no. 1",
+      "disambiguation": "for violin and piano",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "bb59d9fb-f4e9-4714-aa8e-064fc347eaab",
+      "language": "zxx",
+      "aliases": [
+        {
+          "locale": null,
+          "end": null,
+          "name": "Une Idylle, op. 4 no. 1",
+          "sort-name": "Une Idylle, op. 4 no. 1",
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "begin": null,
+          "ended": false
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {}
+        },
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "lyricist",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Arthur Christopher Benson",
+            "id": "495ebffc-773f-4345-b6e3-770a7ee2a067",
+            "sort-name": "Benson, Arthur Christopher"
+          },
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        },
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "writer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "name": "Anton van Atten",
+            "id": "825da92c-ae7e-4fcb-948a-43e512c0ed08",
+            "sort-name": "Atten, Anton van",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "NL"
+          },
+          "begin": null,
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        },
+        {
+          "attribute-ids": {},
+          "type": "writer",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": null,
+            "name": "Herman de Wolff",
+            "sort-name": "Wolff, Herman de",
+            "id": "eeb6fdbd-1891-4a3d-8a2d-45484b082588"
+          }
+        }
+      ],
+      "title": "Nederland en Oranje",
+      "type": "Song",
+      "languages": [
+        "nld"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "bcaaff24-c1b6-4577-bbeb-7cf5419c7e6d",
+      "attributes": [],
+      "iswcs": [],
+      "language": "nld",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1887-08-05",
+          "direction": "backward",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "begin": "1887-08-05",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "title": "March in D major",
+      "type-id": null,
+      "id": "bec14d7d-dc5f-4bfe-9337-243a8b5892ae",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value": "D major"
+        }
+      ],
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "My Love dwelt in a Northern Land, op. 18 no. 3",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": []
+        },
+        {
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Lang, Andrew",
+            "id": "b8047df0-5088-44f8-b883-6810833a6fc0",
+            "name": "Andrew Lang",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Scottish poet and novelist",
+            "type": "Person"
+          },
+          "begin": null
+        }
+      ],
+      "language": "eng",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "bf9e4f4b-1efc-4f2a-9bc5-56dd1c3d02cc"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "c0eddab4-c74f-4773-86f2-d890e1127372",
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "end": "1905",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person"
+          },
+          "begin": "1905",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "title": "In Smyrna"
+    },
+    {
+      "relations": [
+        {
+          "type": "arranger",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "British composer",
+            "id": "343fa76d-627a-45a8-920c-d15d048baf49",
+            "sort-name": "Harris, William",
+            "name": "William Harris"
+          },
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": []
+        },
+        {
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "begin": "1899",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1899",
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Nimrod",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "for organ, Harris",
+      "type-id": null,
+      "id": "c1376455-51c0-4186-8691-bd87d9f6ffe1",
+      "attributes": [],
+      "iswcs": [],
+      "language": "zxx",
+      "aliases": []
+    },
+    {
+      "id": "c13f8b9b-be44-4b66-bab4-a74049f99420",
+      "attributes": [],
+      "iswcs": [],
+      "language": null,
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "direction": "backward",
+          "end": "1932",
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1932",
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "title": "Impromptu",
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "c3690930-2b82-4730-9c42-5ff59f79c221",
+      "aliases": [],
+      "language": "lat",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "unknown setting",
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "title": "O Salutaris hostia"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "c42c20ed-2f52-4fd0-8653-f1d78b3cb338",
+      "language": "eng",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "composer",
+          "attribute-ids": {},
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward"
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "title": "How Calmly the Evening",
+      "disambiguation": "",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ]
+    },
+    {
+      "aliases": [],
+      "language": "lat",
+      "iswcs": [],
+      "attributes": [
+        {
+          "type": "Key",
+          "value": "F major",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9"
+        }
+      ],
+      "id": "c8f7f9cd-fb30-488e-82f0-539e87a4ce27",
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "disambiguation": "1898 setting",
+      "title": "O Salutaris hostia",
+      "relations": [
+        {
+          "attributes": [],
+          "direction": "backward",
+          "end": "1898",
+          "target-type": "artist",
+          "begin": "1898",
+          "artist": {
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": true,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        },
+        {
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "librettist",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Aquinas, St. Thomas",
+            "id": "ea7f0f74-18fc-409c-ba6c-ed1cae12cddc",
+            "name": "St. Thomas Aquinas",
+            "country": "IT",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "title": "Nursery Suite: II. The Serious Doll",
+      "iswcs": [],
+      "attributes": [],
+      "id": "c99ef18e-d4f5-4d50-b61f-139898548763",
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "id": "cbc44b91-399a-4768-8074-d6274bf6ee20",
+      "attributes": [],
+      "iswcs": [],
+      "language": "eng",
+      "aliases": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type": "composer",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "type": "lyricist",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "id": "970c5921-c50b-4ebd-905b-d10bf7fa5886",
+            "sort-name": "Parker, Gilbert, Sir",
+            "name": "Sir Gilbert Parker",
+            "country": "GB",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "title": "Oh, Soft Was the Song, op. 59 no. 3",
+      "languages": [
+        "eng"
+      ],
+      "type": "Song",
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "language": null,
+      "aliases": [],
+      "id": "d28d4c72-cece-416d-9e7c-6b87bb0f54d8",
+      "attributes": [],
+      "iswcs": [],
+      "title": "Nursery Suite: VIII. Envoy (Coda)",
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "begin": null,
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": []
+        }
+      ]
+    },
+    {
+      "id": "d385ad4b-f817-4568-bbd0-eaeed7dec062",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": "1930",
+          "target-type": "artist",
+          "end": "1930",
+          "direction": "backward",
+          "attributes": []
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "artist": {
+            "type-id": null,
+            "disambiguation": "English poetess \"it isnae me\"",
+            "type": null,
+            "country": null,
+            "name": "Sally Holmes",
+            "sort-name": "Holmes, Sally",
+            "id": "d02b2fab-9c7a-4c42-81fe-07fbe94568d9"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "type": null,
+      "languages": [],
+      "title": "It isnae me",
+      "type-id": null
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "title": "Nursery Suite: IV. The Sad Doll",
+      "iswcs": [],
+      "attributes": [],
+      "id": "d5315e49-e9f5-4537-966f-37a8cc8a01af",
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "dd75d6b6-16dc-4623-817d-81d45b03c9ef",
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": ""
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "title": "King Arthur: 3. The Banqueting Hall at Westminster"
+    },
+    {
+      "language": "eng",
+      "aliases": [],
+      "attributes": [],
+      "iswcs": [],
+      "id": "ddf4d27d-a544-44db-89db-8abb18598f21",
+      "type-id": null,
+      "title": "Jerusalem",
+      "type": null,
+      "disambiguation": "for choir and organ, Wicks after Elgar",
+      "languages": [
+        "eng"
+      ],
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type": "arranger",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {}
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "arranger",
+          "attribute-ids": {},
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "organist, tenor, conductor",
+            "id": "c2b7890f-cc08-4785-b763-f0d37710ff68",
+            "sort-name": "Wicks, Joseph",
+            "name": "Joseph Wicks"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        },
+        {
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "begin": null,
+          "artist": {
+            "name": "Hubert Parry",
+            "id": "e58a0544-2b32-47b2-955c-fa51887ec6c7",
+            "sort-name": "Parry, Hubert",
+            "disambiguation": "English composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer"
+        },
+        {
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "type": "Person",
+            "disambiguation": "English poet, painter, and printmaker",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Blake, William",
+            "id": "f095ce11-8664-4489-a55a-8ecdb94d3031",
+            "name": "William Blake"
+          },
+          "source-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "lyricist",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "type-id": null,
+      "title": "Light Eternal (Lux aeterna)",
+      "languages": [],
+      "type": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "name": "John Cameron",
+            "id": "d3ef533e-ddab-4008-8919-1f586f9b5a27",
+            "sort-name": "Cameron, John",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "British composer, arranger and conductor",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "arranger"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward"
+        },
+        {
+          "artist": {
+            "country": "XW",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "type": "Other",
+            "disambiguation": "special purpose artist",
+            "sort-name": "[anonymous]",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "name": "[anonymous]"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "type": "lyricist",
+          "attribute-ids": {}
+        }
+      ],
+      "language": null,
+      "aliases": [
+        {
+          "sort-name": "Lux aeterna",
+          "locale": null,
+          "name": "Lux aeterna",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "primary": null
+        }
+      ],
+      "attributes": [],
+      "iswcs": [],
+      "id": "e4f4c086-0da4-332f-b53d-c1bc2740987e"
+    },
+    {
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist"
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "title": "Nursery Suite: III. Busy-Ness",
+      "iswcs": [],
+      "attributes": [],
+      "id": "e5a16c7c-7b39-4b4a-a52a-6dbba4dc3a8b",
+      "aliases": [],
+      "language": "zxx"
+    },
+    {
+      "id": "e83e0d9d-9bca-3ea7-96e2-3f7c092706f4",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "begin": "1903",
+          "target-type": "artist",
+          "end": "1904",
+          "direction": "backward",
+          "attributes": [],
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {}
+        },
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "dedication",
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "name": "Frank Schuster",
+            "id": "dca63c72-43be-49d9-a55d-0334b30e5dfe",
+            "sort-name": "Schuster, Frank",
+            "type": "Person",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        }
+      ],
+      "type": "Overture",
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "title": "In the South (Alassio), op. 50",
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "ea44d362-4f5f-4b8b-9fb4-ec4c31a56680",
+      "language": null,
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {},
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "title": "King Arthur: 2. Elaine Asleep",
+      "languages": [],
+      "type": null,
+      "disambiguation": ""
+    },
+    {
+      "aliases": [],
+      "language": "lat",
+      "id": "eb8c9c04-e455-406b-805e-ff8ca4b81d41",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "1882 setting",
+      "type": null,
+      "languages": [
+        "lat"
+      ],
+      "title": "O Salutaris hostia",
+      "type-id": null,
+      "relations": [
+        {
+          "begin": "1882",
+          "artist": {
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1882",
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "artist": {
+            "name": "Edward Elgar",
+            "sort-name": "Elgar, Edward",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "attribute-ids": {},
+          "type": "composer",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "disambiguation": "",
+      "languages": [
+        "eng"
+      ],
+      "title": "Love, op. 18 no. 2",
+      "iswcs": [],
+      "attributes": [],
+      "id": "ee59bf6f-d1db-4daa-8824-0296a2a4df4f",
+      "aliases": [],
+      "language": "eng"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "disambiguation": "for string quartet, arr. Paul Cassidy",
+      "title": "La capricieuse, op. 17",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type": "arranger",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attributes": [],
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "artist": {
+            "country": "GB",
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "e3087571-8243-4fba-b0a3-554ba62303f5",
+            "sort-name": "Cassidy, Paul",
+            "name": "Paul Cassidy"
+          },
+          "source-credit": ""
+        },
+        {
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "source-credit": "",
+          "begin": null
+        }
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "iswcs": [],
+      "attributes": [],
+      "id": "f24a67da-5c90-40f1-ad12-b4c02a5d600d"
+    },
+    {
+      "aliases": [],
+      "language": "eng",
+      "iswcs": [],
+      "attributes": [],
+      "id": "f7afdb0a-e19e-46d6-8f66-36da64506b78",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "eng"
+      ],
+      "disambiguation": "",
+      "title": "Is She Not Passing Fair?",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "composer",
+          "attributes": [],
+          "target-type": "artist",
+          "end": null,
+          "direction": "backward",
+          "artist": {
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-ids": {},
+          "type": "lyricist",
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": [],
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "country": "FR",
+            "name": "Charles duc d’Orléans",
+            "sort-name": "Charles d’Orléans duc",
+            "id": "421abe08-a73e-414d-92d7-0a521a7b53bc"
+          }
+        },
+        {
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "type": "translator",
+          "attributes": [],
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "artist": {
+            "country": null,
+            "disambiguation": "",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Costello, Louisa Stuart",
+            "id": "4e61f994-4a77-4117-8abe-9c3220fd92e0",
+            "name": "Louisa Stuart Costello"
+          },
+          "source-credit": "",
+          "begin": null,
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5"
+        }
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "end": "1895",
+          "direction": "backward",
+          "attributes": [],
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "GB",
+            "name": "Edward Elgar",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward"
+          },
+          "begin": "1895",
+          "attribute-ids": {},
+          "type": "composer",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": ""
+        },
+        {
+          "type": "orchestrator",
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "begin": null,
+          "source-credit": "",
+          "artist": {
+            "name": "Gordon Jacob",
+            "id": "c5556dd0-acb5-4b55-914d-2ac1d0767e9c",
+            "sort-name": "Jacob, Gordon",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer",
+            "country": "GB"
+          },
+          "direction": "backward",
+          "end": null,
+          "target-type": "artist",
+          "attributes": []
+        }
+      ],
+      "type": null,
+      "disambiguation": "orchestrated by Jacob",
+      "languages": [],
+      "title": "Organ Sonata in G major, op. 28: III. Andante espressivo",
+      "type-id": null,
+      "id": "f7cbcc4c-c655-4a33-ab57-74ced3a25b3b",
+      "iswcs": [],
+      "attributes": [],
+      "aliases": [],
+      "language": null
+    },
+    {
+      "title": "Organ Sonata in G major, op. 28: II. Allegretto",
+      "languages": [],
+      "type": null,
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "artist": {
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "disambiguation": "composer"
+          },
+          "source-credit": "",
+          "begin": "1895",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attributes": [],
+          "target-type": "artist",
+          "end": "1895",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "target-credit": "",
+          "type": "composer",
+          "attribute-ids": {}
+        }
+      ],
+      "language": null,
+      "aliases": [],
+      "id": "fbcf7644-4fee-3164-bf22-1c9d326668a0",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "GB",
+            "disambiguation": "composer",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4e60a56a-514a-4a19-a3cc-49927c96b3cb",
+            "sort-name": "Elgar, Edward",
+            "name": "Edward Elgar"
+          },
+          "source-credit": "",
+          "begin": "1905",
+          "target-type": "artist",
+          "end": "1905",
+          "direction": "backward",
+          "attributes": []
+        }
+      ],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "disambiguation": "",
+      "title": "Introduction and Allegro for Strings, op. 47",
+      "iswcs": [],
+      "attributes": [],
+      "id": "fe9c08b1-c147-4a97-91a4-f07d8e0ca230",
+      "aliases": [
+        {
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "begin": null,
+          "ended": false,
+          "locale": null,
+          "name": "Introduction & Allegro",
+          "end": null,
+          "sort-name": "Introduction & Allegro"
+        },
+        {
+          "locale": null,
+          "end": null,
+          "name": "Introduction and Allegro for Strings",
+          "sort-name": "Introduction and Allegro for Strings",
+          "type": "Work name",
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "begin": null
+        },
+        {
+          "locale": null,
+          "end": null,
+          "name": "Introduction and Allegro for Strings, op. 47",
+          "sort-name": "Introduction and Allegro for Strings, op. 47",
+          "type": "Work name",
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "begin": null,
+          "ended": false
+        },
+        {
+          "begin": null,
+          "ended": false,
+          "type": "Work name",
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "sort-name": "Introduction and Allegro, op. 47",
+          "locale": null,
+          "name": "Introduction and Allegro, op. 47",
+          "end": null
+        }
+      ],
+      "language": null
+    }
+  ],
+  "work-offset": 200
+}

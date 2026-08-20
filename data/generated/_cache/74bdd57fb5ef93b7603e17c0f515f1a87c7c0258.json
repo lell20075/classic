@@ -1,0 +1,418 @@
+{
+  "created": "2026-08-20T08:14:20.776Z",
+  "count": 8,
+  "offset": 0,
+  "artists": [
+    {
+      "id": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 100,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Robert Schumann",
+      "sort-name": "Schumann, Robert",
+      "gender": "male",
+      "country": "DE",
+      "area": {
+        "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Germany",
+        "sort-name": "Germany",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "23cc5e77-9e75-485f-9d9f-5208b514aa15",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Zwickau",
+        "sort-name": "Zwickau",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "end-area": {
+        "id": "b86b7e97-c4e2-4ec2-942b-5a6cd8eea1da",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Bonn",
+        "sort-name": "Bonn",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "German classical composer",
+      "isnis": [
+        "0000000120955419"
+      ],
+      "life-span": {
+        "begin": "1810-06-08",
+        "end": "1856-07-29",
+        "ended": true
+      },
+      "aliases": [
+        {
+          "sort-name": "Robert Schmann",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Robert Schmann",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Scumann",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Scumann",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "R. Schumann",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "R. Schumann",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schumann",
+          "name": "Schumann",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "슈만",
+          "name": "슈만",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schuman",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Schuman",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Scuman",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Scuman",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Shcumann",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Shcumann",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "R.Schumann",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "R.Schumann",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schuhmann",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Schuhmann",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "シューマン",
+          "name": "シューマン",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Robert Shumann",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Robert Shumann",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Shcuman",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "Shcuman",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "R Schumann",
+          "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+          "name": "R Schumann",
+          "locale": null,
+          "type": "Search hint",
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schuhmann, Robert",
+          "name": "Robert Schuhmann",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        },
+        {
+          "sort-name": "Schumann, Robert",
+          "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+          "name": "Robert Schumann",
+          "locale": "en",
+          "type": "Artist name",
+          "primary": true,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 6,
+          "name": "classical"
+        },
+        {
+          "count": 1,
+          "name": "german"
+        },
+        {
+          "count": 0,
+          "name": "german composer"
+        },
+        {
+          "count": 2,
+          "name": "composer"
+        },
+        {
+          "count": 2,
+          "name": "romantic"
+        },
+        {
+          "count": 1,
+          "name": "to clean up"
+        },
+        {
+          "count": 2,
+          "name": "romantic classical"
+        }
+      ]
+    },
+    {
+      "id": "816f9b38-deb3-432d-a010-520df8e182a4",
+      "type": "Person",
+      "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+      "score": 61,
+      "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+      "name": "Robert Schumann",
+      "sort-name": "Schumann, Robert",
+      "gender": "male",
+      "country": "DE",
+      "area": {
+        "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Germany",
+        "sort-name": "Germany",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "72ac17ca-9a6b-415b-9fcc-5d1a8e7afeee",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "București",
+        "sort-name": "București",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "disambiguation": "violinist",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "01bc7328-0321-4a10-b90c-41e7fa5ca751",
+      "type": "Orchestra",
+      "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+      "score": 60,
+      "name": "Robert-Schumann-Philharmonie",
+      "sort-name": "Robert-Schumann-Philharmonie",
+      "area": {
+        "id": "4e3749dc-216d-48ca-9f5e-5630e4222c71",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Chemnitz",
+        "sort-name": "Chemnitz",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "begin-area": {
+        "id": "4e3749dc-216d-48ca-9f5e-5630e4222c71",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Chemnitz",
+        "sort-name": "Chemnitz",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "isnis": [
+        "0000000090454970"
+      ],
+      "life-span": {
+        "begin": "1833",
+        "ended": null
+      }
+    },
+    {
+      "id": "2d210dee-2db7-4d48-bae6-2445ab5e821f",
+      "type": "Orchestra",
+      "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+      "score": 56,
+      "name": "Robert-Schumann-Kammerorchester",
+      "sort-name": "Robert-Schumann-Kammerorchester",
+      "country": "DE",
+      "area": {
+        "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Germany",
+        "sort-name": "Germany",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "366ede16-b9c7-4032-b43f-a29668b38dbd",
+      "score": 56,
+      "name": "Robert Schumann Trio",
+      "sort-name": "Robert Schumann Trio",
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "8336c722-e485-4997-982b-64b01ca5390f",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 54,
+      "name": "Sinfonieorchester der Robert-Schumann-Hochschule",
+      "sort-name": "Sinfonieorchester der Robert-Schumann-Hochschule",
+      "area": {
+        "id": "03e75281-c3a3-454a-8d78-c85a5415c49e",
+        "type": "City",
+        "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+        "name": "Düsseldorf",
+        "sort-name": "Düsseldorf",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "life-span": {
+        "ended": null
+      }
+    },
+    {
+      "id": "172d2fee-384a-4f4e-a234-262dc5f7b97d",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "score": 53,
+      "name": "Robert Schumann String Quartet",
+      "sort-name": "Schumann, Robert, String Quartet",
+      "country": "DE",
+      "area": {
+        "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+        "type": "Country",
+        "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+        "name": "Germany",
+        "sort-name": "Germany",
+        "life-span": {
+          "ended": null
+        }
+      },
+      "isnis": [
+        "0000000483010633"
+      ],
+      "life-span": {
+        "ended": null
+      },
+      "aliases": [
+        {
+          "sort-name": "Robert Schumann Quartett",
+          "name": "Robert Schumann Quartett",
+          "locale": null,
+          "type": null,
+          "primary": null,
+          "begin-date": null,
+          "end-date": null
+        }
+      ],
+      "tags": [
+        {
+          "count": 1,
+          "name": "string quartet"
+        }
+      ]
+    },
+    {
+      "id": "ebbe5803-d34e-49e2-9b3d-26eb861e22c2",
+      "score": 50,
+      "name": "The Voices of Robert Schumann",
+      "sort-name": "Voices of Robert Schumann, The",
+      "life-span": {
+        "ended": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,5786 @@
+{
+  "work-offset": 0,
+  "work-count": 2254,
+  "works": [
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "type": null,
+      "id": "009854cb-461d-3027-ae5b-e962d1706b72",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "Hungarian Rhapsody No. 9 in E-flat major, S. 244/9",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody No. 9 in E-flat major, S. 244/9",
+          "locale": null,
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "iswcs": [],
+      "language": "zxx",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 9 in E-flat major \"Carnival in Pest\""
+    },
+    {
+      "language": "zxx",
+      "title": "Album d'un voyageur, S. 156: I. Impressions et poésies: 2b. Au bord d'une source",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "Version from Album d'un voyageur",
+      "id": "01d0f40b-ffa7-4344-9a5c-044e75d887c7",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "id": "0244bddc-3154-3cf0-a3f1-67ccc0757e97",
+      "type": null,
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Hungarian Rhapsody in E-flat major, S 244 No. 4",
+          "name": "Hungarian Rhapsody in E-flat major, S 244 No. 4",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "attributes": [
+        {
+          "value": "E-flat major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "7ed963d7-dba9-3357-aefa-f34accb047cd",
+          "type": "Key"
+        }
+      ],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 4 in E-flat major"
+    },
+    {
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "type": null,
+      "id": "052c640d-0ec9-4258-8dbf-071269340820",
+      "type-id": null,
+      "disambiguation": "catch-all for arrangements",
+      "aliases": [],
+      "iswcs": [],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 6 in D-flat major, S. 244 no. 6: Tempo giusto - Presto - Andante - Allegro - Presto",
+      "language": null
+    },
+    {
+      "id": "06d761f4-e92b-3a0b-844a-0034d2801663",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "for piano solo",
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "title": "2 Csárdás, S. 225: No. 2. Csárdás obstiné",
+      "language": "zxx"
+    },
+    {
+      "title": "Adagio vom Bach, S. 661",
+      "language": "zxx",
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "name": "Johann Sebastian Bach",
+            "sort-name": "Bach, Johann Sebastian",
+            "id": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+            "type": "Person",
+            "disambiguation": "German Baroque period composer & musician",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "1061df4c-624d-4d11-bdbd-6c1f75085a77",
+      "type": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "PL",
+            "name": "Fryderyk Chopin",
+            "sort-name": "Chopin, Fryderyk",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "begin": "1857",
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "attribute-credits": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "end": "1860",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          }
+        }
+      ],
+      "attributes": [],
+      "id": "12c2223b-4ae8-4e53-b9bd-6af478487f1a",
+      "type": null,
+      "aliases": [
+        {
+          "end": null,
+          "name": "Frühling",
+          "primary": null,
+          "sort-name": "Frühling",
+          "locale": null,
+          "ended": false,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "begin": null
+        },
+        {
+          "sort-name": "Spring",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "begin": null,
+          "end": null,
+          "name": "Spring"
+        },
+        {
+          "primary": null,
+          "locale": null,
+          "sort-name": "Wiosna",
+          "ended": false,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "begin": null,
+          "end": null,
+          "name": "Wiosna"
+        }
+      ],
+      "disambiguation": "Wiosna (#2) in Chopin’s Polish Songs",
+      "type-id": null,
+      "iswcs": [],
+      "language": "zxx",
+      "title": "6 Chants polonais, S. 480: 2. Frühling"
+    },
+    {
+      "language": "zxx",
+      "title": "6 Chants polonais, S. 480: 3. Das Ringlein",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "PL",
+            "name": "Fryderyk Chopin",
+            "sort-name": "Chopin, Fryderyk",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "end": "1860",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-credits": {},
+          "begin": "1857",
+          "artist": {
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [
+        {
+          "name": "Das Ringlein",
+          "end": null,
+          "begin": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Das Ringlein"
+        },
+        {
+          "locale": null,
+          "sort-name": "Pierścień",
+          "primary": null,
+          "ended": false,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "begin": null,
+          "end": null,
+          "name": "Pierścień"
+        },
+        {
+          "end": null,
+          "name": "The Ring",
+          "ended": false,
+          "locale": null,
+          "sort-name": "The Ring",
+          "primary": null,
+          "begin": null,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec"
+        }
+      ],
+      "disambiguation": "Pierścień (#14) in Chopin’s Polish Songs",
+      "type-id": null,
+      "type": null,
+      "id": "13607b8a-3317-4219-aa06-70aa4d3b5503"
+    },
+    {
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 7 in D minor",
+      "language": "zxx",
+      "type": null,
+      "id": "13ac20b4-6e04-3f30-ae1e-35b35ee7182e",
+      "type-id": null,
+      "aliases": [
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Hungarian Rhapsody No. 7 in D minor, S. 244/7",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "name": "Hungarian Rhapsody No. 7 in D minor, S. 244/7",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "12 Lieder von Franz Schubert, S. 558",
+      "language": "zxx",
+      "iswcs": [],
+      "disambiguation": "",
+      "aliases": [
+        {
+          "end": null,
+          "name": "R.243",
+          "locale": null,
+          "sort-name": "R.243",
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "end": null,
+          "name": "Raabe 243",
+          "ended": false,
+          "sort-name": "Raabe 243",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        },
+        {
+          "sort-name": "S.558",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "S.558"
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Searle 558",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "name": "Searle 558",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "id": "18ce5e81-a29b-4eb5-85b0-4e600eeba535",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "name": "Franz Schubert",
+            "country": "AT",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "sort-name": "Schubert, Franz"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null,
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "1b3a3faa-e2d3-473b-beb2-b705d389dcd7",
+      "language": "zxx",
+      "title": "Adelaïde von Beethoven, S. 466: Cadenza ad libitum"
+    },
+    {
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "1d05c703-4547-406c-b1cf-81f5c4421218",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "À Fanny H."
+    },
+    {
+      "title": "Album d'un voyageur, S. 156: I. Impressions et poésies: 1. Lyon",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "1d0f3eab-ad46-4586-9fcc-c07c18d8475f",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "1ec8ca47-e9b1-3bb5-8fe5-4ebab9b82072",
+      "aliases": [
+        {
+          "name": "Hungarian Rhapsody in A minor, S. 244 No. 16",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody in A minor, S. 244 No. 16",
+          "locale": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 16 in A minor",
+      "language": "zxx"
+    },
+    {
+      "title": "3 morceaux dans le genre pathétique, op. 15 “Souvenirs”",
+      "language": "zxx",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "208c18e9-3276-4c53-8dc5-31b647423fc7",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": "1837",
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Charles‐Valentin Alkan",
+            "country": "FR",
+            "id": "62000bf9-9919-4dfb-9929-15f013fca57b",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "French pianist and composer",
+            "sort-name": "Alkan, Charles‐Valentin"
+          },
+          "begin": "1837",
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "type": "dedication"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "language": "zxx",
+      "title": "A magyarok Istene, S. 674",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "for organ or harmonium",
+      "id": "20d0186f-6ca7-4e96-b479-96ff3581f33b",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "Adagio in C major, S. 158d",
+      "id": "2326b9fc-56c6-45b2-ade6-405f735b3027",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "id": "28282d2c-455d-33b5-be0d-10781bcc6e77",
+      "type": null,
+      "type-id": null,
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "sort-name": "19 Hungarian Rhapsodies for Piano, S 244 no. 17 in D minor",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "19 Hungarian Rhapsodies for Piano, S 244 no. 17 in D minor"
+        },
+        {
+          "name": "Hungarian Rhapsody in D minor, S. 244 No. 17",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody in D minor, S. 244 No. 17",
+          "locale": null,
+          "ended": false
+        }
+      ],
+      "disambiguation": "",
+      "relations": [
+        {
+          "artist": {
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 17 in D minor",
+      "language": "zxx"
+    },
+    {
+      "id": "2a8403bc-f7bf-3151-bca7-10e47dae4e14",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "title": "Ai No Yume",
+      "language": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Giuseppe Verdi",
+            "country": "IT",
+            "id": "f1bedf1f-4445-4651-9c35-f4a3f3860a13",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian opera composer",
+            "sort-name": "Verdi, Giuseppe"
+          },
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null,
+          "attribute-values": {},
+          "ended": false,
+          "attribute-credits": {},
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "30b345d6-6d01-4e4c-aa9d-f771a15e7f7f",
+      "type-id": null,
+      "disambiguation": "for solo piano, Liszt",
+      "aliases": [],
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Agnus Dei della Messa da Requiem di Giuseppe Verdi, S. 437"
+    },
+    {
+      "language": "zxx",
+      "title": "2 Kirchenhymnen, S. 669",
+      "iswcs": [],
+      "type": null,
+      "id": "33a0e96f-7092-4c75-bbae-be762fa2e689",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": null,
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 15 in A minor, S. 244 no. 15 \"Rákóczi March\"",
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "33f8a00e-fdc7-49f8-988e-1a7deed84b3c",
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "languages": []
+    },
+    {
+      "languages": [
+        "hun"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Mór Jókai",
+            "country": "HU",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "dc26b6ce-a2d0-4823-bdea-4cab799a485b",
+            "type": "Person",
+            "sort-name": "Jókai, Mór"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist"
+        }
+      ],
+      "id": "3460f1a6-478d-4b05-b6c3-4cadc5e988b0",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "title": "A holt költő szerelme, S. 349",
+      "language": "hun"
+    },
+    {
+      "language": "zxx",
+      "title": "6 Chants polonais, S. 480: 6. Heimkehr",
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "Narzeczony (#15) in Chopin’s Polish Songs",
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "sort-name": "Heimkehr",
+          "locale": null,
+          "begin": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "end": null,
+          "name": "Heimkehr"
+        },
+        {
+          "begin": null,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "ended": false,
+          "sort-name": "Narzeczony",
+          "locale": null,
+          "primary": null,
+          "name": "Narzeczony",
+          "end": null
+        },
+        {
+          "end": null,
+          "name": "The Bridegroom",
+          "primary": null,
+          "locale": null,
+          "sort-name": "The Bridegroom",
+          "ended": false,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "begin": null
+        }
+      ],
+      "type": null,
+      "id": "35a7ec06-06ae-4b3e-baa4-1be76a39c698",
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "type": "Person",
+            "sort-name": "Chopin, Fryderyk",
+            "name": "Fryderyk Chopin",
+            "country": "PL"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": "1857",
+          "attribute-credits": {},
+          "attribute-values": {},
+          "ended": true,
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": "1860",
+          "target-credit": "",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "380acc58-6a37-44ca-85d2-67485fb0cc91",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "PL",
+            "name": "Fryderyk Chopin",
+            "sort-name": "Chopin, Fryderyk",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "type": "Person"
+          }
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-credits": {},
+          "begin": "1857",
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "target-credit": "",
+          "end": "1860",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "attributes": [
+            "piano"
+          ],
+          "target-type": "artist",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae"
+        }
+      ],
+      "attributes": [],
+      "title": "6 Chants polonais, S. 480",
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "edited by Liszt",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "3b0f2f06-d240-46e1-a749-499e1541e359",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "country": "AT",
+            "name": "Franz Schubert"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        }
+      ],
+      "attributes": [],
+      "title": "“Wanderer” Fantasy in C major, S565a: III. Presto",
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "catch‐all for arrangements and unknown orchestrations",
+      "type": null,
+      "id": "41289852-9a9c-4dbb-ab8f-de93b76a281a",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 2 in C‐sharp minor",
+      "language": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": "1850",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1851",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "type": null,
+      "id": "479d8607-8e71-4c8a-b828-8bd1fff0f49b",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": [],
+      "language": "zxx",
+      "title": "2 Polonaises, S. 223"
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "Hungarian Rhapsody No. 19 in D minor, S. 244/19",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody No. 19 in D minor, S. 244/19",
+          "locale": null,
+          "ended": false
+        },
+        {
+          "end": null,
+          "name": "Hungarian Rhapsody in D minor, S. 244 No. 19",
+          "ended": false,
+          "locale": null,
+          "sort-name": "Hungarian Rhapsody in D minor, S. 244 No. 19",
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        }
+      ],
+      "id": "4b16b7f3-c421-3f56-a657-14c589e9c301",
+      "type": null,
+      "language": "zxx",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 19 in D minor"
+    },
+    {
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "Hungarian Rhapsodie No. 5",
+          "end": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "Hungarian Rhapsodie No. 5",
+          "primary": null
+        },
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody No. 5 in E minor, S. 244/5",
+          "locale": null,
+          "ended": false,
+          "name": "Hungarian Rhapsody No. 5 in E minor, S. 244/5",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "id": "4d3d9e28-799d-3447-b68d-e323577b44af",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 5 in E minor “Héroïde élégiaque”",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "3 Caprices‐Valses, S. 214",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "type": null,
+      "id": "4dda1300-828a-4cc6-a3f6-55336513c381",
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 18 in F-sharp minor",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "final version",
+      "type-id": null,
+      "aliases": [
+        {
+          "ended": false,
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody in C sharp minor, S. 244 No. 18",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "end": null,
+          "name": "Hungarian Rhapsody in C sharp minor, S. 244 No. 18"
+        }
+      ],
+      "type": null,
+      "id": "4e27d10d-ee41-389b-994b-d2e28fd1b3e3",
+      "iswcs": []
+    },
+    {
+      "title": "Adagio non troppo, S. 151a",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "attributes": [],
+      "type": null,
+      "id": "4f7bc055-338f-4938-9081-dedb8cc5d6b7",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "id": "5454927e-701a-3c59-a53f-e033e7765712",
+      "type": null,
+      "aliases": [
+        {
+          "ended": false,
+          "sort-name": "19 Hungarian Rhapsodies for Piano, S 244 No. 15 \"Rákóczy March\"",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "end": null,
+          "name": "19 Hungarian Rhapsodies for Piano, S 244 No. 15 \"Rákóczy March\""
+        },
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "Hungarian Rhapsody in A minor \"Rákóczy March\", S. 244 No. 15",
+          "locale": null,
+          "primary": null,
+          "name": "Hungarian Rhapsody in A minor \"Rákóczy March\", S. 244 No. 15",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 15 in A minor \"Rákóczi March\"",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [
+        {
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody in C sharp minor, S. 244 No. 12",
+          "locale": null,
+          "name": "Hungarian Rhapsody in C sharp minor, S. 244 No. 12",
+          "end": null
+        }
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "5a49c5e9-e72b-3da0-a24a-ce856ea17698",
+      "type": null,
+      "language": "zxx",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 12 in C‐sharp minor"
+    },
+    {
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 11 in A minor",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "id": "60b5e34c-041c-3903-9ec8-b2715d8401fb",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "Hungarian Rhapsody in F minor, S. 244 No. 11",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Hungarian Rhapsody in F minor, S. 244 No. 11"
+        },
+        {
+          "name": "Ungarische Rhapsodie Nr. 11",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Ungarische Rhapsodie Nr. 11",
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "language": "zxx",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 6 in D-flat major: Tempo giusto – Presto – Andante – Allegro – Presto",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "sort-name": "Hungarian Rhapsody No. 6",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "end": null,
+          "name": "Hungarian Rhapsody No. 6"
+        },
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "Hungarian Rhapsody No. 6 in D-flat",
+          "locale": null,
+          "primary": null,
+          "name": "Hungarian Rhapsody No. 6 in D-flat",
+          "end": null
+        },
+        {
+          "name": "Hungarian Rhapsody No. 6 in D-flat major, S. 244/6",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Hungarian Rhapsody No. 6 in D-flat major, S. 244/6"
+        },
+        {
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody in D-flat major, S 244 No. 6",
+          "locale": null,
+          "name": "Hungarian Rhapsody in D-flat major, S 244 No. 6",
+          "end": null
+        },
+        {
+          "name": "Hungarian rhapsody No. 6 in D-flat major",
+          "end": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "Hungarian rhapsody No. 6 in D-flat major",
+          "locale": null,
+          "primary": null
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "id": "661afb89-7e18-3d22-a1a3-837903ee7d51",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "type": null,
+      "id": "6800fae2-f02a-338d-aa8e-e2d67b00b4ab",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "artist": {
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "title": "Ab irato, grande étude de perfectionnement, S. 143"
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "684a82c4-bf71-4981-8dc6-002b5bdb028a",
+      "disambiguation": "for piano four hands",
+      "aliases": [],
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "A magyarok Istene, S. 755a"
+    },
+    {
+      "title": "“Wanderer” Fantasy in C major, S565a: IV. Allegro",
+      "language": "zxx",
+      "disambiguation": "edited by Liszt",
+      "aliases": [],
+      "type-id": null,
+      "id": "6992a2dd-2705-4e64-85ea-66001507b4ed",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Franz Schubert",
+            "country": "AT",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "sort-name": "Schubert, Franz"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 3 in B-flat major",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "end": null,
+          "name": "19 Hungarian Rhapsodies for Piano, S 244 no. 3 in B-flat minor",
+          "ended": false,
+          "primary": null,
+          "sort-name": "19 Hungarian Rhapsodies for Piano, S 244 no. 3 in B-flat minor",
+          "locale": null,
+          "begin": null,
+          "type-id": null,
+          "type": null
+        },
+        {
+          "name": "Hungarian Rhapsody in B-flat major, S 244 No. 3",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Hungarian Rhapsody in B-flat major, S 244 No. 3",
+          "locale": null,
+          "primary": null,
+          "ended": false
+        },
+        {
+          "ended": false,
+          "sort-name": "Ungarische Rhapsodie in B-Dur",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "end": null,
+          "name": "Ungarische Rhapsodie in B-Dur"
+        }
+      ],
+      "id": "70aa1627-ec28-31b8-a823-920225247cea",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "id": "712b203e-8d5c-45d9-b8ec-99153b443305",
+      "type": null,
+      "disambiguation": "for piano 4 hands",
+      "aliases": [],
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "name": "Franz Schubert",
+            "country": "AT"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Willi and Louis Thern",
+            "disambiguation": "piano duo",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "id": "20ee3891-475d-4dbc-b435-9a0a2fa4fd5e",
+            "type": "Group",
+            "country": "HU",
+            "name": "Willi and Louis Thern"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "type": "dedication"
+        },
+        {
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "4 Märsche von Franz Schubert, S. 632"
+    },
+    {
+      "language": "zxx",
+      "title": "A magyarok Istene, S. 543",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "for solo piano",
+      "id": "7298cc31-efef-4c4e-bbf5-834b926c9e44",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "id": "745b54c9-dc61-4f9c-a1d1-611cd15072d9",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Album d'un voyageur, S. 156: I. Impressions et poésies: 2a. Le Lac de Wallenstadt"
+    },
+    {
+      "type": null,
+      "id": "77f77898-81ab-4ad6-b7ea-c34746af95ad",
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          }
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Franz Doppler",
+            "country": "AT",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "0c442d6b-fb3b-4428-ac80-3acdb27a7b92",
+            "sort-name": "Doppler, Franz"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "type": "orchestrator",
+          "target-type": "artist",
+          "attributes": [
+            "additional"
+          ],
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          },
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "type": "orchestrator",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "zxx",
+      "title": "6 Hungarian Rhapsodies for Orchestra, S. 359"
+    },
+    {
+      "language": "zxx",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 10 in E major",
+      "iswcs": [],
+      "aliases": [
+        {
+          "primary": null,
+          "sort-name": "Hungarian Rhapsody in E major, S 244 No. 10",
+          "locale": null,
+          "ended": false,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "end": null,
+          "name": "Hungarian Rhapsody in E major, S 244 No. 10"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "780ebd17-8c00-3009-a0df-a6ea2c7b2e1c",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": null,
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 14 in F minor, S. 244 no. 14",
+      "iswcs": [],
+      "type": null,
+      "id": "7a19dd46-abfa-4dbc-9156-58b7d4cda536",
+      "aliases": [],
+      "disambiguation": "catch-all for arrangements",
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "languages": []
+    },
+    {
+      "title": "Album d'un voyageur, S. 156: I. Impressions et poésies",
+      "language": "zxx",
+      "iswcs": [],
+      "id": "7c5f3e8e-5f22-44d2-bcf9-333ed6e9f83d",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "2 Vortragsstücke, S. 268",
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "id": "81ab2f06-0d9f-4b00-b079-ab2365117eda",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "Album d'un voyageur, S. 156: I. Impressions et poésies: 5. La chapelle de Guillaume Tell",
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "82f2cd35-a618-4c9b-98f7-4693d2ef4c4f",
+      "type": null,
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": []
+    },
+    {
+      "iswcs": [],
+      "id": "83279d7d-8516-3e20-8234-d482efa526e2",
+      "type": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "19 Hungarian Rhapsodies for Piano, S 244 no. 13 in A minor",
+          "end": null,
+          "begin": null,
+          "type-id": null,
+          "type": null,
+          "ended": false,
+          "primary": null,
+          "sort-name": "19 Hungarian Rhapsodies for Piano, S 244 no. 13 in A minor",
+          "locale": null
+        },
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Hungarian Rhapsody in A minor, S. 244 No. 13",
+          "ended": false,
+          "name": "Hungarian Rhapsody in A minor, S. 244 No. 13",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 13 in A minor",
+      "language": "zxx"
+    },
+    {
+      "type": null,
+      "id": "8387afbe-70f3-4601-9a33-ed89315cd6ca",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "for solo piano, first version",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        }
+      ],
+      "title": "À la Chapelle Sixtine, S. 461/1",
+      "language": "zxx"
+    },
+    {
+      "id": "83ae0cb4-3ed1-4703-bf98-5fcc4d49fe3b",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null
+        }
+      ],
+      "title": "Album d'un voyageur, S. 156",
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Alexander Wilhelm Gottschalg",
+            "sort-name": "Gottschalg, Alexander Wilhelm",
+            "id": "c3d3202d-a4d3-4ae4-aff7-6fa1c92a45dc",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "87045028-93d6-4ff6-8067-d75cadbfe4a2",
+      "type": null,
+      "disambiguation": "for organ or harmonium",
+      "aliases": [],
+      "type-id": null,
+      "title": "Adagio, 672d/2",
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [],
+      "iswcs": [],
+      "type": null,
+      "id": "8b1b33ff-097d-4777-b457-ffd5ed13c66a",
+      "aliases": [],
+      "disambiguation": "catch‐all for arrangements",
+      "type-id": null,
+      "language": null,
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 12 in C‐sharp minor, S. 244 no. 12"
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "8c90ffa1-763e-4ece-a3c2-3454c5322e99",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": "1885",
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1846",
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          }
+        }
+      ],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106",
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "for solo piano, final version",
+      "type-id": null,
+      "aliases": [],
+      "id": "905b5406-dce2-4550-a4d7-ff7ee9a11985",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "language": "zxx",
+      "title": "À la Chapelle Sixtine, S. 461/2"
+    },
+    {
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 2 in C‐sharp minor",
+      "language": "zxx",
+      "iswcs": [],
+      "disambiguation": "original piano solo version",
+      "aliases": [
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "locale": null,
+          "sort-name": "19 Hungarian Rhapsodies for Piano, S 244 no. 2 in C-sharp minor",
+          "primary": null,
+          "name": "19 Hungarian Rhapsodies for Piano, S 244 no. 2 in C-sharp minor",
+          "end": null
+        },
+        {
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "ended": false,
+          "sort-name": "Hungarian Rhapsody No. 2",
+          "locale": null,
+          "primary": null,
+          "name": "Hungarian Rhapsody No. 2",
+          "end": null
+        },
+        {
+          "end": null,
+          "name": "Hungarian Rhapsody No. 2 in C-sharp minor",
+          "locale": null,
+          "sort-name": "Hungarian Rhapsody No. 2 in C-sharp minor",
+          "primary": null,
+          "ended": false,
+          "type": null,
+          "type-id": null,
+          "begin": null
+        },
+        {
+          "ended": false,
+          "sort-name": "Hungarian Rhapsody in C-sharp minor, S 244 No. 2",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null,
+          "end": null,
+          "name": "Hungarian Rhapsody in C-sharp minor, S 244 No. 2"
+        },
+        {
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Hungarian rhapsody No. 2 in C-sharp minor",
+          "ended": false,
+          "name": "Hungarian rhapsody No. 2 in C-sharp minor",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "id": "90929826-5064-3212-89c1-689be90e1d4d",
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "Album d'un voyageur, S. 156: II. Fleurs mélodiques des Alpes",
+      "language": "zxx",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "type": null,
+      "id": "91183c7f-d187-4b51-a117-a7173b5e587d",
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "id": "963412eb-4232-40d9-8fc9-9e4a25f80e11",
+      "aliases": [],
+      "disambiguation": "for piano four hands",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null
+        }
+      ],
+      "language": "zxx",
+      "title": "À la Chapelle Sixtine, S. 633"
+    },
+    {
+      "title": "“Wanderer” Fantasy in C major, S565a: I. Allegro con fuoco ma non troppo",
+      "language": "zxx",
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-type": "artist"
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Schubert, Franz",
+            "name": "Franz Schubert",
+            "country": "AT"
+          },
+          "begin": null,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "9677dc45-bbd7-47bf-86de-6a94e6e3caf9",
+      "type": null,
+      "disambiguation": "edited by Liszt",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "title": "50 Veränderungen über einen Walzer von Anton Diabelli: Var. XXIV, S. 147",
+      "iswcs": [],
+      "id": "986477ad-5db6-4b88-97ea-87defc3be3ab",
+      "type": null,
+      "aliases": [
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Var. 24 for Anton Diabelli's Waltz",
+          "primary": null,
+          "ended": false,
+          "name": "Var. 24 for Anton Diabelli's Waltz",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "iswcs": [],
+      "id": "98fa4464-d9c5-4d13-bf9a-515b2c0d13b4",
+      "type": "Song",
+      "aliases": [],
+      "disambiguation": "orchestrated by Liszt",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "name": "Franz Schubert",
+            "country": "AT",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "sort-name": "Schubert, Franz"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {}
+        },
+        {
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "DE",
+            "name": "Ludwig Rellstab",
+            "sort-name": "Rellstab, Ludwig",
+            "id": "74baf230-2fc5-4507-917b-b6593f016dfa",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": ""
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "type": "orchestrator",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {}
+        }
+      ],
+      "languages": [
+        "deu"
+      ],
+      "title": "Abschied, S. 375 no. 6",
+      "language": "deu"
+    },
+    {
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 2 in C-sharp minor, S. 244 no. 2",
+      "language": null,
+      "languages": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "US",
+            "name": "Clark McAlister",
+            "sort-name": "McAlister, Clark",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "type": "Person",
+            "id": "c9ab1ba6-d919-4ccb-8aea-ce1aa9c59847"
+          },
+          "begin": null
+        },
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "revised by",
+          "type-id": "eeb9c319-9fde-4313-b76d-29db1576aad8",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "6f8df01f-cfca-416e-8735-79cf4e67760e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US composer and conductor",
+            "sort-name": "Reed, Alfred",
+            "name": "Alfred Reed",
+            "country": "US"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "for band, McAlister",
+      "type-id": null,
+      "aliases": [],
+      "type": null,
+      "id": "9cb20ac5-6b0b-4168-91c2-e5cffb67be97",
+      "iswcs": []
+    },
+    {
+      "language": "hun",
+      "title": "A magyarok Istene, S. 345a",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "poète hongrois",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "59a209a6-91c7-43c7-9acb-2bb9442bab24",
+            "type": "Person",
+            "sort-name": "Petőfi, Sándor",
+            "name": "Sándor Petőfi",
+            "country": "HU"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "languages": [
+        "hun"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "9e1b60ce-6682-448b-a8e2-774fae7c7d42",
+      "disambiguation": "for baritone, male chorus and military band",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "a0f84a8e-51dc-4d29-8a0f-0a75ed4b6509",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "attribute-credits": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          }
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "title": "Adelaïde von Beethoven, S. 466: I. Einsam wandelt dein Freund"
+    },
+    {
+      "relations": [
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "id": "59a209a6-91c7-43c7-9acb-2bb9442bab24",
+            "type": "Person",
+            "disambiguation": "poète hongrois",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Petőfi, Sándor",
+            "name": "Sándor Petőfi",
+            "country": "HU"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "type": "lyricist",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "hun"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "a23d3b95-14fb-4a4d-b588-2b47202c3785",
+      "aliases": [],
+      "disambiguation": "for voice and piano",
+      "type-id": null,
+      "language": "hun",
+      "title": "A magyarok Istene, S. 339"
+    },
+    {
+      "language": "zxx",
+      "title": "Air cosaque, S. 249c",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "a6714471-0971-4eb6-8424-f73d00aa49ef",
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "id": "adc5e6db-9f0e-4d47-9a86-1a23bcd339f3",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Lyapunov, Sergei Mikhailovich",
+            "type": "Person",
+            "id": "fc448b69-a27a-4ee4-8425-4f8c0410ea49",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "RU",
+            "name": "Сергей Михайлович Ляпунов"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "dedication",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          }
+        }
+      ],
+      "title": "12 Études d’exécution transcendante, op. 11",
+      "language": "zxx"
+    },
+    {
+      "title": "“Wanderer” Fantasy in C major, S565a",
+      "language": "zxx",
+      "type-id": null,
+      "disambiguation": "edited by Liszt",
+      "aliases": [],
+      "id": "b023b591-4db4-4ffa-9da7-5753e6f9753d",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "2be62b15-2bb8-3040-a71c-5f467c223755",
+          "type": "Key",
+          "value": "C major"
+        }
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz"
+          }
+        },
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+            "type": "Person",
+            "sort-name": "Schubert, Franz",
+            "name": "Franz Schubert",
+            "country": "AT"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "title": "“Wanderer” Fantasy in C major, S565a: II. Adagio",
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "begin": null,
+          "artist": {
+            "country": "AT",
+            "name": "Franz Schubert",
+            "sort-name": "Schubert, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "f91e3a88-24ee-4563-8963-fab73d2765ed"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "edited by Liszt",
+      "id": "b3d23584-cb34-479e-8d54-2640aabdd1af",
+      "type": null
+    },
+    {
+      "id": "b486813e-cc9c-4db5-9b50-b2fe95e526f0",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "for solo piano, Liszt, second version",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "name": "Ludwig van Beethoven",
+            "sort-name": "Beethoven, Ludwig van",
+            "type": "Person",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer"
+          },
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "attribute-credits": {},
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": "1840",
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "attributes": [
+            "piano"
+          ],
+          "end": "1840",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "title": "Adélaïde, S. 466b"
+    },
+    {
+      "language": "zxx",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 14 in F minor",
+      "iswcs": [],
+      "type": null,
+      "id": "b6c3ba95-5192-37da-9222-30e9dc829588",
+      "disambiguation": "",
+      "aliases": [
+        {
+          "name": "Hungarian Rhapsody No. 14, S. 244/14",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Hungarian Rhapsody No. 14, S. 244/14",
+          "locale": null,
+          "primary": null,
+          "ended": false
+        },
+        {
+          "name": "Hungarian Rhapsody in F minor, S. 244 No. 14",
+          "end": null,
+          "type-id": null,
+          "type": null,
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "Hungarian Rhapsody in F minor, S. 244 No. 14",
+          "ended": false
+        }
+      ],
+      "type-id": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "sort-name": "Liszt, Franz"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1845",
+          "attribute-ids": {},
+          "attributes": [],
+          "attribute-values": {},
+          "ended": true,
+          "begin": "1845",
+          "artist": {
+            "sort-name": "Raff, Joachim",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "a3900392-471c-431f-95a9-35924c6ce154",
+            "country": "CH",
+            "name": "Joachim Raff"
+          },
+          "direction": "backward",
+          "source-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "type": "dedication",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "b9108ab7-5d06-4fb4-bd02-cab1d5323e93",
+      "title": "6 Poèmes, op. 15",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "6 Characteristic Pieces, op. 1",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": "1848",
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": "1847",
+          "artist": {
+            "country": "CZ",
+            "name": "Bedřich Smetana",
+            "sort-name": "Smetana, Bedřich",
+            "type": "Person",
+            "id": "6eb5695e-cf7b-4b94-b441-a09901127ef9",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer"
+          },
+          "ended": true,
+          "attribute-values": {}
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "dedication",
+          "type-id": "26131498-00e8-4136-b937-22a4be01a63d",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        }
+      ],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "bb2b4e43-32fd-45dd-b471-9283f2c4de25",
+      "type": null,
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "aliases": [],
+      "type-id": null,
+      "id": "bed6ab15-b0a7-48db-90af-bf1e2537302b",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "language": "zxx",
+      "title": "Album d'un voyageur, S. 156: I. Impressions et poésies: 4. Vallée d'Obermann"
+    },
+    {
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "name": "Ludwig van Beethoven",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "German composer",
+            "type": "Person",
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "sort-name": "Beethoven, Ludwig van"
+          },
+          "attribute-values": {},
+          "ended": false
+        },
+        {
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": null,
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "bf3bec4f-10cf-4f20-b554-1355e30ec74d",
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "language": "zxx",
+      "title": "Adelaïde von Beethoven, S. 466: II. Einst, o Wunder!"
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "arranger",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": []
+        },
+        {
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person"
+          },
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "c278328e-8c49-4201-802d-0d2bb6430cf8",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "for piano left hand",
+      "type-id": null,
+      "language": "zxx",
+      "title": "A magyarok Istene, S. 543bis"
+    },
+    {
+      "language": "zxx",
+      "title": "À la Chapelle Sixtine, S. 360",
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          }
+        },
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null
+        }
+      ],
+      "id": "c797b07d-92f6-4b8e-828a-8e424e2bff3d",
+      "type": null,
+      "disambiguation": "for orchestra",
+      "aliases": [],
+      "type-id": null,
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "type": null,
+      "id": "c9dcd952-d829-40fb-8651-4ab279b5dc11",
+      "aliases": [],
+      "disambiguation": "for solo piano, Liszt, first version",
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "attribute-credits": {},
+          "ended": true,
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": "1839",
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": "1839",
+          "target-credit": ""
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "title": "Adelaïde, S. 466a"
+    },
+    {
+      "language": "zxx",
+      "title": "6 Chants polonais, S. 480: 5. Meine Freuden",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Meine Freuden",
+          "ended": false,
+          "primary": null,
+          "sort-name": "Meine Freuden",
+          "locale": null,
+          "begin": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint"
+        },
+        {
+          "name": "Moja pieszczotka",
+          "end": null,
+          "begin": null,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "ended": false,
+          "locale": null,
+          "sort-name": "Moja pieszczotka",
+          "primary": null
+        },
+        {
+          "name": "My Joys",
+          "end": null,
+          "begin": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "ended": false,
+          "primary": null,
+          "locale": null,
+          "sort-name": "My Joys"
+        }
+      ],
+      "disambiguation": "Moja pieszczotka (#12) in Chopin’s Polish Songs",
+      "type-id": null,
+      "id": "ca7981a0-ea3a-418c-abee-b06441f5d371",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "country": "PL",
+            "name": "Fryderyk Chopin",
+            "sort-name": "Chopin, Fryderyk",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7"
+          }
+        },
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "attribute-credits": {},
+          "attribute-values": {},
+          "ended": true,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": "1857",
+          "attributes": [
+            "piano"
+          ],
+          "end": "1860",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-credit": "",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist"
+        }
+      ]
+    },
+    {
+      "title": "2 Stücke aus Tannhäuser und Lohengrin, S. 634b",
+      "language": "zxx",
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": ""
+        },
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type": null,
+      "id": "cb00b219-0175-4680-b668-aa7b77a6431a",
+      "disambiguation": "for piano four hands",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "language": null,
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 9 in E-flat major, S. 244 no. 9 \"Carnival in Pest\"",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "aliases": [],
+      "type-id": null,
+      "type": null,
+      "id": "cc58bd2b-884b-4d2f-b593-d896983be10b"
+    },
+    {
+      "relations": [
+        {
+          "begin": "1850",
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "attribute-values": {},
+          "ended": true,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": "1851",
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "aliases": [],
+      "id": "cda9b452-9dba-4ec7-a184-e2dd55e73522",
+      "type": null,
+      "language": "zxx",
+      "title": "2 Polonaises, S. 223: No. 2 in E major"
+    },
+    {
+      "iswcs": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [
+        {
+          "end": null,
+          "name": "Polonaise Melancolique",
+          "ended": false,
+          "locale": null,
+          "sort-name": "Polonaise Melancolique",
+          "primary": null,
+          "begin": null,
+          "type": null,
+          "type-id": null
+        }
+      ],
+      "type": null,
+      "id": "d2ab314b-e3ef-405f-bacf-8e1a5b8c218e",
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": "1850",
+          "attribute-values": {},
+          "ended": true,
+          "attributes": [],
+          "attribute-ids": {},
+          "end": "1851",
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "title": "2 Polonaises, S. 223: No. 1 “Polonaise mélancolique” in C minor",
+      "language": "zxx"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz"
+          },
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "disambiguation": "",
+      "aliases": [],
+      "type": null,
+      "id": "d521ec11-b273-4a13-a5e4-03f91c9bc182",
+      "iswcs": [],
+      "language": "zxx",
+      "title": "Album d'un voyageur, S. 156: I. Impressions et poésies: 3. Les Cloches de G*****"
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        },
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "orchestrator",
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Karl Müller-Berghaus",
+            "country": "DE",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a19671c7-747c-4a89-91d9-70bd3bd7b709",
+            "type": "Person",
+            "sort-name": "Müller-Berghaus, Karl"
+          }
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "d90ea98d-593c-4063-a405-6f5d0492ee18",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "orchestrated by Müller-Berghaus",
+      "language": "zxx",
+      "title": "2 Polonaises, S. 223"
+    },
+    {
+      "language": "zxx",
+      "title": "5 Klavierstücke, S. 192",
+      "iswcs": [],
+      "type": null,
+      "id": "daf16573-8d2a-4711-ae82-749111bf1846",
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "attributes": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz"
+          },
+          "source-credit": "",
+          "direction": "backward"
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "title": "2 Csárdás, S. 225",
+      "language": "zxx",
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "type": null,
+      "id": "dc43a46d-c85b-42e7-b5b1-1cd2b152797c",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "Album d'un voyageur, S. 156: I. Impressions et poésies: 6. Psaume",
+      "id": "dc6dfbd5-d67d-4f5a-808e-4b0d807afc25",
+      "type": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "attribute-values": {},
+          "ended": false,
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null
+        }
+      ]
+    },
+    {
+      "language": "zxx",
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 1 in C-sharp minor",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "direction": "backward",
+          "source-credit": "",
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "attribute-values": {},
+          "ended": false
+        }
+      ],
+      "attributes": [],
+      "id": "dd4f29c0-913c-30e7-ba12-a80df7cc29d6",
+      "type": null,
+      "aliases": [
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "sort-name": "Hungarian Rhapsody No. 1 in C-sharp minor, S. 244/1",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "name": "Hungarian Rhapsody No. 1 in C-sharp minor, S. 244/1",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "relations": [
+        {
+          "attribute-values": {},
+          "ended": false,
+          "artist": {
+            "id": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+            "type": "Person",
+            "disambiguation": "German composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Beethoven, Ludwig van",
+            "name": "Ludwig van Beethoven",
+            "country": "DE"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "attribute-credits": {},
+          "ended": false,
+          "attribute-values": {},
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-type": "artist",
+          "attributes": [
+            "piano"
+          ],
+          "end": null,
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "for solo piano, Liszt, final version",
+      "aliases": [],
+      "type-id": null,
+      "id": "dd732ff1-8f88-4433-b191-6780886163ef",
+      "type": null,
+      "title": "Adelaïde von Beethoven, S. 466",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "Abschied, S. 251",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "begin": "1885",
+          "ended": true,
+          "attribute-values": {},
+          "attributes": [],
+          "end": "1885",
+          "attribute-ids": {},
+          "target-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "type-id": null,
+      "aliases": [],
+      "disambiguation": "",
+      "type": null,
+      "id": "de6f83a1-2b2f-4071-9f5f-74afc7f3c81c",
+      "iswcs": []
+    },
+    {
+      "iswcs": [],
+      "aliases": [
+        {
+          "end": null,
+          "name": "Mädchens Wünsch",
+          "ended": false,
+          "locale": null,
+          "sort-name": "Mädchens Wünsch",
+          "primary": null,
+          "begin": null,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec"
+        },
+        {
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "begin": null,
+          "primary": null,
+          "locale": null,
+          "sort-name": "The Maiden's Wish",
+          "ended": false,
+          "name": "The Maiden's Wish",
+          "end": null
+        },
+        {
+          "ended": false,
+          "sort-name": "Życzenie",
+          "locale": null,
+          "primary": null,
+          "begin": null,
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null,
+          "name": "Życzenie"
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "Życzenie (#1) in Chopin’s Polish Songs",
+      "id": "e2c1b2c5-6735-4042-a77d-e1514d6951be",
+      "type": null,
+      "attributes": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "target-type": "artist",
+          "attributes": [],
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Chopin, Fryderyk",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "type": "Person",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "country": "PL",
+            "name": "Fryderyk Chopin"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward"
+        },
+        {
+          "target-credit": "",
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": "1860",
+          "attributes": [
+            "piano"
+          ],
+          "target-type": "artist",
+          "type": "instrument arranger",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": true,
+          "attribute-credits": {},
+          "begin": "1857",
+          "artist": {
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          }
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "title": "6 Chants polonais, S. 480: 1. Mädchens Wünsch",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "direction": "backward",
+          "ended": false,
+          "attribute-values": {},
+          "begin": null,
+          "artist": {
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "country": "HU",
+            "name": "Franz Liszt"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger"
+        },
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "attribute-values": {},
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "country": "IT",
+            "name": "Giuseppe Verdi",
+            "sort-name": "Verdi, Giuseppe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Italian opera composer",
+            "id": "f1bedf1f-4445-4651-9c35-f4a3f3860a13",
+            "type": "Person"
+          },
+          "target-credit": "",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-type": "artist",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "e436c51d-0c66-42ae-81fa-3bd5e3d218a4",
+      "type": null,
+      "disambiguation": "for organ, Liszt",
+      "aliases": [],
+      "type-id": null,
+      "language": "zxx",
+      "title": "Agnus Dei della Messa da Requiem di Giuseppe Verdi, S. 675c"
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-type": "artist",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "type": "composer",
+          "source-credit": "",
+          "direction": "backward",
+          "begin": null,
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "ended": false,
+          "attribute-values": {}
+        }
+      ],
+      "attributes": [],
+      "id": "ea322940-a46f-30a5-aa13-303303aa2b89",
+      "type": null,
+      "aliases": [
+        {
+          "name": "19 Hungarian Rhapsodies for Piano, S 244 no. 8 in F-sharp minor",
+          "end": null,
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "19 Hungarian Rhapsodies for Piano, S 244 no. 8 in F-sharp minor",
+          "primary": null,
+          "ended": false
+        },
+        {
+          "type": null,
+          "type-id": null,
+          "begin": null,
+          "locale": null,
+          "sort-name": "Hungarian Rhapsody in F-sharp minor, S 244 No. 8",
+          "primary": null,
+          "ended": false,
+          "name": "Hungarian Rhapsody in F-sharp minor, S 244 No. 8",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "title": "19 Hungarian Rhapsodies, S. 244 / R. 106: No. 8 in F-sharp minor",
+      "language": "zxx"
+    },
+    {
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "country": "HU",
+            "name": "Franz Liszt",
+            "sort-name": "Liszt, Franz",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        }
+      ],
+      "attributes": [],
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "id": "f7dc1e93-467d-4f7c-90bd-8e3d4cdfefcd",
+      "type": null,
+      "aliases": [],
+      "type-id": null,
+      "disambiguation": "",
+      "title": "2 Csárdás, S. 225: No. 1. Csárdás",
+      "language": "zxx"
+    },
+    {
+      "language": "zxx",
+      "title": "6 Chants polonais, S. 480: 4. Bacchanal",
+      "languages": [
+        "zxx"
+      ],
+      "relations": [
+        {
+          "direction": "backward",
+          "source-credit": "",
+          "artist": {
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "id": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+            "sort-name": "Chopin, Fryderyk",
+            "name": "Fryderyk Chopin",
+            "country": "PL"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist"
+        },
+        {
+          "begin": "1857",
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz"
+          },
+          "ended": true,
+          "attribute-values": {},
+          "attribute-credits": {},
+          "source-credit": "",
+          "direction": "backward",
+          "target-type": "artist",
+          "type-id": "0084e70a-873e-4f7f-b3ff-635b9e863dae",
+          "type": "instrument arranger",
+          "target-credit": "",
+          "attributes": [
+            "piano"
+          ],
+          "attribute-ids": {
+            "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+          },
+          "end": "1860"
+        }
+      ],
+      "attributes": [],
+      "disambiguation": "Hulanka (#4) in Chopin’s Polish Songs",
+      "aliases": [
+        {
+          "type": "Search hint",
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "begin": null,
+          "sort-name": "Bacchanal",
+          "locale": null,
+          "primary": null,
+          "ended": false,
+          "name": "Bacchanal",
+          "end": null
+        },
+        {
+          "primary": null,
+          "locale": null,
+          "sort-name": "Hulanka",
+          "ended": false,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "begin": null,
+          "end": null,
+          "name": "Hulanka"
+        },
+        {
+          "begin": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "type": "Search hint",
+          "ended": false,
+          "primary": null,
+          "sort-name": "Merrymaking",
+          "locale": null,
+          "name": "Merrymaking",
+          "end": null
+        }
+      ],
+      "type-id": null,
+      "type": null,
+      "id": "f912d33f-3a35-426c-bad0-c83273f7f781",
+      "iswcs": []
+    },
+    {
+      "title": "2 Stücke aus Tannhäuser und Lohengrin, S. 445",
+      "language": "zxx",
+      "iswcs": [],
+      "aliases": [],
+      "disambiguation": "for solo piano",
+      "type-id": null,
+      "type": null,
+      "id": "fd7a241c-3543-44da-a395-436e30a80b33",
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "attribute-values": {},
+          "ended": false,
+          "direction": "backward",
+          "source-credit": "",
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "aliases": [],
+      "disambiguation": "for violin and piano",
+      "type-id": null,
+      "id": "fff8a7e0-fec9-44e3-a24a-2a0762199191",
+      "type": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "attributes": [],
+      "relations": [
+        {
+          "artist": {
+            "type": "Person",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Liszt, Franz",
+            "name": "Franz Liszt",
+            "country": "HU"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "source-credit": "",
+          "direction": "backward",
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "type": "arranger",
+          "target-type": "artist",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "target-credit": ""
+        },
+        {
+          "type": "composer",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Franz Liszt",
+            "country": "HU",
+            "id": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "Hungarian composer, pianist and conductor",
+            "sort-name": "Liszt, Franz"
+          },
+          "begin": null,
+          "ended": false,
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": ""
+        }
+      ],
+      "title": "A magyarok Istene, S. 381a",
+      "language": "zxx"
+    }
+  ]
+}

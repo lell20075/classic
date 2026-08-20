@@ -1,0 +1,4891 @@
+{
+  "works": [
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "01917a82-ff90-446e-955a-d24e756dd12e",
+      "disambiguation": "",
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Denn er hat seinen Engeln befohlen über dir (Psalm 91)",
+      "type": "Motet",
+      "languages": [
+        "deu"
+      ],
+      "type-id": "785ab71d-f748-32d1-8839-83d2b29e41f0"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "04bb91c0-3333-4426-90aa-2fb3f5a89883",
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1824",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "begin": "1824"
+        }
+      ],
+      "title": "Clarinet Sonata in E-flat major, MWV Q 15: II. Andante",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "05ec96be-2c3a-4752-9ebb-e771409199c4",
+      "disambiguation": "",
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1824",
+          "begin": "1824",
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "title": "Concerto for Two Pianos and Orchestra in A-flat major: II. Andante",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "aliases": [
+        {
+          "primary": null,
+          "type-id": null,
+          "end": null,
+          "ended": false,
+          "type": null,
+          "begin": null,
+          "sort-name": "Violin Concerto in D minor: III. Allegro",
+          "locale": null,
+          "name": "Violin Concerto in D minor: III. Allegro"
+        }
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1822",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1822"
+        }
+      ],
+      "title": "Concerto for Violin and String Orchestra in D minor: III. Allegro",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "0708489d-fc7c-361f-b03f-6864647bc286",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "id": "07d5b032-8caa-44e1-b11e-fb8e0cdb138a",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1830",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1830",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Die Hebriden, op. 26",
+      "aliases": []
+    },
+    {
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "deu",
+      "title": "Der 98. Psalm „Singet dem Herrn“, op. 91: 3. Andante con moto",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "„Jauchzet dem Herrn alle Welt“",
+      "id": "09f54d3e-2477-4b89-ab62-9ddcc84fdea5"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "0ae0cc88-1bba-4be7-a1f8-b098eca31b2d",
+      "disambiguation": "",
+      "title": "Clarinet Sonata in E-flat major, MWV Q 15: III. Allegro moderato",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1824",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1824",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "0d190da8-6359-41f3-990c-ae330ca5cc29",
+      "disambiguation": "",
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1824",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1824",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "Concerto for Two Pianos and Orchestra in A-flat major: I. Allegro vivace",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null
+    },
+    {
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1823",
+          "begin": "1823"
+        }
+      ],
+      "language": null,
+      "title": "Concerto for Violin, Piano and String Orchestra in D minor",
+      "aliases": [],
+      "languages": [],
+      "type": "Concerto",
+      "id": "0d3400ee-6e79-41c8-89e8-38413faac50e",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "6ff37406-fe52-30fd-a969-5e75b97b21c0",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D minor"
+        }
+      ]
+    },
+    {
+      "languages": [
+        "deu"
+      ],
+      "type": "Oratorio",
+      "language": "deu",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1847",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1846"
+        },
+        {
+          "ended": false,
+          "type": "librettist",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Christian Charles Josias von Bunsen",
+            "disambiguation": "",
+            "id": "7188fd64-be99-46df-865f-b3e7b862fd3d",
+            "sort-name": "Bunsen, Christian Charles Josias von"
+          },
+          "type-id": "7474ab81-486f-40b5-8685-3a4f8ea624cb",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "Christus, op. 97",
+      "aliases": [
+        {
+          "begin": null,
+          "sort-name": "Oratorium Erde, Hölle und Himmel („Christus“)",
+          "locale": "de",
+          "name": "Oratorium Erde, Hölle und Himmel („Christus“)",
+          "ended": false,
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null
+        }
+      ],
+      "type-id": "308d1000-e97c-3629-b954-68505cf0aa30",
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "fragment / unfinished",
+      "id": "0dd5a9b1-9721-4fea-a3e9-80f64c46f046"
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "A-flat major",
+          "value-id": "dd4cff1c-bc5b-3679-9b88-e64fe1fe6223",
+          "type": "Key"
+        }
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "16aaee65-7e29-4d1a-aada-cb84bba95bda",
+      "type": "Concerto",
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "title": "Concerto for Two Pianos and Orchestra in A-flat major",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1824",
+          "end": "1824",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "language": "zxx",
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "1a986602-0217-442c-8441-af38f09dee43",
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "begin": null
+        }
+      ],
+      "title": "Der 114. Psalm “Da Israel aus Ägypten zog”, op. 51: 1. Allegro con moto maestoso",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true,
+          "begin": "1844",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1844",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "sort-name": "Eichendorff, Joseph von",
+            "disambiguation": "",
+            "name": "Joseph von Eichendorff"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Der frohe Wandersmann, op. 75 no. 1",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "1ae8f040-6dc9-4dc9-ac8d-aff0cfcec7ab"
+    },
+    {
+      "id": "208f54cb-fe78-306c-8038-a1a784ba0d88",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "end": "1822",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": "1822",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "zxx",
+      "title": "Concerto for Violin and String Orchestra in D minor: I. Allegro molto",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null
+    },
+    {
+      "id": "24a67966-1a61-4ed2-858e-d9d2d61607cf",
+      "disambiguation": "orchestrated by Guiraud",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "type": "orchestrator",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "0a1771e1-8639-4740-8a43-bdafc050c3da",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "FR",
+            "type": "Person",
+            "sort-name": "Guiraud, Ernest",
+            "id": "6f113697-a743-480a-9064-1de04c4faebf",
+            "name": "Ernest Guiraud",
+            "disambiguation": "French composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null
+        }
+      ],
+      "title": "Deux Romances sans paroles",
+      "type": null,
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": null,
+            "name": "Mikhail Nakariakov",
+            "disambiguation": "",
+            "sort-name": "Nakariakov, Mikhail",
+            "id": "099e6cdf-566b-4fe8-b15d-512725011f01"
+          },
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "arranger",
+          "ended": false
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward"
+        }
+      ],
+      "language": null,
+      "title": "Concerto for Violin and String Orchestra in D minor",
+      "aliases": [],
+      "languages": [],
+      "type": "Concerto",
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "iswcs": [],
+      "attributes": [],
+      "id": "25ef6b2a-7ec6-4bd9-8711-c774961f0011",
+      "disambiguation": "arr Nakariakov for trumpet and orchestra"
+    },
+    {
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1822",
+          "end": "1822",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "Concerto for Violin and String Orchestra in D minor",
+      "type": "Concerto",
+      "languages": [
+        "zxx"
+      ],
+      "id": "296ab5d2-b7d0-4f02-af27-3a4a5f388ad4",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "29a0e044-05aa-4014-838d-571f07538fa8",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1823",
+          "end": "1823",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "language": "zxx",
+      "title": "Concerto for Two Pianos and Orchestra in E major: II. Adagio non troppo",
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "id": "2cffe9d3-4bf5-462a-bb3e-195955e6d279",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": "0db2f555-15f9-393f-af4c-739db5711146",
+      "type": "Cantata",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "f66b7fa3-1731-40ec-a2d9-710aa9e07c5d",
+            "sort-name": "Goethe, Johann Wolfgang von",
+            "disambiguation": "",
+            "name": "Johann Wolfgang von Goethe",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "Die erste Walpurgisnacht, op. 60"
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "Die erste Walpurgisnacht, op. 60: I. Es lacht der Mai",
+      "language": "deu",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "2da4212a-6369-4010-a00f-b7dbdf28f39a",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "id": "2f7848ba-c4e3-442a-a6ee-b6b2458a46bf",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "title": "Der 114. Psalm “Da Israel aus Ägypten zog”, op. 51: 2. Allegro moderato",
+      "relations": [
+        {
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": null,
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "id": "3301c1a8-0351-4ca2-a9d4-9b34a5ab7c6d",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value": "A minor",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value-id": "96609f3a-983d-3105-a900-60bff45d2bbc",
+          "type": "Key"
+        }
+      ],
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "languages": [
+        "zxx"
+      ],
+      "type": "Concerto",
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1822",
+          "end": "1822",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "Concerto in A minor for Piano and Strings",
+      "aliases": []
+    },
+    {
+      "aliases": [
+        {
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "ended": false,
+          "name": "Die Hebriden (Die Fingalshöhle) h-Moll, Op. 26",
+          "locale": "de",
+          "sort-name": "Hebriden (Die Fingalshöhle) h-Moll, Op. 26",
+          "begin": null
+        },
+        {
+          "sort-name": "Die Hebriden - Overtüre",
+          "begin": null,
+          "name": "Die Hebriden - Overtüre",
+          "locale": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "end": null,
+          "type": "Work name",
+          "ended": false
+        },
+        {
+          "locale": null,
+          "name": "Die Hebriden Op. 26: Ouvertüre",
+          "begin": null,
+          "sort-name": "Die Hebriden Op. 26: Ouvertüre",
+          "ended": false,
+          "type": "Work name",
+          "end": null,
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25"
+        },
+        {
+          "ended": false,
+          "type": "Search hint",
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "end": null,
+          "begin": null,
+          "sort-name": "Fingal's Cave Overture, Op. 26",
+          "locale": null,
+          "name": "Fingal's Cave Overture, Op. 26"
+        },
+        {
+          "type": "Work name",
+          "ended": false,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "name": "Fingals Cave Overture",
+          "locale": null,
+          "sort-name": "Fingals Cave Overture",
+          "begin": null
+        },
+        {
+          "type": "Search hint",
+          "ended": false,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "end": null,
+          "sort-name": "Hebrides Overture (Fingal's Cave)",
+          "begin": null,
+          "name": "Hebrides Overture (Fingal's Cave)",
+          "locale": null
+        },
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "end": null,
+          "type": "Work name",
+          "ended": false,
+          "sort-name": "Hebrides Overture (Fingal's Cave), Op. 26",
+          "begin": null,
+          "name": "Hebrides Overture (Fingal's Cave), Op. 26",
+          "locale": null
+        },
+        {
+          "sort-name": "Hebrides Overture, Op. 26 \"Fingal's Cave\"",
+          "begin": null,
+          "name": "Hebrides Overture, Op. 26 \"Fingal's Cave\"",
+          "locale": null,
+          "type": "Work name",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "end": null
+        },
+        {
+          "end": null,
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "type": "Work name",
+          "locale": null,
+          "name": "Hebrides Overture, op. 26, Fingal's Cave",
+          "begin": null,
+          "sort-name": "Hebrides Overture, op. 26, Fingal's Cave"
+        },
+        {
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "end": null,
+          "type": "Work name",
+          "ended": false,
+          "sort-name": "Hebridit-alkusoitto, op. 26",
+          "begin": null,
+          "name": "Hebridit-alkusoitto, op. 26",
+          "locale": "fi"
+        },
+        {
+          "locale": null,
+          "name": "Les Hébrides, Ouverture en si mineur, Op. 26, \"La grotte de Fingal\"",
+          "begin": null,
+          "sort-name": "Les Hébrides, Ouverture en si mineur, Op. 26, \"La grotte de Fingal\"",
+          "end": null,
+          "primary": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "ended": false,
+          "type": "Work name"
+        },
+        {
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "type": "Work name",
+          "ended": false,
+          "name": "Ouverture “Les Hebrides”",
+          "locale": null,
+          "sort-name": "Ouverture “Les Hebrides”",
+          "begin": null
+        },
+        {
+          "name": "Overture: The Hebrides, Op. 26 (\"Fingal's Cave\")",
+          "locale": "en",
+          "sort-name": "Overture: The Hebrides, Op. 26 (\"Fingal's Cave\")",
+          "begin": null,
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": false,
+          "type": "Work name",
+          "ended": false
+        },
+        {
+          "end": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null,
+          "type": "Search hint",
+          "ended": false,
+          "name": "The Hebrides (Fingal's Dave) Overture Op. 26",
+          "locale": null,
+          "sort-name": "The Hebrides (Fingal's Dave) Overture Op. 26",
+          "begin": null
+        },
+        {
+          "name": "The Hebrides Overture in B minor, Op. 26 \"Fingal's Cave\"",
+          "locale": null,
+          "sort-name": "The Hebrides Overture in B minor, Op. 26 \"Fingal's Cave\"",
+          "begin": null,
+          "type": "Search hint",
+          "ended": false,
+          "end": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec",
+          "primary": null
+        },
+        {
+          "end": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": true,
+          "type": "Work name",
+          "ended": false,
+          "name": "The Hebrides, op. 26 “Fingal’s Cave”",
+          "locale": "en",
+          "sort-name": "Hebrides, op. 26 “Fingal’s Cave”, The",
+          "begin": null
+        },
+        {
+          "sort-name": "The Hebrides, op. 26: Overture",
+          "begin": null,
+          "name": "The Hebrides, op. 26: Overture",
+          "locale": null,
+          "type": "Work name",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "end": null
+        }
+      ],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1830",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1830"
+        }
+      ],
+      "title": "Die Hebriden, op. 26",
+      "language": "zxx",
+      "type": "Overture",
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01",
+      "attributes": [],
+      "iswcs": [],
+      "id": "3329a6c8-4785-31ee-ab7e-8ded6804598e",
+      "disambiguation": "Fingal's Cave"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "id": "3a1af795-c29e-4d5a-930d-9c49db6be829",
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "title": "Die Frauen und die Sänger, MWV F 32",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "Christus op. 97 für Soli, Chor und Orchester. Zweiter Teil „Leiden Christi“: Coro (Chor), „Ihr Töchter Zions, weint über euch selbst“",
+      "disambiguation": "",
+      "id": "3bc49a48-f030-4cad-852d-ba395453aa0c",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "id": "40a334d7-3b7f-4446-ac2a-4a97056e5577",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        },
+        {
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "",
+            "name": "Karl Klingemann",
+            "sort-name": "Klingemann, Karl",
+            "id": "a8917442-264b-41b1-be01-7e180cc767f3",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "Der Blumenstrauß, op. 47 no. 5",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song"
+    },
+    {
+      "disambiguation": "",
+      "id": "4143f202-3c40-3bec-b567-52eecfdbbf1d",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [
+        {
+          "ended": false,
+          "type": "Work name",
+          "primary": true,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "begin": null,
+          "sort-name": "Konzert für Violine und Klavier d-Moll, S. 4: II. Adagio",
+          "locale": "de",
+          "name": "Konzert für Violine und Klavier d-Moll, S. 4: II. Adagio"
+        }
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1823",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1823"
+        }
+      ],
+      "title": "Concerto for Violin, Piano and String Orchestra in D minor: II. Adagio"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "41746bcc-09f5-4c16-b790-04d07c822bc8",
+      "disambiguation": "",
+      "language": "deu",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        },
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "sort-name": "Ebert, Karl Egon",
+            "id": "5c2d0c41-0dcd-473a-a350-914dfb86cae2",
+            "name": "Karl Egon Ebert",
+            "disambiguation": "",
+            "country": null,
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "title": "Das erste Veilchen, op. 19a no. 2",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "42d1efdb-9e21-3972-bf2a-51d2b237e362",
+      "disambiguation": "standard 1836 version",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1836",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1836",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          }
+        }
+      ],
+      "language": "zxx",
+      "title": "Das Märchen von der schönen Melusine, op. 32",
+      "aliases": [
+        {
+          "sort-name": "Concert Overture “Zum Märchen von der schöenen Melusine” in F major, op. 32",
+          "begin": null,
+          "name": "Concert Overture “Zum Märchen von der schöenen Melusine” in F major, op. 32",
+          "locale": null,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "end": null,
+          "type": "Work name",
+          "ended": false
+        },
+        {
+          "sort-name": "Das Märchen von der schönen Melusine, op. 32",
+          "begin": null,
+          "name": "Das Märchen von der schönen Melusine, op. 32",
+          "locale": null,
+          "type": "Work name",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "end": null
+        },
+        {
+          "ended": false,
+          "type": "Work name",
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "end": null,
+          "begin": null,
+          "sort-name": "Die schöne Melusine",
+          "locale": "de",
+          "name": "Die schöne Melusine"
+        },
+        {
+          "type": "Work name",
+          "ended": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25",
+          "primary": null,
+          "end": null,
+          "sort-name": "Overture \"The Fair Melusine\", op. 32",
+          "begin": null,
+          "name": "Overture \"The Fair Melusine\", op. 32",
+          "locale": null
+        },
+        {
+          "type": null,
+          "ended": false,
+          "end": null,
+          "type-id": null,
+          "primary": null,
+          "name": "The Fair Melusine, Op. 32",
+          "locale": null,
+          "sort-name": "The Fair Melusine, Op. 32",
+          "begin": null
+        }
+      ],
+      "languages": [
+        "zxx"
+      ],
+      "type": "Overture",
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "4592c92a-129c-4e79-9bfa-fc647d622698",
+      "disambiguation": "for band, Winterbottom",
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "arranger",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type": "Person",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Frank Winterbottom",
+            "sort-name": "Winterbottom, Frank",
+            "id": "fb891a1d-6eef-45b7-920a-33660bedc6df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "title": "Die Hebriden, op. 26",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "lav"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1840",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1840",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "GB",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "William H. Cummings",
+            "disambiguation": "",
+            "id": "5d11c888-132a-4943-ab8b-21a9d649b572",
+            "sort-name": "Cummings, William H."
+          },
+          "attribute-ids": {
+            "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1855",
+          "begin": "1855",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [
+            "additional"
+          ],
+          "source-credit": ""
+        },
+        {
+          "ended": false,
+          "type": "translator",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "da6c5d8a-ce13-474d-9375-61feb29039a5",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Andrejs Zuzāns",
+            "disambiguation": "",
+            "sort-name": "Zuzāns, Andrejs",
+            "id": "f86cf0ba-423b-4ca2-8056-0f06e6d3f5e1",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "LV"
+          },
+          "begin": null
+        }
+      ],
+      "language": "lav",
+      "title": "Debespulks dzied apstarots",
+      "aliases": [],
+      "disambiguation": "Latvian version of English \"Hark! The Herald Angels Sing\"",
+      "id": "4b541147-0e14-4085-98ce-2726793a0800",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1824",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "begin": "1824",
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Clarinet Sonata in E-flat major, MWV Q 15: I. Adagio - Allegro moderato",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "50fcf9c6-ee40-4f46-9934-8fd362ef602b",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "55b961cc-83a3-4581-a08b-05cc454fcae7",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null
+        }
+      ],
+      "language": null,
+      "title": "Der 114. Psalm “Da Israel aus Ägypten zog”, op. 51: 3. Grave"
+    },
+    {
+      "id": "59bfaf2d-3583-4324-a948-e870d3b2a209",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "deu",
+      "title": "Christus op. 97 für Soli, Chor und Orchester. Zweiter Teil „Leiden Christi“: Choral (Chor), „Er nimmt auf seinen Rücken die Lasten“",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": null
+    },
+    {
+      "id": "5a701c19-8681-4978-844e-0604bb55fcc2",
+      "disambiguation": "Psalm 98",
+      "attributes": [
+        {
+          "type": "Key",
+          "value-id": "04ea6009-d2c8-3bbd-b19a-8366540d2575",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "D major"
+        }
+      ],
+      "iswcs": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Singet dem Herrn ein neues Lied, op. 91",
+          "begin": null,
+          "sort-name": "Singet dem Herrn ein neues Lied, op. 91",
+          "ended": false,
+          "type": "Search hint",
+          "end": null,
+          "primary": null,
+          "type-id": "02238bc1-dfd8-39a8-bbf8-c697747291ec"
+        }
+      ],
+      "language": "deu",
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1843",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "[anonymous]",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "name": "[anonymous]",
+            "disambiguation": "special purpose artist",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86",
+            "country": "XW",
+            "type": "Other"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Der 98. Psalm „Singet dem Herrn ein neues Lied“, op. 91",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "disambiguation": "",
+            "name": "Mikhail Nakariakov",
+            "id": "099e6cdf-566b-4fe8-b15d-512725011f01",
+            "sort-name": "Nakariakov, Mikhail",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": null
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "begin": null,
+          "type": "arranger",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null
+        }
+      ],
+      "language": null,
+      "title": "Concerto for Violin and String Orchestra in D minor: III. Allegro",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "5a8b65a9-762c-44f3-838f-39d0984d8e4c",
+      "disambiguation": "arr Nakariakov for trumpet and orchestra"
+    },
+    {
+      "id": "5ec56013-fb5f-4276-afe0-fd15f0e8ab15",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": "1831",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": "1831"
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "disambiguation": "special purpose artist",
+            "name": "[anonymous]",
+            "id": "f731ccc4-e22a-43af-a747-64213329e088",
+            "sort-name": "[anonymous]",
+            "type": "Other",
+            "country": "XW",
+            "type-id": "ac897045-5043-3294-969b-187360e45d86"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "Da lieg’ ich unter den Bäumen, op. 84 no. 1",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song"
+    },
+    {
+      "disambiguation": "",
+      "id": "6341727e-abc1-44d4-b807-02a08fae31e7",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Der 114. Psalm “Da Israel aus Ägypten zog”, op. 51: 4. Con moto",
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "id": "642e6b36-b8bb-4f10-bfc2-432712db496d",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "Der 95. Psalm ''Kommt, lasst uns anbeten'', op. 46: 1. Coro",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "language": "deu",
+      "title": "Die erste Walpurgisnacht, op. 60: II. Könnt ihr so verwegen handeln?",
+      "disambiguation": "",
+      "id": "68b8ea85-c791-44fa-a7d5-a094c5d7ecc9",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "id": "69dc7ba6-4313-4fca-8f71-48ff5b987d52",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": "1846",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1846",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "Die deutsche Liturgie: No. 10. Heilig. Con moto",
+      "language": "deu",
+      "aliases": [
+        {
+          "locale": null,
+          "name": "Heilig, WoO 27",
+          "begin": null,
+          "sort-name": "Heilig, WoO 27",
+          "end": null,
+          "primary": null,
+          "type-id": null,
+          "ended": false,
+          "type": null
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "id": "6bb0f564-5c85-4b4c-bdff-88d2e63094f5",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "title": "Christus, op. 97: Erster Teil „Geburt Christi“",
+      "relations": [
+        {
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "deu",
+      "aliases": []
+    },
+    {
+      "id": "6f760663-e4a1-40b6-997f-6741ff49eeef",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1833",
+          "begin": "1833",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Voß, Johann Heinrich",
+            "id": "13f7df5f-78e0-4f58-965e-cc1e6dc1100a",
+            "name": "Johann Heinrich Voß",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "Der weise Diogenes war Liebhaber ambrosischer Klarheit, MWV G 10",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": null
+    },
+    {
+      "disambiguation": "catch-all for arrangements",
+      "id": "70d9953e-de8b-46d3-bc91-c16cf9d24b13",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "title": "Der Jäger Abschied, op. 50 no. 2",
+      "language": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "arr Nakariakov for trumpet and orchestra",
+      "id": "732f4968-afd2-40c2-82de-b3a4235f63c9",
+      "languages": [],
+      "type": null,
+      "language": null,
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": null,
+            "type": "Person",
+            "sort-name": "Nakariakov, Mikhail",
+            "id": "099e6cdf-566b-4fe8-b15d-512725011f01",
+            "name": "Mikhail Nakariakov",
+            "disambiguation": ""
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "begin": null,
+          "ended": false,
+          "type": "arranger",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        },
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Concerto for Violin and String Orchestra in D minor: I. Allegro molto",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "Die erste Walpurgisnacht, op. 60: Ouvertüre",
+      "disambiguation": "",
+      "id": "743d4a7d-1856-48ee-bf13-10d548d33599",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Die erste Walpurgisnacht, op. 60: IV. Verteilt euch, wackre Männer, hier",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "7598dae4-ca85-40d8-8a05-084d690dfc52"
+    },
+    {
+      "disambiguation": "",
+      "id": "7686f1a1-a658-4a3a-9206-8501d4f53bcd",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "language": "deu",
+      "relations": [
+        {
+          "begin": "1829",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1829",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        },
+        {
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "IE",
+            "type": "Person",
+            "sort-name": "Moore, Thomas",
+            "id": "68b30416-113c-4c2e-8ca2-9a50a62fd5b7",
+            "disambiguation": "Irish poet",
+            "name": "Thomas Moore"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null
+        }
+      ],
+      "title": "Der Blumenkranz, WoO 7: \"An Celia's Baum in stiller Nacht\" (Andante con moto)",
+      "aliases": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "77fcbecd-3f8a-4fbd-932d-56bdfacbfc25",
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "title": "Die erste Walpurgisnacht, op. 60: VI. Kommt mit Zacken und mit Gabeln",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "aliases": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "for organ, Lemare",
+      "id": "7a7072ff-1a28-49e3-861f-4b4263327a61",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": "7b72b6c1-0d76-3262-9925-aedfab92ef01",
+      "languages": [
+        "zxx"
+      ],
+      "type": "Overture",
+      "language": "zxx",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB",
+            "disambiguation": "British organist and composer",
+            "name": "Edwin Lemare",
+            "sort-name": "Lemare, Edwin",
+            "id": "da70ce79-5b22-4c5f-aa0c-cd61cd1b465a"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "arranger",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Die Hebriden, op. 26",
+      "aliases": []
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": true,
+          "type": "composer",
+          "begin": "1822",
+          "end": "1822",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        }
+      ],
+      "language": "zxx",
+      "title": "Concerto for Violin and String Orchestra in D minor: II. Andante",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "7a805101-d036-34e2-aa98-f74fe7a00053",
+      "disambiguation": ""
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "Die Frauen und die Sänger, MWV F 32",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "7c73ef03-513a-4962-8ff7-43c72d96c678"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "81129452-7a5e-4249-bd58-df368b280435",
+      "disambiguation": "",
+      "aliases": [],
+      "language": "cym",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null
+        },
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist",
+          "begin": null,
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "",
+            "name": "D. Jacob Davies",
+            "sort-name": "Davies, D. Jacob",
+            "id": "2a567b5c-a064-4b3d-b07c-e47274918818",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "GB"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "Clywch y Ddwyfol Sanctaidd Gân",
+      "type": "Song",
+      "languages": [
+        "cym"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "title": "Der 95. Psalm ''Kommt, lasst uns anbeten'', op. 46: 4. Coro",
+      "language": null,
+      "aliases": [],
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "820bd3d2-c8b3-4f83-a623-d0e824364860"
+    },
+    {
+      "id": "85f51b92-9367-4fa9-9466-5e39bc31f415",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null
+        }
+      ],
+      "title": "Concerto pour piano n° 1 (Molto allegro con fuoco)",
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "disambiguation": "",
+      "id": "86d0970e-0d64-4b18-9110-6ebe8aa52cb5",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "deu",
+      "title": "Die erste Walpurgisnacht, op. 60: IX. Die Flamme reinigt sich vom Rauch",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1847",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1847"
+        },
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "poet and composer",
+            "name": "August Heinrich Hoffmann von Fallersleben",
+            "id": "011ec36a-3e10-4070-8bc6-8c4582a6806d",
+            "sort-name": "Fallersleben, August Heinrich Hoffmann von"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "language": "deu",
+      "title": "Comitat, op. 76 no. 4",
+      "aliases": [],
+      "disambiguation": "“Nun zu guter Letzt geben wir dir jetzt”",
+      "id": "875665a5-ef94-4720-ab05-b32fc7ac6fb3",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value": "F major",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "type": "Key",
+          "value-id": "043f2c95-a768-3a83-8f61-abeec130de91"
+        }
+      ]
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1837",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn"
+          },
+          "begin": "1837",
+          "type": "composer",
+          "ended": true,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Die Freundin",
+      "language": "deu",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "id": "899bc88b-6239-4818-89db-b5952ee4e2be",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "8a18f16c-e530-4718-9a8d-88f2cac1a588",
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "Der 95. Psalm ''Kommt, lasst uns anbeten'', op. 46: 2. Coro",
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "disambiguation": "",
+      "id": "8fa0ebe8-e513-43c7-a425-0c092dc47079",
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "begin": "1836",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1836",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "begin": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "011ec36a-3e10-4070-8bc6-8c4582a6806d",
+            "sort-name": "Fallersleben, August Heinrich Hoffmann von",
+            "disambiguation": "poet and composer",
+            "name": "August Heinrich Hoffmann von Fallersleben",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "lyricist"
+        }
+      ],
+      "language": "deu",
+      "title": "Das Ährenfeld, op. 77 no. 2",
+      "aliases": [],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "id": "91978eec-972a-4758-aa8b-b2f508dd7200",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "language": "eng",
+      "relations": [
+        {
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": "1847",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "begin": "1846",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Christus, op. 97: There Shall a Star from Jacob Shine Forth",
+      "aliases": [],
+      "languages": [
+        "eng"
+      ],
+      "type": null
+    },
+    {
+      "aliases": [],
+      "relations": [
+        {
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1840",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1840",
+          "type": "composer",
+          "ended": true,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "lyricist",
+          "ended": false,
+          "begin": null,
+          "artist": {
+            "disambiguation": "German poet",
+            "name": "Heinrich Heine",
+            "id": "d5efb3bf-4d84-4c70-a461-d8e3cdb4b755",
+            "sort-name": "Heine, Heinrich",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {}
+        }
+      ],
+      "title": "Das Lied vom braven Mann, op. 76 no. 1",
+      "language": "deu",
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "9353905f-e365-4930-8002-40c57bbb77df",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "„Er wird den Erdkreis richten mit Gerechtigkeit“",
+      "id": "9b7f8441-b3a4-41dd-ab22-ee56ad3dad21",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "language": "deu",
+      "title": "Der 98. Psalm „Singet dem Herrn“, op. 91: 4. Allegro",
+      "aliases": []
+    },
+    {
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1821",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1821"
+        }
+      ],
+      "language": "deu",
+      "title": "Der Verlassene",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "9d87bef9-202a-44ab-bf85-2d6e14dc0447"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "a17e7c8d-9c24-407c-a069-29cff473b006",
+      "disambiguation": "„Der Herr lässt sein Heil verkündigen“",
+      "aliases": [],
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          }
+        }
+      ],
+      "language": "deu",
+      "title": "Der 98. Psalm „Singet dem Herrn“, op. 91: 2. Andante lento",
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "a594bc34-04fb-4abc-b59f-4dd010e181fe",
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "language": "deu",
+      "title": "Der 114. Psalm “Da Israel aus Ägypten zog”, op. 51",
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d3fd781c-5894-47e2-8c12-86cc0e2c8d08",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Nakariakov, Mikhail",
+            "id": "099e6cdf-566b-4fe8-b15d-512725011f01",
+            "name": "Mikhail Nakariakov",
+            "disambiguation": "",
+            "country": null,
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "arranger",
+          "ended": false
+        },
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {}
+        }
+      ],
+      "language": null,
+      "title": "Concerto for Violin and String Orchestra in D minor: II. Andante",
+      "aliases": [],
+      "disambiguation": "arr Nakariakov for trumpet and orchestra",
+      "id": "a67154fb-96f2-47a2-b42d-b97958bf6079",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "id": "a79d2c35-3489-49ff-b2a2-af43310f87f8",
+      "disambiguation": "",
+      "aliases": [],
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          }
+        }
+      ],
+      "title": "Der 95. Psalm ''Kommt, lasst uns anbeten'', op. 46: 3. Duetto",
+      "language": null,
+      "type": null,
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "language": "zxx",
+      "relations": [
+        {
+          "end": "1823",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "begin": "1823",
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Concerto for Two Pianos and Orchestra in E major: I. Allegro vivace",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "aa893668-8490-4579-b5ca-0c71ee16204f",
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "composer",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "Christus, op. 97: Zweiter Teil „Leiden Christi“",
+      "disambiguation": "",
+      "id": "aace5b8a-ff16-443a-b68a-fe72613c3820",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "begin": null,
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "title": "Denn er hat seinen Engeln befohlen über dir (Psalm 91)",
+      "type": null,
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "id": "af7f0ac4-bf7c-45ba-a607-429eff0ed389",
+      "disambiguation": "catch-all for arrangements"
+    },
+    {
+      "disambiguation": "",
+      "id": "b259bc9d-b2a4-47f1-acf3-f2ae2f4a461e",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "type": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1846",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1846"
+        }
+      ],
+      "language": null,
+      "title": "Die deutsche Liturgie: No. 3. Kyrie eleison. Andante sostenuto",
+      "aliases": []
+    },
+    {
+      "disambiguation": "",
+      "id": "b346065f-cb8c-455c-aff3-4fcda289d562",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "title": "Die erste Walpurgisnacht, op. 60: VII. So weit gebracht, dass wir bei Nacht",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "aliases": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1839",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1844",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "begin": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Eichendorff, Joseph von",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "name": "Joseph von Eichendorff",
+            "disambiguation": ""
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "lyricist",
+          "ended": false
+        }
+      ],
+      "title": "Der wandernde Musikant, op. 88 no. 6",
+      "language": "deu",
+      "disambiguation": "",
+      "id": "b410b008-412e-4a99-b9d0-7f4e6f0c7e4c",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1823",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1823"
+        }
+      ],
+      "title": "Concerto for Violin, Piano and String Orchestra in D minor: I. Allegro",
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "id": "b5ae360d-6d43-3000-be20-3be629323703",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "attributes": [],
+      "id": "bae27fa2-1fba-4549-90e4-b11ef1d92d3f",
+      "disambiguation": "",
+      "language": "deu",
+      "relations": [
+        {
+          "begin": "1840",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1840",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        },
+        {
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "sort-name": "Eichendorff, Joseph von",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "disambiguation": "",
+            "name": "Joseph von Eichendorff",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "Der Jäger Abschied, op. 50 no. 2",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1824",
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1824",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "language": "zxx",
+      "title": "Concerto for Two Pianos and Orchestra in A-flat major: III. Allegro vivace",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "bc09baf5-3ba4-43d4-9b05-f77bb5c52020"
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "„Singet dem Herrn“",
+      "id": "c6458295-a621-49de-8360-0f6d0d089a29",
+      "type": null,
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "title": "Der 98. Psalm „Singet dem Herrn“, op. 91: 1. Allegro",
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "type-id": null
+    },
+    {
+      "type-id": "294ff9f2-3d64-3483-96fb-f362b5fce2a0",
+      "aliases": [
+        {
+          "locale": "de",
+          "name": "Sonate Es-Dur für Klarinette und Klavier",
+          "begin": null,
+          "sort-name": "Sonate Es-Dur für Klarinette und Klavier",
+          "ended": false,
+          "type": "Work name",
+          "end": null,
+          "primary": false,
+          "type-id": "a18cab3f-0ae2-3978-8f75-dd9c09702b25"
+        }
+      ],
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1824",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1824",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "Clarinet Sonata in E-flat major, MWV Q 15",
+      "type": "Sonata",
+      "languages": [
+        "zxx"
+      ],
+      "id": "c897018c-ed3f-4c8a-b5ed-d61bdf54bcf0",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "title": "Concerto in A minor for Piano and Strings: II. Adagio",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1822",
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": "1822",
+          "ended": true,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "zxx",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "c96ee0fd-1a41-4e79-8b23-f9027ba07003"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "Der Verlassne (\"Nacht ist um mich her\"), MWV K 5",
+      "disambiguation": "",
+      "id": "cec2a4c4-1c69-4fd8-9969-1260ee218c97",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "ended": false,
+          "type": "composer"
+        }
+      ],
+      "language": "deu",
+      "title": "Die erste Walpurgisnacht, op. 60: III. Wer Opfer heut zu bringen scheut",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "id": "cf08003f-c7ac-40cc-86c6-ef6032ebf93c",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "id": "d14578a2-1173-415f-81ca-674b07f1376f",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+        }
+      ],
+      "language": null,
+      "title": "Der 95. Psalm ''Kommt, lasst uns anbeten'', op. 46: 5. Coro"
+    },
+    {
+      "disambiguation": "",
+      "id": "d90a56a7-86a1-48aa-bce3-89d7fa80ab95",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "language": "deu",
+      "title": "Christus op. 97 für Soli, Chor und Orchester. Erster Teil „Geburt Christi“: Terzett (Tenor, Bass I/II), „Wo ist der neugeborne König der Juden?“",
+      "aliases": []
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "language": "zxx",
+      "relations": [
+        {
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "end": "1822",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1822"
+        }
+      ],
+      "title": "Concerto in A minor for Piano and Strings: III. Allegro ma non troppo",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "dc72305b-7daf-4261-94a4-b76a1c203d79",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "begin": "1822",
+          "end": "1822",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "language": "zxx",
+      "title": "Concerto in A minor for Piano and Strings: I. Allegro",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "dd2650af-8bb4-458d-b8cf-789da672ff97"
+    },
+    {
+      "type-id": null,
+      "title": "Concerto for Violin, Piano and String Orchestra in D minor: III. Allegro molto",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "ended": true,
+          "type": "composer",
+          "begin": "1823",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1823",
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          }
+        }
+      ],
+      "language": "zxx",
+      "aliases": [],
+      "languages": [
+        "zxx"
+      ],
+      "type": null,
+      "id": "deeb0d18-c8e3-317b-9bfe-50055e98899c",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": []
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true,
+          "begin": "1839",
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1844"
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "sort-name": "Eichendorff, Joseph von",
+            "disambiguation": "",
+            "name": "Joseph von Eichendorff"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "Der Glückliche, op. 88 no. 2",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "id": "df3e3ddc-5321-4973-a319-97d9e1230f0e",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "language": "deu",
+      "relations": [
+        {
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "type": "composer",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn"
+          },
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {}
+        }
+      ],
+      "title": "Die erste Walpurgisnacht, op. 60: VIII. Hilf, ach hilf mir, Kriegsgeselle",
+      "aliases": [],
+      "languages": [
+        "deu"
+      ],
+      "type": null,
+      "type-id": null,
+      "iswcs": [],
+      "attributes": [],
+      "id": "e26ebff6-5476-435e-9ed8-3731b0eb3c97",
+      "disambiguation": ""
+    },
+    {
+      "id": "e39768cf-75ff-4a0c-bdc0-9c677f8f73fe",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "title": "Die erste Walpurgisnacht, op. 60: V. Diese dummen Pfaffenchristen",
+      "relations": [
+        {
+          "artist": {
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": null,
+          "ended": false,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "deu",
+      "type": null,
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "type": "Concerto",
+      "language": "zxx",
+      "relations": [
+        {
+          "begin": "1823",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1823",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": true,
+          "type": "composer"
+        }
+      ],
+      "title": "Concerto for Two Pianos and Orchestra in E major",
+      "aliases": [],
+      "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+      "iswcs": [],
+      "attributes": [
+        {
+          "value-id": "5fd130f8-4180-38d8-9a8a-2f49d783792c",
+          "type": "Key",
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "E major"
+        }
+      ],
+      "disambiguation": "",
+      "id": "ea5d3af0-f5c6-4f7c-a639-1420cc83f164"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "composer",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist"
+        },
+        {
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "IE",
+            "disambiguation": "Irish poet",
+            "name": "Thomas Moore",
+            "id": "68b30416-113c-4c2e-8ca2-9a50a62fd5b7",
+            "sort-name": "Moore, Thomas"
+          },
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Der Blumenkranz",
+      "disambiguation": "",
+      "id": "eb7a6547-f519-429b-86a5-2284eaf71cb6",
+      "attributes": [],
+      "iswcs": []
+    },
+    {
+      "aliases": [],
+      "title": "Das Schifflein, op. 99 no. 4",
+      "relations": [
+        {
+          "ended": false,
+          "type": "composer",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "country": "DE",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "begin": null
+        },
+        {
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "name": "Ludwig Uhland",
+            "disambiguation": "German poet",
+            "id": "3a79244c-2a04-4599-9d90-040dc5afd5aa",
+            "sort-name": "Uhland, Ludwig",
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "type": "lyricist",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "attributes": [],
+      "iswcs": [],
+      "id": "edaf34f0-4c5d-4427-92fd-45e6420fa069",
+      "disambiguation": ""
+    },
+    {
+      "id": "ef9dbe60-c03b-4b33-af73-c83faa0f927e",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "language": "deu",
+      "relations": [
+        {
+          "begin": "1846",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE"
+          },
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": "1846",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": true
+        }
+      ],
+      "title": "Die deutsche Liturgie: No. 4. Ehre sei Gott in der Höhe. Andante con moto - Allegro",
+      "type": null,
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "id": "efb1430f-a5ed-4b0c-82df-f6436615c447",
+      "disambiguation": "",
+      "attributes": [],
+      "iswcs": [],
+      "type-id": null,
+      "aliases": [],
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "composer",
+          "ended": false
+        }
+      ],
+      "language": "deu",
+      "title": "Christus op. 97 für Soli, Chor und Orchester. Zweiter Teil „Leiden Christi“: Recitativo (Tenor, Chor), „Und der ganze Haufe stand auf“",
+      "type": null,
+      "languages": [
+        "deu"
+      ]
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "f3765f3e-2d48-4212-8545-0d92fcd44be6",
+      "type": null,
+      "languages": [
+        "zxx"
+      ],
+      "aliases": [],
+      "language": "zxx",
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": "1823",
+          "begin": "1823",
+          "ended": true,
+          "type": "composer",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "Concerto for Two Pianos and Orchestra in E major: III. Allegro",
+      "type-id": null
+    },
+    {
+      "type": null,
+      "languages": [],
+      "aliases": [],
+      "language": null,
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "end": null,
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "artist": {
+            "type": "Person",
+            "country": "DE",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
+          },
+          "begin": null
+        }
+      ],
+      "title": "Die erste Walpurgisnacht, op. 60: Ouvertüre",
+      "type-id": null,
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "catch-all for arrangements",
+      "id": "f59be3b3-81c6-4134-9aea-c141fc9f289e"
+    },
+    {
+      "id": "f82195b8-9e43-42fe-8daa-ef0d011d3197",
+      "disambiguation": "",
+      "iswcs": [],
+      "attributes": [],
+      "type-id": null,
+      "relations": [
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "sort-name": "Mendelssohn, Felix"
+          },
+          "target-type": "artist",
+          "attribute-values": {},
+          "direction": "backward",
+          "end": "1846",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1846",
+          "type": "composer",
+          "ended": true,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Die deutsche Liturgie, MWV B 57",
+      "language": null,
+      "aliases": [],
+      "languages": [],
+      "type": null
+    },
+    {
+      "attributes": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "id": "fa86e096-8d29-423f-9004-f17ca2504a84",
+      "type": "Song",
+      "languages": [
+        "deu"
+      ],
+      "aliases": [],
+      "relations": [
+        {
+          "type": "composer",
+          "ended": false,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "target-type": "artist",
+          "direction": "backward",
+          "attribute-values": {},
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "name": "Felix Mendelssohn",
+            "disambiguation": "composer"
+          },
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null
+        },
+        {
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "country": "DE",
+            "name": "Joseph von Eichendorff",
+            "disambiguation": "",
+            "id": "f43f70ba-6452-48cf-8a3f-ac08180ad665",
+            "sort-name": "Eichendorff, Joseph von"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": null,
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "attribute-ids": {},
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "Das Waldschloss, WoO 17 no. 1",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    {
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "languages": [
+        "deu"
+      ],
+      "type": "Song",
+      "relations": [
+        {
+          "ended": true,
+          "type": "composer",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "artist": {
+            "sort-name": "Mendelssohn, Felix",
+            "id": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+            "disambiguation": "composer",
+            "name": "Felix Mendelssohn",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person"
+          },
+          "direction": "backward",
+          "attribute-values": {},
+          "target-type": "artist",
+          "end": "1844",
+          "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+          "attribute-ids": {},
+          "begin": "1839"
+        },
+        {
+          "attribute-values": {},
+          "direction": "backward",
+          "target-type": "artist",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "DE",
+            "type": "Person",
+            "id": "1abbd26b-dd39-4314-b2da-028fbb7271e1",
+            "sort-name": "Geibel, Franz Emanuel August",
+            "name": "Franz Emanuel August Geibel",
+            "disambiguation": "poet"
+          },
+          "attribute-ids": {},
+          "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "lyricist",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "language": "deu",
+      "title": "Deutschland, op. 88 no. 5",
+      "aliases": [],
+      "disambiguation": "",
+      "id": "fd39f3b1-0751-4e4a-8d77-5f077fe76dd9",
+      "iswcs": [],
+      "attributes": []
+    }
+  ],
+  "work-count": 1496,
+  "work-offset": 200
+}
