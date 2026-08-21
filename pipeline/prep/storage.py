@@ -5,6 +5,9 @@
 
 오늘 오후에 벡터 표를 만드는 함수가 여기 더 붙는다.
 """
+import json
+
+from app.core.config import EMBED_DECIMALS, EMBED_MODEL
 
 
 def save_sections_and_chunks(con, sections, chunks):
@@ -61,4 +64,39 @@ def save_sections_and_chunks(con, sections, chunks):
               chunk["work_id"], chunk["section"], chunk["chunk_index"],
               chunk["text"], chunk["body"], chunk["n_tokens"]))
 
+    con.commit()
+
+
+def vector_to_text(vector):
+    """벡터를 '[0.018827,-0.024955,...]' 라는 **글자**로 바꾼다.
+
+    BLOB 이 아니라 문자로 넣는다. 크기는 두 배지만 SELECT 하면 눈에 보인다.
+    소수점 6자리로 줄여 적는다 (config 의 EMBED_DECIMALS).
+    """
+    return json.dumps([round(x, EMBED_DECIMALS) for x in vector])
+
+
+def save_vectors(con, kind, key, parent, ids, vectors, dim):
+    """벡터 표 하나를 만들고 넣는다. 네 벌이 전부 이 길로 간다."""
+    # 🔴 열쇠 타입을 손으로 안 적고 부모 표에서 읽어 온다.
+    #    chunks.chunk_id 는 INTEGER 고 products.product_id 는 TEXT 다.
+    #    어긋나면 조인이 오류 없이 0건이 된다
+    key_type = next(x[2] for x in con.execute(f"PRAGMA table_info({parent})")
+                    if x[1] == key)
+
+    con.execute(f"DROP TABLE IF EXISTS {kind}_vectors")
+    con.execute(f"""
+        CREATE TABLE {kind}_vectors (
+            {key}  {key_type} PRIMARY KEY,
+            dim    INTEGER NOT NULL,
+            model  TEXT NOT NULL,
+            vector TEXT NOT NULL,
+            FOREIGN KEY ({key}) REFERENCES {parent}({key})
+        )
+    """)
+    con.executemany(
+        f"INSERT INTO {kind}_vectors ({key}, dim, model, vector) VALUES (?, ?, ?, ?)",
+        [(item_id, dim, EMBED_MODEL, vector_to_text(vector))
+         for item_id, vector in zip(ids, vectors)],
+    )
     con.commit()
