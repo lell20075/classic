@@ -9,6 +9,11 @@
   - 나중에 SQLite를 다른 DB로 교체할때 수정 범위를 줄일 수 있음
 """
 
+"""데이터베이스에 닿는 자리를 여기 하나로 모은다.
+
+다른 파일은 전부 이렇게 쓴다 ─
+    from app.core.db import query, one, dicts
+"""
 
 import sqlite3
 
@@ -33,7 +38,6 @@ def dicts(sql, params=()):
     cur = con.execute(sql, params)
     columns = [c[0] for c in cur.description]
     return [dict(zip(columns, row)) for row in cur.fetchall()]
-
 
 
 if __name__ == "__main__":

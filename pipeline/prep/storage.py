@@ -22,7 +22,7 @@ def save_sections_and_chunks(con, sections, chunks):
             section    TEXT NOT NULL,
             text       TEXT NOT NULL,
             n_tokens   INTEGER NOT NULL,
-            FOREIGN KEY (work_id) REFERENCES products(work_id)
+            FOREIGN KEY (work_id) REFERENCES works(work_id)
         )
     """)
     con.execute("""
@@ -36,7 +36,7 @@ def save_sections_and_chunks(con, sections, chunks):
             body        TEXT NOT NULL,
             n_tokens    INTEGER NOT NULL,
             FOREIGN KEY (section_id) REFERENCES sections(section_id),
-            FOREIGN KEY (work_id) REFERENCES products(work_id)
+            FOREIGN KEY (work_id) REFERENCES works(work_id)
         )
     """)
     con.execute("CREATE INDEX idx_chunks_work_id ON chunks(work_id)")
